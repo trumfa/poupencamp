@@ -968,7 +968,7 @@
 {
 "type": "Feature",
 "properties": {
-"nom": "Les Calrans"
+"nom": "Les Calranes"
 },
 "geometry": {
 "type": "Point",
@@ -1085,7 +1085,7 @@
 {
 "type": "Feature",
 "properties": {
-"nom": "Montalar"
+"nom": "Montalarí"
 },
 "geometry": {
 "type": "Point",
@@ -1150,7 +1150,7 @@
 {
 "type": "Feature",
 "properties": {
-"nom": "Plamerera"
+"nom": "Plamanera"
 },
 "geometry": {
 "type": "Point",
