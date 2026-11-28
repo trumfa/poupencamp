@@ -172,6 +172,14 @@ canviar a mà.)
 `og.jpg` (la imatge per compartir) es va fer una sola vegada a partir d'una captura del plànol;
 no cal refer-la.
 
+### Visites
+
+Les pàgines carreguen **Vercel Web Analytics** (`/_vercel/insights/script.js`): compta visites,
+pàgines vistes, països, dispositius i d'on ve la gent, sense galetes ni dades personals (no cal
+avís de galetes). S'activa i es consulta al tauler de Vercel: projecte `poupencamp` → **Analytics**.
+Les fitxes es compten cadascuna per la seva adreça (`/ua/...`), també quan s'hi arriba sense
+recarregar la pàgina.
+
 ### Donar-la d'alta a Google i Bing
 
 Això sí que ho ha de fer algú amb el compte de Google del domini —jo no hi tinc accés:

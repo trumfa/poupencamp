@@ -825,6 +825,8 @@ const embolcalla = (brut, desc, desti = '/') => {
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#FFFFFF">
+<!-- Vercel Web Analytics: visites sense galetes ni dades personals (s'activa al tauler de Vercel) -->
+<script defer src="/_vercel/insights/script.js"></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="POUP Encamp">
 <meta property="og:locale" content="ca_AD">
