@@ -26,6 +26,7 @@ scripts/migra-full.py       del full vell de 27 pestanyes al nou de 15
 scripts/mira-pestanya.mjs   ensenya com el build veu una pestanya, per quan es queixa
 scripts/converteix-planols.py  PNG del Drive -> WebP per a public/planols/
 scripts/planol-de-pdf.py    el plànol d'una fitxa del BOPA (PDF) -> WebP per a public/planols/
+scripts/nova-modificacio.py un paquet de modificació (PDF del BOPA) -> informe de canvis i files per al full
 data/geometria.json         el dibuix, una entrada per recinte
 data/recintes.geojson       el mateix en format obert, per a qui el vulgui obrir
 data/recintes.csv           de quina unitat és cada recinte; l'escriu recintes.html

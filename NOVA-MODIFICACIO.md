@@ -24,27 +24,44 @@ Crea una carpeta per a la modificació, no per volum:
 
 ```
 POUPE 2019/
-└── Modificacions/
-    └── M05 – BOPA núm. 123 (12-03-2027)/
-        ├── BOPA_123.pdf                         ← el butlletí sencer, tal com surt
-        ├── fitxes/  NomUnitat_Vol_III_M05_POUPE 2019.pdf
-        ├── planols/ NOM_UNITAT__III__M05.png    ← el nom és l'id de la fitxa (vegeu el pas 3)
-        └── dwg/     (si n'hi ha de nou: millor en GeoJSON)
+└── Modificacions/          ← compartida amb enllaç: la web obre els PDF des d'aquí
+    └── M06 – BOPA núm. 123 20270312/
+        ├── Decret BOPA M06_Poupe.pdf
+        ├── Vol_II_M06_POUPE 2019.pdf            ← si toca les normes
+        ├── Rigoder 3_Vol_VI_M06_POUPE 2019.pdf  ← una per fitxa
+        ├── Nota M06                             ← BOPA, què toca, quan s'ha publicat
+        └── (el plànol nou, en GeoJSON o DWG, si n'hi ha)
 ```
 
-- [ ] Els PDF de les fitxes, amb el mateix patró que els d'ara: `Nom_Vol_<volum>_M<nn>_POUPE 2019.pdf`.
-- [ ] Copia'ls també a la carpeta del volum (`Vol_III-VII/` o `Vol_I_II_IX_X_XI/`), que és on
-      els busca la web pel seu id del Drive.
-- [ ] Apunta't en una nota a la mateixa carpeta: número i data del BOPA, quins volums toca i
-      quines unitats diu que canvien. Amb això n'hi ha prou per saber de què va.
+- [ ] Els PDF de les fitxes, amb el patró de sempre: `Nom_Vol_<volum>_M<nn>_POUPE 2019.pdf`.
+      El guió del pas 2 se'n refia per saber de quina unitat i volum és cada una.
+- [ ] Tots a la mateixa carpeta, sense subcarpetes.
 
-## 2. Saber què canvia
+## 2. Saber què canvia: el guió
 
-Una modificació pot tocar tres coses. Marca les que toquin:
+Descarrega la carpeta del paquet (al Drive, botó dret → *Baixa*) i:
 
-- [ ] **Fitxes d'unitats** (volums III a VII): unitats que canvien, que es creen o que es deroguen.
-- [ ] **Normes** (volum II: articles, claus, paràmetres de zona i subzona).
-- [ ] **Plànol** (recintes nous o redibuixats).
+```bash
+python scripts/nova-modificacio.py "<carpeta del paquet>" --mod M06 --bopa 123 --data "12 de març del 2027"
+```
+
+Deixa a `sortida/M06/`:
+
+- **`informe.md`**: què canvia, unitat per unitat i article per article, amb el text tret i
+  afegit marcat (`[-tret-]` `{+afegit+}`). Avisa de les unitats noves i de les pàgines que són
+  només dibuixos (annexos).
+- **`documents.csv`, `fitxes_noves.csv`, `fitxes_antigues.csv`**: les files per al full, ja amb
+  els identificadors, `vigent`, `substituida_per` i les dates.
+- **`apartats.csv`, `claus_parametres.csv`, `articles.csv`**: els canvis de la norma; la columna
+  `accio` diu si cada fila s'afegeix al final o en substitueix una.
+- **`planols/`**: el plànol de cada fitxa, retallat i en WebP.
+
+- [ ] Llegeix l'informe amb els PDF al costat. El guió no s'inventa res, però l'extracció de
+      text no és perfecta: un número que falta o una paraula partida surten com a canvi.
+- [ ] Si una modificació ja està entrada, el guió ho diu («ja entrada · coincideix amb el PDF»):
+      serveix també per comprovar la feina feta.
+
+Els passos 3 i 4 expliquen què vol dir cada fila, per si ho fas a mà o vols entendre els CSV.
 
 ## 3. Fitxes d'unitats
 
@@ -67,7 +84,7 @@ i després, a `recintes.html`, treure-li els recintes.
 
 **Plànols de les fitxes:**
 
-- [ ] Si només tens els PDF de les fitxes (el cas normal), treu-ne el plànol directament:
+- [ ] El guió del pas 2 ja els deixa a `sortida/<mod>/planols/`. Si cal fer-ne un a part:
       ```bash
       python scripts/planol-de-pdf.py "Rigoder 3_Vol_VI_M05_POUPE 2019.pdf" public/planols/RIGODER_3__VI__M05.webp
       ```
