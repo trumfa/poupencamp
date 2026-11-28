@@ -72,14 +72,31 @@ a{color:var(--accent)}
 h1,h2,h3{text-wrap:balance}
 .wrap{max-width:740px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));
   padding-right:max(16px,env(safe-area-inset-right,0px))}
-body.portada .wrap{max-width:calc(var(--w) + 40px)}
+body.portada .wrap,body.fitxa .wrap{max-width:calc(var(--w) + 40px)}
+/* A l'ordinador, la portada posa el títol i el cercador de costat, i la fitxa posa les dades
+   (classificació, superfície, clau, plànol i botons) en una columna fixa a la dreta del text. */
+@media (min-width:1040px){
+  .herotop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:56px;align-items:end}
+  .herotop .cb{margin-top:0}
+  .uagrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:64px;align-items:start}
+  .uaside{order:2;position:sticky;top:78px}
+  .uamain{min-width:0;max-width:760px}
+  .uaside .uaacts{margin-bottom:16px}
+  .uaside .uaacts .btn2{flex:1 1 0}
+  .uaside .facts{grid-template-columns:1fr;padding:16px 0 0;border-bottom:0}
+  .uaside .dades{grid-template-columns:1fr 1fr}
+  .uaside .fact.mini img{width:100%;height:210px}
+}
 
 header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--ground) 86%,transparent);
   backdrop-filter:blur(10px) saturate(1.4);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:14px;min-height:58px}
 .brand{font-family:var(--f-display);font-size:16px;font-weight:650;letter-spacing:-.015em;
-  text-decoration:none;color:var(--ink);display:flex;align-items:baseline;gap:6px}
+  text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px}
 .brand small{font-size:16px;font-weight:400;color:var(--ink-3);letter-spacing:-.01em}
+.brand .logo,.marca .logo{width:22px;height:22px;flex:none;color:#0A3A4E;margin-right:2px;align-self:center}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .logo,:root:not([data-theme="light"]) .marca .logo{color:#BFD6E2}}
+:root[data-theme="dark"] .brand .logo,:root[data-theme="dark"] .marca .logo{color:#BFD6E2}
 .spacer{flex:1}
 /* El menú: la manera de tornar a l'inici, de saltar a una altra unitat sense
    passar per la portada, i d'arribar a «Qui regula què». */
@@ -233,8 +250,15 @@ header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--g
 .capes input{flex:none;accent-color:var(--accent);width:16px;height:16px;margin:0}
 .capainfo{position:absolute;left:12px;bottom:30px;max-width:min(340px,calc(100% - 80px));background:var(--paper);
   border:1px solid var(--line-2);border-radius:12px;box-shadow:var(--pop);padding:12px 14px;z-index:3}
+.capainfo{max-height:calc(100% - 96px);overflow:auto;overscroll-behavior:contain}
 .capainfo .ua{margin:10px 0 0;padding-top:9px;border-top:1px solid var(--line);font-size:13px}
 .capainfo .ua a{color:var(--accent);font-weight:600;text-decoration:none}
+.capainfo section+section{margin-top:12px;padding-top:11px;border-top:1px solid var(--line)}
+.capainfo .informe{display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-size:13px;font-weight:500;
+  color:var(--accent);text-decoration:none;padding:6px 10px;border:1px solid var(--line-2);border-radius:8px}
+.capainfo .informe:hover{border-color:var(--accent)}
+.capainfo .obre{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--accent);text-decoration:none}
+@media (max-width:640px){.capainfo{left:8px;right:8px;bottom:8px;max-width:none;max-height:58%}}
 .capainfo h3{margin:0 24px 4px 0;font-family:var(--f-display);font-size:15.5px;font-weight:600;letter-spacing:-.01em}
 .capainfo .de{font-size:11.5px;font-weight:500;color:var(--ink-3);margin:0 0 3px}
 .capainfo dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:6px 0 0;font-size:13px}
@@ -450,6 +474,7 @@ dialog.lupa .x{position:absolute;top:9px;right:9px;appearance:none;border:0;curs
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 @media print{
+  .uagrid{display:block!important}.uaside{position:static!important}
   header.top,.back,.picker,.uaacts,details.glos summary{display:none!important}
   .nomes-imprimir{display:block;font-size:8.5pt;line-height:1.45;color:#444;margin:0 0 14px;
     padding-bottom:8px;border-bottom:1px solid #bbb}
@@ -480,7 +505,7 @@ dialog.lupa .x{position:absolute;top:9px;right:9px;appearance:none;border:0;curs
   <div class="wrap topline">
     <button type="button" class="hamb" id="hamb" aria-expanded="false" aria-controls="menu"
       aria-label="Menú"><i></i><i></i><i></i></button>
-    <a class="brand" href="/">POUP <small>Encamp</small></a>
+    <a class="brand" href="/"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1005 1005"><path fill="currentColor" fill-rule="evenodd" d="M509 28 338 244 285 192 280 190 153 334 21 488 21 490 216 688 216 690 155 748 154 750 167 764 227 708 233 704 302 774 300 778 242 832 248 842 256 848 316 790 318 790 393 866 393 868 335 924 335 926 347 938 349 938 408 882 501 976 504 976 597 882 656 938 659 938 668 930 670 924 612 868 688 790 749 848 751 848 763 836 763 832 703 776 781 698 842 754 844 754 847 752 857 740 796 684 796 682 985 490 870 352 730 190 726 192 685 228 671 238ZM502 792 508 796 582 868 503 948 423 868 425 864ZM594 702 597 702 673 776 598 852 595 852 518 778 518 776ZM409 702 483 772 487 778 419 844 407 852 332 776ZM323 618 394 688 317 760 256 700 248 688ZM688 612 764 682 764 684 689 760 687 760 611 688ZM502 612 580 686 504 762 501 762 425 688 425 686ZM416 532 446 558 487 598 409 672 339 606 339 604ZM594 528 597 528 672 598 672 600 596 672 518 598 576 542ZM945 498 946 500 781 668 778 668 704 600 704 598 807 498ZM776 500 689 584 674 572 616 518 618 516 632 510 670 500 693 498ZM230 500 325 500 367 508 395 518 396 522 324 590 322 590ZM61 500 198 498 307 604 294 618 232 674 61 502ZM772 478 683 480 649 484 621 492 591 506 576 516 503 584 433 518 459 498 520 458 651 388 657 390ZM501 446 463 470 415 506 378 490 339 482 301 478 233 478 395 348 409 358ZM949 476 948 478 807 478 655 366 647 368 528 432 519 434 403 326 396 322 199 478 57 478 148 370 282 218 324 258 324 262 252 352 253 356 267 366 479 98 481 100 427 274 459 260 502 238 505 238 555 348 560 350 573 344 574 342 515 212 462 236 460 236 510 70 513 66 743 366 759 356 758 352 684 254 725 218 736 228Z"/></svg><span>POUP <small>Encamp</small></span></a>
     <b class="ubar-nom" id="ubar-nom" hidden></b>
     <span class="chips" id="ubar-claus"></span>
   </div>
@@ -549,6 +574,8 @@ const COB = {'coeficient de zona':'Surt del coeficient de la zona',
              'només sistema: sense aprofitament privat':'No en genera: és sòl de sistemes',
              'a determinar pel tècnic':'L’ha de determinar el tècnic'};
 const drivePdf = id => 'https://drive.google.com/file/d/' + id + '/view';
+// la fitxa del BOPA: la de la web si s'hi ha copiat, si no la de Drive
+const fitxaPdf = f => f.loc ? '/fitxes/' + encodeURIComponent(f.idf) + '.pdf' : (f.pdf ? drivePdf(f.pdf) : '');
 const driveImg = id => 'https://drive.google.com/thumbnail?id=' + id + '&sz=w1400';
 
 let sel = {zona:'', subzona:'', variant:{}, part:0};
@@ -559,14 +586,18 @@ const partDe = u => (u.parts || [])[Math.min(sel.part, (u.parts || []).length - 
 
 /* ------------------------------------------------------------------ portada */
 function vistaLlista(){
-  document.body.classList.add('portada');
+  document.body.classList.add('portada'); document.body.classList.remove('fitxa');
   metaSEO("POUP Encamp · Urbanisme, unitats d'actuació i cadastre",
     "Consulta l'urbanisme d'Encamp: què diu el POUP de cada unitat d'actuació i parcel·la, " +
     "amb el plànol, el cadastre i la toponímia. En llenguatge planer i amb l'article de la norma a cada punt.", '/');
   app.innerHTML = `
     <div class="hero">
+     <div class="herotop">
+      <div class="herotxt">
       <h1>${esc(T.home_titol)}</h1>
       <p>${esc(T.home_subtitol)}</p>
+      </div>
+      <div class="herocerca">
       <div class="cb">
         <div class="cbfield">
           <input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="llista"
@@ -577,6 +608,8 @@ function vistaLlista(){
         <ul class="cblist" id="llista" role="listbox" hidden></ul>
       </div>
       <p class="cbcount">${esc(T.cerca_ajuda)}</p>
+      </div>
+     </div>
       ${D.mapa ? `<div class="plan">
         <div class="cap"><h2>Plànol de la parròquia</h2>
           <p>${matchMedia('(hover: hover)').matches
@@ -956,7 +989,9 @@ function muntaPla(){
 var PLA_FORMES = null;
 // baixa la geometria d'una capa la primera vegada que s'encén, i torna a pintar quan arriba
 function carregaCapa(c, quanArribi){
-  if (c.fs){ quanArribi(); return; }
+  // ja baixada (en tornar a la portada): igualment més tard, quan el plànol ja està muntat;
+  // cridar-la a l'acte pintava abans d'hora i aturava tot l'arrencada del plànol
+  if (c.fs){ Promise.resolve().then(quanArribi); return; }
   (c.esperen ||= []).push(quanArribi);
   if (c.baixant || !c.url) return;
   c.baixant = true;
@@ -1252,37 +1287,90 @@ function arrencaPla(){
         const [x, y] = [e[3], e[4]];
         const prop = f => (f.bb[0] - 30 <= x && x <= f.bb[2] + 30 && f.bb[1] - 30 <= y && y <= f.bb[3] + 30);
         const f = c.fs.find(f => f.n === e[1] && prop(f)) || c.fs.find(f => f.n === e[1]);
-        triat = f ? {c, f, ua: unitatA(x, y)} : null;
+        triat = f ? {c, f, ua: unitatA(x, y), x, y} : null;
+        if (triat) triat.cad = cadastreDe(triat, x, y);
         mostraInfo(); pinta();
       });
       pinta();
     }
   };
   const boxInfo = document.getElementById('capa-info');
+  // Els informes del cadastre que publica el Comú per a cada parcel·la i cada edifici (PDF de Tecnogeo)
+  const INFORME = (tipus, codi) => 'https://pdfeditor.tecnogeows.com/api/editPdf?org=encamp&url=' +
+    'https://tecnogeows-documents.s3.eu-west-1.amazonaws.com/storage-encamp-ad/' + tipus + '/' +
+    encodeURIComponent(codi) + '.pdf';
+  const capaDe = id => M.capes.find(c => c.i === id);
+  const dinsForma = (f, x, y) => {
+    if (f.t !== 'p') return false;
+    const b = f.bb; if (x < b[0] || x > b[2] || y < b[1] || y > b[3]) return false;
+    let d = false; for (const p of f.a) if (dinsAnell(x, y, p)) d = !d; return d;
+  };
+  const formaAl = (id, x, y) => { const c = capaDe(id); return c && c.fs ? c.fs.find(f => dinsForma(f, x, y)) : null; };
+  // el que es diu de cada cosa al quadre: les dades de la forma, menys les que ja surten al títol
+  const dades = f => Object.entries(f.d || {})
+    .filter(([k, v]) => v && !/^(id|gid|fid|objectid|shape_\w+)$/i.test(k) && !(k === 'nom' && v === f.n));
+  const llistaDades = f => { const l = dades(f); return l.length ? `<dl>${l.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : ''; };
+  const blocUA = u => {
+    if (!u) return '';
+    const fit = D.ua.find(x => x.id === u.id) || {};
+    const parts = fit.parts || [];
+    const cls = [...new Set(parts.map(p => CLS[S(p.cls)] || S(p.cls)).filter(Boolean))].join(' · ');
+    const claus = [...new Set(parts.map(p => S(p.clau)).filter(Boolean))].join(' · ');
+    return `<section><p class="de">Unitat d'actuació</p><h3>${esc(u.n)}</h3>
+      ${cls || claus ? `<dl>${cls ? `<dt>Classificació</dt><dd>${esc(cls)}</dd>` : ''}${claus ? `<dt>Clau</dt><dd>${esc(claus)}</dd>` : ''}</dl>` : ''}
+      <a class="obre" href="/ua/${esc(u.id)}">Obrir la fitxa ›</a></section>`;
+  };
   function mostraInfo(){
     if (!boxInfo) return;
     if (!triat){ boxInfo.hidden = true; boxInfo.innerHTML = ''; return; }
     const {c, f} = triat;
-    const files = Object.entries(f.d || {})
-      .filter(([k, v]) => !/^(id|gid|fid|objectid|shape_\w+)$/i.test(k) && !(k === 'nom' && v === f.n));
-    boxInfo.innerHTML = `<button type="button" class="x" aria-label="Tancar">×</button>
-      <p class="de">${esc(c.n)}</p>
-      ${f.n ? `<h3>${esc(f.n)}</h3>` : ''}
-      ${files.length
-        ? `<dl>${files.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`
-        : (f.n ? '' : '<p style="margin:0;font-size:12.5px;color:var(--ink-3)">Aquesta forma no porta cap dada.</p>')}
-      ${triat.ua ? `<p class="ua">Unitat d'actuació: <a href="/ua/${esc(triat.ua.id)}">${esc(triat.ua.n)} ›</a></p>` : ''}
-      ${c.font ? `<p class="font">${esc(c.font)}</p>` : ''}`;
+    let cos;
+    if (triat.cad){
+      // parcel·la i edificis del punt: tot el que el cadastre en diu, amb l'informe de cadascun
+      const {parc, edifs} = triat.cad;
+      cos = (parc ? `<section><p class="de">Parcel·la</p>${parc.n ? `<h3>${esc(parc.n)}</h3>` : ''}${llistaDades(parc)}
+          ${parc.d && parc.d.codi ? `<a class="informe" href="${INFORME('parcel', parc.d.codi)}" target="_blank" rel="noopener">Informe cadastral de la parcel·la ↗</a>` : ''}</section>` : '')
+        + blocUA(triat.ua)
+        + edifs.map(e => `<section><p class="de">Edifici</p>${e.n ? `<h3>${esc(e.n)}</h3>` : ''}${llistaDades(e)}
+          ${e.d && e.d.codi ? `<a class="informe" href="${INFORME('edif', e.d.codi)}" target="_blank" rel="noopener">Informe de l'edifici ↗</a>` : ''}</section>`).join('')
+        + `<p class="font">${esc(c.font || "Comú d'Encamp · cadastre")}</p>`;
+    } else {
+      cos = `<section><p class="de">${esc(c.n)}</p>${f.n ? `<h3>${esc(f.n)}</h3>` : ''}${llistaDades(f)
+        || (f.n ? '' : '<p style="margin:0;font-size:12.5px;color:var(--ink-3)">Aquesta forma no porta cap dada.</p>')}</section>`
+        + blocUA(triat.ua) + (c.font ? `<p class="font">${esc(c.font)}</p>` : '');
+    }
+    boxInfo.innerHTML = `<button type="button" class="x" aria-label="Tancar">×</button>${cos}`;
     boxInfo.hidden = false;
-    const a = boxInfo.querySelector('.ua a');
+    boxInfo.scrollTop = 0;
+    const a = boxInfo.querySelector('a.obre');
     if (a) a.addEventListener('click', e => { e.preventDefault(); va(a.getAttribute('href')); });
+  }
+  // Si s'ha clicat una parcel·la o un edifici, s'hi afegeix l'altre: la parcel·la del punt i els
+  // edificis que hi ha a dins (o l'edifici clicat). Si la capa de l'altre no s'ha baixat, es baixa.
+  function cadastreDe(f0, x, y){
+    if (!f0 || !['parcelles', 'edificis'].includes(f0.c.i)) return null;
+    const falta = ['parcelles', 'edificis'].map(capaDe).filter(c => c && !c.fs);
+    if (falta.length) falta.forEach(c => carregaCapa(c, () => {
+      if (triat && triat.x === x && triat.y === y){ triat.cad = cadastreDe(f0, x, y); mostraInfo(); }
+    }));
+    const parc = f0.c.i === 'parcelles' ? f0.f : formaAl('parcelles', x, y);
+    let edifs = [];
+    const ce = capaDe('edificis');
+    if (f0.c.i === 'edificis') edifs = [f0.f];
+    else if (ce && ce.fs && parc){
+      const dinsP = e => dinsForma(parc, (e.bb[0] + e.bb[2]) / 2, (e.bb[1] + e.bb[3]) / 2);
+      const aqui = ce.fs.find(e => dinsForma(e, x, y));
+      edifs = aqui ? [aqui] : ce.fs.filter(e => e.bb[2] >= parc.bb[0] && e.bb[0] <= parc.bb[2]
+        && e.bb[3] >= parc.bb[1] && e.bb[1] <= parc.bb[3] && dinsP(e)).slice(0, 6);
+    }
+    return {parc, edifs};
   }
 
   function trien(px, py, toc){
     const [x, y] = aMon(px, py);
     const u = unitatA(x, y);
     const f0 = formaA(x, y);
-    if (f0){ triat = Object.assign({}, f0, {ua: u}); sobre = null; mostraInfo(); pinta(); return; }
+    if (f0){ triat = Object.assign({}, f0, {ua: u, x, y}); triat.cad = cadastreDe(f0, x, y); sobre = null; mostraInfo(); pinta(); return; }
     if (u){
       if (triat){ triat = null; mostraInfo(); }
       if (!toc || sobre === u) va('/ua/' + encodeURIComponent(u.id));
@@ -1404,7 +1492,7 @@ function arrencaPla(){
 }
 
 function vistaUA(id, mantenirScroll){
-  document.body.classList.remove('portada');
+  document.body.classList.remove('portada'); document.body.classList.add('fitxa');
   const u = D.ua.find(x => x.id === id);
   if (!u){ va('/'); return; }
   if (!mantenirScroll) sel.part = 0;
@@ -1441,7 +1529,7 @@ function vistaUA(id, mantenirScroll){
   const miniPlanol = vigent && vigent.idf ? `<button type="button" class="fact mini" id="mini-planol">
       <img src="${esc(urlPlanol)}" alt="" loading="lazy"><span>Veure el plànol ›</span></button>` : '';
 
-  const pdfBopa = vigent && vigent.pdf ? drivePdf(vigent.pdf) : '';
+  const pdfBopa = vigent ? fitxaPdf(vigent) : '';
 
   const clausHtml = `<div class="claus">${
     [...zs.map(z => [z, 'Zona']), ...szs.map(z => [z, 'Subzona'])].map(([z, tipus]) => {
@@ -1461,7 +1549,7 @@ function vistaUA(id, mantenirScroll){
       <span class="m">
         <b>${f.vig ? 'Fitxa vigent' : 'Versió anterior'} · Volum ${esc(f.v)}</b>
         <span>${esc(S(f.fase))} — ${esc(S(f.b))}${f.pg ? ', pàg. ' + esc(f.pg) : ''}</span>
-        ${f.pdf ? `<a href="${esc(drivePdf(f.pdf))}" target="_blank" rel="noopener">${esc(T.descarrega_pdf)} ↗</a>` : ''}
+        ${fitxaPdf(f) ? `<a href="${esc(fitxaPdf(f))}" target="_blank" rel="noopener">${esc(T.descarrega_pdf)} ↗</a>` : ''}
       </span></li>`).join('')}</ul>
     <p class="phelp" style="margin-top:12px">${esc(T.historic_nota)}</p>`;
 
@@ -1532,13 +1620,6 @@ function vistaUA(id, mantenirScroll){
         <a class="back" href="/">← Totes les unitats</a>
       </div>
       <h1 class="uanom">${esc(u.n)}</h1>
-      <div class="uaacts">
-          ${pdfBopa ? `<a class="btn2" href="${esc(pdfBopa)}" target="_blank" rel="noopener"
-             >${esc(T.btn_fitxa_bopa || 'Fitxa del BOPA')} ↗</a>` : ''}
-          <button class="btn2 ple" id="btn-imprimeix" type="button"
-            title="S'obre el diàleg d'impressió: tria «Desa com a PDF»"
-            >${esc(T.btn_fitxa_completa || 'Fitxa completa')} ↓</button>
-      </div>
       ${(u.parts || []).length > 1 ? `<div class="parts">
         <span class="flag">Aquesta unitat té ${u.parts.length} fitxes</span>
         <p>El pla la reparteix en ${u.parts.length} parts, cadascuna amb la seva classificació,
@@ -1550,6 +1631,14 @@ function vistaUA(id, mantenirScroll){
       <p class="nomes-imprimir">Fitxa generada el ${esc(ara())}${(u.parts || []).length > 1
         ? ' · part de ' + esc(CLS[S(P.cls)] || S(P.cls) || S(P.np)) : ''} · ${esc(filtreActiu(u))}<br>
         ${esc(T.avis_legal || '')} ${esc(T.avis_bopa || '')}</p>
+      <div class="uagrid"><aside class="uaside">
+      <div class="uaacts">
+          ${pdfBopa ? `<a class="btn2" href="${esc(pdfBopa)}" target="_blank" rel="noopener"
+             >${esc(T.btn_fitxa_bopa || 'Fitxa del BOPA')} ↗</a>` : ''}
+          <button class="btn2 ple" id="btn-imprimeix" type="button"
+            title="S'obre el diàleg d'impressió: tria «Desa com a PDF»"
+            >${esc(T.btn_fitxa_completa || 'Fitxa completa')} ↓</button>
+      </div>
       <div class="facts">
         <dl class="dades">
           ${P.cls ? `<div><dt>Classificació</dt><dd>${esc(CLS[S(P.cls)] || S(P.cls))}</dd></div>` : ''}
@@ -1558,17 +1647,19 @@ function vistaUA(id, mantenirScroll){
         </dl>
         ${miniPlanol}
       </div>
+      </aside><div class="uamain">
       ${selector}
       ${planol}
       <div class="lede">${(P.res || []).map(S).filter(Boolean).map(r => `<p>${esc(r)}</p>`).join('')}</div>
       ${(P.av || []).length ? `<div class="notices">${P.av.map(a => `
         <div class="notice ${esc(a.to)}"><i>${a.to === 'atencio' ? 'Atenció' : 'Nota'}</i><span>${esc(S(a.x))}</span></div>`).join('')}</div>` : ''}
-    </div>
     ${eines}
     <div class="blocs">${cossos}</div>
     <details class="glos"><summary>Paraules que surten en aquesta pàgina</summary>
       <dl class="dl">${D.glossari.map(g => `<dt>${esc(g.t)}</dt><dd>${esc(g.d)}</dd>`).join('')}</dl>
     </details>
+    </div></div>
+    </div>
     <footer>
       <p><strong>${esc(T.avis_legal)}</strong></p>
       <p>${esc(T.peu_credits)}</p>

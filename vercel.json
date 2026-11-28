@@ -23,6 +23,19 @@
       ]
     },
     {
+      "source": "/fitxes/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        }
+      ]
+    },
+    {
       "source": "/data.json",
       "headers": [
         {
@@ -56,7 +69,7 @@
       "destination": "/ua/:id.html"
     },
     {
-      "source": "/((?!planols|figures|colors|annex04|capes|dwg|ua/|app\\.css|app\\.js|og\\.jpg|data\\.json|sitemap\\.xml|robots\\.txt|favicon\\.svg|esquema\\.html|recintes\\.html|google[^/]*\\.html).*)",
+      "source": "/((?!planols|fitxes|figures|colors|annex04|capes|dwg|ua/|app\\.css|app\\.js|og\\.jpg|data\\.json|sitemap\\.xml|robots\\.txt|favicon[^/]*|apple-touch-icon\\.png|esquema\\.html|recintes\\.html|google[^/]*\\.html).*)",
       "destination": "/index.html"
     }
   ]
