@@ -617,9 +617,9 @@ R0433,PAS_DE_LA_CASA_5,01 1 UA SUC,6583.4,Pas de la Casa 5,proposta,retirat,parc
 R0435,SANT_PERE_3,01 2 UA SUNC,8684.7,Sant Pere 3,proposta,retirat,parcelles.json,,550571.06,27514.81,DESAPAREGUT
 R0436,SANT_PERE_2,01 2 UA SUNC,8512.7,Sant Pere 2,proposta,retirat,parcelles.json,,550574.39,27611.4,DESAPAREGUT
 R0437,SANT_PERE_6,01 1 UA SUC,4234.7,Sant Pere 6,proposta,retirat,parcelles.json,,550577.15,27405.47,DESAPAREGUT
-R0619,BARONIA_1,,114597.2,,plànol,vigent,BOPA 111 (M05) pàg. 21,vectoritzat del plànol d'ordenació del BOPA (M05),541674.19,26704.03,NOU
-R0620,RIGODER_3,,69816.2,,plànol,vigent,BOPA 111 (M05) pàg. 21,vectoritzat del plànol d'ordenació del BOPA (M05),541231.2,26634.16,NOU
-R0621,RIGODER_7,,21585.3,,plànol,vigent,BOPA 111 (M05) pàg. 21,vectoritzat del plànol d'ordenació del BOPA (M05),541556.29,26567.55,NOU
+R0619,BARONIA_1,,114597.2,,revisat,vigent,BOPA 111 (M05) pàg. 21,vectoritzat del plànol d'ordenació del BOPA (M05),541674.19,26704.03,NOU
+R0620,RIGODER_3,,69816.2,,revisat,vigent,BOPA 111 (M05) pàg. 21,vectoritzat del plànol d'ordenació del BOPA (M05),541231.2,26634.16,NOU
+R0621,RIGODER_7,,21585.3,,revisat,vigent,BOPA 111 (M05) pàg. 21,vectoritzat del plànol d'ordenació del BOPA (M05),541556.29,26567.55,NOU
 R0622,PAS_DE_LA_CASA_1,,5925.1,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550203.75,27026.7,NOU
 R0623,PAS_DE_LA_CASA_1,,10677.5,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550267.08,27138.39,NOU
 R0624,PAS_DE_LA_CASA_1,,2825.2,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550322.13,27144.97,NOU
