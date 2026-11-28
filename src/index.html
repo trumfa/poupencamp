@@ -901,9 +901,9 @@ function muntaPla(){
   }
   // Les capes que s'afegeixen al plànol: van al mateix sistema que les unitats, o
   // sigui que només cal desfer les deltes i calcular-ne la caixa.
-  const capes = (D.capes || []).map(c => ({
-    i: c.i, n: c.n, c: c.c, ordre: c.o, clicable: c.k !== false, font: c.f, defecte: !!c.p,
-    fs: c.g.map(f => {
+  // La geometria de cada capa és un fitxer a part (capes/<id>.json), que només es baixa quan
+  // algú encén la capa: les parcel·les soles pesen més que tota la resta de la web.
+  const formes = g => g.map(f => {
       const anells = f.a.map(desfes);
       let a0 = Infinity, b0 = Infinity, a1 = -Infinity, b1 = -Infinity;
       for (const p of anells){
@@ -912,10 +912,23 @@ function muntaPla(){
         if (b[2] > a1) a1 = b[2]; if (b[3] > b1) b1 = b[3];
       }
       return {t: f.t, n: f.n, d: f.d, a: anells, bb: [a0, b0, a1, b1]};
-    }),
+    });
+  const capes = (D.capes || []).map(c => ({
+    i: c.i, n: c.n, c: c.c, ordre: c.o, clicable: c.k !== false, font: c.f, defecte: !!c.p, text: !!c.e,
+    url: c.u || '', fs: c.g ? formes(c.g) : null,
   }));
+  PLA_FORMES = formes;
   PLA = {ua, capes, o: D.mapa.o, bb: [x0, y0, x1, y1], nucli: [n0, m0, n1, m1]};
   return PLA;
+}
+
+var PLA_FORMES = null;
+// baixa la geometria d'una capa la primera vegada que s'encén, i torna a pintar quan arriba
+function carregaCapa(c, quanArribi){
+  if (c.fs || c.baixant || !c.url) return;
+  c.baixant = true;
+  fetch(c.url).then(r => r.json()).then(g => { c.fs = PLA_FORMES(g); quanArribi(); })
+    .catch(() => { c.baixant = false; });
 }
 
 function dinsAnell(x, y, p){
@@ -950,6 +963,7 @@ function arrencaPla(){
     }
   } catch (err) { /* tant se val: valen les per defecte */ }
   let triat = null;                       // la forma d'una capa que s'ha clicat
+  for (const c of M.capes) if (actives.has(c.i)) carregaCapa(c, () => pinta());
 
   /* ---- mosaics del mapa de fons */
   const rajoles = new Map();
@@ -1006,6 +1020,16 @@ function arrencaPla(){
   const aMon = (px, py) => [(px - w / 2) / escala + cx, cy - (py - h / 2) / escala];
 
   function pintaForma(c, f, destacada){
+    // una capa d'etiquetes (els codis cadastrals): el nom de cada punt en lloc del punt, i només
+    // de prop, que de lluny serien una taca
+    if (f.t === 'x' && c.text){
+      if (escala < 1.6 || !f.n) return;
+      const [px, py] = aPant(f.a[0][0], f.a[0][1]);
+      ctx.font = "500 10.5px 'Public Sans', sans-serif"; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.lineWidth = 3; ctx.lineJoin = 'round'; ctx.strokeStyle = 'rgba(255,255,255,.85)';
+      ctx.strokeText(f.n, px, py); ctx.fillStyle = c.c; ctx.fillText(f.n, px, py);
+      return;
+    }
     if (f.t === 'x'){
       const [px, py] = aPant(f.a[0][0], f.a[0][1]);
       ctx.beginPath(); ctx.arc(px, py, destacada ? 7 : 4.5, 0, 6.2832);
@@ -1029,6 +1053,7 @@ function arrencaPla(){
     for (const c of M.capes){
       if (!actives.has(c.i)) continue;
       if (sota ? c.ordre >= 10 : c.ordre < 10) continue;
+      if (!c.fs) continue;
       for (const f of c.fs){
         if (!veu(f.bb)) continue;
         pintaForma(c, f, triat && triat.f === f);
@@ -1135,6 +1160,7 @@ function arrencaPla(){
     for (let k = M.capes.length - 1; k >= 0; k--){     // guanya la de més amunt
       const c = M.capes[k];
       if (!actives.has(c.i) || !c.clicable) continue;
+      if (!c.fs) continue;
       for (const f of c.fs){
         const b = f.bb;
         if (x < b[0] - marge || x > b[2] + marge || y < b[1] - marge || y > b[3] + marge) continue;
@@ -1260,6 +1286,7 @@ function arrencaPla(){
       inp.checked = actives.has(inp.dataset.capa);
       inp.addEventListener('change', () => {
         if (inp.checked) actives.add(inp.dataset.capa); else actives.delete(inp.dataset.capa);
+        if (inp.checked){ const c = M.capes.find(x => x.i === inp.dataset.capa); if (c) carregaCapa(c, () => pinta()); }
         if (triat && !actives.has(triat.c.i)){ triat = null; mostraInfo(); }
         try { localStorage.setItem('poupe-capes', JSON.stringify([...actives])); } catch (err) {}
         pinta();
