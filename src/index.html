@@ -215,6 +215,7 @@ header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--g
 .capes input{flex:none;accent-color:var(--accent)}
 .capainfo{position:absolute;left:10px;bottom:10px;max-width:min(330px,72%);background:var(--paper);
   border:1px solid var(--line-2);border-radius:10px;box-shadow:var(--pop);padding:10px 12px;z-index:3}
+.capainfo .ua{margin:8px 0 0;font-size:12.5px}.capainfo .ua a{color:var(--accent);font-weight:600;text-decoration:none}
 .capainfo h3{margin:0 0 2px;font-family:var(--f-display);font-size:15px;font-weight:600}
 .capainfo .de{font-family:var(--f-mono);font-size:10px;letter-spacing:.04em;color:var(--ink-3);
   text-transform:uppercase;margin:0 0 5px}
@@ -586,7 +587,7 @@ function vistaLlista(){
         <div class="cbfield">
           <input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="llista"
                  aria-autocomplete="list" autocomplete="off" placeholder="${esc(T.cerca_placeholder)}"
-                 aria-label="Unitat d'actuació">
+                 aria-label="Unitat d'actuació, parcel·la, referència cadastral o topònim">
           <button class="toggle" id="tg" aria-label="Veure totes les unitats">▼</button>
         </div>
         <ul class="cblist" id="llista" role="listbox" hidden></ul>
@@ -607,7 +608,10 @@ function vistaLlista(){
           </div>
           ${(D.capes || []).length ? `<div class="capes">
             <button type="button" class="cap" id="capes-obre" aria-expanded="false">Capes</button>
-            <div class="llista" id="capes-llista" hidden>${D.capes.map(c => `<label>
+            <div class="llista" id="capes-llista" hidden><label>
+              <input type="checkbox" data-capa="unitats" checked>
+              <i style="background:#1F5C4A33;border-color:#1F5C4A"></i>
+              <span>Unitats d'actuació</span></label>${D.capes.map(c => `<label>
               <input type="checkbox" data-capa="${esc(c.i)}"${c.p ? ' checked' : ''}>
               <i style="background:${esc(c.c)}33;border-color:${esc(c.c)}"></i>
               <span>${esc(c.n)}</span></label>`).join('')}</div>
@@ -646,20 +650,63 @@ function vistaLlista(){
 
   const q = document.getElementById('q'), ul = document.getElementById('llista'), tg = document.getElementById('tg');
   let obert = false, idx = -1, vis = [];
+  // L'índex de les capes (parcel·les, topònims…) es baixa el primer cop que es busca alguna cosa
+  let INDEX = null, baixantIndex = false;
+  const nomCapa = Object.fromEntries((D.capes || []).map(c => [c.i, c.n]));
+  function carregaIndex(){
+    if (INDEX || baixantIndex || !(D.mapa && D.mapa.cerca)) return;
+    baixantIndex = true;
+    fetch(D.mapa.cerca).then(r => r.json()).then(l => {
+      INDEX = l.map(e => ({e, k: nrm(e[2] + ' ' + e[1])})); if (obert) pinta();
+    }).catch(() => { baixantIndex = false; });
+  }
 
   function pinta(){
     const t = nrm(q.value.trim());
-    vis = D.ua.filter(u => !t || nrm(u.n).includes(t) || nrm(u.id).includes(t));
-    if (!vis.length){ ul.innerHTML = '<li class="buit">' + esc(T.cerca_sense_resultats) + '</li>'; return; }
-    let lletra = '', h = '';
-    vis.forEach((u, i) => {
-      const l = (u.n[0] || '').toUpperCase();
-      if (l !== lletra){ lletra = l; h += `<li class="grup" aria-hidden="true">${esc(l)}</li>`; }
-      h += `<li role="option"><a href="/ua/${esc(u.id)}" data-i="${i}">
-        <span style="flex:1">${esc(u.n)}</span><span class="chip">${esc(S((u.parts[0]||{}).cls) || '—')}</span></a></li>`;
-    });
+    if (!t){                                   // sense text: totes les unitats, per lletra
+      vis = D.ua;
+      let lletra = '', h = '';
+      vis.forEach((u, i) => {
+        const l = (u.n[0] || '').toUpperCase();
+        if (l !== lletra){ lletra = l; h += `<li class="grup" aria-hidden="true">${esc(l)}</li>`; }
+        h += `<li role="option"><a href="/ua/${esc(u.id)}" data-i="${i}">
+          <span style="flex:1">${esc(u.n)}</span><span class="chip">${esc(S((u.parts[0]||{}).cls) || '—')}</span></a></li>`;
+      });
+      ul.innerHTML = h; idx = -1; return;
+    }
+    // Amb text: unitats i elements de les capes. Si sembla un codi o una referència cadastral
+    // (xifres, o xifres i una lletra), les parcel·les van al davant.
+    const codi = /^\d{3,}([a-z]\d*)?$/.test(t.replace(/\s+/g, ''));
+    const uas = D.ua.filter(u => nrm(u.n).includes(t) || nrm(u.id).includes(t));
+    const perCapa = {};
+    if (INDEX) for (const x of INDEX) if (x.k.includes(t.replace(/\s+/g, codi ? '' : ' '))) (perCapa[x.e[0]] ||= []).push(x.e);
+    const grups = [];
+    const gUA = uas.length ? [["Unitats d'actuació", uas.map(u => ({u}))]] : [];
+    const gCapes = Object.entries(perCapa).map(([c, l]) => [nomCapa[c] || c, l.map(e => ({e}))]);
+    if (codi) grups.push(...gCapes, ...gUA); else grups.push(...gUA, ...gCapes);
+    vis = [];
+    let h = '';
+    for (const [titol, l] of grups){
+      h += `<li class="grup" aria-hidden="true">${esc(titol)} · ${l.length}</li>`;
+      for (const r of l.slice(0, 40)){
+        const i = vis.push(r) - 1;
+        h += r.u ? `<li role="option"><a href="/ua/${esc(r.u.id)}" data-i="${i}">
+            <span style="flex:1">${esc(r.u.n)}</span><span class="chip">${esc(S((r.u.parts[0]||{}).cls) || '—')}</span></a></li>`
+          : `<li role="option"><a href="#plan-cv" data-i="${i}" data-capa="1">
+            <span style="flex:1">${esc(r.e[1])}</span><span class="chip">${esc(r.e[2] !== r.e[1] ? r.e[2].split(' · ')[0] : (nomCapa[r.e[0]] || ''))}</span></a></li>`;
+      }
+    }
+    if (!h) h = '<li class="buit">' + esc(baixantIndex && !INDEX ? 'Buscant…' : T.cerca_sense_resultats) + '</li>';
     ul.innerHTML = h; idx = -1;
   }
+  ul.addEventListener('click', e => {
+    const a = e.target.closest('a[data-capa]'); if (!a) return;
+    e.preventDefault();
+    const r = vis[Number(a.dataset.i)]; tanca(); q.blur();
+    const pla = document.getElementById('plan-cv');
+    if (pla) pla.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center'});
+    if (r && r.e && window.PLA_VIEW) window.PLA_VIEW.mostra(r.e);
+  });
   function obre(){ obert = true; ul.hidden = false; q.setAttribute('aria-expanded','true'); pinta(); }
   function tanca(){ obert = false; ul.hidden = true; q.setAttribute('aria-expanded','false'); }
   function marca(n){
@@ -668,8 +715,8 @@ function vistaLlista(){
     as.forEach(a => a.classList.remove('on'));
     as[idx].classList.add('on'); as[idx].scrollIntoView({block:'nearest'});
   }
-  q.addEventListener('focus', obre);
-  q.addEventListener('input', () => { if (!obert) obre(); else pinta(); });
+  q.addEventListener('focus', () => { carregaIndex(); obre(); });
+  q.addEventListener('input', () => { carregaIndex(); if (!obert) obre(); else pinta(); });
   tg.addEventListener('click', () => { if (obert) tanca(); else { q.focus(); obre(); } });
   q.addEventListener('keydown', e => {
     if (e.key === 'ArrowDown'){ e.preventDefault(); if (!obert) obre(); marca(idx + 1); }
@@ -925,9 +972,11 @@ function muntaPla(){
 var PLA_FORMES = null;
 // baixa la geometria d'una capa la primera vegada que s'encén, i torna a pintar quan arriba
 function carregaCapa(c, quanArribi){
-  if (c.fs || c.baixant || !c.url) return;
+  if (c.fs){ quanArribi(); return; }
+  (c.esperen ||= []).push(quanArribi);
+  if (c.baixant || !c.url) return;
   c.baixant = true;
-  fetch(c.url).then(r => r.json()).then(g => { c.fs = PLA_FORMES(g); quanArribi(); })
+  fetch(c.url).then(r => r.json()).then(g => { c.fs = PLA_FORMES(g); c.esperen.splice(0).forEach(f => f()); })
     .catch(() => { c.baixant = false; });
 }
 
@@ -963,6 +1012,9 @@ function arrencaPla(){
     }
   } catch (err) { /* tant se val: valen les per defecte */ }
   let triat = null;                       // la forma d'una capa que s'ha clicat
+  // les unitats també es poden apagar; per defecte, enceses (la tria es recorda a part)
+  let veuUA = true;
+  try { veuUA = localStorage.getItem('poupe-ua') !== 'NO'; } catch (err) {}
   for (const c of M.capes) if (actives.has(c.i)) carregaCapa(c, () => pinta());
 
   /* ---- mosaics del mapa de fons */
@@ -1023,8 +1075,12 @@ function arrencaPla(){
     // una capa d'etiquetes (els codis cadastrals): el nom de cada punt en lloc del punt, i només
     // de prop, que de lluny serien una taca
     if (f.t === 'x' && c.text){
-      if (escala < 1.6 || !f.n) return;
+      if (escala < 0.45 || !f.n) return;
       const [px, py] = aPant(f.a[0][0], f.a[0][1]);
+      if (px < -30 || px > w + 30 || py < -10 || py > h + 10) return;
+      // si ja n'hi ha una a tocar, aquesta no s'escriu: de lluny en surten menys, de prop totes
+      const k = Math.round(px / 34) + ',' + Math.round(py / 13);
+      if (ocupat.has(k)) return; ocupat.add(k);
       ctx.font = "500 10.5px 'Public Sans', sans-serif"; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       ctx.lineWidth = 3; ctx.lineJoin = 'round'; ctx.strokeStyle = 'rgba(255,255,255,.85)';
       ctx.strokeText(f.n, px, py); ctx.fillStyle = c.c; ctx.fillText(f.n, px, py);
@@ -1049,7 +1105,9 @@ function arrencaPla(){
     ctx.lineWidth = destacada ? 3 : (f.t === 'l' ? 2 : 1.3);
     ctx.stroke();
   }
+  let ocupat = new Set();                  // on ja hi ha una etiqueta escrita, en aquest pintat
   function pintaCapes(sota){
+    if (sota) ocupat = new Set();
     for (const c of M.capes){
       if (!actives.has(c.i)) continue;
       if (sota ? c.ordre >= 10 : c.ordre < 10) continue;
@@ -1084,7 +1142,7 @@ function arrencaPla(){
       ctx.clearRect(0, 0, w, h);
       pintaFons();
       pintaCapes(true);
-      for (const u of M.ua){
+      for (const u of (veuUA ? M.ua : [])){
         if (!veu(u.bb)) continue;
         traça(u.p);
         ctx.fillStyle = u.c + (u === sobre ? '73' : (ambFons ? '3A' : '2E'));
@@ -1096,7 +1154,7 @@ function arrencaPla(){
       pintaCapes(false);
       const fons = ambFons ? 'rgba(0,0,0,.65)' : (est.getPropertyValue('--paper').trim() || '#fff');
       const tinta = ambFons ? '#FFFFFF' : (est.getPropertyValue('--ink-2').trim() || '#333');
-      if (escala > 0.8){                        // noms, quan hi caben
+      if (veuUA && escala > 0.8){               // noms, quan hi caben
         ctx.font = "500 12px 'Public Sans', sans-serif";
         ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
         ctx.lineWidth = 3; ctx.lineJoin = 'round';
@@ -1130,6 +1188,7 @@ function arrencaPla(){
   }
 
   function unitatA(x, y){
+    if (!veuUA) return null;
     for (const u of M.ua)
       if (x >= u.bb[0] && x <= u.bb[2] && y >= u.bb[1] && y <= u.bb[3] && dinsAnell(x, y, u.p)) return u;
     return null;
@@ -1174,26 +1233,49 @@ function arrencaPla(){
     return null;
   }
 
+  // el cercador hi demana anar a un element d'una capa: l'encén, hi va i n'ensenya les dades
+  window.PLA_VIEW = {
+    mostra(e){
+      const c = M.capes.find(k => k.i === e[0]); if (!c) return;
+      actives.add(c.i);
+      const inp = document.querySelector(`input[data-capa="${c.i}"]`); if (inp) inp.checked = true;
+      try { localStorage.setItem('poupe-capes', JSON.stringify([...actives])); } catch (err) {}
+      cx = e[3]; cy = e[4]; escala = Math.max(escala, 2.2);
+      carregaCapa(c, () => {
+        const [x, y] = [e[3], e[4]];
+        const prop = f => (f.bb[0] - 30 <= x && x <= f.bb[2] + 30 && f.bb[1] - 30 <= y && y <= f.bb[3] + 30);
+        const f = c.fs.find(f => f.n === e[1] && prop(f)) || c.fs.find(f => f.n === e[1]);
+        triat = f ? {c, f, ua: unitatA(x, y)} : null;
+        mostraInfo(); pinta();
+      });
+      pinta();
+    }
+  };
   const boxInfo = document.getElementById('capa-info');
   function mostraInfo(){
     if (!boxInfo) return;
     if (!triat){ boxInfo.hidden = true; boxInfo.innerHTML = ''; return; }
     const {c, f} = triat;
     const files = Object.entries(f.d || {})
-      .filter(([k]) => !/^(id|gid|fid|objectid|shape_\w+)$/i.test(k));
+      .filter(([k, v]) => !/^(id|gid|fid|objectid|shape_\w+)$/i.test(k) && !(k === 'nom' && v === f.n));
     boxInfo.innerHTML = `<button type="button" class="x" aria-label="Tancar">×</button>
       <p class="de">${esc(c.n)}</p>
       ${f.n ? `<h3>${esc(f.n)}</h3>` : ''}
       ${files.length
         ? `<dl>${files.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`
         : (f.n ? '' : '<p style="margin:0;font-size:12.5px;color:var(--ink-3)">Aquesta forma no porta cap dada.</p>')}
+      ${triat.ua ? `<p class="ua">Unitat d'actuació: <a href="/ua/${esc(triat.ua.id)}">${esc(triat.ua.n)} ›</a></p>` : ''}
       ${c.font ? `<p class="font">${esc(c.font)}</p>` : ''}`;
     boxInfo.hidden = false;
+    const a = boxInfo.querySelector('.ua a');
+    if (a) a.addEventListener('click', e => { e.preventDefault(); va(a.getAttribute('href')); });
   }
 
   function trien(px, py, toc){
     const [x, y] = aMon(px, py);
     const u = unitatA(x, y);
+    const f0 = formaA(x, y);
+    if (f0){ triat = Object.assign({}, f0, {ua: u}); sobre = null; mostraInfo(); pinta(); return; }
     if (u){
       if (triat){ triat = null; mostraInfo(); }
       if (!toc || sobre === u) va('/ua/' + encodeURIComponent(u.id));
@@ -1283,6 +1365,15 @@ function arrencaPla(){
       llista.hidden = obert;
     });
     for (const inp of llista.querySelectorAll('input[data-capa]')){
+      if (inp.dataset.capa === 'unitats'){
+        inp.checked = veuUA;
+        inp.addEventListener('change', () => {
+          veuUA = inp.checked; sobre = null;
+          try { localStorage.setItem('poupe-ua', veuUA ? 'SÍ' : 'NO'); } catch (err) {}
+          pinta();
+        });
+        continue;
+      }
       inp.checked = actives.has(inp.dataset.capa);
       inp.addEventListener('change', () => {
         if (inp.checked) actives.add(inp.dataset.capa); else actives.delete(inp.dataset.capa);
