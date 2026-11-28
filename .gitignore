@@ -5,3 +5,7 @@ public/sitemap.xml
 public/robots.txt
 .DS_Store
 .vercel
+public/esquema.html
+public/recintes.html
+__pycache__/
+*.pyc

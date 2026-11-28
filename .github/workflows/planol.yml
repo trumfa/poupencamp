@@ -40,10 +40,15 @@ jobs:
       - name: Comparar
         run: |
           f=$(ls data/planol-nou.geojson data/planol-nou.json 2>/dev/null | head -1)
-          if [ -z "$f" ]; then echo "::error::No hi ha cap data/planol-nou.*"; exit 1; fi
+          if [ -z "$f" ]; then
+            echo "No hi ha cap data/planol-nou.* (s'ha esborrat després de fer-lo servir): res a comparar."
+            echo "BUIT=1" >> "$GITHUB_ENV"
+            exit 0
+          fi
           python scripts/planol-nou.py "$f" sortida/ data/recintes.csv full-unitats.csv | tee resum.txt
 
       - name: Avisar si hi ha res per revisar
+        if: env.BUIT != '1'
         run: |
           n=$(grep -c -E ',(NOU|CANVIAT|DESAPAREGUT)$' sortida/recintes.csv || true)
           echo "### Plànol nou" >> $GITHUB_STEP_SUMMARY
@@ -57,6 +62,7 @@ jobs:
           fi
 
       - uses: actions/upload-artifact@v4
+        if: env.BUIT != '1'
         with:
           name: recintes
           path: sortida/

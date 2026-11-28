@@ -11,25 +11,33 @@ jobs:
   comprova:
     name: Comprovar que el full es llegeix bé
     runs-on: ubuntu-latest
+    outputs:
+      publicar: ${{ steps.compta.outputs.publicar }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: '20' }
+        with: { node-version: '22' }
       - name: Generar les dades
         run: npm run build
       - name: Comptar les unitats
+        id: compta
         run: |
           n=$(node -e "console.log(JSON.parse(require('fs').readFileSync('public/data.json')).ua.length)")
+          p=$(node -e "console.log(String(JSON.parse(require('fs').readFileSync('public/data.json')).cfg.publicar||'SÍ').trim().toUpperCase())")
           echo "Unitats generades: $n"
+          echo "publicar=$p" >> "$GITHUB_OUTPUT"
           if [ "$n" -lt 100 ]; then
             echo "::error::Només $n unitats. El full no s'ha llegit bé."
             exit 1
+          fi
+          if [ "$p" = "NO" ]; then
+            echo "::warning::La pestanya config diu «publicar = NO»: no es tornarà a publicar la web."
           fi
 
   redesplega:
     name: Demanar a Vercel que torni a publicar
     needs: comprova
-    if: github.event_name != 'push'
+    if: github.event_name != 'push' && needs.comprova.outputs.publicar != 'NO'
     runs-on: ubuntu-latest
     steps:
       - name: Cridar el Deploy Hook
