@@ -1,16 +1,17 @@
 <title>Recintes i unitats</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Petrona:ital,wght@0,400;0,600;0,700&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,400italic&display=swap">
 <style>
 :root{
   --paper:#FFFFFF; --surface:#F6F7F4; --ink:#17211D; --ink-2:#4C5852; --ink-3:#78837D;
-  --line:#E3E6DF; --line-2:#CBCFC6; --accent:#1F5C4A; --accent-soft:#E4EDE7;
-  --falta:#B45400; --falta-soft:#FBEDE2; --fet:#1F5C4A;
+  --line:#E3E6DF; --line-2:#CBCFC6; --accent:#0C6B4F; --accent-soft:#E4EDE7;
+  --falta:#B45400; --falta-soft:#FBEDE2; --fet:#0C6B4F;
   --avis:#8C4526; --avis-soft:#F4E7E0;
-  --f-display:'Petrona',Georgia,serif;
-  --f-body:'Public Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  --f-mono:'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace;
+  --f-display:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --f-cita:'Source Serif 4',Georgia,serif;
+  --f-body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --f-mono:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
@@ -27,8 +28,8 @@
   --avis:#E09B76; --avis-soft:#33221A;
 }
 *{box-sizing:border-box}
-body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5}
-h1,h2,h3{font-family:var(--f-display);margin:0;line-height:1.2}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-feature-settings:'cv11','ss01';font-size:15px;line-height:1.5}
+h1,h2,h3{font-family:var(--f-display);margin:0;line-height:1.2;letter-spacing:-.02em}
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 img{max-width:100%}
@@ -39,11 +40,11 @@ img{max-width:100%}
 .top .sep{width:1px;height:16px;background:var(--line-2)}
 .top .on{font-size:13px;color:var(--ink-2)}
 .top .estat{margin-left:auto;display:flex;gap:7px;flex-wrap:wrap;align-items:center}
-.pastilla{font-family:var(--f-mono);font-size:11.5px;padding:3px 9px;border-radius:999px;
+.pastilla{font-family:var(--f-mono);font-size:12.5px;padding:3px 9px;border-radius:999px;
   background:var(--surface);color:var(--ink-2)}
 .pastilla.falta{background:var(--falta-soft);color:var(--falta)}
 .desar{display:flex;gap:8px;align-items:center}
-.desar .pendent{font-family:var(--f-mono);font-size:11.5px;color:var(--avis);
+.desar .pendent{font-family:var(--f-mono);font-size:12.5px;color:var(--avis);
   background:var(--avis-soft);padding:3px 9px;border-radius:999px}
 .desar button{border:1px solid var(--line-2);background:var(--paper);border-radius:999px;
   padding:5px 13px;font-size:13px;cursor:pointer;white-space:nowrap}
@@ -55,7 +56,7 @@ img{max-width:100%}
 .llistaua .fila{display:flex;gap:8px;align-items:center;border:1px solid var(--line-2);
   background:var(--paper);border-radius:5px;padding:5px 6px 5px 10px;font-size:13px}
 .llistaua .fila b{font-weight:600}
-.llistaua .fila .m2{margin-left:auto;font-family:var(--f-mono);font-size:11px;color:var(--ink-3)}
+.llistaua .fila .m2{margin-left:auto;font-family:var(--f-mono);font-size:12px;color:var(--ink-3)}
 .llistaua .fila .treu{border:0;background:none;cursor:pointer;color:var(--falta);
   font-size:15px;line-height:1;padding:2px 6px;border-radius:4px}
 .llistaua .fila .treu:hover{background:var(--falta-soft)}
@@ -72,7 +73,7 @@ img{max-width:100%}
 .confirma .mantenir{display:grid;gap:4px;margin:9px 0}
 .confirma .mantenir label{display:flex;gap:8px;align-items:center;font-size:12.5px;
   background:var(--paper);border-radius:5px;padding:5px 9px;cursor:pointer}
-.confirma .mantenir .m2{margin-left:auto;font-family:var(--f-mono);font-size:11px;color:var(--ink-3)}
+.confirma .mantenir .m2{margin-left:auto;font-family:var(--f-mono);font-size:12px;color:var(--ink-3)}
 dialog.caixa{background:var(--paper);border-radius:10px;padding:22px 24px;max-width:min(520px,92vw);
   color:var(--ink)}
 dialog.caixa h2{font-size:19px;font-weight:600;margin-bottom:8px}
@@ -114,7 +115,7 @@ dialog.caixa .avis{font-size:12.5px;color:var(--avis);background:var(--avis-soft
 .files button:hover{background:var(--accent-soft)}
 .files button[aria-current="true"]{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
 .files .t{font-size:13.5px;font-weight:500}
-.files .id{font-family:var(--f-mono);font-size:11px;color:var(--ink-3);text-align:right}
+.files .id{font-family:var(--f-mono);font-size:12px;color:var(--ink-3);text-align:right}
 .files .s{grid-column:1/-1;font-size:11.5px;color:var(--ink-3);font-family:var(--f-mono)}
 .files .s.falta{color:var(--falta)}
 .files .s.ok{color:var(--fet)}
@@ -142,7 +143,7 @@ canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair}
 @media (max-width:1400px){.detall{position:static;max-height:none}}
 .card{border:1px solid var(--line);background:var(--surface);padding:13px 15px 15px}
 .card h2{font-size:17px;font-weight:600;margin-bottom:3px}
-.card .sub{font-family:var(--f-mono);font-size:11.5px;color:var(--ink-3);margin-bottom:9px}
+.card .sub{font-family:var(--f-mono);font-size:12.5px;color:var(--ink-3);margin-bottom:9px}
 .buit{color:var(--ink-3);font-size:14px}
 .dada{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:13px;margin:0}
 .dada dt{color:var(--ink-3)}
@@ -157,7 +158,7 @@ canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair}
   border-radius:6px;padding:11px 13px}
 .confirma p{margin:0 0 10px;font-size:14px;color:var(--accent)}
 .confirma p b{font-weight:600}
-.confirma small{font-family:var(--f-mono);font-size:11.5px;opacity:.85}
+.confirma small{font-family:var(--f-mono);font-size:12.5px;opacity:.85}
 .confirma .botons{display:flex;gap:7px}
 .confirma button{border:1px solid var(--line-2);background:var(--paper);border-radius:999px;
   padding:6px 15px;font-size:13.5px;cursor:pointer}
@@ -166,8 +167,8 @@ canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair}
 .mini button{display:flex;gap:9px;align-items:baseline;border:1px solid var(--line-2);
   background:var(--paper);border-radius:5px;padding:5px 9px;font-size:12.5px;cursor:pointer;text-align:left}
 .mini button:hover{border-color:var(--accent)}
-.mini .id{font-family:var(--f-mono);font-size:11px;color:var(--ink-3)}
-.mini .m2{margin-left:auto;font-family:var(--f-mono);font-size:11px;color:var(--ink-3)}
+.mini .id{font-family:var(--f-mono);font-size:12px;color:var(--ink-3)}
+.mini .m2{margin-left:auto;font-family:var(--f-mono);font-size:12px;color:var(--ink-3)}
 
 .tria{display:grid;gap:6px;margin-top:11px}
 .tria input{width:100%;border:1px solid var(--line-2);border-radius:6px;padding:7px 11px;
@@ -176,7 +177,7 @@ canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair}
 .suggeriments button{display:block;width:100%;text-align:left;border:0;background:none;
   padding:6px 10px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--line)}
 .suggeriments button:hover{background:var(--accent-soft)}
-.suggeriments small{display:block;font-family:var(--f-mono);font-size:10.5px;color:var(--ink-3)}
+.suggeriments small{display:block;font-family:var(--f-mono);font-size:12px;color:var(--ink-3)}
 .fet{background:var(--accent-soft);border:1px solid var(--accent);color:var(--accent);
   padding:8px 11px;font-size:13px;border-radius:6px;margin-top:10px}
 .fet b{font-weight:600}
@@ -244,7 +245,7 @@ dialog .tanca{position:absolute;top:8px;right:10px;border:0;background:rgba(0,0,
     <div class="llegenda">
       <span><i style="background:var(--falta)"></i>sense unitat</span>
       <span><i style="background:var(--fet)"></i>assignat</span>
-      <span style="font-family:var(--f-display);font-style:italic">Nom = etiqueta del DWG</span>
+      <span style="font-family:var(--f-cita);font-style:italic">Nom = etiqueta del DWG</span>
     </div>
     <span class="credit" id="credit">Esri, Maxar, Earthstar Geographics</span>
   </div>
@@ -258,7 +259,7 @@ dialog .tanca{position:absolute;top:8px;right:10px;border:0;background:rgba(0,0,
     <code>data/recintes.csv</code> ja amb els teus canvis. Copia'l i enganxa'l a GitHub
     editant el fitxer (icona del llapis → selecciona-ho tot → enganxa → Commit changes).</p>
   <p class="avis" id="e-compte"></p>
-  <textarea id="e-text" readonly rows="8" style="width:100%;font-family:var(--f-mono);font-size:11px;
+  <textarea id="e-text" readonly rows="8" style="width:100%;font-family:var(--f-mono);font-size:12px;
     border:1px solid var(--line-2);border-radius:6px;padding:8px;background:var(--paper);
     color:var(--ink);margin-bottom:11px"></textarea>
   <div class="peu">
@@ -479,7 +480,7 @@ function pinta(){
 
   // les etiquetes del plànol original
   if (ambEtiq && vista.e > 0.002){
-    ctx.font = 'italic 11px ' + (est.getPropertyValue('--f-display').trim() || 'serif');
+    ctx.font = '11px ' + (est.getPropertyValue('--f-body').trim() || 'sans-serif');
     ctx.textAlign = 'left';
     for (const e of ETI){
       const [px, py] = aPx(e.x, e.y);
