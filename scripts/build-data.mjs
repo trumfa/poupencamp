@@ -5,6 +5,7 @@
  *   node scripts/build-data.mjs
  */
 import { writeFile, mkdir, readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { FULL, PESTANYES } from './config.mjs';
 
 const ARREL = new URL('..', import.meta.url).pathname;
@@ -698,9 +699,15 @@ if (mapa) {
       const g = JSON.parse(await readFile(ARREL + c.fitxer, 'utf8'));
       const f = formesDeGeoJSON(g, mapa.o, c.id_capa);
       const color = /^#[0-9a-f]{6}$/i.test((c.color || '').trim()) ? c.color.trim() : '#8C4526';
+      // la geometria va a public/capes/<id>.json: la pàgina només la baixa si s'encén la capa
+      const cos = JSON.stringify(f);
+      await mkdir(ARREL + 'public/capes', { recursive: true });
+      await writeFile(ARREL + `public/capes/${c.id_capa}.json`, cos);
+      const v = createHash('sha1').update(cos).digest('hex').slice(0, 8);
       capes.push({ i: c.id_capa, n: c.nom_public || c.id_capa, c: color,
                    o: Number(c.ordre) || 50, p: c.per_defecte === 'SÍ',
-                   k: c.clicable !== 'NO', f: c.font || '', g: f });
+                   k: c.clicable !== 'NO', f: c.font || '', e: c.etiquetes === 'SÍ',
+                   u: `/capes/${c.id_capa}.json?v=${v}` });
       console.log(`  capa «${c.nom_public || c.id_capa}»: ${f.length} formes`
         + ` · ${Math.round(JSON.stringify(f).length / 1024)} KB`);
     } catch (e) {

@@ -428,6 +428,30 @@ tots dos, la unitat comptaria la seva superfície el doble i semblaria que no qu
 Moixa, Pastoressos Alts, Prat del Salt i Pardines 2. El guió els marca amb `estat = duplicat`: no
 s'esborren, però ni es dibuixen ni compten.
 
+### Les capes del cadastre del Comú
+
+Parcel·les, edificis, codis cadastrals, discrepàncies territorials, la concessió de Saetde, la
+Solana d'Andorra i les zones de dipòsit temporal de materials són una **còpia** de les capes del
+visor de cadastre del Comú (https://www.comuencamp.ad/serveis/cadastre/cadastre). Viuen a
+`data/cadastre/` i cada una té la seva fila a la pestanya `capes`.
+
+No hi ha cap connexió amb el visor: la web publica la còpia. Quan vulguis comprovar si el cadastre
+ha canviat (o demanar-ho a Claude):
+
+```bash
+node scripts/cadastre-comu.mjs --prova   # diu què ha canviat, sense escriure res
+node scripts/cadastre-comu.mjs           # actualitza data/cadastre/
+```
+
+El guió obre el visor com un navegador, n'agafa l'adreça actual de cada capa, la descarrega i en
+desa només els camps útils (cap dada personal). Compara cada element amb la còpia anterior
+(`data/cadastre/estat.json`) i deixa a `sortida/cadastre-canvis.md` els nous, els trets i els
+modificats de cada capa. Cal Playwright amb Chromium.
+
+La geometria de cada capa la parteix el build en `public/capes/<id>.json`, que la pàgina només
+baixa quan algú encén la capa: les parcel·les soles pesen més que tota la resta de la web. Una
+capa de punts amb `etiquetes = SÍ` (els codis cadastrals) es dibuixa com a text, i només de prop.
+
 ### Més capes
 
 La pestanya `capes` diu quines capes es dibuixen: nom, fitxer, color i si surt encesa. Afegir-ne
