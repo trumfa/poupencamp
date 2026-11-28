@@ -205,7 +205,7 @@ for u, peces in nous.items():
             'id_recinte': idr, 'capa_dwg': '', 'classificacio': '', 'superficie_dwg': round(area(p), 1),
             'nom_dwg': '', 'id_ua': u}, 'geometry': {'type': 'Polygon', 'coordinates': [an]}})
 with open(D('recintes.csv'), 'w', newline='', encoding='utf-8-sig') as f:
-    w = csv.DictWriter(f, fieldnames=cols); w.writeheader(); w.writerows(recs)
+    w = csv.DictWriter(f, fieldnames=cols, lineterminator='\n'); w.writeheader(); w.writerows(recs)
 json.dump(geo, open(D('geometria.json'), 'w'), separators=(',', ':'))
 json.dump(gj, open(D('recintes.geojson'), 'w', encoding='utf-8'), ensure_ascii=False)
 print('Escrit a data/: recintes.csv, geometria.json i recintes.geojson.')
