@@ -40,8 +40,9 @@ public/                     el que es publica
 1. **Cada dada, en un sol lloc.** La classificació és de la fitxa, no de la unitat; la
    superfície també. La unitat només té identitat: identificador, nom i àlies.
 2. **Res no s'esborra mai.** Una modificació del pla no és una edició: és una fitxa nova, i la
-   vella es queda amb `vigent = NO` i la data en què ho va deixar de ser. Igual amb les unitats
-   (`estat`) i els recintes.
+   vella es queda amb `vigent = NO` i la data en què ho va deixar de ser. Igual amb la norma
+   (`articles`, `apartats`, `claus`, `claus_parametres`: columnes `modificacio`, `vigent` i
+   `vigent_fins_a`), les unitats (`estat`) i els recintes.
 3. **La taula decideix, el codi no endevina.** Quin recinte del plànol és de quina unitat és una
    fila de `data/recintes.csv`, no una heurística del build. Els àlies del DWG —«E.S. Esso» cap
    a ESSO— són una columna de `unitats`.
@@ -524,7 +525,7 @@ canvia alguna, es corregeix a `FILES`.
 | **Unitat nova** | Fila a `unitats` · fila a `documents` · fila a `fitxes` (vigent = SÍ) · el plànol al Drive i el seu id a la fitxa · el recinte, a `recintes.html`, quan arribi el plànol · una línia a `canvis` |
 | **Modificació (M05…)** | La fitxa d'ara: `vigent = NO` i `vigent_fins_a` · fila nova a `fitxes` · document i plànol nous |
 | **Unitat derogada** | A `unitats`, `estat = derogada` · totes les seves fitxes a `vigent = NO` · treure-li els recintes a `recintes.html` |
-| **Canvi de clau o d'article** | La fila nova a `claus` o `claus_parametres`; els textos planers tornen a `revisat = NO` |
+| **Canvi de clau o d'article** | Còpia de la fila vella al final amb `vigent = NO` i `vigent_fins_a`; a l'original, el text nou i la `modificacio`; els textos planers tornen a `revisat = NO` (mira el pas 4 de [`NOVA-MODIFICACIO.md`](NOVA-MODIFICACIO.md)) |
 | **Capa nova al plànol** | El GeoJSON a `data/` i una fila a `capes` (mira «Posar-hi capes») |
 
 Sense el pas del recinte, una unitat nova ja funciona: surt al cercador i té fitxa; només no es

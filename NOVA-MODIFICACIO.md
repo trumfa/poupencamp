@@ -82,12 +82,19 @@ i després, a `recintes.html`, treure-li els recintes.
 
 ## 4. Normes (només si toca el volum II)
 
-Ara mateix les pestanyes de la norma no guarden versions. Fins que no les guardin:
+Les pestanyes `articles`, `apartats`, `claus` i `claus_parametres` guarden versions, com les
+fitxes: el text vell **no se sobreescriu**. Per a cada fila que la modificació canviï:
 
-- [ ] Abans de tocar res, **duplica** les pestanyes `articles`, `apartats`, `claus` i
-      `claus_parametres` i reanomena-les `articles_M04`, `apartats_M04`…
-      El build no les llegeix: queden d'arxiu.
-- [ ] Canvia el text dels articles i apartats afectats, i el camp `bopa` de les files que toquis.
+- [ ] **Copia la fila** i enganxa-la al final de la pestanya. Aquesta còpia és la versió antiga:
+      posa-hi `vigent = NO` i `vigent_fins_a` = data del BOPA. No en toquis res més.
+- [ ] A la fila **original**, canvia el text pel nou i posa `modificacio` = la nova (`M05`, `M06`…).
+      Als `articles`, canvia també `font` i `bopa`.
+- [ ] Una fila nova (un apartat o un paràmetre que abans no hi era) va amb `modificacio` = la nova
+      i `vigent = SÍ`. Una que es deroga es queda amb `vigent = NO` i prou.
+
+El build només publica les files vigents. Si troba dues files vigents del mateix identificador,
+s'atura i et diu quina és. A la fitxa, el paràmetre surt marcat «Modificat per la M05», i en obrir
+«El que diu la norma» s'hi veu també la redacció anterior.
 - [ ] Si canvien dibuixos de l'annex 04 (les illes de les Bons, per exemple), substitueix les
       pàgines corresponents de `public/annex04/annex 04_illes les bons.pdf`
       (`pdfseparate` + `pdfunite`).
@@ -116,6 +123,7 @@ Ara mateix les pestanyes de la norma no guarden versions. Fins que no les guardi
 - [ ] Vercel → *Deployments* → els tres punts de l'últim desplegament de producció → **Redeploy**.
 - [ ] Obre la web i comprova una unitat modificada.
 - [ ] A la carpeta del paquet al Drive, afegeix a la nota: «Publicat el dd-mm-aaaa».
+- [ ] Al full, pestanya `canvis`, una fila: data del BOPA, `modificació`, què canvia i el BOPA.
 
 ---
 
