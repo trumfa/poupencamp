@@ -1,7 +1,7 @@
 <title>POUP Encamp</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..115,500..700&family=Petrona:ital,wght@0,500;1,400&family=Public+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">
 <style>
 /* Els neutres van tirats cap al verd de la vall, que és l'únic color fort de la
    casa. La serif només parla quan parla la norma: el text literal dels articles. */
@@ -24,10 +24,12 @@
   --taronja:#B4541A; --taronja-s:#FCEADB;
   --lila:#6A3EA1;    --lila-s:#EDE6FA;
   --rosa:#A82A63;    --rosa-s:#FBE4EF;
-  --f-display:'Archivo','Public Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  --f-body:'Public Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  --f-cita:'Petrona',Georgia,'Times New Roman',serif;
-  --f-mono:'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace;
+  --f-display:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --f-body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --f-cita:'Source Serif 4',Georgia,'Times New Roman',serif;
+  /* abans era una monoespaiada; ara les etiquetes petites i les xifres van amb la mateixa lletra */
+  --f-mono:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --w:1200px;                              /* l'amplada de la pàgina: portada i plànol alineats */
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
@@ -65,25 +67,27 @@
 }
 *{box-sizing:border-box}
 body{background:var(--ground);color:var(--ink);font-family:var(--f-body);font-size:16px;
-  line-height:1.55;-webkit-font-smoothing:antialiased}
+  line-height:1.55;-webkit-font-smoothing:antialiased;font-feature-settings:'cv11','ss01';
+  font-variant-numeric:tabular-nums}
 a{color:var(--accent)}
 h1,h2,h3{text-wrap:balance}
-.wrap{max-width:740px;margin:0 auto;padding:0 20px}
+.wrap{max-width:740px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px))}
+body.portada .wrap{max-width:calc(var(--w) + 40px)}
 
 header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--ground) 86%,transparent);
   backdrop-filter:blur(10px) saturate(1.4);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:14px;min-height:58px}
-.brand{font-family:var(--f-display);font-size:17px;font-weight:700;letter-spacing:-.02em;
-  text-decoration:none;color:var(--ink);display:flex;align-items:baseline;gap:7px}
-.brand small{font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--ink-3);font-weight:400}
+.brand{font-family:var(--f-display);font-size:16px;font-weight:650;letter-spacing:-.015em;
+  text-decoration:none;color:var(--ink);display:flex;align-items:baseline;gap:6px}
+.brand small{font-size:16px;font-weight:400;color:var(--ink-3);letter-spacing:-.01em}
 .spacer{flex:1}
 /* El menú: la manera de tornar a l'inici, de saltar a una altra unitat sense
    passar per la portada, i d'arribar a «Qui regula què». */
-.hamb{flex:none;appearance:none;width:38px;height:38px;border-radius:11px;cursor:pointer;
-  border:1px solid var(--line-2);background:var(--paper);color:var(--ink-2);display:grid;
-  place-items:center;gap:0;padding:0;box-shadow:var(--shadow)}
-.hamb:hover{border-color:var(--accent);color:var(--accent)}
+.hamb{flex:none;appearance:none;width:40px;height:40px;border-radius:8px;cursor:pointer;
+  border:0;background:transparent;color:var(--ink-2);display:grid;margin-left:-8px;
+  place-items:center;gap:0;padding:0}
+.hamb:hover{background:var(--surface);color:var(--ink)}
 .hamb:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .hamb i{display:block;width:17px;height:1.6px;background:currentColor;border-radius:2px;
   transition:transform .18s ease,opacity .15s ease}
@@ -122,7 +126,7 @@ header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--g
 .menu .tanca:hover{color:var(--ink)}
 .topline{min-height:50px;gap:10px}
 .brand{flex:none}
-.ubar-nom{font-family:var(--f-display);font-size:18px;font-weight:700;letter-spacing:-.025em;
+.ubar-nom{font-family:var(--f-display);font-size:16px;font-weight:600;letter-spacing:-.015em;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:2ch;flex:1 1 auto;
   padding-left:10px;border-left:1px solid var(--line-2)}
 .chips{display:flex;gap:5px;flex:none;margin-left:auto}
@@ -131,7 +135,6 @@ header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--g
 .chips .chip{font-size:10px;padding:2px 6px}
 .chips .chip.cls{background:transparent;border:1px solid var(--line-2);color:var(--ink-3)}
 @media (max-width:400px){
-  .brand small{display:none}
   .chips .chip.cls{display:none}
 }
 
@@ -148,99 +151,114 @@ header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--g
 .btn2.ple{background:var(--verd);border-color:var(--verd);color:var(--damunt)}
 .btn2:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
-.hero{padding:54px 0 22px}
-.hero h1{font-family:var(--f-display);font-size:clamp(32px,7.4vw,50px);line-height:1.04;font-weight:700;
-  font-stretch:112%;letter-spacing:-.035em;margin:0 0 14px}
-.hero p{margin:0;color:var(--ink-2);max-width:58ch;font-size:17px}
+/* La portada: una sola columna de la mateixa amplada que el plànol; el text, a 60 caràcters */
+.hero{padding:clamp(28px,6vw,64px) 0 8px}
+.hero h1{font-family:var(--f-display);font-size:clamp(30px,5.2vw,46px);line-height:1.08;font-weight:700;
+  letter-spacing:-.03em;margin:0 0 12px;max-width:18ch}
+.hero p{margin:0;color:var(--ink-2);max-width:60ch;font-size:clamp(16px,1.6vw,18px);line-height:1.5}
 
-/* combobox */
-.cb{position:relative;margin:26px 0 8px}
-.cbfield{display:flex;align-items:center;background:var(--paper);border:1px solid var(--line-2);
-  border-radius:999px;box-shadow:var(--lift);overflow:hidden}
-.cbfield:focus-within{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
-.cb input{flex:1;min-width:0;font:inherit;font-size:16.5px;padding:14px 20px;color:var(--ink);
+/* el cercador: l'acció principal de la web */
+.cb{position:relative;margin:26px 0 0;max-width:680px}
+.cbfield{display:flex;align-items:center;gap:4px;background:var(--paper);border:1px solid var(--line-2);
+  border-radius:12px;box-shadow:0 1px 2px rgba(15,23,20,.05);transition:border-color .15s,box-shadow .15s}
+.cbfield::before{content:"";flex:none;width:20px;height:20px;margin-left:16px;opacity:.55;
+  background:currentColor;color:var(--ink-2);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") center/contain no-repeat}
+.cbfield:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+.cb input{flex:1;min-width:0;font:inherit;font-size:17px;padding:15px 12px 15px 8px;color:var(--ink);
   background:transparent;border:0;outline:0}
-.cb .toggle{appearance:none;border:0;background:transparent;color:var(--ink-2);cursor:pointer;
-  padding:0 14px;align-self:stretch;font-size:12px}
-.cb .toggle:hover{color:var(--accent)}
-.cblist{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:25;max-height:min(60vh,420px);
-  overflow-y:auto;background:var(--paper);border:1px solid var(--line-2);border-radius:var(--r);
-  box-shadow:var(--pop);margin:0;padding:4px 0;list-style:none}
+.cb input::placeholder{color:var(--ink-3)}
+.cb .toggle{appearance:none;border:0;background:transparent;color:var(--ink-3);cursor:pointer;
+  width:48px;align-self:stretch;font-size:11px;border-radius:0 12px 12px 0}
+.cb .toggle:hover{color:var(--ink);background:var(--surface)}
+.cblist{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:25;max-height:min(60vh,440px);
+  overflow-y:auto;background:var(--paper);border:1px solid var(--line-2);border-radius:12px;
+  box-shadow:var(--pop);margin:0;padding:6px 0;list-style:none}
 .cblist li{margin:0}
-.cblist .grup{font-family:var(--f-mono);font-size:10px;letter-spacing:.12em;color:var(--ink-3);
-  padding:9px 18px 3px;position:sticky;top:0;background:var(--paper)}
-.cblist a{display:flex;align-items:center;gap:10px;padding:10px 18px;text-decoration:none;color:var(--ink);font-size:15px}
-.cblist a:hover,.cblist a.on{background:var(--accent-soft);color:var(--accent)}
-.cblist .buit{padding:14px;color:var(--ink-3);font-size:14px}
-.cbcount{font-size:12.5px;color:var(--ink-3);margin:8px 0 0}
-.chip{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;
-  padding:3px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
-.cblist a .chip{background:transparent;border:1px solid var(--line-2);color:var(--ink-3)}
+.cblist .grup{font-size:12px;font-weight:600;color:var(--ink-3);padding:10px 16px 4px;
+  position:sticky;top:-6px;background:var(--paper)}
+.cblist a{display:flex;align-items:center;gap:12px;padding:10px 16px;min-height:44px;text-decoration:none;
+  color:var(--ink);font-size:15px}
+.cblist a:hover,.cblist a.on{background:var(--surface)}
+.cblist a.on{box-shadow:inset 3px 0 0 var(--accent)}
+.cblist .buit{padding:16px;color:var(--ink-3);font-size:14px}
+.hero .cbcount{font-size:14px;color:var(--ink-3);margin:10px 0 0;max-width:62ch;line-height:1.5}
+.chip{font-size:11.5px;font-weight:500;letter-spacing:0;padding:2px 8px;border-radius:6px;
+  background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.cblist a .chip{background:transparent;color:var(--ink-3);padding:0;font-weight:400}
 .soon{margin:24px 0 0;padding:13px 15px;border:1px dashed var(--line-2);border-radius:10px;
   font-size:14px;color:var(--ink-2);display:flex;gap:11px;align-items:flex-start}
 .soon svg{flex:none;margin-top:2px;color:var(--ink-3)}
 
 /* el plànol */
-.plan{margin:28px 0 0}
-.plan .cap{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap;margin-bottom:10px}
-.plan h2{font-family:var(--f-display);font-size:20px;font-weight:600;margin:0;letter-spacing:-.01em;flex:none}
-.plan .cap p{margin:0;font-size:13.5px;color:var(--ink-3);flex:1 1 24ch;min-width:0;max-width:72ch}
-.planbox{position:relative;border:1px solid var(--line-2);border-radius:12px;overflow:hidden;
-  background:var(--surface);height:min(62vh,520px);touch-action:none}
+.plan{margin:44px 0 0}
+.plan > .cap{display:flex;flex-direction:column;gap:4px;margin-bottom:14px}
+.plan h2{font-family:var(--f-display);font-size:20px;font-weight:650;margin:0;letter-spacing:-.02em}
+.hero .plan > .cap p{margin:0;font-size:14px;color:var(--ink-3);max-width:62ch}
+.planbox{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  background:var(--surface);height:clamp(420px,72vh,720px);touch-action:none}
 .planbox canvas{display:block;width:100%;height:100%;cursor:grab}
 .planbox canvas.arrossega{cursor:grabbing}
-@media (min-width:900px){        /* el plànol se surt de la columna de text */
-  .plan{position:relative;left:50%;transform:translateX(-50%);width:min(1280px,94vw)}
-  .planbox{height:min(74vh,660px)}
+@media (max-width:640px){           /* al mòbil, el plànol d'una vora a l'altra */
+  .plan{margin-left:calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+        margin-right:calc(-1 * max(16px, env(safe-area-inset-right, 0px)))}
+  .plan .cap,.plan .llegenda,.plan .ajuda{padding:0 max(16px, env(safe-area-inset-left, 0px))}
+  .planbox{border-radius:0;border-left:0;border-right:0;height:78vh}
 }
-.fons{position:absolute;left:10px;top:10px;display:flex;gap:0;border-radius:8px;overflow:hidden;
-  border:1px solid var(--line-2);box-shadow:var(--shadow)}
-.fons button{appearance:none;font:inherit;font-family:var(--f-mono);font-size:10px;letter-spacing:.04em;
-  padding:6px 10px;border:0;border-left:1px solid var(--line-2);background:var(--paper);
-  color:var(--ink-2);cursor:pointer}
-.fons button:first-child{border-left:0}
-.fons button[aria-pressed="true"]{background:var(--accent);color:var(--paper)}
-.fons button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+/* els controls del plànol: blancs, petits i amb la mateixa forma */
+.fons,.capes .cap,.zoom button{background:color-mix(in srgb,var(--paper) 94%,transparent);
+  backdrop-filter:blur(6px);border:1px solid var(--line-2);box-shadow:0 1px 3px rgba(15,23,20,.12)}
+.fons{position:absolute;left:12px;top:12px;display:flex;border-radius:9px;overflow:hidden;padding:3px;gap:2px}
+.fons button{appearance:none;font:inherit;font-size:12.5px;font-weight:500;padding:6px 11px;border:0;
+  border-radius:6px;background:transparent;color:var(--ink-2);cursor:pointer;min-height:32px}
+.fons button:hover{color:var(--ink)}
+.fons button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.fons button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 /* el selector de capes */
-.capes{position:absolute;right:10px;top:10px;max-width:min(240px,56%);z-index:3}
-.capes .cap{appearance:none;font:inherit;font-family:var(--f-mono);font-size:10px;letter-spacing:.04em;
-  padding:6px 10px;border:1px solid var(--line-2);border-radius:8px;background:var(--paper);
-  color:var(--ink-2);cursor:pointer;box-shadow:var(--shadow);display:block;margin-left:auto}
-.capes .cap[aria-expanded="true"]{background:var(--accent);color:var(--paper);border-color:var(--accent)}
-.capes .llista{margin-top:6px;background:var(--paper);border:1px solid var(--line-2);border-radius:8px;
-  box-shadow:var(--pop);padding:7px 9px;display:grid;gap:5px;max-height:46vh;overflow:auto}
-.capes label{display:flex;align-items:center;gap:7px;font-size:12.5px;color:var(--ink-2);cursor:pointer;
-  line-height:1.25}
-.capes label i{width:12px;height:12px;border-radius:3px;border:1px solid;flex:none}
-.capes input{flex:none;accent-color:var(--accent)}
-.capainfo{position:absolute;left:10px;bottom:10px;max-width:min(330px,72%);background:var(--paper);
-  border:1px solid var(--line-2);border-radius:10px;box-shadow:var(--pop);padding:10px 12px;z-index:3}
-.capainfo .ua{margin:8px 0 0;font-size:12.5px}.capainfo .ua a{color:var(--accent);font-weight:600;text-decoration:none}
-.capainfo h3{margin:0 0 2px;font-family:var(--f-display);font-size:15px;font-weight:600}
-.capainfo .de{font-family:var(--f-mono);font-size:10px;letter-spacing:.04em;color:var(--ink-3);
-  text-transform:uppercase;margin:0 0 5px}
-.capainfo dl{display:grid;grid-template-columns:auto 1fr;gap:1px 10px;margin:0;font-size:12px}
+.capes{position:absolute;right:12px;top:12px;max-width:min(260px,62%);z-index:3}
+.capes .cap{appearance:none;font:inherit;font-size:12.5px;font-weight:500;padding:7px 12px;min-height:38px;
+  border-radius:9px;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:7px;margin-left:auto}
+.capes .cap::before{content:"";width:16px;height:16px;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='m12 3 9 5-9 5-9-5 9-5Z'/%3E%3Cpath d='m3 13 9 5 9-5'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='m12 3 9 5-9 5-9-5 9-5Z'/%3E%3Cpath d='m3 13 9 5 9-5'/%3E%3C/svg%3E") center/contain no-repeat}
+.capes .cap[aria-expanded="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.capes .llista{margin-top:6px;background:var(--paper);border:1px solid var(--line-2);border-radius:12px;
+  box-shadow:var(--pop);padding:6px;display:grid;gap:0;max-height:56vh;overflow:auto}
+.capes label{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink);cursor:pointer;
+  line-height:1.25;padding:9px 8px;border-radius:7px;min-height:40px}
+.capes label:hover{background:var(--surface)}
+.capes label i{width:14px;height:14px;border-radius:4px;border:1.5px solid;flex:none;order:2;margin-left:auto}
+.capes input{flex:none;accent-color:var(--accent);width:16px;height:16px;margin:0}
+.capainfo{position:absolute;left:12px;bottom:30px;max-width:min(340px,calc(100% - 80px));background:var(--paper);
+  border:1px solid var(--line-2);border-radius:12px;box-shadow:var(--pop);padding:12px 14px;z-index:3}
+.capainfo .ua{margin:10px 0 0;padding-top:9px;border-top:1px solid var(--line);font-size:13px}
+.capainfo .ua a{color:var(--accent);font-weight:600;text-decoration:none}
+.capainfo h3{margin:0 24px 4px 0;font-family:var(--f-display);font-size:15.5px;font-weight:600;letter-spacing:-.01em}
+.capainfo .de{font-size:11.5px;font-weight:500;color:var(--ink-3);margin:0 0 3px}
+.capainfo dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:6px 0 0;font-size:13px}
 .capainfo dt{color:var(--ink-3)}
+.capainfo dt::first-letter{text-transform:uppercase}
 .capainfo dd{margin:0;word-break:break-word}
-.capainfo .font{margin:6px 0 0;font-size:11px;color:var(--ink-3)}
-.capainfo .x{position:absolute;right:6px;top:5px;border:0;background:none;font-size:15px;line-height:1;
-  color:var(--ink-3);cursor:pointer;padding:2px 5px}
-@media (max-width:620px){.capainfo{max-width:calc(100% - 20px)}}
-
-.credit{position:absolute;left:10px;top:44px;margin:0;font-size:10px;line-height:1.3;color:var(--ink-3);
-  background:color-mix(in srgb,var(--paper) 80%,transparent);padding:2px 6px;border-radius:4px;
-  max-width:60%}
-.zoom{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px}
-.zoom button{appearance:none;width:34px;height:34px;border-radius:8px;cursor:pointer;font:inherit;
-  font-size:16px;line-height:1;border:1px solid var(--line-2);background:var(--paper);color:var(--ink-2);
-  box-shadow:var(--shadow)}
-.zoom button:hover{border-color:var(--accent);color:var(--accent)}
-.zoom button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.zoom button.re{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.04em}
-.llegenda{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:12.5px;color:var(--ink-3)}
-.llegenda span{display:inline-flex;align-items:center;gap:6px}
-.llegenda i{width:13px;height:13px;border-radius:3px;display:inline-block;border:1px solid}
-.plan .ajuda{margin-top:8px;font-size:12.5px;color:var(--ink-3)}
+.capainfo .font{margin:8px 0 0;font-size:11.5px;color:var(--ink-3)}
+.capainfo .x{position:absolute;right:6px;top:6px;border:0;background:none;font-size:18px;line-height:1;
+  color:var(--ink-3);cursor:pointer;width:30px;height:30px;border-radius:7px}
+.capainfo .x:hover{background:var(--surface);color:var(--ink)}
+.planbox .credit{position:absolute;left:12px;bottom:6px;margin:0;font-size:10.5px;line-height:1.3;
+  color:#fff;text-shadow:0 0 3px rgba(0,0,0,.75);max-width:60%;pointer-events:none}
+.zoom{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;border-radius:9px;
+  overflow:hidden;gap:0;box-shadow:0 1px 3px rgba(15,23,20,.12)}
+.zoom button{appearance:none;width:40px;height:40px;cursor:pointer;font:inherit;font-size:18px;line-height:1;
+  color:var(--ink);border-radius:0;box-shadow:none;border-width:0 0 1px 0}
+.zoom button:last-child{border-bottom:0}
+.zoom button:hover{background:var(--surface)}
+.zoom button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.zoom button.re{font-size:10.5px;font-weight:600;letter-spacing:.02em}
+.llegenda{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:13px;color:var(--ink-2)}
+.llegenda i{opacity:1}
+.llegenda span{display:inline-flex;align-items:center;gap:7px}
+.llegenda i{width:10px;height:10px;border-radius:50%;display:inline-block;border:0}
+.hero .plan .ajuda{margin-top:6px;font-size:13px;color:var(--ink-3)}
 
 .back{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;color:var(--ink-2);
   text-decoration:none;padding:20px 0 0}
@@ -577,6 +595,7 @@ const partDe = u => (u.parts || [])[Math.min(sel.part, (u.parts || []).length - 
 
 /* ------------------------------------------------------------------ portada */
 function vistaLlista(){
+  document.body.classList.add('portada');
   metaSEO(T.home_titol ? T.home_titol + ' · POUP Encamp' : 'POUP Encamp',
     T.home_subtitol || "Consulta del POUPE d'Encamp per unitat d'actuació, en llenguatge planer.", '/');
   app.innerHTML = `
@@ -592,10 +611,9 @@ function vistaLlista(){
         </div>
         <ul class="cblist" id="llista" role="listbox" hidden></ul>
       </div>
-      <p class="cbcount">Tria-la a la llista o escriu-ne el nom.</p>
       <p class="cbcount">${esc(T.cerca_ajuda)}</p>
       ${D.mapa ? `<div class="plan">
-        <div class="cap"><h2>O tria-la al plànol</h2>
+        <div class="cap"><h2>Plànol de la parròquia</h2>
           <p>${matchMedia('(hover: hover)').matches
             ? "Arrossega per moure't, fes servir la roda per acostar-t'hi, passa per sobre d'una unitat per veure'n el nom i clica-la per obrir la fitxa."
             : "Arrossega per moure't i pessiga per acostar-t'hi. Toca una unitat per veure'n el nom, i torna-la a tocar per obrir la fitxa."}</p></div>
@@ -625,10 +643,10 @@ function vistaLlista(){
           </div>
         </div>
         <div class="llegenda">
-          <span><i style="background:#1F5C4A33;border-color:#1F5C4A">&nbsp;</i>Sòl urbà consolidat</span>
-          <span><i style="background:#B4540033;border-color:#B45400">&nbsp;</i>Sòl urbà no consolidat</span>
-          <span><i style="background:#2E6E8633;border-color:#2E6E86">&nbsp;</i>Sòl urbanitzable</span>
-          <span><i style="background:#78837D26;border-color:#78837D">&nbsp;</i>Sòl no urbanitzable</span>
+          <span><i style="background:#1F5C4A;border-color:#1F5C4A"></i>Sòl urbà consolidat</span>
+          <span><i style="background:#B45400;border-color:#B45400"></i>Sòl urbà no consolidat</span>
+          <span><i style="background:#2E6E86;border-color:#2E6E86"></i>Sòl urbanitzable</span>
+          <span><i style="background:#78837D;border-color:#78837D"></i>Sòl no urbanitzable</span>
         </div>
         <p class="ajuda">${D.mapa.n} de les ${D.ua.length} unitats tenen el perímetre dibuixat; la resta
           es troben pel nom.</p>
@@ -1070,7 +1088,8 @@ function arrencaPla(){
     cx = (x0 + x1) / 2; cy = (y0 + y1) / 2;
   }
   const tot = () => encaixa(M.bb);
-  const inici = () => encaixa(M.nucli);
+  // al mòbil (pantalla estreta i alta) el nucli encaixat queda petit: s'hi acosta una mica més
+  const inici = () => { encaixa(M.nucli); if (w < 640) escala *= 1.8; };
   const aPant = (x, y) => [(x - cx) * escala + w / 2, h / 2 - (y - cy) * escala];
   const aMon = (px, py) => [(px - w / 2) / escala + cx, cy - (py - h / 2) / escala];
 
@@ -1083,16 +1102,19 @@ function arrencaPla(){
       const [px, py] = aPant(f.a[0][0], f.a[0][1]);
       if (px < -30 || px > w + 30 || py < -10 || py > h + 10) return;
       // si ja n'hi ha una a tocar, aquesta no s'escriu: de lluny en surten menys, de prop totes
-      const k = Math.round(px / 34) + ',' + Math.round(py / 13);
-      if (ocupat.has(k)) return; ocupat.add(k);
-      if (c.lluny){         // un topònim ocupa més: també reserva el lloc del costat
-        ocupat.add((Math.round(px / 34) - 1) + ',' + Math.round(py / 13));
-        ocupat.add((Math.round(px / 34) + 1) + ',' + Math.round(py / 13));
-      }
-      ctx.font = c.lluny ? "italic 600 12.5px 'Public Sans', sans-serif" : "500 10.5px 'Public Sans', sans-serif";
+      // sobre la foto, blanc amb vora fosca; sobre el mapa o sense fons, fosc amb vora blanca
+      const foto = capa === 'orto';
+      ctx.font = c.lluny ? "italic 500 12px Inter, system-ui, sans-serif" : "500 10.5px Inter, system-ui, sans-serif";
+      // la caixa que ocupa el text: si en toca una altra ja escrita, aquesta no s'escriu
+      const mw = ctx.measureText(f.n).width / 2 + 4, mh = c.lluny ? 8 : 7;
+      const caixaT = [px - mw, py - mh, px + mw, py + mh];
+      if (xoca(caixaT)) return;
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.lineWidth = 3; ctx.lineJoin = 'round'; ctx.strokeStyle = 'rgba(255,255,255,.85)';
-      ctx.strokeText(f.n, px, py); ctx.fillStyle = c.c; ctx.fillText(f.n, px, py);
+      ctx.lineWidth = c.lluny ? 3 : 2.6; ctx.lineJoin = 'round';
+      ctx.strokeStyle = foto ? 'rgba(10,14,12,.72)' : 'rgba(255,255,255,.9)';
+      ctx.strokeText(f.n, px, py);
+      ctx.fillStyle = foto ? (c.lluny ? '#FFFFFF' : 'rgba(255,255,255,.88)') : (c.lluny ? '#3A2A22' : c.c);
+      ctx.fillText(f.n, px, py);
       return;
     }
     if (f.t === 'x'){
@@ -1114,9 +1136,19 @@ function arrencaPla(){
     ctx.lineWidth = destacada ? 3 : (f.t === 'l' ? 2 : 1.3);
     ctx.stroke();
   }
-  let ocupat = new Set();                  // on ja hi ha una etiqueta escrita, en aquest pintat
+  // on ja hi ha una etiqueta escrita, en aquest pintat: una graella de 80 px per buscar ràpid
+  let ocupat = new Map();
+  function xoca(b){
+    const x0 = Math.floor(b[0] / 80), x1 = Math.floor(b[2] / 80), y0 = Math.floor(b[1] / 80), y1 = Math.floor(b[3] / 80);
+    for (let i = x0; i <= x1; i++) for (let j = y0; j <= y1; j++)
+      for (const q of ocupat.get(i + ',' + j) || []) if (b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]) return true;
+    for (let i = x0; i <= x1; i++) for (let j = y0; j <= y1; j++){
+      const k = i + ',' + j; if (!ocupat.has(k)) ocupat.set(k, []); ocupat.get(k).push(b);
+    }
+    return false;
+  }
   function pintaCapes(sota){
-    if (sota) ocupat = new Set();
+    if (sota) ocupat = new Map();
     for (const c of M.capes){
       if (!actives.has(c.i)) continue;
       if (sota ? c.ordre >= 10 : c.ordre < 10) continue;
@@ -1164,7 +1196,7 @@ function arrencaPla(){
       const fons = ambFons ? 'rgba(0,0,0,.65)' : (est.getPropertyValue('--paper').trim() || '#fff');
       const tinta = ambFons ? '#FFFFFF' : (est.getPropertyValue('--ink-2').trim() || '#333');
       if (veuUA && escala > 0.8){               // noms, quan hi caben
-        ctx.font = "500 12px 'Public Sans', sans-serif";
+        ctx.font = "500 12px Inter, system-ui, sans-serif";
         ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
         ctx.lineWidth = 3; ctx.lineJoin = 'round';
         const posats = [];
@@ -1181,7 +1213,7 @@ function arrencaPla(){
       if (sobre){                               // el nom de la unitat assenyalada
         const text = ambRatoli ? sobre.n : sobre.n + '  ›  obre la fitxa';
         const [px, py] = aPant((sobre.bb[0] + sobre.bb[2]) / 2, (sobre.bb[1] + sobre.bb[3]) / 2);
-        ctx.font = "600 14px 'Public Sans', sans-serif";
+        ctx.font = "600 14px Inter, system-ui, sans-serif";
         ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
         const am = ctx.measureText(text).width + 16;
         const x = Math.max(am / 2 + 4, Math.min(w - am / 2 - 4, px));
@@ -1406,6 +1438,7 @@ function arrencaPla(){
 }
 
 function vistaUA(id, mantenirScroll){
+  document.body.classList.remove('portada');
   const u = D.ua.find(x => x.id === id);
   if (!u){ va('/'); return; }
   if (!mantenirScroll) sel.part = 0;
