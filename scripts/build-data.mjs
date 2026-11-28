@@ -4,7 +4,7 @@
  *
  *   node scripts/build-data.mjs
  */
-import { writeFile, mkdir, readFile } from 'node:fs/promises';
+import { writeFile, mkdir, readFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { FULL, PESTANYES } from './config.mjs';
 
@@ -161,10 +161,10 @@ console.log('Llegint les pestanyes de contingut…');
 const C = await llegeixFull(FULL, PESTANYES.contingut);
 
 const cfg = Object.fromEntries(C.config.map(r => [r.clau, r.valor]));
-// El domini on viu la web: per defecte el de Vercel, però es pot sobreescriure amb
-// una fila «site_url» a la pestanya config si mai es passa a un domini propi —
+// El domini on viu la web: per defecte www.poupencamp.site, però es pot sobreescriure amb
+// una fila «site_url» a la pestanya config si mai es canvia de domini —
 // afecta el sitemap, el robots.txt i les etiquetes canonical/OG de cada pàgina.
-const SITE_URL = (cfg.site_url || 'https://poupencamp.vercel.app').replace(/\/+$/, '');
+const SITE_URL = (cfg.site_url || 'https://www.poupencamp.site').replace(/\/+$/, '');
 cfg.site_url = SITE_URL;
 
 // Interruptor de publicació: mentre s'entra una modificació al full, una fila
@@ -830,10 +830,114 @@ ${cos}
 `;
 };
 
-const doc = embolcalla(await readFile(ARREL + 'src/index.html', 'utf8'),
-  "Consulta del POUPE d'Encamp per unitat d'actuació, en llenguatge planer i amb la font de cada punt. Web independent.",
-  '/');
-await writeFile(ARREL + 'public/index.html', doc);
+const DESC_INICI = "Consulta l'urbanisme d'Encamp: què diu el POUPE de cada unitat d'actuació i parcel·la, " +
+  "amb el plànol, el cadastre i la toponímia. En llenguatge planer i amb l'article de la norma a cada punt.";
+// L'estil i el codi de la SPA van a fitxers a part (app.css, app.js, amb la versió al nom
+// de la consulta): així les 400 pàgines de les unitats pesen poc i el navegador els
+// descarrega un sol cop per a totes.
+let doc = embolcalla(await readFile(ARREL + 'src/index.html', 'utf8'), DESC_INICI, '/');
+{
+  const ver = t => createHash('sha1').update(t).digest('hex').slice(0, 10);
+  const css = doc.match(/<style>\n([\s\S]*?)<\/style>/);          // l'estil gran (el petit va en una línia)
+  if (css) {
+    await writeFile(ARREL + 'public/app.css', css[1]);
+    doc = doc.replace(css[0], () => `<link rel="stylesheet" href="/app.css?v=${ver(css[1])}">`);
+  }
+  const js = doc.match(/<script>\n([\s\S]*?)<\/script>\n\s*<\/body>/);
+  if (js) {
+    await writeFile(ARREL + 'public/app.js', js[1]);
+    doc = doc.replace(js[0], () => `<script src="/app.js?v=${ver(js[1])}"></script>\n</body>`);
+  }
+}
+
+/* --------- pàgines estàtiques per als cercadors
+   La web és una SPA: sense JavaScript, cada URL era una pàgina buida i Google només
+   en veia el que s'entretenia a executar. Ara cada /ua/xxx és un fitxer propi
+   (public/ua/xxx.html, servit per vercel.json) amb el títol, la descripció, l'enllaç
+   canònic i el contingut principal de la fitxa ja escrits. Quan el JavaScript arrenca,
+   la SPA substitueix aquest contingut pel de sempre: és el mateix, però interactiu. */
+const escH = t => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const PL = data.pool;
+const pv = i => (typeof i === 'number' ? PL[i] : i) || '';
+const NOM_CLS = { SUC: 'sòl urbà consolidat', SUCc: 'sòl urbà consolidat', SUNC: 'sòl urbà no consolidat',
+                  SUBLE: 'sòl urbanitzable', SNU: 'sòl no urbanitzable', SNUBLE: 'sòl no urbanitzable' };
+const ldJson = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
+const ORG = { '@type': 'AdministrativeArea', name: 'Encamp', containedInPlace: { '@type': 'Country', name: 'Andorra' } };
+function pagina({ titol, desc, cami, img, ld, cos }) {
+  const url = SITE_URL + cami;
+  let h = doc
+    .replace(/<title>[^<]*<\/title>/, `<title>${escH(titol)}</title>`)
+    .replace(/<meta name="description" content="[^"]*" id="meta-desc">/,
+      `<meta name="description" content="${escH(desc)}" id="meta-desc">`)
+    .replace(/<meta property="og:title" content="[^"]*"/, `<meta property="og:title" content="${escH(titol)}"`)
+    .replace(/<meta property="og:description" content="[^"]*"/, `<meta property="og:description" content="${escH(desc)}"`)
+    .replace(/<link rel="canonical" href="[^"]*"/, `<link rel="canonical" href="${url}"`)
+    .replace(/<meta property="og:url" content="[^"]*"/, `<meta property="og:url" content="${url}"`)
+    .replace('<meta name="twitter:card" content="summary">',
+      (img ? `<meta property="og:image" content="${SITE_URL}/${img}">\n<meta name="twitter:card" content="summary_large_image">`
+           : '<meta name="twitter:card" content="summary">'));
+  // el JSON-LD genèric de l'embolcall se substitueix pel de cada pàgina
+  h = h.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>\n/, '');
+  if (ld) h = h.replace('</head>', ld + '\n</head>');
+  return h.replace('<main id="app" class="wrap"></main>', `<main id="app" class="wrap">${cos}</main>`);
+}
+
+// la portada: la llista de totes les unitats, perquè cada fitxa tingui un enllaç que la porti
+const llistaUA = [...UA].sort((a, b) => a.n.localeCompare(b.n, 'ca'));
+const cosInici = `<h1>El POUPE d'Encamp</h1>
+<p>${escH(T.home_subtitol || '')}</p>
+<p>Busca la teva unitat d'actuació, el codi o la referència cadastral de la parcel·la o el nom d'un lloc
+de la parròquia: el plànol hi porta i diu quina part del Pla d'Ordenació i Urbanisme Parroquial d'Encamp
+(POUPE) s'hi aplica.</p>
+<h2>Unitats d'actuació</h2>
+<ul>${llistaUA.map(u => `<li><a href="/ua/${encodeURIComponent(u.id)}">${escH(u.n)}</a></li>`).join('')}</ul>
+<p><a href="/esquema.html">Qui regula què</a>: quin nivell del pla decideix cada paràmetre.</p>`;
+await writeFile(ARREL + 'public/index.html', pagina({
+  titol: "POUPE Encamp · Urbanisme, unitats d'actuació i cadastre",
+  desc: DESC_INICI, cami: '/', img: 'og.jpg',
+  ld: ldJson({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'POUP Encamp',
+    alternateName: "POUPE d'Encamp", url: SITE_URL + '/', inLanguage: 'ca', description: DESC_INICI,
+    about: { '@type': 'Legislation', name: "Pla d'Ordenació i Urbanisme Parroquial d'Encamp",
+             alternateName: 'POUPE 2019', legislationJurisdiction: ORG } }),
+  cos: cosInici }));
+
+await mkdir(ARREL + 'public/ua', { recursive: true });
+const planols = new Set(await readdir(ARREL + 'public/planols').catch(() => []));
+for (const u of UA) {
+  const P = (u.parts || [])[0] || {};
+  const cls = NOM_CLS[pv(P.cls)] || pv(P.cls);
+  const clau = pv(P.clau);
+  const res = (P.res || []).map(pv).filter(Boolean);
+  const zones = [...(P.z || []), ...(P.sz || [])];
+  const subz = [...new Set((P.sz || []).map(z => (String(pv(z.c)).match(/^\d+/) || [''])[0]).filter(Boolean))];
+  const fitxa = (P.pr || []).map(it => [pv(it.et), pv(it.pl)]).filter(([e, t]) => e && t);
+  const params = subz.flatMap(c => (data.valors[c] || []).map(v => [v.p, v.pl || v.no])).filter(([e, t]) => e && t);
+  const img = P.idf && planols.has(P.idf + '.webp') ? `planols/${P.idf}.webp` : '';
+  const titol = `${u.n} · Unitat d'actuació d'Encamp · POUPE`;
+  const desc = (`${u.n} (Encamp): ${cls ? cls + ', ' : ''}${P.sup ? P.sup + ' m², ' : ''}${clau ? 'clau ' + clau + '. ' : ''}` +
+    "Què s'hi pot construir segons el POUPE: usos, alçades, sostre, parcel·la mínima i plànol.").slice(0, 300);
+  const cami = '/ua/' + encodeURIComponent(u.id);
+  const ld = ldJson({ '@context': 'https://schema.org', '@graph': [
+    { '@type': 'WebPage', name: titol, url: SITE_URL + cami, inLanguage: 'ca', description: desc,
+      isPartOf: { '@type': 'WebSite', name: 'POUP Encamp', url: SITE_URL + '/' },
+      about: { '@type': 'Place', name: `${u.n} (unitat d'actuació)`, containedInPlace: ORG },
+      ...(img ? { primaryImageOfPage: SITE_URL + '/' + img } : {}) },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'POUP Encamp', item: SITE_URL + '/' },
+      { '@type': 'ListItem', position: 2, name: u.n, item: SITE_URL + cami }] }] });
+  const dl = l => l.map(([e, t]) => `<dt>${escH(e)}</dt><dd>${escH(t)}</dd>`).join('');
+  const cos = `<p><a href="/">← Totes les unitats</a></p>
+<h1>${escH(u.n)}</h1>
+<p>Unitat d'actuació del Pla d'Ordenació i Urbanisme Parroquial d'Encamp (POUPE).</p>
+<dl>${cls ? `<dt>Classificació</dt><dd>${escH(cls)}</dd>` : ''}${P.sup ? `<dt>Superfície</dt><dd>${escH(P.sup)} m²</dd>` : ''}${clau ? `<dt>Clau</dt><dd>${escH(clau)}</dd>` : ''}</dl>
+${res.map(r => `<p>${escH(r)}</p>`).join('\n')}
+${zones.length ? `<p>Zones i subzones: ${zones.map(z => escH(pv(z.n) && pv(z.n) !== pv(z.c) ? `${pv(z.c)} (${pv(z.n)})` : pv(z.c))).join(', ')}.</p>` : ''}
+${img ? `<p><img src="/${img}" alt="Plànol de la unitat d'actuació ${escH(u.n)}" width="600" loading="lazy"></p>` : ''}
+${fitxa.length ? `<h2>El que diu la fitxa</h2><dl>${dl(fitxa)}</dl>` : ''}
+${params.length ? `<h2>Paràmetres de la subzona</h2><dl>${dl(params)}</dl>` : ''}`;
+  await writeFile(ARREL + `public/ua/${u.id}.html`, pagina({ titol, desc, cami, img, ld, cos }));
+}
+console.log(`Pàgines estàtiques: ${UA.length} a public/ua/`);
 /* --------- la pàgina de l'esquema: qui regula què, amb el text dels articles
    El cos és src/esquema.html; d'allà se'n treuen els articles que cita i s'hi
    incrusta el text que en guarda la pestanya Normativa_apartats. */

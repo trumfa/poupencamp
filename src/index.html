@@ -560,8 +560,9 @@ const partDe = u => (u.parts || [])[Math.min(sel.part, (u.parts || []).length - 
 /* ------------------------------------------------------------------ portada */
 function vistaLlista(){
   document.body.classList.add('portada');
-  metaSEO(T.home_titol ? T.home_titol + ' · POUP Encamp' : 'POUP Encamp',
-    T.home_subtitol || "Consulta del POUPE d'Encamp per unitat d'actuació, en llenguatge planer.", '/');
+  metaSEO("POUPE Encamp · Urbanisme, unitats d'actuació i cadastre",
+    "Consulta l'urbanisme d'Encamp: què diu el POUPE de cada unitat d'actuació i parcel·la, " +
+    "amb el plànol, el cadastre i la toponímia. En llenguatge planer i amb l'article de la norma a cada punt.", '/');
   app.innerHTML = `
     <div class="hero">
       <h1>${esc(T.home_titol)}</h1>
@@ -1409,8 +1410,12 @@ function vistaUA(id, mantenirScroll){
   const y = window.scrollY;
   barraUA(u);
   const P = partDe(u);
-  metaSEO(u.n + ' · POUP Encamp', (P.res || []).filter(Boolean).join(' ').slice(0, 300)
-    || T.home_subtitol || '', '/ua/' + encodeURIComponent(u.id));
+  // els mateixos títol i descripció que la pàgina estàtica que en genera build-data.mjs
+  const cls = (CLS[S(P.cls)] || S(P.cls) || '').replace(/^S/, 's');
+  metaSEO(`${u.n} · Unitat d'actuació d'Encamp · POUPE`,
+    `${u.n} (Encamp): ${cls ? cls + ', ' : ''}${P.sup ? P.sup + ' m², ' : ''}${P.clau ? 'clau ' + P.clau + '. ' : ''}` +
+    "Què s'hi pot construir segons el POUPE: usos, alçades, sostre, parcel·la mínima i plànol.",
+    '/ua/' + encodeURIComponent(u.id));
   const zs = P.z || [], szs = P.sz || [];
   const ambRegims = [...zs, ...szs].filter(z => regims(z.c));
   // Filtrar només quan hi ha alguna cosa per triar: una zona i una subzona no
