@@ -1,0 +1,1216 @@
+{
+"type": "FeatureCollection",
+"name": "toponims",
+"font": "Comú d'Encamp, plànol de toponímia (llegit per OCR i revisat)",
+"features": [
+{
+"type": "Feature",
+"properties": {
+"nom": "Beixalís"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.553323,
+42.531834
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Beçoses"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.595892,
+42.515427
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Bordes de Ramonet"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.556982,
+42.516774
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Bosc del Campea"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.625633,
+42.530111
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Coma Estremera"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.690862,
+42.515957
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Coma dels Llops"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.623074,
+42.510371
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Comes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.595905,
+42.516493
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Costa Rodona"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.731124,
+42.556252
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Boigal"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.615908,
+42.529216
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Bosc Negre"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.588222,
+42.522948
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Bosc de Moretó"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.690628,
+42.547888
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Bosc de la Canya"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.58587,
+42.529154
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Bosc de les Llaus"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.600954,
+42.535311
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Bosc del Solà d'Encamp"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.567567,
+42.54343
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Braibal"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.588472,
+42.513352
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Bullidor"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.728569,
+42.549742
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Cardagó"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.577013,
+42.541391
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Castellar"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.60615,
+42.53109
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Confós"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.578819,
+42.519665
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Cresper"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.573848,
+42.525882
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Cubil"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.672495,
+42.538776
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Feritxet"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.611339,
+42.52858
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Lloset"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.594627,
+42.542029
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Mollar"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.594144,
+42.534003
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Pas de la Casa"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.725839,
+42.534426
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Poblet d'Encamp"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.578724,
+42.534721
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Pui d'Encamp"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.570631,
+42.528218
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Riberal d'Envalira"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.700156,
+42.546466
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Solà d'Encamp"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.571998,
+42.537287
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Tosquer"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.600719,
+42.537178
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "El Tremat"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.582031,
+42.534743
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Agols"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.60881,
+42.506766
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Ajustants"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.586734,
+42.533102
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Bacs"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.561182,
+42.532711
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Clots de Moscatosa"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.710459,
+42.550658
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Clots de la Menera"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.711232,
+42.533435
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Colells"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.700043,
+42.515673
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Cortals"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.618424,
+42.536834
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Orris"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.640056,
+42.530828
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Pallers"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.743793,
+42.563853
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Pessons"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.673233,
+42.517277
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Pirineus"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.556515,
+42.524294
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Rocs Negres"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.613899,
+42.541315
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Els Serrats Pelats"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.580356,
+42.542794
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Emportona"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.658833,
+42.528978
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Encadena"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.566674,
+42.538747
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Encamp"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.575358,
+42.533035
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Encenrera"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.688338,
+42.538058
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Engaït"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.714331,
+42.503496
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Engolasters"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.567883,
+42.51956
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Ensagents"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.642522,
+42.516472
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Gargantillar"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.654291,
+42.50009
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "L'Assalador"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.584114,
+42.543768
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "L'Espeluga"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.55708,
+42.527674
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "L'Obac d'Encamp"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.576719,
+42.530021
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "L'Obac d'Envalira"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.682267,
+42.556326
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "L'Orri Vell"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.646651,
+42.534812
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "L'Ovella"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.594142,
+42.530863
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Bartra"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.56461,
+42.523236
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Bor"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.588044,
+42.545869
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Coma del Favar"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.573202,
+42.520439
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Costa"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.604567,
+42.532957
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Cultiassa"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.572399,
+42.540078
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Llosada"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.631996,
+42.547106
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Molina"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.595764,
+42.522675
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Mosquera"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.582717,
+42.535912
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Plana"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.589674,
+42.531723
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Portella"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.715295,
+42.519125
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Posa"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.593895,
+42.537054
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Solana"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.756858,
+42.574635
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Solana de la Gavema"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.600517,
+42.510263
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "La Tosa"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.578424,
+42.547026
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Les Aubes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.550465,
+42.519595
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Les Bons"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.587044,
+42.539033
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Les Calrans"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.591601,
+42.538545
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Les Comes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.587487,
+42.541756
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Les Costes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.557844,
+42.523815
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Les Deveses"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.647812,
+42.543184
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Les Neres"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.57173,
+42.548017
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Les Pardines"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.601025,
+42.531613
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Les Planes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.610795,
+42.52433
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Les Prades"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.558926,
+42.522932
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Les Solanelles"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.669243,
+42.548148
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Montalar"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.586636,
+42.544196
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Montmalús"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.68632,
+42.501711
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Montuell"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.601603,
+42.523233
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Padern"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.548449,
+42.522124
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Pla de les Pedres"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.678174,
+42.554316
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Plamerera"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.560796,
+42.531858
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Rep"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.603068,
+42.543112
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Solans"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.602059,
+42.539104
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Torrent Pregó"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.593205,
+42.54471
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"nom": "Vila"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+1.56745,
+42.531865
+]
+}
+}
+]
+}

@@ -682,7 +682,10 @@ function vistaLlista(){
     if (INDEX) for (const x of INDEX) if (x.k.includes(t.replace(/\s+/g, codi ? '' : ' '))) (perCapa[x.e[0]] ||= []).push(x.e);
     const grups = [];
     const gUA = uas.length ? [["Unitats d'actuació", uas.map(u => ({u}))]] : [];
-    const gCapes = Object.entries(perCapa).map(([c, l]) => [nomCapa[c] || c, l.map(e => ({e}))]);
+    // si és un nom, els llocs (les capes d'etiquetes que es llegeixen de lluny: la toponímia) primer
+    const lloc = c => ((D.capes || []).find(k => k.i === c) || {}).e === 'lluny';
+    const gCapes = Object.entries(perCapa).sort(([a], [b]) => (codi ? 0 : lloc(b) - lloc(a)))
+      .map(([c, l]) => [nomCapa[c] || c, l.map(e => ({e}))]);
     if (codi) grups.push(...gCapes, ...gUA); else grups.push(...gUA, ...gCapes);
     vis = [];
     let h = '';
@@ -961,7 +964,7 @@ function muntaPla(){
       return {t: f.t, n: f.n, d: f.d, a: anells, bb: [a0, b0, a1, b1]};
     });
   const capes = (D.capes || []).map(c => ({
-    i: c.i, n: c.n, c: c.c, ordre: c.o, clicable: c.k !== false, font: c.f, defecte: !!c.p, text: !!c.e,
+    i: c.i, n: c.n, c: c.c, ordre: c.o, clicable: c.k !== false, font: c.f, defecte: !!c.p, text: !!c.e, lluny: c.e === 'lluny',
     url: c.u || '', fs: c.g ? formes(c.g) : null,
   }));
   PLA_FORMES = formes;
@@ -1075,13 +1078,19 @@ function arrencaPla(){
     // una capa d'etiquetes (els codis cadastrals): el nom de cada punt en lloc del punt, i només
     // de prop, que de lluny serien una taca
     if (f.t === 'x' && c.text){
-      if (escala < 0.45 || !f.n) return;
+      // els topònims («lluny») es llegeixen des de tota la parròquia; els codis, només de prop
+      if (escala < (c.lluny ? 0.04 : 0.45) || !f.n) return;
       const [px, py] = aPant(f.a[0][0], f.a[0][1]);
       if (px < -30 || px > w + 30 || py < -10 || py > h + 10) return;
       // si ja n'hi ha una a tocar, aquesta no s'escriu: de lluny en surten menys, de prop totes
       const k = Math.round(px / 34) + ',' + Math.round(py / 13);
       if (ocupat.has(k)) return; ocupat.add(k);
-      ctx.font = "500 10.5px 'Public Sans', sans-serif"; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      if (c.lluny){         // un topònim ocupa més: també reserva el lloc del costat
+        ocupat.add((Math.round(px / 34) - 1) + ',' + Math.round(py / 13));
+        ocupat.add((Math.round(px / 34) + 1) + ',' + Math.round(py / 13));
+      }
+      ctx.font = c.lluny ? "italic 600 12.5px 'Public Sans', sans-serif" : "500 10.5px 'Public Sans', sans-serif";
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       ctx.lineWidth = 3; ctx.lineJoin = 'round'; ctx.strokeStyle = 'rgba(255,255,255,.85)';
       ctx.strokeText(f.n, px, py); ctx.fillStyle = c.c; ctx.fillText(f.n, px, py);
       return;
