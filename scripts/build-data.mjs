@@ -706,7 +706,7 @@ if (mapa) {
       const v = createHash('sha1').update(cos).digest('hex').slice(0, 8);
       capes.push({ i: c.id_capa, n: c.nom_public || c.id_capa, c: color,
                    o: Number(c.ordre) || 50, p: c.per_defecte === 'SÍ',
-                   k: c.clicable !== 'NO', f: c.font || '', e: c.etiquetes === 'SÍ',
+                   k: c.clicable !== 'NO', f: c.font || '', e: c.etiquetes === 'lluny' ? 'lluny' : c.etiquetes === 'SÍ',
                    u: `/capes/${c.id_capa}.json?v=${v}` });
       console.log(`  capa «${c.nom_public || c.id_capa}»: ${f.length} formes`
         + ` · ${Math.round(JSON.stringify(f).length / 1024)} KB`);

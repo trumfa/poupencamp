@@ -452,6 +452,15 @@ La geometria de cada capa la parteix el build en `public/capes/<id>.json`, que l
 baixa quan algú encén la capa: les parcel·les soles pesen més que tota la resta de la web. Una
 capa de punts amb `etiquetes = SÍ` (els codis cadastrals) es dibuixa com a text, i només de prop.
 
+### La toponímia
+
+`data/toponims.geojson` són els 93 noms de lloc del plànol de toponímia del Comú (PDF al Drive,
+`POUPE 2019/toponimia-encamp.pdf`). Al PDF els noms són dibuixos de lletres, no text: es van
+llegir amb OCR i revisar a mà, i el plànol es va situar fent coincidir el límit de la parròquia
+que hi surt dibuixat amb el del cadastre (diferència mitjana d'1,8 m). Si un nom és incorrecte,
+es corregeix directament al fitxer. A la pestanya `capes`, `etiquetes = lluny` fa que es llegeixin
+des de tota la parròquia (els codis, `SÍ`, només de prop), i `cerca = nom` els posa al cercador.
+
 ### Més capes
 
 La pestanya `capes` diu quines capes es dibuixen: nom, fitxer, color i si surt encesa. Afegir-ne
