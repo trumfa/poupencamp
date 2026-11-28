@@ -6,6 +6,7 @@
  */
 import { writeFile, mkdir, readFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
+import { existsSync } from 'node:fs';
 import { FULL, PESTANYES } from './config.mjs';
 
 const ARREL = new URL('..', import.meta.url).pathname;
@@ -524,7 +525,10 @@ for (const u of F.unitats) {
     const d = doc[f.id_document] || {};
     rec.fx.push({ idf: f.id_fitxa, m: f.modificacio, v: f.volum, vig: f.vigent === 'SÍ',
                   fase: d.fase_aprovacio, b: `BOPA núm. ${d.bopa_num}, ${d.bopa_data}`,
-                  pg: d.bopa_pagina, pdf: f.pdf_drive_id, img: f.planol_drive_id || '' });
+                  pg: d.bopa_pagina, pdf: f.pdf_drive_id, img: f.planol_drive_id || '',
+                  // la fitxa en PDF servida per la mateixa web (public/fitxes/<id_fitxa>.pdf), si hi és;
+                  // si no, la web obre la còpia de Drive
+                  loc: existsSync(ARREL + `public/fitxes/${f.id_fitxa}.pdf`) ? 1 : 0 });
   }
   UA.push(rec);
 }
@@ -818,6 +822,9 @@ const embolcalla = (brut, desc, desti = '/') => {
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="${url}" id="canonical">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="POUP Encamp">
 <meta property="og:locale" content="ca_AD">
@@ -825,7 +832,8 @@ const embolcalla = (brut, desc, desti = '/') => {
 <meta property="og:description" content="${desc}" id="og-desc">
 <meta property="og:url" content="${url}" id="og-url">
 <meta name="twitter:card" content="summary">
-${jsonLd}<style>*{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script>document.documentElement.classList.add('js')</script>
+${jsonLd}<style>*{margin:0}img{max-width:100%}[hidden]{display:none!important}.js .pre{display:none}</style>
 ${cap}
 </head>
 <body>
@@ -884,7 +892,10 @@ function pagina({ titol, desc, cami, img, ld, cos }) {
   // el JSON-LD genèric de l'embolcall se substitueix pel de cada pàgina
   h = h.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>\n/, '');
   if (ld) h = h.replace('</head>', ld + '\n</head>');
-  return h.replace('<main id="app" class="wrap"></main>', `<main id="app" class="wrap">${cos}</main>`);
+  // El contingut estàtic és per als cercadors i per a qui no té JavaScript. Amb JavaScript
+  // s'amaga des del primer instant (la classe «js» la posa el <head>), i així no es veu mig
+  // segon de llista abans que la SPA pinti la pàgina de debò.
+  return h.replace('<main id="app" class="wrap"></main>', `<main id="app" class="wrap"><div class="pre">${cos}</div></main>`);
 }
 
 // la portada: la llista de totes les unitats, perquè cada fitxa tingui un enllaç que la porti
