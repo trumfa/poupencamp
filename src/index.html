@@ -381,6 +381,11 @@ a.fig{text-decoration:none}
 dialog.lupa .nofig{padding:40px 24px;text-align:center;color:var(--ink-3);font-size:14px}
 .botons-font{display:flex;flex-wrap:wrap;gap:16px;align-items:baseline}
 .srcbtn.rem{color:var(--lila)}
+.pmod{margin:6px 0 0;font-family:var(--f-mono);font-size:11px;letter-spacing:.03em;color:var(--ink-3)}
+.pmod::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;
+  background:var(--accent);margin-right:7px;vertical-align:1px}
+.src .k.ant{display:block;margin-top:12px}
+.src q.ant{color:var(--ink-3)}
 .src.rem{border-left-color:var(--lila);background:var(--lila-s)}
 .src.rem .k{color:var(--lila);opacity:.85}
 .src q.ap{display:block;margin-top:9px;quotes:none}
@@ -698,6 +703,7 @@ function itemsDe(u){
     (D.valors[font] || []).forEach(v => {
       const pp = D.params[v.p]; if (!pp) return;
       posa({b: pp.b, o: pp.o, et: pp.et, aj: pp.aj, pl: v.pl, no: v.no, art: v.a, rem: v.r, im: v.im,
+            m: v.m, h: v.h,
             c: z.c, niv: niv, nomClau: (D.claus[reg] || D.claus[z.c] || {}).n || z.n});
     });
   }));
@@ -788,6 +794,8 @@ function punt(it, i){
     <p class="ptext">${esc(it.pl || it.no || T.sense_text)}</p>
     ${chipsFigures((it.pl || '') + ' ' + (it.no || ''), it.im)}
     ${it.aj ? `<p class="phelp">${esc(it.aj)}</p>` : ''}
+    ${it.h ? `<p class="pmod">${it.m ? 'Modificat per la ' + esc(it.m) : 'Modificat'}${
+      it.h[0].f ? ' · ' + esc(it.h[0].f) : ''}</p>` : ''}
     <div class="botons-font">
       ${teFont ? `<button class="srcbtn" data-src="${i}" aria-expanded="false" aria-controls="src-${i}">${
         esc(T.font_literal)} ${it.art ? '· ' + esc(it.art) : ''}</button>` : ''}
@@ -796,6 +804,8 @@ function punt(it, i){
     </div>
     ${teFont ? `<div class="src" id="src-${i}" hidden>
       ${it.no ? `<span class="k">${esc(T.font_literal)}</span><q>${esc(it.no)}</q>${chipsFigures(it.no)}` : ''}
+      ${(it.h || []).map(o => `<span class="k ant">Redacció anterior${o.m ? ' (' + esc(o.m) + ')' : ''}${
+        o.f ? ', vigent fins al ' + esc(o.f) : ''}</span><q class="ant">${esc(o.no)}</q>`).join('')}
       ${a ? fontArticle(it.art, a)
         : (it.fitxa ? `<p class="meta">Text de la fitxa urbanística d'aquesta unitat.</p>` : '')}
     </div>` : ''}

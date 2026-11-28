@@ -182,6 +182,32 @@ if (String(cfg.publicar || '').trim().toUpperCase() === 'NO') {
 // El codi que Google Search Console dona per verificar que la web és nostra.
 const GSC = 'm1JT_tYLSNe8D89NeUJS8_EbtFD4OOxd0ptXz24ElNg';
 const T = Object.fromEntries(C.textos.map(r => [r.id_text, r.text_ca]));
+/* --------- versions de la norma
+
+   Com a les fitxes, una modificació no esborra el text d'abans: la fila vella es queda
+   amb «vigent = NO» i «vigent_fins_a», i se n'afegeix una de nova amb el mateix
+   identificador i la «modificacio» que la va introduir. Una fila sense la columna
+   «vigent», o amb la casella buida, compta com a vigent: el full d'abans funciona igual.
+   Aquí es separen: tot el que ve a continuació treballa només amb les vigents, i les
+   antigues queden a HIST perquè la fitxa pugui ensenyar la redacció anterior.        */
+const VERSIONADES = { articles: 'article', apartats: 'id_apartat',
+                      claus: 'clau', claus_parametres: 'id_valor' };
+const HIST = {};
+const esAntiga = r => String(r.vigent || '').trim().toUpperCase() === 'NO';
+{
+  const n = {};
+  for (const [t, k] of Object.entries(VERSIONADES)) {
+    HIST[t] = {};
+    for (const r of F[t].filter(esAntiga)) (HIST[t][String(r[k] || '').trim()] ||= []).push(r);
+    n[t] = F[t].length - (F[t] = F[t].filter(r => !esAntiga(r))).length;
+  }
+  const tot = Object.values(n).reduce((a, b) => a + b, 0);
+  if (tot) console.log(`Versions anteriors de la norma: ${Object.entries(n)
+    .filter(([, v]) => v).map(([t, v]) => `${v} a ${t}`).join(', ')}`);
+}
+// la redacció anterior d'una fila, la més recent primer
+const anteriors = (t, id) => (HIST[t][String(id || '').trim()] || []).slice().reverse();
+
 const fmt = (id, vars) => Object.entries(vars)
   .reduce((s, [k, v]) => s.split('{' + k + '}').join(String(v)), T[id] || '');
 
@@ -210,10 +236,18 @@ const valorsCrus = {};        // totes les files, publicades o no, per clau
 for (const v of F.claus_parametres) {
   if (v.clau) valorsCrus[String(v.clau)] = (valorsCrus[String(v.clau)] || 0) + 1;
   if (v.visible !== 'SÍ' || !params[v.parametre_bd]) continue;
-  (valors[String(v.clau)] ||= []).push({ p: v.parametre_bd, pl: v.text_planer, no: v.valor_original,
-                                         a: v.article, r: (v.remet_a || '').trim(),
-                                         // dibuixos de l'annex: camins dins de public/, separats per «;»
-                                         im: (v.imatge || '').split(';').map(x => x.trim()).filter(Boolean) });
+  const val = { p: v.parametre_bd, pl: v.text_planer, no: v.valor_original,
+                a: v.article, r: (v.remet_a || '').trim(),
+                // dibuixos de l'annex: camins dins de public/, separats per «;»
+                im: (v.imatge || '').split(';').map(x => x.trim()).filter(Boolean) };
+  // si una modificació l'ha canviat, quina ho va fer i què deia abans
+  const ant = anteriors('claus_parametres', v.id_valor);
+  if (ant.length) {
+    val.m = (v.modificacio || '').trim();
+    val.h = ant.map(o => ({ m: (o.modificacio || '').trim(), f: (o.vigent_fins_a || '').trim(),
+                            no: o.valor_original }));
+  }
+  (valors[String(v.clau)] ||= []).push(val);
 }
 
 
@@ -250,6 +284,22 @@ const uesDe = r => String(r.id_ua || '').split(';').map(x => x.trim()).filter(Bo
 const ids = new Set(F.unitats.map(u => u.id_ua));
 const docs = new Set(F.documents.map(d => d.id_document));
 const problemes = [];
+// Amb versions, el mateix identificador pot sortir diverses vegades al full, però només
+// una fila pot ser la vigent. Si n'hi ha dues, no sabríem quin text publicar.
+// (Als apartats encara hi ha repetits de l'extracció: per a ells, només un avís més avall.)
+for (const t of ['articles', 'claus', 'claus_parametres']) {
+  const k = VERSIONADES[t], vistos = new Set();
+  for (const r of F[t]) {
+    const id = String(r[k] || '').trim();
+    if (!id) continue;
+    if (vistos.has(id)) problemes.push(`a «${t}» hi ha dues files vigents de ${id}: posa «vigent = NO» a la que ja no ho és`);
+    vistos.add(id);
+  }
+}
+for (const t of Object.keys(VERSIONADES))
+  for (const [id, rs] of Object.entries(HIST[t]))
+    for (const r of rs) if (!String(r.vigent_fins_a || '').trim())
+      console.log(`Atenció: a «${t}», la versió antiga de ${id} no diu fins quan va ser vigent («vigent_fins_a»).`);
 // Cada apartat ha de tenir un identificador seu: si n'hi ha de repetits, la pàgina
 // pot acabar ensenyant el text d'un altre article sense que se'n vegi el rastre.
 {
