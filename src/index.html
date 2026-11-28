@@ -1031,6 +1031,7 @@ function arrencaPla(){
     }
   } catch (err) { /* tant se val: valen les per defecte */ }
   let triat = null;                       // la forma d'una capa que s'ha clicat
+  let sobreF = null;                      // la forma d'una capa per sobre de la qual passa el ratolí
   // les unitats també es poden apagar; per defecte, enceses (la tria es recorda a part)
   let veuUA = true;
   try { veuUA = localStorage.getItem('poupe-ua') !== 'NO'; } catch (err) {}
@@ -1132,8 +1133,14 @@ function arrencaPla(){
       if (f.t === 'p') ctx.closePath();
     }
     if (f.t === 'p'){ ctx.fillStyle = c.c + (destacada ? '66' : '2E'); ctx.fill('evenodd'); }
+    // la forma assenyalada o triada: un vel clar per sobre i la vora en blanc, que es distingeix
+    // del color de la unitat de sota i del de les parcel·les del costat
+    if (destacada){
+      if (f.t === 'p'){ ctx.fillStyle = 'rgba(255,255,255,.32)'; ctx.fill('evenodd'); }
+      ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 4.5; ctx.lineJoin = 'round'; ctx.stroke();
+    }
     ctx.strokeStyle = c.c;
-    ctx.lineWidth = destacada ? 3 : (f.t === 'l' ? 2 : 1.3);
+    ctx.lineWidth = destacada ? 2.2 : (f.t === 'l' ? 2 : 1.3);
     ctx.stroke();
   }
   // on ja hi ha una etiqueta escrita, en aquest pintat: una graella de 80 px per buscar ràpid
@@ -1155,7 +1162,7 @@ function arrencaPla(){
       if (!c.fs) continue;
       for (const f of c.fs){
         if (!veu(f.bb)) continue;
-        pintaForma(c, f, triat && triat.f === f);
+        pintaForma(c, f, (triat && triat.f === f) || sobreF === f);
       }
     }
   }
@@ -1398,9 +1405,13 @@ function arrencaPla(){
   cv.addEventListener('pointermove', e => {
     if (!punters.has(e.pointerId)){
       const [x, y] = aMon(e.offsetX, e.offsetY);
-      const u = unitatA(x, y);
-      if (u !== sobre){ sobre = u; pinta(); }
-      cv.style.cursor = (u || (!u && M.capes.length && formaA(x, y))) ? 'pointer' : 'grab';
+      // una parcel·la, un edifici o una altra forma d'una capa encesa té preferència sobre la
+      // unitat que hi ha a sota: és el que s'obrirà en clicar, i és el que es ressalta
+      const fa = M.capes.length ? formaA(x, y) : null;
+      const f = fa ? fa.f : null;
+      const u = f ? null : unitatA(x, y);
+      if (u !== sobre || f !== sobreF){ sobre = u; sobreF = f; pinta(); }
+      cv.style.cursor = (u || f) ? 'pointer' : 'grab';
       return;
     }
     punters.set(e.pointerId, [e.offsetX, e.offsetY]);
@@ -1425,6 +1436,9 @@ function arrencaPla(){
     }
   }
   cv.addEventListener('pointerup', solta);
+  cv.addEventListener('pointerleave', e => {
+    if (e.pointerType === 'mouse' && (sobre || sobreF)){ sobre = null; sobreF = null; pinta(); }
+  });
   cv.addEventListener('pointercancel', solta);
   cv.addEventListener('wheel', e => {
     e.preventDefault();
