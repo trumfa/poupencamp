@@ -97,6 +97,13 @@ i després, a `recintes.html`, treure-li els recintes.
       (o des de Colab: les instruccions són a la capçalera del guió).
 - [ ] Puja **només els `.webp` nous** a `public/planols/` del repositori.
 
+**Les fitxes en PDF:**
+
+- [ ] Copia el PDF de cada fitxa nova a `public/fitxes/`, amb el nom de l'`id_fitxa` del full
+      (per exemple `public/fitxes/RIGODER_3__VI__M05.pdf`). La web l'obre des d'allà.
+      Si no hi és, la web obre la còpia de Drive (`pdf_drive_id`), així que una fitxa que
+      encara no s'ha copiat no queda mai sense enllaç.
+
 ## 4. Normes (només si toca el volum II)
 
 Les pestanyes `articles`, `apartats`, `claus` i `claus_parametres` guarden versions, com les
