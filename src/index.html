@@ -233,6 +233,20 @@ header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--g
 .fons button:hover{color:var(--ink)}
 .fons button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 .fons button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+/* ampliar el plànol: ocupa tota la finestra per sota de la capçalera (només a l'ordinador) */
+.capesbtns{display:flex;gap:6px;justify-content:flex-end}
+.planmax{appearance:none;width:38px;height:38px;border-radius:9px;cursor:pointer;color:var(--ink);flex:none;
+  display:grid;place-items:center;padding:0;background:color-mix(in srgb,var(--paper) 94%,transparent);
+  backdrop-filter:blur(6px);border:1px solid var(--line-2);box-shadow:0 1px 3px rgba(15,23,20,.12)}
+.planmax::before{content:"";width:17px;height:17px;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7'/%3E%3C/svg%3E") center/contain no-repeat}
+.planmax[aria-pressed="true"]::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7'/%3E%3C/svg%3E")}
+.planmax:hover{border-color:var(--ink-3)}
+.planmax:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:640px){.planmax{display:none}}
+body.plangran{overflow:hidden}
+body.plangran .planbox{position:fixed;left:0;right:0;bottom:0;top:var(--capH,58px);height:auto;z-index:28;
+  border:0;border-radius:0}
 /* el selector de capes */
 .capes{position:absolute;right:12px;top:12px;max-width:min(260px,62%);z-index:3}
 .capes .cap{appearance:none;font:inherit;font-size:12.5px;font-weight:500;padding:7px 12px;min-height:38px;
@@ -591,6 +605,7 @@ const partDe = u => (u.parts || [])[Math.min(sel.part, (u.parts || []).length - 
 
 /* ------------------------------------------------------------------ portada */
 function vistaLlista(){
+  document.body.classList.remove('plangran');
   document.body.classList.add('portada'); document.body.classList.remove('fitxa');
   // els mateixos textos que la portada estàtica (build-data.mjs): «POUPE» és com el busca la gent
   metaSEO("POUPE Encamp · Pla urbanístic d'Encamp: unitats d'actuació i cadastre",
@@ -629,7 +644,11 @@ function vistaLlista(){
             <button type="button" data-fons="cap">Cap</button>
           </div>
           ${(D.capes || []).length ? `<div class="capes">
+            <div class="capesbtns">
+            <button type="button" class="planmax" id="plan-max" aria-pressed="false"
+              aria-label="Ampliar el plànol a tota la pantalla" title="Ampliar el plànol"></button>
             <button type="button" class="cap" id="capes-obre" aria-expanded="false">Capes</button>
+            </div>
             <div class="llista" id="capes-llista" hidden><label>
               <input type="checkbox" data-capa="unitats" checked>
               <i style="background:#1F5C4A33;border-color:#1F5C4A"></i>
@@ -1489,6 +1508,20 @@ function arrencaPla(){
         o.setAttribute('aria-pressed', String(o.dataset.fons === capa));
       posaCredit(); pinta();
     });
+  const botoMax = document.getElementById('plan-max');
+  function amplia(si){
+    const cap = document.querySelector('header.top');
+    if (si) document.body.style.setProperty('--capH', (cap ? cap.getBoundingClientRect().bottom : 58) + 'px');
+    document.body.classList.toggle('plangran', si);
+    if (botoMax){
+      botoMax.setAttribute('aria-pressed', String(si));
+      const t = si ? 'Reduir el plànol' : 'Ampliar el plànol a tota la pantalla';
+      botoMax.setAttribute('aria-label', t); botoMax.title = si ? 'Reduir el plànol' : 'Ampliar el plànol';
+    }
+    // el centre es manté: en ampliar se'n veu més al voltant, en reduir es torna a la mida d'abans
+    mida(); pinta();
+  }
+  if (botoMax) botoMax.addEventListener('click', () => amplia(!document.body.classList.contains('plangran')));
   const obreCapes = document.getElementById('capes-obre');
   function tancaCapes(){
     const llista = document.getElementById('capes-llista');
@@ -1501,7 +1534,8 @@ function arrencaPla(){
   window.escPla = e => {
     if (e.key !== 'Escape' || !document.getElementById('plan-cv')) return;
     if (tancaCapes()) return;
-    if (triat){ triat = null; mostraInfo(); pinta(); }
+    if (triat){ triat = null; mostraInfo(); pinta(); return; }
+    if (document.body.classList.contains('plangran')) amplia(false);
   };
   addEventListener('keydown', window.escPla);
   if (obreCapes){
@@ -1544,7 +1578,7 @@ function arrencaPla(){
 }
 
 function vistaUA(id, mantenirScroll){
-  document.body.classList.remove('portada'); document.body.classList.add('fitxa');
+  document.body.classList.remove('portada', 'plangran'); document.body.classList.add('fitxa');
   const u = D.ua.find(x => x.id === id);
   if (!u){ va('/'); return; }
   if (!mantenirScroll) sel.part = 0;
