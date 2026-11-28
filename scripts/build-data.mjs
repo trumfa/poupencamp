@@ -715,6 +715,32 @@ if (mapa) {
     }
   }
   capes.sort((a, b) => a.o - b.o);
+  // L'índex del cercador: per a les capes amb columna «cerca» (els camps a buscar, separats per
+  // «;»), un registre per element amb el text i el punt on és. Va a part, com la geometria.
+  const cerca = [];
+  for (const c of (C.capes || [])) {
+    const camps = String(c.cerca || '').split(';').map(x => x.trim()).filter(Boolean);
+    if (c.visible !== 'SÍ' || !camps.length || !capes.some(k => k.i === c.id_capa)) continue;
+    const g = JSON.parse(await readFile(ARREL + c.fitxer, 'utf8'));
+    for (const f of g.features || []) {
+      const pr = f.properties || {}, geo = f.geometry || {};
+      let an = geo.type === 'Point' ? [geo.coordinates] : geo.type === 'Polygon' ? geo.coordinates[0]
+        : geo.type === 'MultiPolygon' ? geo.coordinates[0][0] : null;
+      if (!an || !an.length) continue;
+      const lon = an.reduce((s, p) => s + p[0], 0) / an.length, lat = an.reduce((s, p) => s + p[1], 0) / an.length;
+      const [mx, my] = aMercator(lon, lat);
+      const txt = camps.map(k => pr[k]).filter(Boolean).map(String);
+      if (!txt.length) continue;
+      cerca.push([c.id_capa, String(pr.nom || txt[0]), txt.join(' · '), Math.round(mx - mapa.o[0]), Math.round(my - mapa.o[1])]);
+    }
+  }
+  if (cerca.length) {
+    const cos = JSON.stringify(cerca);
+    await mkdir(ARREL + 'public/capes', { recursive: true });
+    await writeFile(ARREL + 'public/capes/cerca.json', cos);
+    mapa.cerca = `/capes/cerca.json?v=${createHash('sha1').update(cos).digest('hex').slice(0, 8)}`;
+    console.log(`Cercador: ${cerca.length} elements de les capes · ${Math.round(cos.length / 1024)} KB`);
+  }
   if (capes.length) console.log(`Capes: ${capes.length} damunt del plànol`);
 }
 if (capesMal.length) {
