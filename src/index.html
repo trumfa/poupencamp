@@ -592,9 +592,10 @@ const partDe = u => (u.parts || [])[Math.min(sel.part, (u.parts || []).length - 
 /* ------------------------------------------------------------------ portada */
 function vistaLlista(){
   document.body.classList.add('portada'); document.body.classList.remove('fitxa');
-  metaSEO("POUP Encamp · Urbanisme, unitats d'actuació i cadastre",
-    "Consulta l'urbanisme d'Encamp: què diu el POUP de cada unitat d'actuació i parcel·la, " +
-    "amb el plànol, el cadastre i la toponímia. En llenguatge planer i amb l'article de la norma a cada punt.", '/');
+  // els mateixos textos que la portada estàtica (build-data.mjs): «POUPE» és com el busca la gent
+  metaSEO("POUPE Encamp · Pla urbanístic d'Encamp: unitats d'actuació i cadastre",
+    "Consulta el POUPE, el pla d'ordenació i urbanisme d'Encamp: què diu de cada unitat d'actuació i parcel·la, " +
+    "amb el plànol urbanístic, el cadastre i la toponímia. En llenguatge planer i amb l'article de la norma a cada punt.", '/');
   app.innerHTML = `
     <div class="hero">
      <div class="herotop">
@@ -1552,9 +1553,9 @@ function vistaUA(id, mantenirScroll){
   const P = partDe(u);
   // els mateixos títol i descripció que la pàgina estàtica que en genera build-data.mjs
   const cls = (CLS[S(P.cls)] || S(P.cls) || '').replace(/^S/, 's');
-  metaSEO(`${u.n} · Unitat d'actuació d'Encamp · POUP`,
+  metaSEO(`${u.n} · Unitat d'actuació · POUPE Encamp`,
     `${u.n} (Encamp): ${cls ? cls + ', ' : ''}${P.sup ? P.sup + ' m², ' : ''}${P.clau ? 'clau ' + P.clau + '. ' : ''}` +
-    "Què s'hi pot construir segons el POUP: usos, alçades, sostre, parcel·la mínima i plànol.",
+    "Què s'hi pot construir segons el POUPE (pla urbanístic d'Encamp): usos, alçades, sostre, parcel·la mínima i plànol.",
     '/ua/' + encodeURIComponent(u.id));
   const zs = P.z || [], szs = P.sz || [];
   const ambRegims = [...zs, ...szs].filter(z => regims(z.c));
