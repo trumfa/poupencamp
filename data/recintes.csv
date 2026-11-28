@@ -493,7 +493,7 @@ R0548,PLANAMONDOU_1,,54.8,,revisat,vigent,planol-nou.geojson,,538810.36,26509.53
 R0549,OVELLA_BAIXA,,7395.4,,revisat,vigent,planol-nou.geojson,,538814.1,25976.29,NOU
 R0550,GRAU_DE_LA_MOLINA_1,,561.0,,revisat,vigent,planol-nou.geojson,,538815.91,25905.22,NOU
 R0551,OVELLA_BAIXA,,62.7,,revisat,vigent,planol-nou.geojson,,538815.71,26050.91,NOU
-R0552,AJUSTANTS_DE_DALT_3,,133.6,,revisat,vigent,planol-nou.geojson,,538829.9,26042.12,NOU
+R0552,OVELLA_MITJA_1,,133.6,,revisat,vigent,planol-nou.geojson,"abans a Ajustants de Dalt 3, que ja quadrava sense; fa els 134 m² de la part VII d'Ovella Mitja 1",538829.9,26042.12,NOU
 R0553,AJUSTANTS_DE_DALT_3,,233.4,,revisat,vigent,planol-nou.geojson,,538830.01,26072.43,NOU
 R0554,,,579.4,,,vigent,planol-nou.geojson,,538841.96,27424.42,NOU
 R0555,OVELLA_MITJA_2,,1131.3,,revisat,vigent,planol-nou.geojson,,538857.19,25946.28,NOU
@@ -542,7 +542,7 @@ R0597,RIGODER_5,,412.6,,revisat,vigent,planol-nou.geojson,,541539.79,26360.99,NO
 R0598,RIGODER_7,,22586.0,,revisat,retirat,planol-nou.geojson,redibuixat per la M05,541560.56,26537.44,DESAPAREGUT
 R0599,ENVALIRA,,1715.1,,revisat,vigent,planol-nou.geojson,,546470.01,28795.2,NOU
 R0600,GAVATXA,,1332.3,,revisat,vigent,planol-nou.geojson,,550180.83,27086.73,NOU
-R0601,,,928.7,,,vigent,planol-nou.geojson,,550185.1,27061.59,NOU
+R0601,PAS_DE_LA_CASA_1,,928.7,,revisat,vigent,planol-nou.geojson,"part en sòl no urbanitzable (929 m², com la fitxa del volum VII)",550185.1,27061.59,NOU
 R0602,ENVALIRA_DE_DALT_3,,767.4,,revisat,vigent,planol-nou.geojson,,550186.42,27005.22,NOU
 R0603,ENVALIRA_DE_DALT_1,,525.3,,revisat,vigent,planol-nou.geojson,,550194.05,27053.83,NOU
 R0604,GAVATXA_DEL_MIG,,459.8,,revisat,vigent,planol-nou.geojson,,550208.41,27089.45,NOU
@@ -550,7 +550,7 @@ R0605,GAVATXA_DEL_MIG,,1675.6,,revisat,vigent,planol-nou.geojson,,550218.04,2712
 R0606,PAS_DE_LA_CASA_2,,5808.9,,revisat,vigent,planol-nou.geojson,,550245.77,27395.17,NOU
 R0607,MAIA_DE_DALT,,1479.3,,revisat,vigent,planol-nou.geojson,,550256.44,26942.36,NOU
 R0608,SANT_JORDI_DEL_MIG,,5636.1,,revisat,vigent,planol-nou.geojson,,550284.34,27204.0,NOU
-R0609,PAS_DE_LA_CASA_1,,186528.3,,revisat,vigent,planol-nou.geojson,,550328.92,27140.5,NOU
+R0609,PAS_DE_LA_CASA_1,,186528.3,,revisat,retirat,planol-nou.geojson,"era el contorn de tot el nucli: substituït per la resta, sense les unitats que conté",550328.92,27140.5,DESAPAREGUT
 R0610,BEARN_DE_BAIX,,3030.0,,revisat,vigent,planol-nou.geojson,,550351.16,27039.73,NOU
 R0611,SANT_PERE_5,,6851.3,,revisat,vigent,planol-nou.geojson,,550364.93,27433.14,NOU
 R0612,PAS_DE_LA_CASA_4,,4882.8,,revisat,vigent,planol-nou.geojson,,550485.62,27401.58,NOU
@@ -620,3 +620,27 @@ R0437,SANT_PERE_6,01 1 UA SUC,4234.7,Sant Pere 6,proposta,retirat,parcelles.json
 R0619,BARONIA_1,,114597.2,,plànol,vigent,BOPA 111 (M05) pàg. 21,vectoritzat del plànol d'ordenació del BOPA (M05),541674.19,26704.03,NOU
 R0620,RIGODER_3,,69816.2,,plànol,vigent,BOPA 111 (M05) pàg. 21,vectoritzat del plànol d'ordenació del BOPA (M05),541231.2,26634.16,NOU
 R0621,RIGODER_7,,21585.3,,plànol,vigent,BOPA 111 (M05) pàg. 21,vectoritzat del plànol d'ordenació del BOPA (M05),541556.29,26567.55,NOU
+R0622,PAS_DE_LA_CASA_1,,5925.1,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550203.75,27026.7,NOU
+R0623,PAS_DE_LA_CASA_1,,10677.5,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550267.08,27138.39,NOU
+R0624,PAS_DE_LA_CASA_1,,2825.2,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550322.13,27144.97,NOU
+R0625,PAS_DE_LA_CASA_1,,276.2,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550309.92,27074.09,NOU
+R0626,PAS_DE_LA_CASA_1,,1407.4,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550330.57,27009.45,NOU
+R0627,PAS_DE_LA_CASA_1,,114.2,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550312.41,26929.22,NOU
+R0628,PAS_DE_LA_CASA_1,,898.2,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550309.82,27017.91,NOU
+R0629,PAS_DE_LA_CASA_1,,9.8,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550321.77,26972.73,NOU
+R0630,PAS_DE_LA_CASA_1,,5536.6,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550381.63,27092.33,NOU
+R0631,PAS_DE_LA_CASA_1,,6206.4,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550329.71,27357.41,NOU
+R0632,PAS_DE_LA_CASA_1,,5379.5,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550381.26,27322.68,NOU
+R0633,PAS_DE_LA_CASA_1,,636.7,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550380.92,27239.18,NOU
+R0634,PAS_DE_LA_CASA_1,,12652.9,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550458.74,27223.56,NOU
+R0635,PAS_DE_LA_CASA_1,,403.8,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550395.58,27367.04,NOU
+R0636,PAS_DE_LA_CASA_1,,300.3,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550515.85,27356.54,NOU
+R0637,PAS_DE_LA_CASA_1,,931.4,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550511.39,27292.55,NOU
+R0638,PAS_DE_LA_CASA_1,,1531.6,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550517.43,27165.02,NOU
+R0639,PAS_DE_LA_CASA_1,,11.9,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550500.96,27088.01,NOU
+R0640,PAS_DE_LA_CASA_1,,56.4,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550538.37,27356.82,NOU
+R0641,PAS_DE_LA_CASA_1,,2064.2,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550555.91,27249.61,NOU
+R0642,PAS_DE_LA_CASA_1,,710.9,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550543.71,27150.17,NOU
+R0643,PAS_DE_LA_CASA_1,,1456.6,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550596.15,27232.13,NOU
+R0644,PAS_DE_LA_CASA_1,,491.6,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550473.51,26924.22,NOU
+R0645,PAS_DE_LA_CASA_1,,2823.5,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550108.87,26813.98,NOU
