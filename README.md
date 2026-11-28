@@ -98,20 +98,13 @@ npm run serve     # obre http://localhost:8080
 Per treballar sense connexió, exporta les pestanyes a CSV en una carpeta i fes
 `POUPE_CSV=../csv npm run build`.
 
-### Pujar-ho a GitHub
+### Què va al repositori i què no
 
-Descomprimeix la carpeta, entra-hi i:
-
-```bash
-git init -b main
-git add .
-git commit -m "Web del POUPE d'Encamp"
-git remote add origin https://github.com/<usuari>/<repositori>.git
-git push -u origin main
-```
-
-Són uns 96 MB, gairebé tot plànols. Hi caben de sobres: GitHub només es queixa a partir de
-100 MB **per fitxer** (el plànol més gros fa 442 KB) i d'1 GB de repositori.
+Al repositori hi va **només la font**: `src/`, `scripts/`, `data/`, els plànols i les imatges de
+`public/`. El que genera el build —`public/index.html`, `data.json`, `esquema.html`,
+`recintes.html`, `sitemap.xml`, `robots.txt`— **no s'hi puja**: Vercel ho torna a fer a cada
+desplegament. Si puges fitxers arrossegant-los des del web de GitHub, el `.gitignore` no et
+protegeix: no hi arrosseguis cap d'aquests.
 
 ### Publicar-ho a Vercel
 
@@ -129,6 +122,11 @@ El JSON es genera a cada desplegament, o sigui que n'hi ha prou amb tornar a des
   copia la URL i posa-la a GitHub com a secret **`VERCEL_DEPLOY_HOOK`**
   (*Settings → Secrets and variables → Actions*). El workflow `Dades` la crida cada dia a les
   05:00 UTC, i també quan pitges *Run workflow* a mà.
+
+**Congelar la publicació.** Si la pestanya `config` té la fila `publicar = NO`, el desplegament
+de producció s'atura i la web es queda com estava; el workflow tampoc no demana el redesplegament.
+Serveix per entrar una modificació al full en uns quants dies sense que se'n publiqui la meitat.
+Les previsualitzacions de Vercel i els builds en local continuen funcionant.
 
 El mateix workflow comprova, a cada push, que el full es llegeix i que en surten més de 100
 unitats. Si algú trenca una capçalera del full, salta abans d'arribar a producció.
@@ -515,6 +513,9 @@ La correspondència entre paràmetre i nivell és lectura de la norma, no un cam
 canvia alguna, es corregeix a `FILES`.
 
 ## Com es fa un canvi
+
+> **Quan surt una modificació al BOPA, segueix [`NOVA-MODIFICACIO.md`](NOVA-MODIFICACIO.md)**:
+> és la llista pas a pas, des del Drive fins a la publicació.
 
 | Cas | Què toques |
 |---|---|

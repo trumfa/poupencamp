@@ -165,6 +165,20 @@ const cfg = Object.fromEntries(C.config.map(r => [r.clau, r.valor]));
 // afecta el sitemap, el robots.txt i les etiquetes canonical/OG de cada pàgina.
 const SITE_URL = (cfg.site_url || 'https://poupencamp.vercel.app').replace(/\/+$/, '');
 cfg.site_url = SITE_URL;
+
+// Interruptor de publicació: mentre s'entra una modificació al full, una fila
+// «publicar = NO» a config impedeix que la web es publiqui a mitges. Només atura el
+// desplegament de producció de Vercel: si el build falla, Vercel manté la web d'abans.
+// En local, a les previsualitzacions i a GitHub Actions el build continua i ho avisa.
+if (String(cfg.publicar || '').trim().toUpperCase() === 'NO') {
+  if (process.env.VERCEL_ENV === 'production') {
+    console.error('\nPublicació congelada: la pestanya config diu «publicar = NO».\n'
+      + 'La web es queda com estava. Quan acabis la modificació, posa «publicar = SÍ»\n'
+      + 'i torna a desplegar (Vercel → Deployments → Redeploy, o Actions → Dades → Run workflow).');
+    process.exit(1);
+  }
+  console.log('\nAtenció: config diu «publicar = NO». Aquest build no es publicaria a producció.\n');
+}
 // El codi que Google Search Console dona per verificar que la web és nostra.
 const GSC = 'm1JT_tYLSNe8D89NeUJS8_EbtFD4OOxd0ptXz24ElNg';
 const T = Object.fromEntries(C.textos.map(r => [r.id_text, r.text_ca]));
