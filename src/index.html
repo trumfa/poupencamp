@@ -560,8 +560,8 @@ const partDe = u => (u.parts || [])[Math.min(sel.part, (u.parts || []).length - 
 /* ------------------------------------------------------------------ portada */
 function vistaLlista(){
   document.body.classList.add('portada');
-  metaSEO("POUPE Encamp · Urbanisme, unitats d'actuació i cadastre",
-    "Consulta l'urbanisme d'Encamp: què diu el POUPE de cada unitat d'actuació i parcel·la, " +
+  metaSEO("POUP Encamp · Urbanisme, unitats d'actuació i cadastre",
+    "Consulta l'urbanisme d'Encamp: què diu el POUP de cada unitat d'actuació i parcel·la, " +
     "amb el plànol, el cadastre i la toponímia. En llenguatge planer i amb l'article de la norma a cada punt.", '/');
   app.innerHTML = `
     <div class="hero">
@@ -613,8 +613,6 @@ function vistaLlista(){
           <span><i style="background:#2E6E86;border-color:#2E6E86"></i>Sòl urbanitzable</span>
           <span><i style="background:#78837D;border-color:#78837D"></i>Sòl no urbanitzable</span>
         </div>
-        <p class="ajuda">${D.mapa.n} de les ${D.ua.length} unitats tenen el perímetre dibuixat; la resta
-          es troben pel nom.</p>
       </div>` : `<div class="soon">
         <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
           <path d="M1 4.5 5.5 2.5 10.5 4.5 15 2.5v9L10.5 13.5 5.5 11.5 1 13.5z"/><path d="M5.5 2.5v9M10.5 4.5v9"/>
@@ -623,7 +621,6 @@ function vistaLlista(){
     </div>
     <footer>
       <p><strong>${esc(T.avis_legal)}</strong></p>
-      <p>${esc(T.avis_bopa)}</p>
       <p>${esc(T.peu_credits)}</p>
       <p><a href="esquema.html">Qui regula què</a> — quin nivell del pla decideix cada paràmetre,
         amb el text de l'article.</p>
@@ -1412,9 +1409,9 @@ function vistaUA(id, mantenirScroll){
   const P = partDe(u);
   // els mateixos títol i descripció que la pàgina estàtica que en genera build-data.mjs
   const cls = (CLS[S(P.cls)] || S(P.cls) || '').replace(/^S/, 's');
-  metaSEO(`${u.n} · Unitat d'actuació d'Encamp · POUPE`,
+  metaSEO(`${u.n} · Unitat d'actuació d'Encamp · POUP`,
     `${u.n} (Encamp): ${cls ? cls + ', ' : ''}${P.sup ? P.sup + ' m², ' : ''}${P.clau ? 'clau ' + P.clau + '. ' : ''}` +
-    "Què s'hi pot construir segons el POUPE: usos, alçades, sostre, parcel·la mínima i plànol.",
+    "Què s'hi pot construir segons el POUP: usos, alçades, sostre, parcel·la mínima i plànol.",
     '/ua/' + encodeURIComponent(u.id));
   const zs = P.z || [], szs = P.sz || [];
   const ambRegims = [...zs, ...szs].filter(z => regims(z.c));
@@ -1448,7 +1445,7 @@ function vistaUA(id, mantenirScroll){
       const a = D.arts[c.a] || null;
       return `<div class="clau">
         <h3>${esc(c.n || z.n || z.c)} <span class="chip">${esc(tipus)} ${esc(z.c)}</span></h3>
-        ${c.f ? `<p>${esc(c.f)}</p>${chipsFigures(c.f)}` : `<p>Clau ${esc(z.c)} del POUPE.</p>`}
+        ${c.f ? `<p>${esc(c.f)}</p>${chipsFigures(c.f)}` : `<p>Clau ${esc(z.c)} del POUP.</p>`}
         ${c.co ? `<p style="margin-top:5px">Coeficient d'edificabilitat: <b>${esc(c.co)}</b> m² de sostre per m² de terreny.</p>` : ''}
         ${c.a ? `<div class="art">${esc(c.a)}${a ? ' · ' + esc(a.t) : ''}${
           a && a.u ? ` — <a href="${esc(a.u)}" target="_blank" rel="noopener">${esc(T.veure_article)} ↗</a>` : ''}</div>` : ''}
@@ -1570,7 +1567,6 @@ function vistaUA(id, mantenirScroll){
     </details>
     <footer>
       <p><strong>${esc(T.avis_legal)}</strong></p>
-      <p>${esc(T.avis_bopa)}</p>
       <p>${esc(T.peu_credits)}</p>
       <p><a href="esquema.html">Qui regula què</a> — quin nivell del pla decideix cada paràmetre,
         amb el text de l'article.</p>
@@ -1591,15 +1587,15 @@ function vistaUA(id, mantenirScroll){
       const n = b.dataset.fig;
       const patro = (D.cfg && D.cfg.figures_patro) || 'figures/annex 01_figura {n}.png';
       obreLupa(encodeURI(patro.replace('{n}', n)),
-               'Annex 01 · Figura ' + n + ' — POUPE, normes urbanístiques',
+               'Annex 01 · Figura ' + n + ' — POUP, normes urbanístiques',
                'Figura ' + n + " de l'annex 01");
     } else if (b.dataset.dib){
       obreLupa(encodeURI(camiDibuix(b.dataset.dib)),
-               'Annex 04 · ' + nomDibuix(b.dataset.dib) + ' — POUPE, normes urbanístiques',
+               'Annex 04 · ' + nomDibuix(b.dataset.dib) + ' — POUP, normes urbanístiques',
                nomDibuix(b.dataset.dib));
     } else {
       const c = (D.cfg && D.cfg.carta_colors) || 'colors/annex 03_carta colors.png';
-      obreLupa(encodeURI(c), 'Annex 03 · Carta de colors — POUPE, normes urbanístiques',
+      obreLupa(encodeURI(c), 'Annex 03 · Carta de colors — POUP, normes urbanístiques',
                'Carta de colors de l\u2019annex 03');
     }
   }));

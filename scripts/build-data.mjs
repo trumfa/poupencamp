@@ -830,7 +830,7 @@ ${cos}
 `;
 };
 
-const DESC_INICI = "Consulta l'urbanisme d'Encamp: què diu el POUPE de cada unitat d'actuació i parcel·la, " +
+const DESC_INICI = "Consulta l'urbanisme d'Encamp: què diu el POUP de cada unitat d'actuació i parcel·la, " +
   "amb el plànol, el cadastre i la toponímia. En llenguatge planer i amb l'article de la norma a cada punt.";
 // L'estil i el codi de la SPA van a fitxers a part (app.css, app.js, amb la versió al nom
 // de la consulta): així les 400 pàgines de les unitats pesen poc i el navegador els
@@ -884,21 +884,21 @@ function pagina({ titol, desc, cami, img, ld, cos }) {
 
 // la portada: la llista de totes les unitats, perquè cada fitxa tingui un enllaç que la porti
 const llistaUA = [...UA].sort((a, b) => a.n.localeCompare(b.n, 'ca'));
-const cosInici = `<h1>El POUPE d'Encamp</h1>
+const cosInici = `<h1>El POUP d'Encamp</h1>
 <p>${escH(T.home_subtitol || '')}</p>
 <p>Busca la teva unitat d'actuació, el codi o la referència cadastral de la parcel·la o el nom d'un lloc
 de la parròquia: el plànol hi porta i diu quina part del Pla d'Ordenació i Urbanisme Parroquial d'Encamp
-(POUPE) s'hi aplica.</p>
+(POUP) s'hi aplica.</p>
 <h2>Unitats d'actuació</h2>
 <ul>${llistaUA.map(u => `<li><a href="/ua/${encodeURIComponent(u.id)}">${escH(u.n)}</a></li>`).join('')}</ul>
 <p><a href="/esquema.html">Qui regula què</a>: quin nivell del pla decideix cada paràmetre.</p>`;
 await writeFile(ARREL + 'public/index.html', pagina({
-  titol: "POUPE Encamp · Urbanisme, unitats d'actuació i cadastre",
+  titol: "POUP Encamp · Urbanisme, unitats d'actuació i cadastre",
   desc: DESC_INICI, cami: '/', img: 'og.jpg',
   ld: ldJson({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'POUP Encamp',
-    alternateName: "POUPE d'Encamp", url: SITE_URL + '/', inLanguage: 'ca', description: DESC_INICI,
+    alternateName: "POUP d'Encamp", url: SITE_URL + '/', inLanguage: 'ca', description: DESC_INICI,
     about: { '@type': 'Legislation', name: "Pla d'Ordenació i Urbanisme Parroquial d'Encamp",
-             alternateName: 'POUPE 2019', legislationJurisdiction: ORG } }),
+             alternateName: 'POUP 2019', legislationJurisdiction: ORG } }),
   cos: cosInici }));
 
 await mkdir(ARREL + 'public/ua', { recursive: true });
@@ -913,9 +913,9 @@ for (const u of UA) {
   const fitxa = (P.pr || []).map(it => [pv(it.et), pv(it.pl)]).filter(([e, t]) => e && t);
   const params = subz.flatMap(c => (data.valors[c] || []).map(v => [v.p, v.pl || v.no])).filter(([e, t]) => e && t);
   const img = P.idf && planols.has(P.idf + '.webp') ? `planols/${P.idf}.webp` : '';
-  const titol = `${u.n} · Unitat d'actuació d'Encamp · POUPE`;
+  const titol = `${u.n} · Unitat d'actuació d'Encamp · POUP`;
   const desc = (`${u.n} (Encamp): ${cls ? cls + ', ' : ''}${P.sup ? P.sup + ' m², ' : ''}${clau ? 'clau ' + clau + '. ' : ''}` +
-    "Què s'hi pot construir segons el POUPE: usos, alçades, sostre, parcel·la mínima i plànol.").slice(0, 300);
+    "Què s'hi pot construir segons el POUP: usos, alçades, sostre, parcel·la mínima i plànol.").slice(0, 300);
   const cami = '/ua/' + encodeURIComponent(u.id);
   const ld = ldJson({ '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebPage', name: titol, url: SITE_URL + cami, inLanguage: 'ca', description: desc,
@@ -928,7 +928,7 @@ for (const u of UA) {
   const dl = l => l.map(([e, t]) => `<dt>${escH(e)}</dt><dd>${escH(t)}</dd>`).join('');
   const cos = `<p><a href="/">← Totes les unitats</a></p>
 <h1>${escH(u.n)}</h1>
-<p>Unitat d'actuació del Pla d'Ordenació i Urbanisme Parroquial d'Encamp (POUPE).</p>
+<p>Unitat d'actuació del Pla d'Ordenació i Urbanisme Parroquial d'Encamp (POUP).</p>
 <dl>${cls ? `<dt>Classificació</dt><dd>${escH(cls)}</dd>` : ''}${P.sup ? `<dt>Superfície</dt><dd>${escH(P.sup)} m²</dd>` : ''}${clau ? `<dt>Clau</dt><dd>${escH(clau)}</dd>` : ''}</dl>
 ${res.map(r => `<p>${escH(r)}</p>`).join('\n')}
 ${zones.length ? `<p>Zones i subzones: ${zones.map(z => escH(pv(z.n) && pv(z.n) !== pv(z.c) ? `${pv(z.c)} (${pv(z.n)})` : pv(z.c))).join(', ')}.</p>` : ''}
@@ -964,7 +964,7 @@ await writeFile(ARREL + 'public/esquema.html',
   embolcalla(brutEsq.replace('__CLAUS__', () => JSON.stringify(clausArt).replace(/</g, '\\u003c'))
     .replace('__ARTICLES__',
     () => JSON.stringify(artsEsq).replace(/</g, '\\u003c')),
-    "Quin nivell del POUPE d'Encamp decideix cada paràmetre: la fitxa, la subzona, la zona o les normes genèriques.",
+    "Quin nivell del POUP d'Encamp decideix cada paràmetre: la fitxa, la subzona, la zona o les normes genèriques.",
     '/esquema.html'));
 console.log(`Esquema: ${Object.keys(artsEsq).length} articles incrustats a public/esquema.html`);
 
