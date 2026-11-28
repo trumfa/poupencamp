@@ -132,7 +132,7 @@ for P in range(ini, fi + 1):
     zones = collections.defaultdict(set)
     for b in blocs.values():
         ls = [b[k] for k in sorted(b)]
-        cands = [[l] for l in ls] + [ls[i] + ls[i + 1] for i in range(len(ls) - 1)]
+        cands = list(ls) + [ls[i] + ls[i + 1] for i in range(len(ls) - 1)]
         for ws in cands:
             u = per_nom.get(pn.nrm(' '.join(w[4] for w in ws)))
             if not u: continue
@@ -178,6 +178,9 @@ for P in range(ini, fi + 1):
         geo = unary_union([a_poly(np.c_[p, np.ones(len(p))] @ Mi) for p in ps]).simplify(.5)
         f = sup.get(u, {}); fitxa = sum(f.values()) if f else None
         r = ref.get(u)
+        # una zona que es vessa (el nom cau fora del seu recinte i omple el que l'envolta)
+        mesura = fitxa or (r.area if r is not None else None)
+        if mesura and geo.area > 3 * mesura: continue
         iou = float(geo.intersection(r).area / geo.union(r).area) if r is not None and not r.is_empty else None
         wgs = lambda g: [[[round(v, 7) for v in a_wgs.transform(x, y)] for x, y in pol.exterior.coords]
                          for pol in (g.geoms if hasattr(g, 'geoms') else [g])]
