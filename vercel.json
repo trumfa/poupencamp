@@ -14,6 +14,15 @@
       ]
     },
     {
+      "source": "/app.(css|js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
       "source": "/data.json",
       "headers": [
         {
@@ -33,9 +42,21 @@
     }
   ],
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "poupencamp.vercel.app" }],
+      "destination": "https://www.poupencamp.site/:path*",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
-      "source": "/((?!planols|figures|colors|annex04|capes|dwg|data\\.json|sitemap\\.xml|robots\\.txt|favicon\\.svg|esquema\\.html|recintes\\.html|google[^/]*\\.html).*)",
+      "source": "/ua/:id",
+      "destination": "/ua/:id.html"
+    },
+    {
+      "source": "/((?!planols|figures|colors|annex04|capes|dwg|ua/|app\\.css|app\\.js|og\\.jpg|data\\.json|sitemap\\.xml|robots\\.txt|favicon\\.svg|esquema\\.html|recintes\\.html|google[^/]*\\.html).*)",
       "destination": "/index.html"
     }
   ]

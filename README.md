@@ -139,31 +139,46 @@ unitats. Si algú trenca una capçalera del full, salta abans d'arribar a produc
 
 ## Posicionament i indexació (SEO)
 
-Cada unitat viu ara a la seva pròpia adreça, per exemple `poupencamp.vercel.app/ua/BONS_1`,
-en lloc d'un hash (`#/ua/BONS_1`) que Google no indexa mai com a pàgina a part. `vercel.json`
-fa que qualsevol d'aquestes adreces serveixi el mateix `index.html`, i el JavaScript ja sap,
-mirant el camí, quina unitat ha de pintar. Dins la pàgina, clicar un enllaç no recarrega res
-—és el navegador qui, si algú hi entra directament o el comparteix, rep la unitat correcta.
+La web és a **`https://www.poupencamp.site`**. `poupencamp.site` i `poupencamp.vercel.app`
+redirigeixen (308) cap aquí, perquè Google no vegi tres còpies de la mateixa web.
+
+Cada unitat viu a la seva pròpia adreça, per exemple `www.poupencamp.site/ua/BONS_1`. A cada build
+se'n genera una **pàgina estàtica** (`public/ua/BONS_1.html`, servida per `vercel.json`) que ja porta
+escrits, sense haver d'executar JavaScript:
+
+- el títol (`Bons 1 · Unitat d'actuació d'Encamp · POUPE`) i la descripció (classificació,
+  superfície, clau i què s'hi pot construir);
+- el contingut principal de la fitxa: el resum, el que diu la fitxa i els paràmetres de la subzona;
+- l'enllaç `canonical`, les etiquetes Open Graph amb el plànol de la unitat com a imatge, i dades
+  estructurades (`WebPage`, `Place` a Encamp i `BreadcrumbList`).
+
+Quan el JavaScript arrenca, la SPA substitueix aquest contingut per la fitxa interactiva de sempre.
+La portada porta igualment escrita la llista de les 403 unitats amb enllaç a cada fitxa, que és com
+Google les troba, i `og.jpg` com a imatge per compartir. L'estil i el codi de la SPA van a
+`app.css` i `app.js`, comuns a totes les pàgines.
 
 A cada build també es generen sols:
 
 - **`public/sitemap.xml`** — una URL per unitat publicada, més la portada i «Qui regula què».
 - **`public/robots.txt`** — permet indexar-ho tot menys `recintes.html` (l'eina interna), i
   apunta al sitemap.
-- **Títol, descripció, `canonical` i etiquetes Open Graph** propis de cada pàgina —el títol
-  d'una fitxa és el nom de la unitat, la descripció surt del seu resum en llenguatge planer.
 
 Res d'això cal tocar-ho a mà. L'única fila opcional és `site_url` a la pestanya `config`: si
-mai la web es trasllada a un domini propi, n'hi ha prou de posar-hi la nova adreça (per
-exemple `https://poupencamp.ad`) i el sitemap, el robots.txt i les etiquetes canonical ho
-recullen soles al següent build. Sense aquesta fila, es fa servir `poupencamp.vercel.app`.
+mai es canvia de domini, n'hi ha prou de posar-hi la nova adreça i el sitemap, el robots.txt i
+les etiquetes canonical ho recullen soles al següent build. Sense aquesta fila, es fa servir
+`https://www.poupencamp.site`. (La redirecció de `vercel.app` de `vercel.json` s'hauria de
+canviar a mà.)
+
+`og.jpg` (la imatge per compartir) es va fer una sola vegada a partir d'una captura del plànol;
+no cal refer-la.
 
 ### Donar-la d'alta a Google i Bing
 
 Això sí que ho ha de fer algú amb el compte de Google del domini —jo no hi tinc accés:
 
 1. **[Google Search Console](https://search.google.com/search-console)** → afegeix una
-   propietat de tipus «Prefix d'URL» amb `https://poupencamp.vercel.app`. Per verificar-la, la
+   propietat de tipus **«Domini»** amb `poupencamp.site` (cobreix www i sense www), o «Prefix d'URL» amb
+   `https://www.poupencamp.site/`. Per verificar-la, la
    manera més senzilla és **«Etiqueta HTML»**: et donarà una línia com
    `<meta name="google-site-verification" content="xxxxx">`. Passa-me'n el valor de `content`
    i te l'afegeixo al `<head>` de la pàgina.
