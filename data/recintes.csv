@@ -325,9 +325,9 @@ R0363,RIGODER_1,,11869.8,,revisat,vigent,planol-nou.geojson,,540807.05,26822.42,
 R0364,CORTALS_3,,282.8,,revisat,vigent,planol-nou.geojson,,540829.59,26442.46,IGUAL
 R0365,PRAT_D_ENSAGENTS,,4966.5,,revisat,vigent,planol-nou.geojson,,540855.77,25682.14,IGUAL
 R0366,RIGODER_2,,16534.5,,revisat,vigent,planol-nou.geojson,,540861.74,26712.1,IGUAL
-R0368,RIGODER_3,,103336.3,,revisat,vigent,planol-nou.geojson,,541374.02,26670.29,IGUAL
+R0368,RIGODER_3,,103336.3,,revisat,retirat,planol-nou.geojson,redibuixat per la M05,541374.02,26670.29,DESAPAREGUT
 R0371,RIGODER_6,,4281.7,,revisat,vigent,planol-nou.geojson,,541651.49,26498.62,CANVIAT
-R0372,BARONIA_1,,81168.2,,revisat,vigent,planol-nou.geojson,,541738.95,26681.46,IGUAL
+R0372,BARONIA_1,,81168.2,,revisat,retirat,planol-nou.geojson,redibuixat per la M05,541738.95,26681.46,DESAPAREGUT
 R0373,BARONIA_4,,1489.0,,revisat,vigent,planol-nou.geojson,,541865.75,26814.05,CANVIAT
 R0374,BARONIA_2,,37690.2,,revisat,vigent,planol-nou.geojson,,541927.88,26572.51,IGUAL
 R0375,BARONIA_3,,56.4,,revisat,vigent,planol-nou.geojson,,542137.58,26566.84,IGUAL
@@ -539,7 +539,7 @@ R0594,CORTALS_2,,37749.7,,revisat,vigent,planol-nou.geojson,,540787.53,26518.79,
 R0595,RIGODER_4,,63982.8,,revisat,vigent,planol-nou.geojson,,541374.62,26472.17,NOU
 R0596,RIGODER_5,,29948.1,,revisat,vigent,planol-nou.geojson,,541448.13,26401.36,NOU
 R0597,RIGODER_5,,412.6,,revisat,vigent,planol-nou.geojson,,541539.79,26360.99,NOU
-R0598,RIGODER_7,,22586.0,,revisat,vigent,planol-nou.geojson,,541560.56,26537.44,NOU
+R0598,RIGODER_7,,22586.0,,revisat,retirat,planol-nou.geojson,redibuixat per la M05,541560.56,26537.44,DESAPAREGUT
 R0599,ENVALIRA,,1715.1,,revisat,vigent,planol-nou.geojson,,546470.01,28795.2,NOU
 R0600,GAVATXA,,1332.3,,revisat,vigent,planol-nou.geojson,,550180.83,27086.73,NOU
 R0601,,,928.7,,,vigent,planol-nou.geojson,,550185.1,27061.59,NOU
@@ -617,3 +617,6 @@ R0433,PAS_DE_LA_CASA_5,01 1 UA SUC,6583.4,Pas de la Casa 5,proposta,retirat,parc
 R0435,SANT_PERE_3,01 2 UA SUNC,8684.7,Sant Pere 3,proposta,retirat,parcelles.json,,550571.06,27514.81,DESAPAREGUT
 R0436,SANT_PERE_2,01 2 UA SUNC,8512.7,Sant Pere 2,proposta,retirat,parcelles.json,,550574.39,27611.4,DESAPAREGUT
 R0437,SANT_PERE_6,01 1 UA SUC,4234.7,Sant Pere 6,proposta,retirat,parcelles.json,,550577.15,27405.47,DESAPAREGUT
+R0619,BARONIA_1,,114597.2,,plànol,vigent,BOPA 111 (M05) pàg. 21,vectoritzat del plànol d'ordenació del BOPA (M05),541674.19,26704.03,NOU
+R0620,RIGODER_3,,69816.2,,plànol,vigent,BOPA 111 (M05) pàg. 21,vectoritzat del plànol d'ordenació del BOPA (M05),541231.2,26634.16,NOU
+R0621,RIGODER_7,,21585.3,,plànol,vigent,BOPA 111 (M05) pàg. 21,vectoritzat del plànol d'ordenació del BOPA (M05),541556.29,26567.55,NOU

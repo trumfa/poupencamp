@@ -120,6 +120,22 @@ s'atura i et diu quina és. A la fitxa, el paràmetre surt marcat «Modificat pe
 
 ## 5. Plànol (només si n'hi ha un de nou)
 
+**Si només hi ha el PDF del BOPA** (el cas de la M05): els plànols d'ordenació del volum VIII
+són vectorials i se'n poden treure les unitats que canvien:
+
+```bash
+pip install pymupdf opencv-python-headless numpy pyproj
+python scripts/recintes-de-pdf.py BOPA.pdf --pagina 21 --unitats "Baronia 1,Rigoder 3,Rigoder 7" --mod M05 --bopa 111 --prova
+```
+
+Tria una pàgina on les unitats surtin senceres (no tallades pel marc del full). El guió les situa
+al mapa fent coincidir les veïnes que no canvien i diu el residu de cada una i la superfície que
+en surt contra la de la fitxa. Si quadra a un 1–2 % i la imatge `sortida/recintes-de-pdf.png`
+es veu bé, torna'l a executar sense `--prova`: escriu els recintes nous a `data/` i deixa els
+vells amb `estat = retirat`. Després, repassa'ls a `recintes.html`.
+
+**Si hi ha un DWG o un GeoJSON nou:**
+
 - [ ] Segueix «Quan arriba un plànol nou» al README: deixa `data/planol-nou.geojson` al repositori,
       descarrega el resultat de la pestanya *Actions*, puja els quatre fitxers a `data/` i
       **esborra `data/planol-nou.geojson`**.
