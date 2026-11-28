@@ -13,8 +13,8 @@ paquet del pas 1.
 
 - [ ] Al full, pestanya **`config`**, posa la fila `publicar` a **`NO`** (si no hi és, crea-la:
       `clau = publicar`, `valor = NO`).
-      Mentre digui NO, la web pública **no canvia**, ni amb el redesplegament automàtic de cada dia
-      ni amb un push. Pots deixar el full a mitges dies seguits.
+      Mentre digui NO, la web pública **no canvia**, encara que pugis plànols o altres fitxers
+      a GitHub a mitja feina. Pots deixar el full a mitges dies seguits.
 - [ ] Fes una còpia del full: *Fitxer → Fes una còpia* → `POUPE_full_nou – còpia abans de M05`.
       Si alguna cosa es torça, en tens una de bona.
 
@@ -67,7 +67,12 @@ i després, a `recintes.html`, treure-li els recintes.
 
 **Plànols de les fitxes:**
 
-- [ ] Converteix els PNG a WebP:
+- [ ] Si només tens els PDF de les fitxes (el cas normal), treu-ne el plànol directament:
+      ```bash
+      python scripts/planol-de-pdf.py "Rigoder 3_Vol_VI_M05_POUPE 2019.pdf" public/planols/RIGODER_3__VI__M05.webp
+      ```
+      Mira el resultat abans de pujar-lo.
+- [ ] Si en tens els PNG, converteix-los a WebP:
       ```bash
       pip install pillow
       python scripts/converteix-planols.py --entrada "<carpeta planols del paquet>" --sortida public/planols
@@ -83,6 +88,9 @@ Ara mateix les pestanyes de la norma no guarden versions. Fins que no les guardi
       `claus_parametres` i reanomena-les `articles_M04`, `apartats_M04`…
       El build no les llegeix: queden d'arxiu.
 - [ ] Canvia el text dels articles i apartats afectats, i el camp `bopa` de les files que toquis.
+- [ ] Si canvien dibuixos de l'annex 04 (les illes de les Bons, per exemple), substitueix les
+      pàgines corresponents de `public/annex04/annex 04_illes les bons.pdf`
+      (`pdfseparate` + `pdfunite`).
 - [ ] Per a cada paràmetre o clau que canviï, posa `revisat = NO` al seu text planer: cal tornar
       a llegir-lo.
 
@@ -96,7 +104,7 @@ Ara mateix les pestanyes de la norma no guarden versions. Fins que no les guardi
 ## 6. Comprovar
 
 - [ ] A GitHub → *Actions* → **Dades** → *Run workflow*. Ha de sortir verd i dir
-      «publicar = NO: no es tornarà a publicar». Si surt vermell, el missatge diu quina fila
+      l'avís «publicar = NO». Si surt vermell, el missatge diu quina fila
       del full falla (vegeu també «Si el build es queixa» al README).
 - [ ] Si vols veure la web abans de publicar-la: a Vercel, l'últim desplegament de la branca de
       treball (*Preview*) ja surt amb les dades noves.
@@ -105,7 +113,7 @@ Ara mateix les pestanyes de la norma no guarden versions. Fins que no les guardi
 ## 7. Publicar
 
 - [ ] A `config`, `publicar` → **`SÍ`**.
-- [ ] *Actions* → **Dades** → *Run workflow* (o Vercel → *Deployments* → *Redeploy*).
+- [ ] Vercel → *Deployments* → els tres punts de l'últim desplegament de producció → **Redeploy**.
 - [ ] Obre la web i comprova una unitat modificada.
 - [ ] A la carpeta del paquet al Drive, afegeix a la nota: «Publicat el dd-mm-aaaa».
 

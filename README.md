@@ -25,6 +25,7 @@ scripts/planol-nou.py       un plànol nou (GeoJSON o DWG) -> recintes.csv + geo
 scripts/migra-full.py       del full vell de 27 pestanyes al nou de 15
 scripts/mira-pestanya.mjs   ensenya com el build veu una pestanya, per quan es queixa
 scripts/converteix-planols.py  PNG del Drive -> WebP per a public/planols/
+scripts/planol-de-pdf.py    el plànol d'una fitxa del BOPA (PDF) -> WebP per a public/planols/
 data/geometria.json         el dibuix, una entrada per recinte
 data/recintes.geojson       el mateix en format obert, per a qui el vulgui obrir
 data/recintes.csv           de quina unitat és cada recinte; l'escriu recintes.html
@@ -115,20 +116,21 @@ protegeix: no hi arrosseguis cap d'aquests.
 
 ### Que els canvis del full arribin a la web
 
-El JSON es genera a cada desplegament, o sigui que n'hi ha prou amb tornar a desplegar:
+El JSON es genera a cada desplegament, i el full es llegeix en aquell moment:
 
-- **A mà:** a Vercel, *Deployments → Redeploy*.
-- **Automàtic:** a Vercel, *Settings → Git → Deploy Hooks*, crea un hook (branca `main`),
-  copia la URL i posa-la a GitHub com a secret **`VERCEL_DEPLOY_HOOK`**
-  (*Settings → Secrets and variables → Actions*). El workflow `Dades` la crida cada dia a les
-  05:00 UTC, i també quan pitges *Run workflow* a mà.
+- **Si puges alguna cosa a GitHub** (plànols, recintes, codi), Vercel torna a publicar sol i ja
+  agafa el full tal com és.
+- **Si només has canviat el full**, cal publicar a mà: a Vercel, *Deployments* → els tres punts
+  de l'últim desplegament de producció → **Redeploy**. Un parell de minuts.
+
+No hi ha cap publicació automàtica programada: la web canvia quan tu ho decideixes.
 
 **Congelar la publicació.** Si la pestanya `config` té la fila `publicar = NO`, el desplegament
-de producció s'atura i la web es queda com estava; el workflow tampoc no demana el redesplegament.
+de producció s'atura i la web es queda com estava.
 Serveix per entrar una modificació al full en uns quants dies sense que se'n publiqui la meitat.
 Les previsualitzacions de Vercel i els builds en local continuen funcionant.
 
-El mateix workflow comprova, a cada push, que el full es llegeix i que en surten més de 100
+El workflow `Dades` de GitHub comprova, a cada push, que el full es llegeix i que en surten més de 100
 unitats. Si algú trenca una capçalera del full, salta abans d'arribar a producció.
 
 ## Posicionament i indexació (SEO)

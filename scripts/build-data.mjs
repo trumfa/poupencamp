@@ -174,7 +174,7 @@ if (String(cfg.publicar || '').trim().toUpperCase() === 'NO') {
   if (process.env.VERCEL_ENV === 'production') {
     console.error('\nPublicació congelada: la pestanya config diu «publicar = NO».\n'
       + 'La web es queda com estava. Quan acabis la modificació, posa «publicar = SÍ»\n'
-      + 'i torna a desplegar (Vercel → Deployments → Redeploy, o Actions → Dades → Run workflow).');
+      + 'i torna a desplegar (Vercel → Deployments → Redeploy).');
     process.exit(1);
   }
   console.log('\nAtenció: config diu «publicar = NO». Aquest build no es publicaria a producció.\n');
