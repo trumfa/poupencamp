@@ -232,9 +232,13 @@ for (const c of F.claus) {
 }
 
 const valors = {};
-const valorsCrus = {};        // totes les files, publicades o no, per clau
+const valorsCrus = {};        // les files que s'haurien de publicar, ho facin o no, per clau
+// Els paràmetres que la pestanya «parametres» amaga a posta (els «Apartat N» dels articles
+// de sòl no urbanitzable, que són descripció i no regla) no compten: no és cap error.
+const amagats = new Set(C.parametres.filter(p => p.visible === 'NO').map(p => p.parametre_bd));
 for (const v of F.claus_parametres) {
-  if (v.clau) valorsCrus[String(v.clau)] = (valorsCrus[String(v.clau)] || 0) + 1;
+  if (v.clau && !amagats.has(v.parametre_bd))
+    valorsCrus[String(v.clau)] = (valorsCrus[String(v.clau)] || 0) + 1;
   if (v.visible !== 'SÍ' || !params[v.parametre_bd]) continue;
   const val = { p: v.parametre_bd, pl: v.text_planer, no: v.valor_original,
                 a: v.article, r: (v.remet_a || '').trim(),
@@ -286,7 +290,7 @@ const docs = new Set(F.documents.map(d => d.id_document));
 const problemes = [];
 // Amb versions, el mateix identificador pot sortir diverses vegades al full, però només
 // una fila pot ser la vigent. Si n'hi ha dues, no sabríem quin text publicar.
-// (Als apartats encara hi ha repetits de l'extracció: per a ells, només un avís més avall.)
+// (Els apartats es comproven més avall, amb l'article de cada repetit al missatge.)
 for (const t of ['articles', 'claus', 'claus_parametres']) {
   const k = VERSIONADES[t], vistos = new Set();
   for (const r of F[t]) {
@@ -311,9 +315,8 @@ for (const t of Object.keys(VERSIONADES))
     if (vistos.has(k)) repes.push(`${k} (${vistos.get(k)} i ${r.article})`);
     else vistos.set(k, r.article);
   }
-  if (repes.length)
-    console.log(`\nAtenció: ${repes.length} identificadors d'apartat repetits — ${repes.slice(0, 4).join(', ')}`
-      + (repes.length > 4 ? `, i ${repes.length - 4} més` : ''));
+  for (const r of repes)
+    problemes.push(`a «apartats» hi ha dues files vigents de ${r}: cada apartat ha de tenir un identificador seu`);
 }
 /* ------------------------------------------- els articles que només remeten
 
