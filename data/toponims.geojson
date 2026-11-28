@@ -45,7 +45,7 @@
 {
 "type": "Feature",
 "properties": {
-"nom": "Bosc del Campea"
+"nom": "Bosc del Campeà"
 },
 "geometry": {
 "type": "Point",
@@ -916,7 +916,7 @@
 {
 "type": "Feature",
 "properties": {
-"nom": "La Solana de la Gavema"
+"nom": "La Solana de la Gavarra"
 },
 "geometry": {
 "type": "Point",
