@@ -706,6 +706,11 @@ if (mapa) {
       const v = createHash('sha1').update(cos).digest('hex').slice(0, 8);
       capes.push({ i: c.id_capa, n: c.nom_public || c.id_capa, c: color,
                    o: Number(c.ordre) || 50, p: c.per_defecte === 'SÍ',
+                   // «ordre_menu»: la posició al selector (l'«ordre» és el de dibuix, de sota a dalt).
+                   // «amb_capa»: una capa que no surt al selector i es veu quan n'hi ha una d'aquestes
+                   // d'encesa (els codis cadastrals van amb les parcel·les i els edificis)
+                   m: Number(c.ordre_menu) || Number(c.ordre) || 50,
+                   a: String(c.amb_capa || '').split(/[;,]/).map(t => t.trim()).filter(Boolean),
                    k: c.clicable !== 'NO', f: c.font || '', e: c.etiquetes === 'lluny' ? 'lluny' : c.etiquetes === 'SÍ',
                    u: `/capes/${c.id_capa}.json?v=${v}` });
       console.log(`  capa «${c.nom_public || c.id_capa}»: ${f.length} formes`

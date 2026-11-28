@@ -594,7 +594,8 @@ function vistaLlista(){
             <div class="llista" id="capes-llista" hidden><label>
               <input type="checkbox" data-capa="unitats" checked>
               <i style="background:#1F5C4A33;border-color:#1F5C4A"></i>
-              <span>Unitats d'actuació</span></label>${D.capes.map(c => `<label>
+              <span>Unitats d'actuació</span></label>${D.capes.filter(c => !(c.a || []).length)
+                .sort((a, b) => (a.m ?? a.o) - (b.m ?? b.o)).map(c => `<label>
               <input type="checkbox" data-capa="${esc(c.i)}"${c.p ? ' checked' : ''}>
               <i style="background:${esc(c.c)}33;border-color:${esc(c.c)}"></i>
               <span>${esc(c.n)}</span></label>`).join('')}</div>
@@ -944,7 +945,7 @@ function muntaPla(){
       return {t: f.t, n: f.n, d: f.d, a: anells, bb: [a0, b0, a1, b1]};
     });
   const capes = (D.capes || []).map(c => ({
-    i: c.i, n: c.n, c: c.c, ordre: c.o, clicable: c.k !== false, font: c.f, defecte: !!c.p, text: !!c.e, lluny: c.e === 'lluny',
+    i: c.i, n: c.n, c: c.c, ordre: c.o, amb: c.a || [], clicable: c.k !== false, font: c.f, defecte: !!c.p, text: !!c.e, lluny: c.e === 'lluny',
     url: c.u || '', fs: c.g ? formes(c.g) : null,
   }));
   PLA_FORMES = formes;
@@ -998,7 +999,9 @@ function arrencaPla(){
   // les unitats també es poden apagar; per defecte, enceses (la tria es recorda a part)
   let veuUA = true;
   try { veuUA = localStorage.getItem('poupe-ua') !== 'NO'; } catch (err) {}
-  for (const c of M.capes) if (actives.has(c.i)) carregaCapa(c, () => pinta());
+  const encesa = c => c.amb.length ? c.amb.some(i => actives.has(i)) : actives.has(c.i);
+  const carregaEnceses = () => { for (const c of M.capes) if (encesa(c)) carregaCapa(c, () => pinta()); };
+  carregaEnceses();
 
   /* ---- mosaics del mapa de fons */
   const rajoles = new Map();
@@ -1112,7 +1115,7 @@ function arrencaPla(){
   function pintaCapes(sota){
     if (sota) ocupat = new Map();
     for (const c of M.capes){
-      if (!actives.has(c.i)) continue;
+      if (!encesa(c)) continue;
       if (sota ? c.ordre >= 10 : c.ordre < 10) continue;
       if (!c.fs) continue;
       for (const f of c.fs){
@@ -1221,7 +1224,7 @@ function arrencaPla(){
     const marge = 9 / escala;
     for (let k = M.capes.length - 1; k >= 0; k--){     // guanya la de més amunt
       const c = M.capes[k];
-      if (!actives.has(c.i) || !c.clicable) continue;
+      if (!encesa(c) || !c.clicable) continue;
       if (!c.fs) continue;
       for (const f of c.fs){
         const b = f.bb;
@@ -1244,6 +1247,7 @@ function arrencaPla(){
       const inp = document.querySelector(`input[data-capa="${c.i}"]`); if (inp) inp.checked = true;
       try { localStorage.setItem('poupe-capes', JSON.stringify([...actives])); } catch (err) {}
       cx = e[3]; cy = e[4]; escala = Math.max(escala, 2.2);
+      carregaEnceses();
       carregaCapa(c, () => {
         const [x, y] = [e[3], e[4]];
         const prop = f => (f.bb[0] - 30 <= x && x <= f.bb[2] + 30 && f.bb[1] - 30 <= y && y <= f.bb[3] + 30);
@@ -1380,8 +1384,8 @@ function arrencaPla(){
       inp.checked = actives.has(inp.dataset.capa);
       inp.addEventListener('change', () => {
         if (inp.checked) actives.add(inp.dataset.capa); else actives.delete(inp.dataset.capa);
-        if (inp.checked){ const c = M.capes.find(x => x.i === inp.dataset.capa); if (c) carregaCapa(c, () => pinta()); }
-        if (triat && !actives.has(triat.c.i)){ triat = null; mostraInfo(); }
+        if (inp.checked) carregaEnceses();
+        if (triat && !encesa(triat.c)){ triat = null; mostraInfo(); }
         try { localStorage.setItem('poupe-capes', JSON.stringify([...actives])); } catch (err) {}
         pinta();
       });

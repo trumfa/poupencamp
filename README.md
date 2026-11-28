@@ -332,6 +332,10 @@ protecció de ribera, aparcaments, el que tinguis en GeoJSON. Cada capa és una 
 | `clicable` | `SÍ` perquè, en clicar-hi, surti un quadre amb les dades d'aquella forma. `NO` per a capes de fons |
 | `font` | D'on surt. Es veu al peu del quadre de dades |
 | `visible` | `NO` l'apaga sense haver d'esborrar la fila |
+| `etiquetes` | `SÍ` escriu el nom de cada forma quan t'hi acostes; `lluny` també de lluny (la toponímia) |
+| `cerca` | Els camps que busca el cercador, separats per `;` (buit: la capa no es busca) |
+| `ordre_menu` | La posició al selector de capes (1, 2, 3…), independent de l'ordre de dibuix. Les unitats sempre surten primer |
+| `amb_capa` | Si s'omple (`parcelles;edificis`), la capa **no surt al selector** i es veu quan alguna d'aquestes és encesa. Així van els codis cadastrals |
 
 La fila `unitats` ja hi és i no s'ha de tocar: les unitats les dibuixa el build pel seu compte.
 
