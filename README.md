@@ -137,6 +137,23 @@ Les previsualitzacions de Vercel i els builds en local continuen funcionant.
 El workflow `Dades` de GitHub comprova, a cada push, que el full es llegeix i que en surten més de 100
 unitats. Si algú trenca una capçalera del full, salta abans d'arribar a producció.
 
+## Explora el pla (`/explora`)
+
+Un plànol «al revés»: es tria què es pinta (alçada màxima, classificació, zona, coeficient
+d'edificabilitat, gestió, parcel·la mínima, ocupació, tipus de fitxa, superfície) i quins valors han
+de complir les unitats (també subzona, usos admesos, usos que exclou la fitxa, fitxa modificada, béns
+protegits). Tot es calcula al navegador a partir de `data.json` (funció `dadesExplora` de
+`src/index.html`): no cal mantenir res a part al full.
+
+- **Usos admesos**: els que esmenta el text d'usos de cada subzona (pestanya de paràmetres), menys els
+  que exclou la fitxa; si la fitxa fixa els seus propis usos (equipaments, abocador…), els d'aquesta.
+  La llista d'usos que es reconeixen és `USOS`. Les subzones de sòl no urbanitzable no tenen usos
+  estructurats i surten com a «sense dada».
+- **Alçada**: la de la fitxa; si no en dona, la de la subzona. «La fitxa no dona xifra» vol dir que
+  remet al pla parcial, als plànols adjunts o a alçades per parts.
+- Una unitat amb més d'una fitxa compleix els filtres si alguna de les seves parts els compleix.
+- La consulta queda a l'adreça (`/explora?pinta=cls&alc=11&usos=hoteler`) i es pot compartir.
+
 ## Posicionament i indexació (SEO)
 
 La web és a **`https://www.poupencamp.site`**. `poupencamp.site` i `poupencamp.vercel.app`

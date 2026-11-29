@@ -801,6 +801,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urlXml(SITE_URL + '/', '1.0')}
 ${urlXml(SITE_URL + '/esquema.html', '0.6')}
+${urlXml(SITE_URL + '/explora', '0.7')}
 ${UA.map(u => urlXml(SITE_URL + '/ua/' + encodeURIComponent(u.id), '0.8')).join('\n')}
 </urlset>
 `;
@@ -813,7 +814,7 @@ Disallow: /recintes.html
 Sitemap: ${SITE_URL}/sitemap.xml
 `;
 await writeFile(ARREL + 'public/robots.txt', robots);
-console.log(`Sitemap: ${UA.length + 2} URL a public/sitemap.xml`);
+console.log(`Sitemap: ${UA.length + 3} URL a public/sitemap.xml`);
 
 // src/*.html són només el cos de la pàgina; aquí els emboliquem en un document complet.
 // Les primeres línies (<title>, <link> de tipografies, <style>) van al <head>.
@@ -944,6 +945,14 @@ await writeFile(ARREL + 'public/index.html', pagina({
              alternateName: ['POUPE', 'POUPE 2019', "POUPE d'Encamp", "Pla urbanístic d'Encamp"], legislationJurisdiction: ORG } }),
   cos: cosInici }));
 
+await writeFile(ARREL + 'public/explora.html', pagina({
+  titol: "Explora el POUPE · Mapa de paràmetres urbanístics d'Encamp",
+  desc: "Pinta el plànol d'Encamp segons l'alçada màxima, la classificació del sòl, la zona, l'edificabilitat, la parcel·la mínima o els usos admesos de cada unitat d'actuació del POUPE.",
+  cami: '/explora', img: 'og.jpg',
+  ld: ldJson({ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Explora el POUPE', url: SITE_URL + '/explora', inLanguage: 'ca' }),
+  cos: `<h1>Explora el pla</h1><p>Un plànol d'Encamp que pinta les unitats d'actuació del POUPE segons
+l'alçada màxima, la classificació del sòl, la zona, el coeficient d'edificabilitat, la gestió, la parcel·la
+mínima, l'ocupació, la superfície o els usos admesos, i que permet filtrar-les.</p><p><a href="/">Tornar al plànol i al cercador</a></p>` }));
 await mkdir(ARREL + 'public/ua', { recursive: true });
 const planols = new Set(await readdir(ARREL + 'public/planols').catch(() => []));
 for (const u of UA) {
