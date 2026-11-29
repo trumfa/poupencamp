@@ -13,5 +13,5 @@ export const PESTANYES = {
   bd: ['documents', 'fitxes', 'unitats', 'articles', 'apartats',
        'claus', 'claus_parametres', 'proteccions'],
   // les que escrius tu
-  contingut: ['config', 'textos', 'blocs', 'parametres', 'avisos', 'glossari', 'capes'],
+  contingut: ['config', 'textos', 'blocs', 'parametres', 'avisos', 'glossari', 'capes', 'convenis'],
 };
