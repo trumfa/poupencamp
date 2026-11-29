@@ -276,6 +276,7 @@ body.plangran .planbox{position:fixed;left:0;right:0;bottom:0;top:var(--capH,58p
 .capainfo .informe{display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-size:13px;font-weight:500;
   color:var(--accent);text-decoration:none;padding:6px 10px;border:1px solid var(--line-2);border-radius:8px}
 .capainfo .informe:hover{border-color:var(--accent)}
+.capainfo .res{margin:8px 0 0;font-size:13px;line-height:1.45;color:var(--ink-2)}
 .capainfo .obre{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--accent);text-decoration:none}
 @media (max-width:640px){.capainfo{left:8px;right:8px;bottom:8px;max-width:none;max-height:58%}}
 .capainfo h3{margin:0 24px 4px 0;font-family:var(--f-display);font-size:15.5px;font-weight:600;letter-spacing:-.01em}
@@ -470,6 +471,12 @@ details.glos summary::before{content:'+ ';color:var(--ink-3)}
 details.glos[open] summary::before{content:'− '}
 footer{margin:40px 0 56px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3)}
 footer p{margin:0 0 6px;max-width:64ch}
+/* a l'ordinador, l'avís a l'esquerra i els crèdits i l'enllaç a la dreta, a tota l'amplada */
+@media (min-width:900px){
+  footer{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:56px;align-items:start}
+  footer p{max-width:none}
+  footer p:first-child{grid-row:span 3;margin:0}
+}
 /* el plànol gran, flotant */
 dialog.lupa{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);width:auto;
   max-height:94vh;overflow:visible}
@@ -634,8 +641,8 @@ function vistaLlista(){
       ${D.mapa ? `<div class="plan">
         <div class="cap"><h2>Plànol de la parròquia</h2>
           <p>${matchMedia('(hover: hover)').matches
-            ? "Arrossega per moure't, fes servir la roda per acostar-t'hi, passa per sobre d'una unitat per veure'n el nom i clica-la per obrir la fitxa."
-            : "Arrossega per moure't i pessiga per acostar-t'hi. Toca una unitat per veure'n el nom, i torna-la a tocar per obrir la fitxa."}</p></div>
+            ? "Arrossega per moure't i fes servir la roda per acostar-t'hi. Clica una unitat, una parcel·la o un edifici per veure'n un resum i, des d'allà, obrir la fitxa."
+            : "Arrossega per moure't i pessiga per acostar-t'hi. Toca una unitat, una parcel·la o un edifici per veure'n un resum i, des d'allà, obrir la fitxa."}</p></div>
         <div class="planbox">
           <canvas id="plan-cv"></canvas>
           <div class="fons" role="group" aria-label="Mapa de fons">
@@ -779,6 +786,21 @@ function regimActiu(codi){
   return r.includes(sel.variant[codi]) ? sel.variant[codi] : r[0];
 }
 
+// Els textos de la subzona valen per a moltes unitats i diuen «la fitxa en pot excloure algun»
+// o «ho marca la subzona». A la fitxa d'una unitat concreta, es diu què en diu la seva fitxa.
+function contextualitza(text, P){
+  if (!text) return text;
+  const uf = S(P.uf);
+  const usos = uf === '+' ? "La fitxa d'aquesta unitat hi afegeix condicions: les trobaràs a «Excepcions d'aquesta unitat»."
+    : uf ? `La fitxa d'aquesta unitat n'exclou ${uf.replace(/\.$/, '')}.`
+    : "La fitxa d'aquesta unitat no n'exclou cap.";
+  return text
+    .replace(/La fitxa d'aquesta unitat en pot excloure algun\./, usos)
+    .replace(/,?\s*tret dels que la fitxa de la unitat exclogui expressament\./, '. ' + usos)
+    .replace(/com ha de ser l'edifici ho marca la subzona\./,
+             "com ha de ser l'edifici (alçada, ocupació, separacions…) ho trobaràs a «Com ha de ser l'edifici», més avall.");
+}
+
 function itemsDe(u){
   const P = partDe(u);
   const out = [], vist = new Set();
@@ -791,7 +813,7 @@ function itemsDe(u){
     const font = D.valors[reg] ? reg : (String(z.c).match(/^\d+/) || [''])[0];
     (D.valors[font] || []).forEach(v => {
       const pp = D.params[v.p]; if (!pp) return;
-      posa({b: pp.b, o: pp.o, et: pp.et, aj: pp.aj, pl: v.pl, no: v.no, art: v.a, rem: v.r, im: v.im,
+      posa({b: pp.b, o: pp.o, et: pp.et, aj: pp.aj, pl: contextualitza(v.pl, P), no: v.no, art: v.a, rem: v.r, im: v.im,
             m: v.m, h: v.h,
             c: z.c, niv: niv, nomClau: (D.claus[reg] || D.claus[z.c] || {}).n || z.n});
     });
@@ -1218,10 +1240,12 @@ function arrencaPla(){
       for (const u of (veuUA ? M.ua : [])){
         if (!veu(u.bb)) continue;
         traça(u.p);
-        ctx.fillStyle = u.c + (u === sobre ? '73' : (ambFons ? '3A' : '2E'));
+        const tria = triat && triat.nomesUA && triat.ua === u;
+        ctx.fillStyle = u.c + (u === sobre || tria ? '73' : (ambFons ? '3A' : '2E'));
         ctx.fill();
+        if (tria){ ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 4.5; ctx.lineJoin = 'round'; ctx.stroke(); }
         ctx.strokeStyle = u.c;
-        ctx.lineWidth = u === sobre ? 2.4 : 1.1;
+        ctx.lineWidth = u === sobre || tria ? 2.4 : 1.1;
         ctx.stroke();
       }
       pintaCapes(false);
@@ -1243,7 +1267,7 @@ function arrencaPla(){
         }
       }
       if (sobre){                               // el nom de la unitat assenyalada
-        const text = ambRatoli ? sobre.n : sobre.n + '  ›  obre la fitxa';
+        const text = sobre.n;
         const [px, py] = aPant((sobre.bb[0] + sobre.bb[2]) / 2, (sobre.bb[1] + sobre.bb[3]) / 2);
         ctx.font = "600 14px Inter, system-ui, sans-serif";
         ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -1342,14 +1366,21 @@ function arrencaPla(){
   const dades = f => Object.entries(f.d || {})
     .filter(([k, v]) => v && !/^(id|gid|fid|objectid|shape_\w+)$/i.test(k) && !(k === 'nom' && v === f.n));
   const llistaDades = f => { const l = dades(f); return l.length ? `<dl>${l.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : ''; };
-  const blocUA = u => {
+  const blocUA = (u, ple) => {
     if (!u) return '';
     const fit = D.ua.find(x => x.id === u.id) || {};
     const parts = fit.parts || [];
     const cls = [...new Set(parts.map(p => CLS[S(p.cls)] || S(p.cls)).filter(Boolean))].join(' · ');
     const claus = [...new Set(parts.map(p => S(p.clau)).filter(Boolean))].join(' · ');
+    const sup = parts.length === 1 && parts[0].sup ? parts[0].sup + ' m²' : '';
+    // quan s'ha clicat la unitat mateixa, el resum en llenguatge planer (sense la primera frase,
+    // que repeteix la superfície i la classificació)
+    const res = ple && parts.length ? (parts[0].res || []).map(S).filter(Boolean).slice(1) : [];
     return `<section><p class="de">Unitat d'actuació</p><h3>${esc(u.n)}</h3>
-      ${cls || claus ? `<dl>${cls ? `<dt>Classificació</dt><dd>${esc(cls)}</dd>` : ''}${claus ? `<dt>Clau</dt><dd>${esc(claus)}</dd>` : ''}</dl>` : ''}
+      ${cls || claus || sup ? `<dl>${cls ? `<dt>Classificació</dt><dd>${esc(cls)}</dd>` : ''}${
+        ple && sup ? `<dt>Superfície</dt><dd>${esc(sup)}</dd>` : ''}${
+        claus ? `<dt>Clau</dt><dd>${esc(claus)}</dd>` : ''}</dl>` : ''}
+      ${res.map(r => `<p class="res">${esc(r)}</p>`).join('')}
       <a class="obre" href="/ua/${esc(u.id)}">Obrir la fitxa ›</a></section>`;
   };
   // Al mòbil la barra de desplaçament no es veu: si a la finestra hi ha més contingut a sota,
@@ -1369,7 +1400,8 @@ function arrencaPla(){
     if (!triat){ boxInfo.hidden = true; boxInfo.innerHTML = ''; return; }
     const {c, f} = triat;
     let cos;
-    if (triat.cad){
+    if (triat.nomesUA) cos = blocUA(triat.ua, true);
+    else if (triat.cad){
       // parcel·la i edificis del punt: tot el que el cadastre en diu, amb l'informe de cadascun
       const {parc, edifs} = triat.cad;
       cos = (parc ? `<section><p class="de">Parcel·la</p>${parc.n ? `<h3>${esc(parc.n)}</h3>` : ''}${llistaDades(parc)}
@@ -1412,38 +1444,38 @@ function arrencaPla(){
     return {parc, edifs};
   }
 
-  function trien(px, py, toc){
-    // Un clic al plànol amb el selector de capes o una finestra oberts només els tanca: és
-    // el que s'espera, i evita obrir una fitxa sense voler en clicar per treure-se'ls de sobre
-    if (tancaCapes()) return;
-    if (triat){ triat = null; sobre = null; mostraInfo(); pinta(); return; }
+  function trien(px, py){
+    // El clic tanca el selector de capes si era obert i, alhora, obre el que hi ha sota:
+    // una parcel·la, un edifici o una altra forma d'una capa encesa; si no n'hi ha cap, la
+    // unitat d'actuació (amb un resum i l'enllaç a la fitxa: no es salta directament a la fitxa).
+    tancaCapes();
     const [x, y] = aMon(px, py);
     const u = unitatA(x, y);
     const f0 = formaA(x, y);
-    if (f0){ triat = Object.assign({}, f0, {ua: u, x, y}); triat.cad = cadastreDe(f0, x, y); sobre = null; mostraInfo(); pinta(); return; }
-    if (u){
-      if (triat){ triat = null; mostraInfo(); }
-      if (!toc || sobre === u) va('/ua/' + encodeURIComponent(u.id));
-      else { sobre = u; pinta(); }
-      return;
-    }
-    const f = formaA(x, y);
-    if (f){ triat = f; sobre = null; mostraInfo(); pinta(); return; }
+    if (f0){ triat = Object.assign({}, f0, {ua: u, x, y}); triat.cad = cadastreDe(f0, x, y); sobre = null; sobreF = null; mostraInfo(); pinta(); return; }
+    if (u){ triat = {c: null, f: null, ua: u, x, y, nomesUA: true}; sobre = null; mostraInfo(); pinta(); return; }
     if (triat || sobre){ triat = null; sobre = null; mostraInfo(); pinta(); }
   }
 
-  /* ---- gestos */
+  /* ---- gestos
+     Amb dos dits, el zoom queda ancorat al punt entre els dits (el que hi ha sota no es mou) i
+     el plànol segueix els dits si es desplacen. En aixecar-ne un, l'altre continua arrossegant
+     des d'on és, sense salt; i un gest de dos dits mai no compta com a clic. */
   const punters = new Map();
-  let arrossegant = false, mogut = 0, ultim = null, distIni = 0, escIni = 1;
+  let arrossegant = false, mogut = 0, ultim = null, distIni = 0, escIni = 1, ancora = null;
   const limita = k => Math.max(0.02, Math.min(40, k));
+  const mig = () => { const [a, b] = [...punters.values()]; return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; };
+  const dist = () => { const [a, b] = [...punters.values()]; return Math.hypot(a[0] - b[0], a[1] - b[1]); };
+  function iniciaPessic(){
+    distIni = dist(); escIni = escala;
+    const [mx, my] = mig(); ancora = aMon(mx, my);
+    mogut = 99;                              // ja no pot acabar en clic
+  }
   cv.addEventListener('pointerdown', e => {
     cv.setPointerCapture(e.pointerId);
     punters.set(e.pointerId, [e.offsetX, e.offsetY]);
     if (punters.size === 1){ arrossegant = true; mogut = 0; ultim = [e.offsetX, e.offsetY]; cv.classList.add('arrossega'); }
-    else if (punters.size === 2){
-      const [a, b] = [...punters.values()];
-      distIni = Math.hypot(a[0] - b[0], a[1] - b[1]); escIni = escala;
-    }
+    else if (punters.size === 2) iniciaPessic();
   });
   cv.addEventListener('pointermove', e => {
     if (!punters.has(e.pointerId)){
@@ -1459,12 +1491,13 @@ function arrencaPla(){
     }
     punters.set(e.pointerId, [e.offsetX, e.offsetY]);
     if (punters.size === 2){
-      const [a, b] = [...punters.values()];
-      const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-      if (distIni > 0) escala = limita(escIni * d / distIni);
+      if (distIni > 0) escala = limita(escIni * dist() / distIni);
+      // el punt del món que hi havia entre els dits torna a quedar entre els dits
+      const [mx, my] = mig(); const [wx, wy] = aMon(mx, my);
+      cx += ancora[0] - wx; cy += ancora[1] - wy;
       pinta(); return;
     }
-    if (!arrossegant) return;
+    if (!arrossegant || punters.size !== 1) return;
     const dx = e.offsetX - ultim[0], dy = e.offsetY - ultim[1];
     mogut += Math.abs(dx) + Math.abs(dy);
     cx -= dx / escala; cy += dy / escala;
@@ -1473,8 +1506,12 @@ function arrencaPla(){
   });
   function solta(e){
     punters.delete(e.pointerId);
+    if (punters.size === 1){
+      // queda un dit: continua arrossegant des d'on és ara
+      ultim = [...punters.values()][0];
+    } else if (punters.size === 2) iniciaPessic();
     if (punters.size === 0){
-      if (arrossegant && mogut < 6) trien(e.offsetX, e.offsetY, e.pointerType !== 'mouse' || !ambRatoli);
+      if (arrossegant && mogut < 6) trien(e.offsetX, e.offsetY);
       arrossegant = false; cv.classList.remove('arrossega');
     }
   }
@@ -1540,6 +1577,11 @@ function arrencaPla(){
   addEventListener('keydown', window.escPla);
   if (obreCapes){
     const llista = document.getElementById('capes-llista');
+    // A l'ordinador, el selector surt obert: així es veu que hi ha capes per triar. El primer
+    // clic al plànol (o Esc) el tanca.
+    if (matchMedia('(min-width: 900px) and (hover: hover)').matches){
+      llista.hidden = false; obreCapes.setAttribute('aria-expanded', 'true');
+    }
     obreCapes.addEventListener('click', () => {
       const obert = obreCapes.getAttribute('aria-expanded') === 'true';
       obreCapes.setAttribute('aria-expanded', String(!obert));
@@ -1559,7 +1601,7 @@ function arrencaPla(){
       inp.addEventListener('change', () => {
         if (inp.checked) actives.add(inp.dataset.capa); else actives.delete(inp.dataset.capa);
         if (inp.checked) carregaEnceses();
-        if (triat && !encesa(triat.c)){ triat = null; mostraInfo(); }
+        if (triat && triat.c && !encesa(triat.c)){ triat = null; mostraInfo(); }
         try { localStorage.setItem('poupe-capes', JSON.stringify([...actives])); } catch (err) {}
         pinta();
       });
