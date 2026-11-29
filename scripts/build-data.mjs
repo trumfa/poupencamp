@@ -129,7 +129,7 @@ const triplet = seg => [
   (seg.match(new RegExp('ARPFM\\)\\s*de l[’\']edificació és de\\s*' + NUM)) || [])[1] || null,
   (seg.match(new RegExp('ARM\\)\\s*de l[’\']edificació fins a carener és de\\s*' + NUM)) || [])[1] || null,
   // «(AM) de l'edifici de 12 m» o «(AM) de l'edificació fins a carener és de 18,50 m»
-  (seg.match(new RegExp('\\bAM\\)\\s*de l[’\']edific(?:i|ació)(?:\\s+fins\\s+a\\s+carener)?(?:\\s+dels\\s+edificis\\s+no\\s+catalogats\\s+o\\s+ressenyats)?\\s*(?:és\\s+)?de\\s*' + NUM)) || [])[1] || null,
+  (seg.match(new RegExp('\\bAM\\)\\s*de l[’\']edific(?:i|ació)(?:\\s+fins\\s+al?\\s+carener)?(?:\\s+dels\\s+edificis\\s+no\\s+catalogats\\s+o\\s+ressenyats)?\\s*(?:és\\s+)?de\\s*' + NUM)) || [])[1] || null,
 ];
 
 function alcades(ordenacio, zones) {
