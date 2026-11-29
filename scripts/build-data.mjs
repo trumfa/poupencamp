@@ -128,7 +128,8 @@ function parseClaus(camp) {
 const triplet = seg => [
   (seg.match(new RegExp('ARPFM\\)\\s*de l[’\']edificació és de\\s*' + NUM)) || [])[1] || null,
   (seg.match(new RegExp('ARM\\)\\s*de l[’\']edificació fins a carener és de\\s*' + NUM)) || [])[1] || null,
-  (seg.match(new RegExp('AM\\)\\s*de l[’\']edifici de\\s*' + NUM)) || [])[1] || null,
+  // «(AM) de l'edifici de 12 m» o «(AM) de l'edificació fins a carener és de 18,50 m»
+  (seg.match(new RegExp('\\bAM\\)\\s*de l[’\']edific(?:i|ació)(?:\\s+fins\\s+a\\s+carener)?(?:\\s+dels\\s+edificis\\s+no\\s+catalogats\\s+o\\s+ressenyats)?\\s*(?:és\\s+)?de\\s*' + NUM)) || [])[1] || null,
 ];
 
 function alcades(ordenacio, zones) {
@@ -480,6 +481,8 @@ for (const u of F.unitats) {
       else if (arm) frase = a.z ? `A la ${a.z}: el carener pot arribar a ${arm} m.` : `El carener pot arribar a ${arm} m.`;
       else if (arpfm) frase = a.z ? `A la ${a.z}: la façana pot arribar a ${arpfm} m.` : `La façana pot arribar a ${arpfm} m.`;
       if (am) frase += ' ' + fmt('alcada_am', { am });
+      if (/no\s+catalogats\s+o\s+ressenyats/i.test(p.ordenacio || ''))
+        frase += " Segons la fitxa, aquesta és l'alçada dels edificis no catalogats ni ressenyats.";
       part.pr.push({ b: 'B4', o: 5, et: 'Alçada màxima', aj: T.avis_alcades || '',
                      pl: frase.trim(), nk: 'o', c: a.c, niv: 'zona', src: 'fitxa' });
     }
@@ -489,10 +492,28 @@ for (const u of F.unitats) {
                             pl: `L'edifici pot arribar a ${m[1]} m fins al carener.`, nk: 'o',
                             c: '', niv: 'fitxa', src: 'fitxa' });
     }
+    // Si la fitxa no dona cap xifra, la web no pot dir «la trobaràs a la fitxa» sense més: diu
+    // què hi ha a la fitxa (un pla parcial, els plànols adjunts, alçades per parts…) o que no en diu res.
+    if (!part.pr.some(i => i.et === 'Alçada màxima')) {
+      const o = (p.ordenacio || '') + ' ' + (p.alcades || '');
+      let frase = '';
+      if (/pla\s+parcial\s+aprovat/i.test(o))
+        frase = "La fitxa d'aquesta unitat no dona cap xifra: remet al pla parcial aprovat, que és on es fixen les alçades. El que el pla parcial no reguli ho regulen els paràmetres de la subzona.";
+      else if (/al[çc]ad[^.]{0,80}pl[àa]nols\s+adjunts|pl[àa]nols\s+adjunts[^.]{0,80}al[çc]ad/i.test(o))
+        frase = "La fitxa d'aquesta unitat fixa les alçades als seus plànols adjunts, no en el text. Consulta-les a la fitxa del BOPA.";
+      else if (/podran\s+tenir\s+una\s+al[çc]ada/i.test(o))
+        frase = "La fitxa d'aquesta unitat reparteix el sostre en parts, cadascuna amb la seva alçada màxima. Consulta-les a la fitxa del BOPA.";
+      else if (!o.trim())
+        frase = "No s'ha trobat cap alçada al text de la fitxa d'aquesta unitat. Comprova-ho a la fitxa del BOPA.";
+      if (frase) part.pr.push({ b: 'B4', o: 5, et: 'Alçada màxima', aj: T.avis_alcades || '',
+                                pl: frase, nk: 'o', c: '', niv: 'fitxa', src: 'fitxa' });
+    }
     if (part.edif) part.pr.push({ b: 'B3', o: 5, et: 'Sostre màxim de la unitat',
                                   aj: "Aquí el sostre no surt d'un coeficient: la fitxa l'assigna directament.",
                                   pl: fmt('sostre_fitxa', { edificabilitat: part.edif }), nk: 'o',
                                   c: '', niv: 'fitxa', src: 'fitxa' });
+    // el que la fitxa diu dels usos, per completar el «la fitxa en pot excloure algun» de la subzona
+    part.uf = p.usos ? ((p.usos.match(/excepte\s+([\s\S]*?)\.?\s*$/) || [])[1] || '').trim() || '+' : '';
     if (p.usos) {
       const exc = p.usos.match(/excepte\s+([\s\S]*?)\.?\s*$/);
       part.pr.push({ b: 'B2', o: 5, et: "Excepcions d'aquesta unitat",
