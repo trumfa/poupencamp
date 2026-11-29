@@ -154,6 +154,27 @@ protegits). Tot es calcula al navegador a partir de `data.json` (funció `dadesE
 - Una unitat amb més d'una fitxa compleix els filtres si alguna de les seves parts els compleix.
 - La consulta queda a l'adreça (`/explora?pinta=cls&alc=11&usos=hoteler`) i es pot compartir.
 
+## Convenis urbanístics
+
+El volum XI del POUPE (convenis entre el Comú i les propietats) és a `public/fitxes/volum-XI-convenis.pdf`.
+Al full, la pestanya **`convenis`** en porta una fila per conveni: títol (pel lloc, no pels noms de
+les persones), data, de què tracta, les unitats que afecta (`id_ua` separats per `;`), el document i
+les pàgines. Cada fitxa afectada en mostra un apartat amb l'enllaç a la pàgina del volum, i «Explora
+el pla» té el filtre «Amb conveni urbanístic». Un conveni nou és una fila nova (i, si ve en un
+altre document, el PDF a `public/fitxes/`).
+
+## Perímetres que no són al DWG
+
+Algunes àrees diferenciades del sòl no urbanitzable no són a les capes d'unitats del DWG però
+coincideixen amb una capa del cadastre. `scripts/recintes-de-capa.py` en copia la geometria com a
+recinte de la unitat i en compara la superfície amb la de la fitxa:
+
+    python scripts/recintes-de-capa.py data/cadastre/solana.geojson LA_SOLANA --sup 7933383
+    python scripts/recintes-de-capa.py data/cadastre/parcelles.geojson CIRCUIT_SOBRE_GEL --codi 20014 --sup 56084
+
+Així s'han dibuixat La Solana, el Circuit sobre gel, la gasolinera Esso, l'Hotel Pic de Maià i el
+Refugi als Pessons. La Concessió de Saetde **no**: la capa del Comú fa 26,2 km² i la fitxa 23,3 km².
+
 ## Posicionament i indexació (SEO)
 
 La web és a **`https://www.poupencamp.site`**. `poupencamp.site` i `poupencamp.vercel.app`

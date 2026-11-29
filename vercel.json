@@ -58,8 +58,43 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "poupencamp.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "poupencamp.vercel.app"
+        }
+      ],
       "destination": "https://www.poupencamp.site/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/ua/CANEMAR",
+      "destination": "/ua/CANEMAR_1",
+      "permanent": true
+    },
+    {
+      "source": "/ua/TIRADER",
+      "destination": "/ua/TIRADER_1",
+      "permanent": true
+    },
+    {
+      "source": "/ua/BARTRA_DE_BAIX",
+      "destination": "/ua/BARTRA_DE_BAIX_1",
+      "permanent": true
+    },
+    {
+      "source": "/ua/PEDRAL_DE_BAIX",
+      "destination": "/ua/PEDRAL_DE_BAIX_1",
+      "permanent": true
+    },
+    {
+      "source": "/ua/NANTA_ALTA_1",
+      "destination": "/ua/NANTA_ALTA",
+      "permanent": true
+    },
+    {
+      "source": "/ua/NANTA_ALTA_2",
+      "destination": "/ua/NANTA_ALTA",
       "permanent": true
     }
   ],

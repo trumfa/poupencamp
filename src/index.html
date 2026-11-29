@@ -233,6 +233,14 @@ header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--g
 .fons button:hover{color:var(--ink)}
 .fons button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 .fons button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.convenis{margin:22px 0 0;padding:16px 18px;border:1px solid var(--line-2);border-radius:12px;background:var(--surface)}
+.convenis h2{font-size:17px;margin:0 0 4px;letter-spacing:-.01em}
+.convenis .cvnota{margin:0 0 6px;font-size:13.5px;color:var(--ink-2)}
+.convenis .cv{padding:12px 0 2px;border-top:1px solid var(--line);margin-top:10px}
+.convenis .cv:first-of-type{border-top:0;margin-top:0}
+.convenis h3{font-size:15px;margin:0}
+.convenis .cvd{margin:2px 0 6px;font-size:13px;color:var(--ink-3)}
+.convenis p{margin:0 0 10px;font-size:14.5px;line-height:1.5;color:var(--ink-2);max-width:68ch}
 /* l'enllaç a «Explora el pla», al costat del títol del plànol */
 .captit{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .xlink{font-size:14px;font-weight:600;color:var(--accent);text-decoration:none;white-space:nowrap}
@@ -858,6 +866,17 @@ function contextualitza(text, P){
              "com ha de ser l'edifici (alçada, ocupació, separacions…) ho trobaràs a «Com ha de ser l'edifici», més avall.");
 }
 
+// Els convenis urbanístics (volum XI del POUPE) que afecten la unitat, amb l'enllaç a les seves pàgines
+function htmlConvenis(u){
+  const cs = (u.cv || []).map(i => (D.convenis || []).find(c => c.i === i)).filter(Boolean);
+  if (!cs.length) return '';
+  return `<section class="convenis"><h2>${cs.length > 1 ? 'Convenis urbanístics' : 'Conveni urbanístic'}</h2>
+    <p class="cvnota">El POUPE inclou ${cs.length > 1 ? 'aquests convenis' : 'aquest conveni'} entre el Comú i la propietat, que cal tenir en compte en desenvolupar la unitat.</p>
+    ${cs.map(c => `<article class="cv"><h3>${esc(c.t)}</h3><p class="cvd">${esc(c.d)}</p><p>${esc(c.o)}</p>${
+      c.doc ? `<a class="btn2" href="/${esc(c.doc)}#page=${c.p0}" target="_blank" rel="noopener">Llegir el conveni (volum XI, pàg. ${c.p0}${c.p1 ? '–' + c.p1 : ''}) ↗</a>` : ''}</article>`).join('')}
+  </section>`;
+}
+
 function itemsDe(u){
   const P = partDe(u);
   const out = [], vist = new Set();
@@ -1458,6 +1477,7 @@ function arrencaPla(){
         ple && sup ? `<dt>Superfície</dt><dd>${esc(sup)}</dd>` : ''}${
         claus ? `<dt>Clau</dt><dd>${esc(claus)}</dd>` : ''}</dl>` : ''}
       ${res.map(r => `<p class="res">${esc(r)}</p>`).join('')}
+      ${(fit.cv || []).length ? `<p class="res"><b>Té ${fit.cv.length > 1 ? fit.cv.length + ' convenis urbanístics' : 'un conveni urbanístic'}.</b></p>` : ''}
       <a class="obre" href="/ua/${esc(u.id)}">Fitxa urb. completa ›</a></section>`;
   };
   // Al mòbil la barra de desplaçament no es veu: si a la finestra hi ha més contingut a sota,
@@ -1858,6 +1878,7 @@ function vistaUA(id, mantenirScroll){
       <div class="lede">${(P.res || []).map(S).filter(Boolean).map(r => `<p>${esc(r)}</p>`).join('')}</div>
       ${(P.av || []).length ? `<div class="notices">${P.av.map(a => `
         <div class="notice ${esc(a.to)}"><i>${a.to === 'atencio' ? 'Atenció' : 'Nota'}</i><span>${esc(S(a.x))}</span></div>`).join('')}</div>` : ''}
+      ${htmlConvenis(u)}
     ${eines}
     <div class="blocs">${cossos}</div>
     <details class="glos"><summary>Paraules que surten en aquesta pàgina</summary>
@@ -2033,7 +2054,7 @@ function dadesExplora(){
     const av = (p.av || []).map(a => S(a.x));
     return { cls: S(p.cls), zs, szs, alc, alcTxt: ia ? 's' : '', coefs, sostre: !!p.edif, pmins, ocups, gest,
       usos, excl, tf: S(p.tf) || S(u.tf), sup: nombre(p.sup),
-      mod: av.some(t => /modificada/i.test(t)), prot: av.some(t => /protegits/i.test(t)) };
+      mod: av.some(t => /modificada/i.test(t)), prot: av.some(t => /protegits/i.test(t)), conv: !!(u.cv || []).length };
   }) }));
   return EXP;
 }
@@ -2066,8 +2087,8 @@ const DIMS = [
   { id: 'excl', nom: 'Usos que exclou la fitxa', ord: false, filtreSol: true, vals: p => [p.excl],
     nomV: v => ({ cap: 'Cap', discoteques: 'Discoteques', habitatge: 'Habitatge (i discoteques)', propis: 'La fitxa fixa els seus usos', altres: 'Altres' })[v],
     ordre: ['cap', 'discoteques', 'habitatge', 'propis', 'altres'] },
-  { id: 'marca', nom: 'Altres', ord: false, filtreSol: true, vals: p => [p.mod ? 'mod' : '', p.prot ? 'prot' : ''].filter(Boolean),
-    nomV: v => ({ mod: 'Fitxa modificada', prot: 'Amb béns protegits' })[v], ordre: ['mod', 'prot'] },
+  { id: 'marca', nom: 'Altres', ord: false, filtreSol: true, vals: p => [p.mod ? 'mod' : '', p.prot ? 'prot' : '', p.conv ? 'conv' : ''].filter(Boolean),
+    nomV: v => ({ mod: 'Fitxa modificada', prot: 'Amb béns protegits', conv: 'Amb conveni urbanístic' })[v], ordre: ['conv', 'mod', 'prot'] },
 ];
 // colors: un sol blau de clar a fosc per als valors ordenats; per a categories, l'ordre fix
 // de la paleta (mai repetit en cicle); «no dona xifra», en gris

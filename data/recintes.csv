@@ -644,3 +644,8 @@ R0642,PAS_DE_LA_CASA_1,,710.9,,revisat,vigent,R0609,R0609 menys les unitats que 
 R0643,PAS_DE_LA_CASA_1,,1456.6,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550596.15,27232.13,NOU
 R0644,PAS_DE_LA_CASA_1,,491.6,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550473.51,26924.22,NOU
 R0645,PAS_DE_LA_CASA_1,,2823.5,,revisat,vigent,R0609,R0609 menys les unitats que hi ha a dins,550108.87,26813.98,NOU
+R0646,LA_SOLANA,,7933387.9,,capa,vigent,solana.geojson,geometria de la capa del cadastre del Comú d'Encamp,552400.18,30184.1,NOU
+R0647,CIRCUIT_SOBRE_GEL,,56089.7,,capa,vigent,parcelles.geojson,geometria de la capa del cadastre del Comú d'Encamp (element 20014),549425.37,26751.76,NOU
+R0648,GASOLINERA_ESSO,,671.0,,capa,vigent,parcelles.geojson,geometria de la capa del cadastre del Comú d'Encamp (element 20009),549333.66,26855.82,NOU
+R0649,HOTEL_PIC_DE_MAIA_AL_PORT_D_ENVALIRA,,4055.4,,capa,vigent,parcelles.geojson,geometria de la capa del cadastre del Comú d'Encamp (element 20006),549380.75,26889.47,NOU
+R0650,REFUGI_ALS_PESSONS,,266.2,,capa,vigent,parcelles.geojson,geometria de la capa del cadastre del Comú d'Encamp (element 20059),546753.85,25205.86,NOU

@@ -65,7 +65,7 @@ const CLAU = {
   documents: 'id_document', fitxes: 'id_fitxa', unitats: 'id_ua', recintes: 'id_recinte',
   articles: 'article', apartats: 'id_apartat', claus: 'clau', claus_parametres: 'id_valor',
   proteccions: 'nom', config: 'clau', textos: 'id_text', blocs: 'id_bloc',
-  parametres: 'parametre_bd', avisos: 'id_avis', glossari: 'terme', capes: 'id_capa',
+  parametres: 'parametre_bd', avisos: 'id_avis', glossari: 'terme', capes: 'id_capa', convenis: 'id_conveni',
 };
 
 function comprova(nom, files) {
@@ -786,7 +786,20 @@ if (capesMal.length) {
   process.exit(1);
 }
 
-const data = { pool, cfg, T, blocs, params, claus, variants, valors, arts, ua: UA, mapa, capes,
+// Els convenis urbanístics (volum XI): pestanya «convenis», una fila per conveni amb les
+// unitats que afecta (separades per «;») i les pàgines del document. Cada unitat en porta la llista.
+const convenis = (C.convenis || []).filter(c => c.id_conveni && c.visible !== 'NO').map(c => ({
+  i: c.id_conveni, t: c.titol || '', d: c.data || '', o: c.objecte || '', doc: (c.document || '').trim(),
+  p0: Number(c.pagina_inici) || 1, p1: Number(c.pagina_fi) || 0,
+  ua: String(c.unitats || '').split(/[;,]/).map(x => x.trim()).filter(Boolean) }));
+{
+  const ids = new Set(UA.map(u => u.id));
+  const mal = convenis.flatMap(c => c.ua.filter(u => !ids.has(u)).map(u => `${c.i}: ${u}`));
+  if (mal.length) console.log(`⚠ Convenis amb unitats que no existeixen: ${mal.join(', ')}`);
+  for (const u of UA) { const cs = convenis.filter(c => c.ua.includes(u.id)).map(c => c.i); if (cs.length) u.cv = cs; }
+  console.log(`Convenis: ${convenis.length} · ${UA.filter(u => u.cv).length} unitats en tenen`);
+}
+const data = { pool, cfg, T, blocs, params, claus, variants, valors, arts, ua: UA, mapa, capes, convenis,
                glossari: C.glossari.filter(g => g.visible === 'SÍ')
                  .map(g => ({ t: g.terme, d: g.definicio_planera })),
                generat: new Date().toISOString() };
@@ -989,6 +1002,8 @@ for (const u of UA) {
 ${res.map(r => `<p>${escH(r)}</p>`).join('\n')}
 ${zones.length ? `<p>Zones i subzones: ${zones.map(z => escH(pv(z.n) && pv(z.n) !== pv(z.c) ? `${pv(z.c)} (${pv(z.n)})` : pv(z.c))).join(', ')}.</p>` : ''}
 ${img ? `<p><img src="/${img}" alt="Plànol de la unitat d'actuació ${escH(u.n)}" width="600" loading="lazy"></p>` : ''}
+${(u.cv || []).length ? `<h2>Convenis urbanístics</h2>${u.cv.map(i => convenis.find(c => c.i === i)).filter(Boolean).map(c =>
+  `<p><b>${escH(c.t)}</b> (${escH(c.d)}): ${escH(c.o)}</p>`).join('')}` : ''}
 ${fitxa.length ? `<h2>El que diu la fitxa</h2><dl>${dl(fitxa)}</dl>` : ''}
 ${params.length ? `<h2>Paràmetres de la subzona</h2><dl>${dl(params)}</dl>` : ''}`;
   await writeFile(ARREL + `public/ua/${u.id}.html`, pagina({ titol, desc, cami, img, ld, cos }));
