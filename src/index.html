@@ -2008,10 +2008,11 @@ function dadesExplora(){
   if (EXP) return EXP;
   EXP = D.ua.map(u => ({ id: u.id, n: u.n, parts: (u.parts || []).map(p => {
     const zs = (p.z || []).map(z => S(z.c)), szs = (p.sz || []).map(z => S(z.c));
-    const pr = (p.pr || []).map(i => ({ et: S(i.et), pl: S(i.pl) }));
-    // alçada: la de la fitxa; si la fitxa no en dona, la de la subzona, si en té
+    const pr = (p.pr || []).map(i => ({ et: S(i.et), pl: S(i.pl), al: i.al }));
+    // alçada: l'alçada màxima (AM) que dona la fitxa (o el carener, o la façana, si és l'única
+    // que dona); si la fitxa no en dona, la de la subzona, si en té
     const ia = pr.find(i => i.et === 'Alçada màxima');
-    let alc = ia ? nombre((ia.pl.match(/(\d+(?:,\d+)?)\s*m\b/) || [])[1]) : null;
+    let alc = ia && ia.al ? nombre(ia.al) : null;
     if (alc == null) for (const c of szs){ const t = valorClau(c, 'Alçades reguladores'); const m = t.match(/(\d+(?:,\d+)?)\s*m\b/); if (m && !/no la fixa/.test(t)){ alc = nombre(m[1]); break; } }
     const coefs = [...new Set(zs.map(c => nombre((valorClau(c, "Coeficient màxim d'edificabilitat").match(/per\s+(\d+(?:,\d+)?)/) || [])[1])).filter(v => v != null))];
     const pmins = [...new Set(szs.map(c => { const t = valorClau(c, 'Parcel·la mínima'); if (!t) return null;
@@ -2047,7 +2048,7 @@ const NOMZONA = {ZA: 'ZA · Urbana A', ZB: 'ZB · Urbana B', ZC: 'ZC · Nucli tr
 const DIMS = [
   { id: 'cls', nom: 'Classificació del sòl', ord: false, vals: p => [p.cls === 'SUCc' ? 'SUC' : p.cls].filter(Boolean),
     nomV: v => CLS[v] || v, ordre: ['SUC', 'SUNC', 'SUBLE', 'SNUBLE'], color: v => COLORS[v] },
-  { id: 'alc', nom: 'Alçada màxima', ord: true, vals: p => [p.alc != null ? p.alc : (p.alcTxt ? 'sx' : '')].filter(v => v !== ''),
+  { id: 'alc', nom: "Alçada màxima de l'edifici", ord: true, vals: p => [p.alc != null ? p.alc : (p.alcTxt ? 'sx' : '')].filter(v => v !== ''),
     nomV: v => v === 'sx' ? 'La fitxa no dona xifra' : fmtN(v) + ' m' },
   { id: 'zona', nom: 'Zona', ord: false, vals: p => p.zs, nomV: v => NOMZONA[v] || v },
   { id: 'subzona', nom: 'Subzona', ord: false, filtreSol: true, vals: p => p.szs, nomV: v => 'Subzona ' + v },
