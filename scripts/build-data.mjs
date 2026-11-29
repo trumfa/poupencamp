@@ -483,18 +483,22 @@ for (const u of F.unitats) {
       if (am) frase += ' ' + fmt('alcada_am', { am });
       if (/no\s+catalogats\s+o\s+ressenyats/i.test(p.ordenacio || ''))
         frase += " Segons la fitxa, aquesta és l'alçada dels edificis no catalogats ni ressenyats.";
+      // «al»: la xifra que compta com a alçada màxima (per a «Explora el pla»): l'AM de l'edifici;
+      // si la fitxa no la dona, la del carener; si tampoc, la de la façana
       part.pr.push({ b: 'B4', o: 5, et: 'Alçada màxima', aj: T.avis_alcades || '',
-                     pl: frase.trim(), nk: 'o', c: a.c, niv: 'zona', src: 'fitxa' });
+                     pl: frase.trim(), nk: 'o', c: a.c, niv: 'zona', src: 'fitxa', al: am || arm || arpfm });
     }
     if (!z.length && p.alcades) {
       const m = p.alcades.match(new RegExp('carener:\\s*' + NUM));
       if (m) part.pr.push({ b: 'B4', o: 5, et: 'Alçada màxima', aj: T.avis_alcades || '',
                             pl: `L'edifici pot arribar a ${m[1]} m fins al carener.`, nk: 'o',
-                            c: '', niv: 'fitxa', src: 'fitxa' });
+                            c: '', niv: 'fitxa', src: 'fitxa', al: m[1] });
     }
     // Si la fitxa no dona cap xifra, la web no pot dir «la trobaràs a la fitxa» sense més: diu
     // què hi ha a la fitxa (un pla parcial, els plànols adjunts, alçades per parts…) o que no en diu res.
-    if (!part.pr.some(i => i.et === 'Alçada màxima')) {
+    const remetFitxa = sz.some(x => /no la fixa la subzona/.test(
+      ((valors[x.c] || valors[(String(x.c).match(/^\d+/) || [''])[0]] || []).find(v => v.p === 'Alçades reguladores') || {}).pl || ''));
+    if (remetFitxa && !part.pr.some(i => i.et === 'Alçada màxima')) {
       const o = (p.ordenacio || '') + ' ' + (p.alcades || '');
       let frase = '';
       if (/pla\s+parcial\s+aprovat/i.test(o))
