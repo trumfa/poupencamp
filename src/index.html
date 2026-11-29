@@ -277,7 +277,9 @@ body.plangran .planbox{position:fixed;left:0;right:0;bottom:0;top:var(--capH,58p
   color:var(--accent);text-decoration:none;padding:6px 10px;border:1px solid var(--line-2);border-radius:8px}
 .capainfo .informe:hover{border-color:var(--accent)}
 .capainfo .res{margin:8px 0 0;font-size:13px;line-height:1.45;color:var(--ink-2)}
-.capainfo .obre{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--accent);text-decoration:none}
+.capainfo .obre{display:inline-flex;align-items:center;gap:5px;margin-top:10px;font-size:13px;font-weight:600;
+  color:#fff;background:var(--accent);text-decoration:none;padding:7px 12px;border-radius:8px;border:1px solid var(--accent)}
+.capainfo .obre:hover{background:color-mix(in srgb,var(--accent) 88%,#000)}
 @media (max-width:640px){.capainfo{left:8px;right:8px;bottom:8px;max-width:none;max-height:58%}}
 .capainfo h3{margin:0 24px 4px 0;font-family:var(--f-display);font-size:15.5px;font-weight:600;letter-spacing:-.01em}
 .capainfo .de{font-size:11.5px;font-weight:500;color:var(--ink-3);margin:0 0 3px}
@@ -1381,7 +1383,7 @@ function arrencaPla(){
         ple && sup ? `<dt>Superfície</dt><dd>${esc(sup)}</dd>` : ''}${
         claus ? `<dt>Clau</dt><dd>${esc(claus)}</dd>` : ''}</dl>` : ''}
       ${res.map(r => `<p class="res">${esc(r)}</p>`).join('')}
-      <a class="obre" href="/ua/${esc(u.id)}">Obrir la fitxa ›</a></section>`;
+      <a class="obre" href="/ua/${esc(u.id)}">Fitxa urb. completa ›</a></section>`;
   };
   // Al mòbil la barra de desplaçament no es veu: si a la finestra hi ha més contingut a sota,
   // un degradat i «Més informació ↓» ho diuen (i, en tocar-ho, la finestra baixa)
@@ -1765,7 +1767,7 @@ function vistaUA(id, mantenirScroll){
              >${esc(T.btn_fitxa_bopa || 'Fitxa del BOPA')} ↗</a>` : ''}
           <button class="btn2 ple" id="btn-imprimeix" type="button"
             title="S'obre el diàleg d'impressió: tria «Desa com a PDF»"
-            >${esc(T.btn_fitxa_completa || 'Fitxa completa')} ↓</button>
+            >${esc(T.btn_fitxa_completa || 'Fitxa urb. completa')} ↓</button>
       </div>
       <div class="facts">
         <dl class="dades">
