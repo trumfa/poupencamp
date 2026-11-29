@@ -177,7 +177,8 @@ no cal refer-la.
 Les pàgines carreguen **Vercel Web Analytics** (`/_vercel/insights/script.js`): compta visites,
 pàgines vistes, països, dispositius i d'on ve la gent, sense galetes ni dades personals (no cal
 avís de galetes). S'activa i es consulta al tauler de Vercel: projecte `poupencamp` → **Analytics**.
-Les fitxes es compten cadascuna per la seva adreça (`/ua/...`), també quan s'hi arriba sense
+També hi ha **Cloudflare Web Analytics** (el `beacon.min.js` del `<head>`, amb el token de
+l'usuari), que es consulta al tauler de Cloudflare. Les fitxes es compten cadascuna per la seva adreça (`/ua/...`), també quan s'hi arriba sense
 recarregar la pàgina.
 
 ### Donar-la d'alta a Google i Bing

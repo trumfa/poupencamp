@@ -848,6 +848,8 @@ const embolcalla = (brut, desc, desti = '/') => {
 <meta name="theme-color" content="#FFFFFF">
 <!-- Vercel Web Analytics: visites sense galetes ni dades personals (s'activa al tauler de Vercel) -->
 <script defer src="/_vercel/insights/script.js"></script>
+<!-- Cloudflare Web Analytics (sense galetes) -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "50c212e29eb14acda169a855d994416b"}'></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="POUP Encamp">
 <meta property="og:locale" content="ca_AD">
