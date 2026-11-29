@@ -233,6 +233,54 @@ header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--g
 .fons button:hover{color:var(--ink)}
 .fons button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 .fons button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+/* l'enllaç a «Explora el pla», al costat del títol del plànol */
+.captit{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.xlink{font-size:14px;font-weight:600;color:var(--accent);text-decoration:none;white-space:nowrap}
+.xlink:hover{text-decoration:underline}
+/* «Explora el pla»: el panell de filtres a l'esquerra i el plànol a la dreta */
+body.explora .wrap{max-width:calc(var(--w) + 200px)}
+.x-cap{padding:26px 0 14px}
+.x-cap h1{font-size:clamp(26px,4vw,36px);letter-spacing:-.03em;margin:6px 0 6px;line-height:1.1}
+.x-cap p{margin:0;color:var(--ink-2);max-width:70ch;font-size:15px}
+.x-torna{font-size:14px}.x-torna a{color:var(--ink-2);text-decoration:none}.x-torna a:hover{color:var(--accent)}
+.x-graella{display:grid;gap:20px}
+@media (min-width:980px){
+  .x-graella{grid-template-columns:330px minmax(0,1fr);align-items:start}
+  .x-panell{position:sticky;top:72px;max-height:calc(100vh - 88px);overflow:auto;padding-right:4px}
+  .x-mapa .planbox{height:calc(100vh - 150px);min-height:480px}
+}
+.x-mapa .plan{margin:0}
+@media (max-width:979px){.x-mapa{order:-1}.x-mapa .planbox{height:62vh}}
+.x-pinta{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:14px}
+.x-pinta select{font:inherit;font-size:15px;font-weight:500;padding:10px 12px;border-radius:10px;border:1px solid var(--line-2);
+  background:var(--paper);color:var(--ink)}
+.x-filtres{border-top:1px solid var(--line)}
+.x-ft{display:flex;align-items:center;justify-content:space-between;padding:12px 0 6px;font-size:14px}
+.x-ft button{appearance:none;border:0;background:none;color:var(--accent);font:inherit;font-size:13px;cursor:pointer;padding:4px 0}
+.x-grup{border-bottom:1px solid var(--line)}
+.x-grup summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:11px 0;font-size:14.5px;font-weight:600}
+.x-grup summary::-webkit-details-marker{display:none}
+.x-grup summary::after{content:'›';margin-left:auto;color:var(--ink-3);transition:transform .15s}
+.x-grup[open] summary::after{transform:rotate(90deg)}
+.x-grup summary small{font-weight:400;color:var(--ink-3);font-size:12px}
+.x-nf:not(:empty){font-size:11.5px;font-weight:600;background:var(--accent);color:#fff;border-radius:999px;padding:1px 7px}
+.x-vals{display:flex;flex-direction:column;gap:1px;padding:0 0 10px}
+.x-vals label{display:flex;align-items:center;gap:9px;font-size:14px;padding:6px 6px;border-radius:7px;cursor:pointer;min-height:36px}
+.x-vals label:hover{background:var(--surface)}
+.x-vals input{accent-color:var(--accent);width:16px;height:16px;margin:0;flex:none}
+.x-vals small{margin-left:auto;color:var(--ink-3);font-size:12px}
+.x-res{margin-top:14px}
+.x-n{margin:0 0 8px;font-size:14px;color:var(--ink-2)}.x-n b{color:var(--ink);font-size:17px}
+.x-res ul{list-style:none;margin:0;padding:0;max-height:300px;overflow:auto;border:1px solid var(--line);border-radius:10px}
+.x-res li a{display:block;padding:8px 12px;font-size:14px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.x-res li:last-child a{border-bottom:0}
+.x-res li a:hover{background:var(--surface);color:var(--accent)}
+.x-llegenda{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:12px 0 0;font-size:13px;color:var(--ink-2)}
+.x-llegenda b{color:var(--ink);font-weight:600;margin-right:4px}
+.x-llegenda span{display:inline-flex;align-items:center;gap:6px}
+.x-llegenda i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.x-llegenda small{color:var(--ink-3)}
+.x-nota{font-size:12.5px;color:var(--ink-3);margin:10px 0 0;max-width:90ch}
 /* ampliar el plànol: ocupa tota la finestra per sota de la capçalera (només a l'ordinador) */
 .capesbtns{display:flex;gap:6px;justify-content:flex-end}
 .planmax{appearance:none;width:38px;height:38px;border-radius:9px;cursor:pointer;color:var(--ink);flex:none;
@@ -545,6 +593,7 @@ dialog.lupa .x{position:absolute;top:9px;right:9px;appearance:none;border:0;curs
       <button type="button" class="tanca" id="menu-tanca" aria-label="Tancar">×</button></div>
     <h2>Anar a</h2>
     <a class="gran" href="/">Pàgina inicial<span>Buscar entre totes les unitats, o triar-la al plànol</span></a>
+    <a class="gran" href="/explora">Explora el pla<span>Pinta el plànol per alçada, classificació, edificabilitat, usos…</span></a>
     <a class="gran" href="esquema.html">Qui regula què<span>Quin nivell del pla decideix cada paràmetre, amb el text de l'article</span></a>
     <h2>Canviar d'unitat</h2>
     <input id="menu-q" type="text" autocomplete="off" placeholder="escriu el nom d'una unitat…"
@@ -612,6 +661,40 @@ let sel = {zona:'', subzona:'', variant:{}, part:0};
 // seu plànol; la pàgina en mostra una i deixa triar.
 const partDe = u => (u.parts || [])[Math.min(sel.part, (u.parts || []).length - 1)] || {};
 
+// El plànol (fons, capes, zoom, finestra): el mateix a la portada i a «Explora el pla»
+function htmlPlanbox(){
+  return `        <div class="planbox">
+          <canvas id="plan-cv"></canvas>
+          <div class="fons" role="group" aria-label="Mapa de fons">
+            <button type="button" data-fons="orto">Ortofoto</button>
+            <button type="button" data-fons="mapa">Mapa</button>
+            <button type="button" data-fons="cap">Cap</button>
+          </div>
+          ${(D.capes || []).length ? `<div class="capes">
+            <div class="capesbtns">
+            <button type="button" class="planmax" id="plan-max" aria-pressed="false"
+              aria-label="Ampliar el plànol a tota la pantalla" title="Ampliar el plànol"></button>
+            <button type="button" class="cap" id="capes-obre" aria-expanded="false">Capes</button>
+            </div>
+            <div class="llista" id="capes-llista" hidden><label>
+              <input type="checkbox" data-capa="unitats" checked>
+              <i style="background:#1F5C4A33;border-color:#1F5C4A"></i>
+              <span>Unitats d'actuació</span></label>${D.capes.filter(c => !(c.a || []).length)
+                .sort((a, b) => (a.m ?? a.o) - (b.m ?? b.o)).map(c => `<label>
+              <input type="checkbox" data-capa="${esc(c.i)}"${c.p ? ' checked' : ''}>
+              <i style="background:${esc(c.c)}33;border-color:${esc(c.c)}"></i>
+              <span>${esc(c.n)}</span></label>`).join('')}</div>
+          </div>` : ''}
+          <div class="capainfo" id="capa-info" hidden></div>
+          <p class="credit" id="plan-credit"></p>
+          <div class="zoom">
+            <button type="button" id="plan-mes" aria-label="Acostar">+</button>
+            <button type="button" id="plan-menys" aria-label="Allunyar">−</button>
+            <button type="button" class="re" id="plan-tot" aria-label="Veure-ho tot">TOT</button>
+          </div>
+        </div>`;
+}
+
 /* ------------------------------------------------------------------ portada */
 function vistaLlista(){
   document.body.classList.remove('plangran');
@@ -641,40 +724,12 @@ function vistaLlista(){
       </div>
      </div>
       ${D.mapa ? `<div class="plan">
-        <div class="cap"><h2>Plànol de la parròquia</h2>
+        <div class="cap"><div class="captit"><h2>Plànol de la parròquia</h2>
+          <a class="xlink" href="/explora">Explora el pla per paràmetres →</a></div>
           <p>${matchMedia('(hover: hover)').matches
             ? "Arrossega per moure't i fes servir la roda per acostar-t'hi. Clica una unitat, una parcel·la o un edifici per veure'n un resum i, des d'allà, obrir la fitxa."
             : "Arrossega per moure't i pessiga per acostar-t'hi. Toca una unitat, una parcel·la o un edifici per veure'n un resum i, des d'allà, obrir la fitxa."}</p></div>
-        <div class="planbox">
-          <canvas id="plan-cv"></canvas>
-          <div class="fons" role="group" aria-label="Mapa de fons">
-            <button type="button" data-fons="orto">Ortofoto</button>
-            <button type="button" data-fons="mapa">Mapa</button>
-            <button type="button" data-fons="cap">Cap</button>
-          </div>
-          ${(D.capes || []).length ? `<div class="capes">
-            <div class="capesbtns">
-            <button type="button" class="planmax" id="plan-max" aria-pressed="false"
-              aria-label="Ampliar el plànol a tota la pantalla" title="Ampliar el plànol"></button>
-            <button type="button" class="cap" id="capes-obre" aria-expanded="false">Capes</button>
-            </div>
-            <div class="llista" id="capes-llista" hidden><label>
-              <input type="checkbox" data-capa="unitats" checked>
-              <i style="background:#1F5C4A33;border-color:#1F5C4A"></i>
-              <span>Unitats d'actuació</span></label>${D.capes.filter(c => !(c.a || []).length)
-                .sort((a, b) => (a.m ?? a.o) - (b.m ?? b.o)).map(c => `<label>
-              <input type="checkbox" data-capa="${esc(c.i)}"${c.p ? ' checked' : ''}>
-              <i style="background:${esc(c.c)}33;border-color:${esc(c.c)}"></i>
-              <span>${esc(c.n)}</span></label>`).join('')}</div>
-          </div>` : ''}
-          <div class="capainfo" id="capa-info" hidden></div>
-          <p class="credit" id="plan-credit"></p>
-          <div class="zoom">
-            <button type="button" id="plan-mes" aria-label="Acostar">+</button>
-            <button type="button" id="plan-menys" aria-label="Allunyar">−</button>
-            <button type="button" class="re" id="plan-tot" aria-label="Veure-ho tot">TOT</button>
-          </div>
-        </div>
+        ${htmlPlanbox()}
         <div class="llegenda">
           <span><i style="background:#1F5C4A;border-color:#1F5C4A"></i>Sòl urbà consolidat</span>
           <span><i style="background:#B45400;border-color:#B45400"></i>Sòl urbà no consolidat</span>
@@ -1243,11 +1298,16 @@ function arrencaPla(){
         if (!veu(u.bb)) continue;
         traça(u.p);
         const tria = triat && triat.nomesUA && triat.ua === u;
-        ctx.fillStyle = u.c + (u === sobre || tria ? '73' : (ambFons ? '3A' : '2E'));
+        // «Explora el pla» hi posa el seu color: el del valor triat, o null si la unitat no compleix els filtres
+        const ce = window.PLA_COLOR ? window.PLA_COLOR(u.id) : undefined;
+        const col = ce === undefined ? u.c : (ce || '#8A918E');
+        const alfa = ce === null ? '12' : ce ? (u === sobre || tria ? 'E0' : 'B3')
+                   : (u === sobre || tria ? '73' : (ambFons ? '3A' : '2E'));
+        ctx.fillStyle = col + alfa;
         ctx.fill();
         if (tria){ ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 4.5; ctx.lineJoin = 'round'; ctx.stroke(); }
-        ctx.strokeStyle = u.c;
-        ctx.lineWidth = u === sobre || tria ? 2.4 : 1.1;
+        ctx.strokeStyle = ce === null ? col + '66' : col;
+        ctx.lineWidth = u === sobre || tria ? 2.4 : (ce ? 1.4 : 1.1);
         ctx.stroke();
       }
       pintaCapes(false);
@@ -1334,6 +1394,21 @@ function arrencaPla(){
 
   // el cercador hi demana anar a un element d'una capa: l'encén, hi va i n'ensenya les dades
   window.PLA_VIEW = {
+    repinta(){ pinta(); },
+    // porta el plànol a una unitat i n'obre el resum (des de la llista de resultats)
+    mostraUA(id){
+      const anells = M.ua.filter(u => u.id === id);
+      if (!anells.length) return false;
+      const bb = anells.reduce((b, u) => [Math.min(b[0], u.bb[0]), Math.min(b[1], u.bb[1]),
+        Math.max(b[2], u.bb[2]), Math.max(b[3], u.bb[3])], [Infinity, Infinity, -Infinity, -Infinity]);
+      const m = Math.max(bb[2] - bb[0], bb[3] - bb[1]) * 1.5 + 200;
+      const cxB = (bb[0] + bb[2]) / 2, cyB = (bb[1] + bb[3]) / 2;
+      encaixa([cxB - m, cyB - m, cxB + m, cyB + m]);
+      tancaCapes();
+      triat = {c: null, f: null, ua: anells[0], x: cxB, y: cyB, nomesUA: true};
+      mostraInfo(); pinta();
+      return true;
+    },
     mostra(e){
       const c = M.capes.find(k => k.i === e[0]); if (!c) return;
       actives.add(c.i);
@@ -1581,7 +1656,7 @@ function arrencaPla(){
     const llista = document.getElementById('capes-llista');
     // A l'ordinador, el selector surt obert: així es veu que hi ha capes per triar. El primer
     // clic al plànol (o Esc) el tanca.
-    if (matchMedia('(min-width: 900px) and (hover: hover)').matches){
+    if (matchMedia('(min-width: 900px) and (hover: hover)').matches && !document.body.classList.contains('explora')){
       llista.hidden = false; obreCapes.setAttribute('aria-expanded', 'true');
     }
     obreCapes.addEventListener('click', () => {
@@ -1893,6 +1968,246 @@ function vistaUA(id, mantenirScroll){
   if (mantenirScroll) window.scrollTo(0, y);
 }
 
+/* ------------------------------------------------------------ explora el pla
+   El plànol al revés: en lloc de triar una unitat i llegir-ne els paràmetres, es trien uns
+   paràmetres (alçada, classificació, usos…) i el plànol pinta les unitats que els compleixen.
+   Tot surt de les mateixes dades de les fitxes; res no es calcula a part al full.
+   Una unitat amb més d'una fitxa (part urbana i part no urbanitzable, per exemple) compleix
+   els filtres si alguna de les seves parts els compleix. */
+const USOS = [
+  ['habitatge', 'Habitatge', /habitatge|unifamiliar|plurifamiliar|plurihabitatge/i],
+  ['residencial', 'Residencial', /residencial/i],
+  ['hoteler', 'Hoteler', /hoteler|hotel\b/i],
+  ['oficines', 'Oficines', /oficines/i],
+  ['comercial', 'Comercial', /comercial/i],
+  ['restauracio', 'Restauració', /restauraci/i],
+  ['educatiu', 'Educatiu', /educatiu/i],
+  ['cultural', 'Cultural', /cultural/i],
+  ['recreatiu', 'Recreatiu', /recreatiu/i],
+  ['esportiu', 'Esportiu', /esportiu/i],
+  ['sanitari', 'Sanitari', /\bsanitari/i],
+  ['sociosanitari', 'Sociosanitari', /sociosanitari/i],
+  ['social', 'Social', /\bsocial\b/i],
+  ['religios', 'Religiós', /religi/i],
+  ['magatzem', 'Magatzem', /magatzem/i],
+  ['aparcament', 'Aparcament', /aparcament|estacionament/i],
+  ['tallers', 'Tallers de vehicles', /tallers/i],
+  ['estacions', 'Estacions de servei', /estacions de servei/i],
+  ['rural', 'Rural', /\brural\b/i],
+  ['industrial', 'Industrial', /industrial/i],
+  ['energetic', 'Energètic', /energètic/i],
+  ['equipaments', 'Equipaments', /equipament/i],
+];
+const nombre = t => { const m = String(t || '').match(/(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)/); return m ? parseFloat(m[1].replace(/\./g, '').replace(',', '.')) : null; };
+const fontClau = c => (D.valors[c] ? c : (String(c).match(/^\d+/) || [''])[0]);
+const valorClau = (c, param) => { const l = D.valors[fontClau(c)] || []; const v = l.find(v => v.p === param); return v ? v.pl : ''; };
+
+// Les dades de cada part de cada unitat, en la forma que demanen els filtres
+let EXP = null;
+function dadesExplora(){
+  if (EXP) return EXP;
+  EXP = D.ua.map(u => ({ id: u.id, n: u.n, parts: (u.parts || []).map(p => {
+    const zs = (p.z || []).map(z => S(z.c)), szs = (p.sz || []).map(z => S(z.c));
+    const pr = (p.pr || []).map(i => ({ et: S(i.et), pl: S(i.pl) }));
+    // alçada: la de la fitxa; si la fitxa no en dona, la de la subzona, si en té
+    const ia = pr.find(i => i.et === 'Alçada màxima');
+    let alc = ia ? nombre((ia.pl.match(/(\d+(?:,\d+)?)\s*m\b/) || [])[1]) : null;
+    if (alc == null) for (const c of szs){ const t = valorClau(c, 'Alçades reguladores'); const m = t.match(/(\d+(?:,\d+)?)\s*m\b/); if (m && !/no la fixa/.test(t)){ alc = nombre(m[1]); break; } }
+    const coefs = [...new Set(zs.map(c => nombre((valorClau(c, "Coeficient màxim d'edificabilitat").match(/per\s+(\d+(?:,\d+)?)/) || [])[1])).filter(v => v != null))];
+    const pmins = [...new Set(szs.map(c => { const t = valorClau(c, 'Parcel·la mínima'); if (!t) return null;
+      const m = t.match(/(\d{1,3}(?:\.\d{3})*|\d+)\s*m²/); return m ? nombre(m[1]) : (/exist|ja hi ha/i.test(t) ? 'existent' : null); }).filter(v => v != null))];
+    const ocups = [...new Set(szs.map(c => nombre((valorClau(c, 'Ocupació màxima de la parcel·la').match(/(\d+)\s*%/) || [])[1])).filter(v => v != null))];
+    const g = S((p.raw || {}).g).toLowerCase();
+    const gest = /pla parcial/.test(g) ? 'parcial' : /pla especial/.test(g) ? 'especial' : /directa/.test(g) ? 'directa' : '';
+    // usos: els de les subzones (o els propis de la fitxa), menys els que la fitxa exclou
+    const uf = S(p.uf);
+    let usos = null;
+    const textos = uf === '+' ? [S((p.raw || {}).u)] : szs.map(c => valorClau(c, 'Usos')).filter(Boolean);
+    if (textos.length){
+      usos = new Set();
+      for (const t of textos) for (const [k, , re] of USOS) if (re.test(t)) usos.add(k);
+      if (uf && uf !== '+') for (const [k, , re] of USOS) if (re.test(uf)) usos.delete(k);
+    }
+    const excl = uf === '+' ? 'propis' : !uf ? 'cap' : /habitatge/.test(uf) ? 'habitatge' : /discotec/.test(uf) ? 'discoteques' : 'altres';
+    const av = (p.av || []).map(a => S(a.x));
+    return { cls: S(p.cls), zs, szs, alc, alcTxt: ia ? 's' : '', coefs, sostre: !!p.edif, pmins, ocups, gest,
+      usos, excl, tf: S(p.tf) || S(u.tf), sup: nombre(p.sup),
+      mod: av.some(t => /modificada/i.test(t)), prot: av.some(t => /protegits/i.test(t)) };
+  }) }));
+  return EXP;
+}
+
+const fmtN = n => String(n).replace('.', ',');
+const trams = [[0, 1000, 'menys de 1.000 m²'], [1000, 5000, '1.000 – 5.000 m²'], [5000, 20000, '5.000 – 20.000 m²'],
+               [20000, 100000, '20.000 – 100.000 m²'], [100000, Infinity, 'més de 100.000 m²']];
+const NOMZONA = {ZA: 'ZA · Urbana A', ZB: 'ZB · Urbana B', ZC: 'ZC · Nucli tradicional', ZD: 'ZD · Urbana D',
+                 ZP: 'ZP · Pas de la Casa', ZR: 'ZR · Residencial', E: 'E · Equipaments', S: 'S · Serveis', P: 'P · Parcs'};
+// Cada dimensió: d'on surten els valors d'una part, com es diuen, i si tenen ordre (es pinten amb
+// un sol color de clar a fosc) o no (un color per categoria)
+const DIMS = [
+  { id: 'cls', nom: 'Classificació del sòl', ord: false, vals: p => [p.cls === 'SUCc' ? 'SUC' : p.cls].filter(Boolean),
+    nomV: v => CLS[v] || v, ordre: ['SUC', 'SUNC', 'SUBLE', 'SNUBLE'], color: v => COLORS[v] },
+  { id: 'alc', nom: 'Alçada màxima', ord: true, vals: p => [p.alc != null ? p.alc : (p.alcTxt ? 'sx' : '')].filter(v => v !== ''),
+    nomV: v => v === 'sx' ? 'La fitxa no dona xifra' : fmtN(v) + ' m' },
+  { id: 'zona', nom: 'Zona', ord: false, vals: p => p.zs, nomV: v => NOMZONA[v] || v },
+  { id: 'subzona', nom: 'Subzona', ord: false, filtreSol: true, vals: p => p.szs, nomV: v => 'Subzona ' + v },
+  { id: 'coef', nom: "Coeficient d'edificabilitat", ord: true, vals: p => p.coefs.length ? p.coefs : (p.sostre ? ['fix'] : []),
+    nomV: v => v === 'fix' ? 'Sostre fixat a la fitxa' : fmtN(v) + ' m²/m²' },
+  { id: 'gest', nom: 'Gestió', ord: false, vals: p => [p.gest].filter(Boolean),
+    nomV: v => ({ directa: 'Directa', parcial: 'Pla parcial previ', especial: 'Pla especial' })[v], ordre: ['directa', 'parcial', 'especial'] },
+  { id: 'pmin', nom: 'Parcel·la mínima', ord: true, vals: p => p.pmins, nomV: v => v === 'existent' ? "L'existent" : fmtN(v) + ' m²' },
+  { id: 'ocup', nom: 'Ocupació màxima', ord: true, vals: p => p.ocups, nomV: v => v + ' %' },
+  { id: 'tf', nom: 'Tipus de fitxa', ord: false, vals: p => [p.tf].filter(Boolean), nomV: v => TIP[v] || v },
+  { id: 'sup', nom: 'Superfície de la unitat', ord: true, vals: p => p.sup == null ? [] : [trams.findIndex(t => p.sup >= t[0] && p.sup < t[1])],
+    nomV: v => trams[v][2] },
+  { id: 'usos', nom: 'Usos admesos', ord: false, filtreSol: true, tots: true, vals: p => p.usos ? [...p.usos] : [],
+    nomV: v => (USOS.find(u => u[0] === v) || [, v])[1], ordre: USOS.map(u => u[0]) },
+  { id: 'excl', nom: 'Usos que exclou la fitxa', ord: false, filtreSol: true, vals: p => [p.excl],
+    nomV: v => ({ cap: 'Cap', discoteques: 'Discoteques', habitatge: 'Habitatge (i discoteques)', propis: 'La fitxa fixa els seus usos', altres: 'Altres' })[v],
+    ordre: ['cap', 'discoteques', 'habitatge', 'propis', 'altres'] },
+  { id: 'marca', nom: 'Altres', ord: false, filtreSol: true, vals: p => [p.mod ? 'mod' : '', p.prot ? 'prot' : ''].filter(Boolean),
+    nomV: v => ({ mod: 'Fitxa modificada', prot: 'Amb béns protegits' })[v], ordre: ['mod', 'prot'] },
+];
+// colors: un sol blau de clar a fosc per als valors ordenats; per a categories, l'ordre fix
+// de la paleta (mai repetit en cicle); «no dona xifra», en gris
+const RAMPA = ['#9dc8f7', '#84b9f3', '#6aabf1', '#519ced', '#338ced', '#257de0', '#2370cd', '#1b64be', '#1757ac', '#0f4a96', '#0e3d7e'];
+const CATEG = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17', '#6a4ce2', '#ec4647'];
+const GRIS = '#8A918E';
+let XF = { pinta: 'alc', f: {} };          // l'estat: què es pinta i quins valors filtra cada dimensió
+
+function valorsDim(dim){
+  const n = new Map();
+  for (const u of dadesExplora()) for (const v of new Set(u.parts.flatMap(dim.vals))) n.set(v, (n.get(v) || 0) + 1);
+  let vs = [...n.keys()];
+  if (dim.ordre) vs.sort((a, b) => (dim.ordre.indexOf(a) + 1 || 99) - (dim.ordre.indexOf(b) + 1 || 99));
+  else if (dim.ord) vs.sort((a, b) => (typeof a === 'string') - (typeof b === 'string') || (a > b ? 1 : a < b ? -1 : 0));
+  else vs.sort((a, b) => n.get(b) - n.get(a));
+  return vs.map(v => ({ v, n: n.get(v) }));
+}
+function colorsDim(dim){
+  const vs = valorsDim(dim).map(x => x.v);
+  const m = new Map();
+  if (dim.color) vs.forEach(v => m.set(v, dim.color(v) || GRIS));
+  else if (dim.ord){
+    const nums = vs.filter(v => typeof v === 'number');
+    nums.forEach((v, i) => m.set(v, RAMPA[nums.length === 1 ? 5 : Math.round(i * (RAMPA.length - 1) / (nums.length - 1))]));
+    vs.filter(v => typeof v !== 'number').forEach(v => m.set(v, v === 'fix' ? '#6a4ce2' : GRIS));
+  } else vs.forEach((v, i) => m.set(v, i < CATEG.length ? CATEG[i] : GRIS));
+  return m;
+}
+// Una part compleix els filtres si, per a cada dimensió filtrada, té algun dels valors triats
+// (els usos, tots: «admet hoteler i comercial»)
+function compleix(p){
+  for (const dim of DIMS){
+    const tria = XF.f[dim.id]; if (!tria || !tria.length) continue;
+    const vs = dim.vals(p).map(String);
+    if (dim.tots ? !tria.every(t => vs.includes(t)) : !tria.some(t => vs.includes(t))) return false;
+  }
+  return true;
+}
+function aplicaExplora(){
+  const dim = DIMS.find(d => d.id === XF.pinta);
+  const cols = colorsDim(dim);
+  const color = new Map();
+  let nOk = 0; const llista = [];
+  for (const u of dadesExplora()){
+    const bones = u.parts.filter(compleix);
+    if (!bones.length){ color.set(u.id, null); continue; }
+    nOk++; llista.push(u);
+    const v = bones.flatMap(dim.vals)[0];
+    color.set(u.id, v === undefined ? GRIS : (cols.get(v) || GRIS));
+  }
+  window.PLA_COLOR = id => (color.has(id) ? color.get(id) : null);
+  if (window.PLA_VIEW) window.PLA_VIEW.repinta();
+  // llegenda: els valors de la dimensió que es pinta, amb quantes unitats filtrades en tenen
+  const n = new Map();
+  for (const u of llista) for (const v of new Set(u.parts.filter(compleix).flatMap(dim.vals))) n.set(v, (n.get(v) || 0) + 1);
+  const lleg = document.getElementById('x-llegenda');
+  if (lleg) lleg.innerHTML = `<b>${esc(dim.nom)}</b>` + [...cols].filter(([v]) => n.has(v)).map(([v, c]) =>
+    `<span><i style="background:${c}"></i>${esc(dim.nomV(v))} <small>${n.get(v)}</small></span>`).join('')
+    + (llista.some(u => !u.parts.filter(compleix).flatMap(dim.vals).length) ? `<span><i style="background:${GRIS}"></i>Sense dada</span>` : '');
+  const res = document.getElementById('x-res');
+  if (res) res.innerHTML = `<p class="x-n"><b>${nOk}</b> de ${D.ua.length} unitats${nOk && Object.values(XF.f).some(t => t.length) ? ' compleixen els filtres' : ''}</p>
+    <ul>${llista.sort((a, b) => a.n.localeCompare(b.n, 'ca')).map(u => `<li><a href="/ua/${esc(u.id)}" data-ua="${esc(u.id)}">${esc(u.n)}</a></li>`).join('')}</ul>`;
+  // la consulta queda a l'adreça, per poder-la compartir
+  const q = new URLSearchParams();
+  if (XF.pinta !== 'alc') q.set('pinta', XF.pinta);
+  for (const [k, t] of Object.entries(XF.f)) if (t.length) q.set(k, t.join(','));
+  const nova = '/explora' + (q.toString() ? '?' + q : '');
+  if (CAMI && location.pathname + location.search !== nova) history.replaceState(null, '', nova);
+}
+
+function vistaExplora(){
+  document.body.classList.remove('portada', 'fitxa', 'plangran');
+  document.body.classList.add('explora');
+  metaSEO("Explora el POUPE · Mapa de paràmetres urbanístics d'Encamp",
+    "Pinta el plànol d'Encamp segons l'alçada màxima, la classificació del sòl, la zona, l'edificabilitat, la parcel·la mínima o els usos admesos de cada unitat d'actuació del POUPE.", '/explora');
+  // l'estat surt de l'adreça (si s'hi arriba per un enllaç compartit)
+  const q = new URLSearchParams(location.search);
+  XF = { pinta: DIMS.some(d => d.id === q.get('pinta') && !d.filtreSol) ? q.get('pinta') : 'alc', f: {} };
+  for (const d of DIMS) if (q.get(d.id)) XF.f[d.id] = q.get(d.id).split(',');
+  const grups = DIMS.map(d => {
+    const vs = valorsDim(d);
+    if (!vs.length) return '';
+    const triats = XF.f[d.id] || [];
+    return `<details class="x-grup"${triats.length ? ' open' : ''}><summary>${esc(d.nom)}${d.tots ? ' <small>(tots els triats)</small>' : ''}
+        <span class="x-nf" data-n="${d.id}">${triats.length ? triats.length : ''}</span></summary>
+      <div class="x-vals">${vs.map(({ v, n }) => `<label><input type="checkbox" data-d="${d.id}" value="${esc(String(v))}"${
+        triats.includes(String(v)) ? ' checked' : ''}><span>${esc(d.nomV(v))}</span><small>${n}</small></label>`).join('')}</div></details>`;
+  }).join('');
+  app.innerHTML = `
+    <div class="x-cap">
+      <p class="x-torna"><a href="/">← El plànol i el cercador</a></p>
+      <h1>Explora el pla</h1>
+      <p>Tria què vols veure i quines condicions han de complir les unitats: el plànol les pinta.
+        És una ajuda per orientar-se; el que val és la fitxa de cada unitat.</p>
+    </div>
+    <div class="x-graella">
+      <aside class="x-panell">
+        <label class="x-pinta">Pinta per
+          <select id="x-pinta">${DIMS.filter(d => !d.filtreSol).map(d => `<option value="${d.id}"${d.id === XF.pinta ? ' selected' : ''}>${esc(d.nom)}</option>`).join('')}</select>
+        </label>
+        <div class="x-filtres"><div class="x-ft"><b>Filtres</b><button type="button" id="x-neteja">Treu els filtres</button></div>${grups}</div>
+        <div class="x-res" id="x-res"></div>
+      </aside>
+      <div class="x-mapa">
+        <div class="plan">${htmlPlanbox()}</div>
+        <div class="x-llegenda" id="x-llegenda"></div>
+        <p class="x-nota">Les unitats amb més d'una fitxa (per exemple, una part urbana i una de no urbanitzable)
+          compleixen els filtres si alguna de les parts els compleix. ${D.ua.length - (D.mapa ? D.mapa.n : 0)} unitats no tenen el perímetre dibuixat:
+          surten a la llista però no al plànol.</p>
+      </div>
+    </div>
+    <footer>
+      <p><strong>${esc(T.avis_legal)}</strong></p>
+      <p>${esc(T.peu_credits)}</p>
+      <p><a href="esquema.html">Qui regula què</a> — quin nivell del pla decideix cada paràmetre,
+        amb el text de l'article.</p>
+    </footer>`;
+  arrencaPla();
+  document.getElementById('x-pinta').addEventListener('change', e => { XF.pinta = e.target.value; aplicaExplora(); });
+  app.querySelectorAll('.x-vals input').forEach(inp => inp.addEventListener('change', () => {
+    const d = inp.dataset.d;
+    XF.f[d] = [...app.querySelectorAll(`.x-vals input[data-d="${d}"]:checked`)].map(i => i.value);
+    const nf = app.querySelector(`.x-nf[data-n="${d}"]`); if (nf) nf.textContent = XF.f[d].length || '';
+    aplicaExplora();
+  }));
+  document.getElementById('x-neteja').addEventListener('click', () => {
+    XF.f = {}; app.querySelectorAll('.x-vals input').forEach(i => { i.checked = false; });
+    app.querySelectorAll('.x-nf').forEach(n => { n.textContent = ''; });
+    aplicaExplora();
+  });
+  // un clic a la llista porta el plànol a la unitat; si no té perímetre, va a la fitxa
+  document.getElementById('x-res').addEventListener('click', e => {
+    const a = e.target.closest('a[data-ua]'); if (!a) return;
+    if (window.PLA_VIEW && window.PLA_VIEW.mostraUA(a.dataset.ua)){
+      e.preventDefault(); e.stopPropagation();
+      document.querySelector('.x-mapa').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+  aplicaExplora();
+}
+
 /* ------------------------------------------------------------ rutes i SEO
    Cada unitat viu a la seva pròpia URL (/ua/xxx) perquè es pugui indexar i
    compartir a part —no tan sols la portada. vercel.json fa que qualsevol
@@ -1917,7 +2232,9 @@ function va(cami){
 function ruta(){
   const m = CAMI ? (location.pathname || '/').match(/^\/ua\/(.+)$/)
                  : (location.hash || '#/').match(/^#\/ua\/(.+)$/);
+  window.PLA_COLOR = undefined; document.body.classList.remove('explora');
   if (m){ vistaUA(decodeURIComponent(m[1])); window.scrollTo(0, 0); }
+  else if (CAMI && location.pathname === '/explora'){ barraUA(null); vistaExplora(); window.scrollTo(0, 0); }
   else { sel = {zona:'', subzona:'', variant:{}, part:0}; barraUA(null); vistaLlista(); window.scrollTo(0, 0); }
 }
 // Enllaços interns (camí que comença per «/»): naveguem sense recarregar. Els

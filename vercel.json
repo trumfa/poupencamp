@@ -65,6 +65,10 @@
   ],
   "rewrites": [
     {
+      "source": "/explora",
+      "destination": "/explora.html"
+    },
+    {
       "source": "/ua/:id",
       "destination": "/ua/:id.html"
     },
