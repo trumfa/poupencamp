@@ -6,8 +6,12 @@
 // n'agafa les adreces, descarrega les capes i en desa una còpia neta (només els camps útils, cap
 // dada personal) a data/cadastre/. No hi ha cap connexió permanent: la web publica la còpia.
 //
-//     node scripts/cadastre-comu.mjs            # descarrega i diu què ha canviat
+//     node scripts/cadastre-comu.mjs            # Encamp: descarrega i diu què ha canviat
+//     node scripts/cadastre-comu.mjs ordino     # una altra parròquia amb visor de Tecnogeo
 //     node scripts/cadastre-comu.mjs --prova    # ho diu però no escriu res
+//
+// Ordino i La Massana tenen el mateix visor i les mateixes capes (AND_CER_PARCELA, AND_CER_EDIFICI):
+// es desen a data/<parròquia>/cadastre/. Encamp continua a data/cadastre/.
 //
 // Cal Playwright amb Chromium (require('playwright')). En acabar, escriu sortida/cadastre-canvis.md
 // amb els elements afegits, tret i modificats de cada capa respecte de la còpia anterior.
@@ -20,10 +24,21 @@ import { fileURLToPath } from 'node:url';
 const ARREL = join(dirname(fileURLToPath(import.meta.url)), '..');
 // Playwright s'instal·la sovint de manera global: require() el troba on import no arriba
 const { chromium } = createRequire(import.meta.url)('playwright');
-const DIR = join(ARREL, 'data', 'cadastre');
-const VISOR = 'https://citymap.tecnogeows.com/user/100963635741068593274/map/QMt9QSs3aPcfeUPT9dm9uc';
+const PARR = {
+  encamp:  { nom: 'Encamp', dir: join(ARREL, 'data', 'cadastre'),
+             visor: 'https://citymap.tecnogeows.com/user/100963635741068593274/map/QMt9QSs3aPcfeUPT9dm9uc',
+             font: "Comú d'Encamp, cadastre (visor de cadastre de comuencamp.ad)" },
+  ordino:  { nom: 'Ordino', dir: join(ARREL, 'data', 'ordino', 'cadastre'),
+             visor: 'https://citymap.tecnogeows.com/user/100787719185501516655/map/5ugkge9p2BZdzGnmvKtyGM',
+             font: "Comú d'Ordino, cadastre (visor de cadastre del Comú)" },
+  massana: { nom: 'La Massana', dir: join(ARREL, 'data', 'massana', 'cadastre'),
+             visor: 'https://citymap.tecnogeows.com/user/101541732748033251548/map/HoDWdfW73RaK4Pu8b1HuVS',
+             font: "Comú de la Massana, cadastre (visor de cadastre del Comú)" },
+};
+const P = PARR[process.argv.slice(2).find(a => !a.startsWith('--')) || 'encamp'];
+if (!P) throw new Error('Parròquia desconeguda: ' + Object.keys(PARR).join(', '));
+const DIR = P.dir, VISOR = P.visor, FONT = P.font;
 const PROVA = process.argv.includes('--prova');
-const FONT = "Comú d'Encamp, cadastre (visor de cadastre de comuencamp.ad)";
 
 // Cada capa: el fitxer del visor, com es diu aquí, i quins camps se'n guarden (en aquest ordre:
 // el primer, «nom», és el que la web ensenya en passar-hi per sobre).
@@ -64,7 +79,7 @@ function centre(geo) {
 }
 
 // ------------------------------------------------------------------ 1. adreces actuals
-console.log('Obrint el visor de cadastre del Comú…');
+console.log(`Obrint el visor de cadastre de ${P.nom}…`);
 const nav = await chromium.launch();
 const pag = await nav.newPage();
 const adreces = {};
@@ -83,12 +98,14 @@ await nav.close();
 await mkdir(DIR, { recursive: true });
 let estat = {};
 try { estat = JSON.parse(await readFile(join(DIR, 'estat.json'), 'utf8')); } catch { /* primera còpia */ }
-const informe = [`# Cadastre del Comú: canvis (${new Date().toISOString().slice(0, 10)})`, ''];
+const informe = [`# Cadastre de ${P.nom}: canvis (${new Date().toISOString().slice(0, 10)})`, ''];
 const nouEstat = {};
 let algun = false;
 for (const c of CAPES) {
   const url = adreces[c.fitxer];
-  if (!url) { console.log(`  ${c.id}: el visor ja no la té (${c.fitxer})`); informe.push(`- **${c.id}**: ja no és al visor`); continue; }
+  if (!url) {
+    if (!estat[c.id]) continue;                         // aquesta parròquia no la té
+    console.log(`  ${c.id}: el visor ja no la té (${c.fitxer})`); informe.push(`- **${c.id}**: ja no és al visor`); continue; }
   const g = await (await fetch(url)).json();
   await new Promise(r => setTimeout(r, 800));            // al ritme d'una persona, no més
   const feats = (g.features || []).filter(f => f.geometry).map(f => ({
@@ -121,6 +138,6 @@ for (const c of CAPES) {
 if (!PROVA) {
   await writeFile(join(DIR, 'estat.json'), JSON.stringify(nouEstat, null, 1));
   await mkdir(join(ARREL, 'sortida'), { recursive: true });
-  await writeFile(join(ARREL, 'sortida', 'cadastre-canvis.md'), informe.join('\n') + '\n');
+  await writeFile(join(ARREL, 'sortida', `cadastre-canvis${P === PARR.encamp ? '' : '-' + process.argv.slice(2).find(a => !a.startsWith('--'))}.md`), informe.join('\n') + '\n');
 }
-console.log(algun ? '\nHi ha canvis: mira sortida/cadastre-canvis.md' : '\nCap canvi respecte de la còpia anterior.');
+console.log(algun ? '\nHi ha canvis: mira el resum a sortida/' : '\nCap canvi respecte de la còpia anterior.');
