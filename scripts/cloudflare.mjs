@@ -8,6 +8,7 @@
 // /encamp/ua/X dona ua/X.html, i les redireccions i capçaleres van a _redirects i _headers.
 import { cp, mkdir, readFile, writeFile, readdir, stat, rm } from 'node:fs/promises';
 import { join } from 'node:path';
+import { PARROQUIES, generaParroquia } from './parroquies.mjs';
 
 const ARREL = new URL('..', import.meta.url).pathname;
 const PUB = join(ARREL, 'public'), DIST = join(ARREL, 'dist'), ENC = join(DIST, 'encamp');
@@ -68,9 +69,20 @@ const logo = (await readFile(join(MARCA, 'logo.svg'), 'utf8'))
   .replace('<path fill="#5e6063" ', '<path class="l-lema" fill="#5e6063" ');
 const dades = JSON.parse(await readFile(join(PUB, 'data.json'), 'utf8'));
 const nUA = (dades.ua || dades.unitats || []).length || 397;
+// 3b. les parròquies que de moment només tenen el cadastre (scripts/parroquies.mjs)
+const plantilla = await readFile(join(ENC, 'index.html'), 'utf8');
+const fets = {};
+for (const P of PARROQUIES) {
+  const r = await generaParroquia(P, { ARREL, DIST, SITE, plantilla, encampData: dades,
+    appFitxers: [join(PUB, 'app.js'), join(PUB, 'app.css'), ...['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'].map(f => join(MARCA, f))] });
+  fets[P.nom] = r;
+  console.log(`  ${P.nom}: ${r.parcelles} parcel·les i ${r.edificis} edificis`);
+}
+const cad = n => fets[n] ? [`/${fets[n].id}/`, `Cadastre · ${fets[n].parcelles.toLocaleString('ca')} parcel·les`] : [];
 const PARR = [
-  ['Canillo'], ['Encamp', '/encamp/', `POUPE 2019 · ${nUA} unitats d'actuació`], ['Ordino'], ['La Massana'],
-  ['Andorra la Vella'], ['Sant Julià de Lòria'], ['Escaldes-Engordany']];
+  ['Canillo'], ['Encamp', '/encamp/', `POUPE 2019 · ${nUA} unitats d'actuació`], ['Ordino', ...cad('Ordino')],
+  ['La Massana', ...cad('La Massana')], ['Andorra la Vella', ...cad('Andorra la Vella')],
+  ['Sant Julià de Lòria'], ['Escaldes-Engordany']];
 const DESC = "Urbacad: el pla urbanístic (POUP) i el cadastre de les parròquies d'Andorra, en llenguatge planer. " +
   "Què diu el pla de cada unitat d'actuació i parcel·la, amb el plànol, les fitxes i la norma.";
 await writeFile(join(DIST, 'index.html'), `<!doctype html>
@@ -179,6 +191,7 @@ await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <sitemap><loc>${SITE}/sitemap-arrel.xml</loc></sitemap>
 <sitemap><loc>${SITE}/encamp/sitemap.xml</loc></sitemap>
+${Object.values(fets).map(r => `<sitemap><loc>${SITE}/${r.id}/sitemap.xml</loc></sitemap>`).join('\n')}
 </sitemapindex>
 `);
 await writeFile(join(DIST, 'robots.txt'), `User-agent: *

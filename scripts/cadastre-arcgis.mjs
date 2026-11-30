@@ -71,7 +71,8 @@ for (const c of CAPES) {
     brut.push(...(g.features || []));
     await espera(400);                                    // al ritme d'una persona, no més
   }
-  const feats = brut.filter(f => f.geometry && !f.properties.DATA_BAIXA && !(c.fora && c.fora(f.properties))).map(f => ({
+  const valida = g => JSON.stringify(g.coordinates || null).indexOf('null') < 0;
+  const feats = brut.filter(f => f.geometry && valida(f.geometry) && !f.properties.DATA_BAIXA && !(c.fora && c.fora(f.properties))).map(f => ({
     type: 'Feature', properties: Object.fromEntries(Object.entries(c.camps(f.properties)).filter(([, v]) => v)),
     geometry: { type: f.geometry.type, coordinates: arrod(f.geometry.coordinates) }, _k: String(c.clau(f.properties)) }));
   const ara = Object.fromEntries(feats.map(f => [f._k, hash([f.properties, f.geometry])]));
