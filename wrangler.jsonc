@@ -1,0 +1,15 @@
+// urbacad.ad a Cloudflare: una web estàtica (sense codi de servidor), generada a dist/ per
+// «npm run build:cf». Vegeu scripts/cloudflare.mjs.
+{
+  "name": "urbacad",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "urbacad.ad", "custom_domain": true },
+    { "pattern": "www.urbacad.ad", "custom_domain": true }
+  ]
+}

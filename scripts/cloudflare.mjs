@@ -1,0 +1,211 @@
+// Munta la web d'urbacad.ad (Cloudflare) a dist/:
+//   dist/              la portada d'Urbacad: totes les parròquies
+//   dist/encamp/       el POUP d'Encamp, el mateix que es publica a poupencamp.site
+//
+// S'executa després de build-data.mjs generat amb SITE_URL=https://urbacad.ad/encamp
+// (npm run build:cf ho fa tot). public/ queda com sempre per a Vercel; aquí només es copia
+// i s'hi canvia la marca. Cloudflare serveix els fitxers tal com són (wrangler.jsonc):
+// /encamp/ua/X dona ua/X.html, i les redireccions i capçaleres van a _redirects i _headers.
+import { cp, mkdir, readFile, writeFile, readdir, stat, rm } from 'node:fs/promises';
+import { join } from 'node:path';
+
+const ARREL = new URL('..', import.meta.url).pathname;
+const PUB = join(ARREL, 'public'), DIST = join(ARREL, 'dist'), ENC = join(DIST, 'encamp');
+const MARCA = join(ARREL, 'static/urbacad');
+const SITE = 'https://urbacad.ad';
+const MAX = 25 * 1024 * 1024;        // Cloudflare no serveix fitxers de més de 25 MiB
+const VELL = 'https://www.poupencamp.site';
+
+const html = await readFile(join(PUB, 'index.html'), 'utf8');
+if (!html.includes('<base href="/encamp/">'))
+  throw new Error('public/ no està generat per a /encamp: cal SITE_URL=https://urbacad.ad/encamp node scripts/build-data.mjs');
+
+await rm(DIST, { recursive: true, force: true });
+await mkdir(ENC, { recursive: true });
+
+// 1. Encamp: tot public/, menys el que només té sentit a l'arrel d'un domini
+const fora = new Set(['robots.txt']);
+const grans = [];
+await cp(PUB, ENC, { recursive: true, filter: async src => {
+  const nom = src.slice(PUB.length + 1);
+  if (fora.has(nom) || /^google[^/]*\.html$/.test(nom)) return false;
+  const s = await stat(src);
+  if (s.isFile() && s.size > MAX) { grans.push(nom); return false; }
+  return true;
+} });
+
+// 2. la marca: la capçalera diu «Urbacad · Encamp», el menú porta a totes les parròquies
+const simbol = (await readFile(join(MARCA, 'simbol.svg'), 'utf8'))
+  .replace('<svg ', '<svg class="logo-u" aria-hidden="true" ');
+const estil = '<style>.brand .logo-u{height:26px;width:auto;flex:none;margin-right:5px;align-self:center}</style>';
+const marca = h => h
+  .replace(/<a class="brand" href="\.\/">[\s\S]*?<\/a>/, `<a class="brand" href="./">${simbol}<span>Urbacad <small>Encamp</small></span></a>`)
+  .replace('<h2>Anar a</h2>', `<h2>Anar a</h2>
+    <a class="gran" href="/">Totes les parròquies<span>Urbacad: urbanisme i cadastre d'Andorra</span></a>`)
+  .replace('<b>POUP Encamp</b>', '<b>Urbacad · Encamp</b>')
+  .replace('<meta property="og:site_name" content="POUP Encamp">', '<meta property="og:site_name" content="Urbacad">')
+  .replace('</head>', estil + '\n</head>');
+let n = 0;
+async function recorre(dir) {
+  for (const e of await readdir(dir, { withFileTypes: true })) {
+    const p = join(dir, e.name);
+    if (e.isDirectory()) { if (!/^(fitxes|planols|capes|figures|colors|annex04)$/.test(e.name)) await recorre(p); }
+    else if (e.name.endsWith('.html')) {
+      const h = await readFile(p, 'utf8'), m = marca(h);
+      if (m !== h) { await writeFile(p, m); n++; }
+    }
+  }
+}
+await recorre(ENC);
+
+// 3. la portada d'Urbacad
+for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'og.jpg'])
+  await cp(join(MARCA, f), join(DIST, f));
+await cp(join(MARCA, 'simbol.svg'), join(DIST, 'urbacad.svg'));
+const dades = JSON.parse(await readFile(join(PUB, 'data.json'), 'utf8'));
+const nUA = (dades.ua || dades.unitats || []).length || 397;
+const PARR = [
+  ['Canillo'], ['Encamp', '/encamp/', `POUPE 2019 · ${nUA} unitats d'actuació`], ['Ordino'], ['La Massana'],
+  ['Andorra la Vella'], ['Sant Julià de Lòria'], ['Escaldes-Engordany']];
+const DESC = "Urbacad: el pla urbanístic (POUP) i el cadastre de les parròquies d'Andorra, en llenguatge planer. " +
+  "Què diu el pla de cada unitat d'actuació i parcel·la, amb el plànol, les fitxes i la norma.";
+await writeFile(join(DIST, 'index.html'), `<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urbacad · Urbanisme i cadastre d'Andorra: el POUP de cada parròquia</title>
+<meta name="description" content="${DESC}">
+<link rel="canonical" href="${SITE}/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Urbacad">
+<meta property="og:locale" content="ca_AD">
+<meta property="og:title" content="Urbacad · Urbanisme i cadastre d'Andorra">
+<meta property="og:description" content="${DESC}">
+<meta property="og:url" content="${SITE}/">
+<meta property="og:image" content="${SITE}/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "50c212e29eb14acda169a855d994416b"}'></script>
+<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Urbacad',
+  url: SITE + '/', inLanguage: 'ca', description: DESC }).replace(/</g, '\\u003c')}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap">
+<style>
+:root{--ground:#F6F8FA;--paper:#FFFFFF;--ink:#0D1B33;--ink-2:#4A5568;--ink-3:#7A8494;--line:#E1E6EC;
+  --blau:#1F71B8;--cian:#1FB9D7;--blau-s:#E6F1FA}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ground:#0E1420;--paper:#161E2C;--ink:#E8EDF5;
+  --ink-2:#B3BCCB;--ink-3:#8590A2;--line:#273246;--blau:#7DB8EC;--cian:#5FD3EA;--blau-s:#15263B}}
+:root[data-theme="dark"]{--ground:#0E1420;--paper:#161E2C;--ink:#E8EDF5;--ink-2:#B3BCCB;--ink-3:#8590A2;--line:#273246;
+  --blau:#7DB8EC;--cian:#5FD3EA;--blau-s:#15263B}
+*{box-sizing:border-box;margin:0}
+body{background:var(--ground);color:var(--ink);font:16px/1.55 Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header{padding:48px 0 28px;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.logo{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.logo svg{width:150px;height:auto}
+.logo h1{font-size:44px;line-height:1;font-weight:700;letter-spacing:-.03em}
+.logo h1 b{color:var(--blau);font-weight:700}
+.lema{font-size:15px;font-weight:600;letter-spacing:.02em;color:var(--ink-2)}
+.intro{font-size:18px;color:var(--ink-2);max-width:60ch}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin:28px 0 12px}
+.parr{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.parr li>*{display:block;height:100%;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--paper);
+  text-decoration:none;color:inherit}
+.parr b{display:block;font-size:18px;letter-spacing:-.01em}
+.parr span{font-size:13.5px;color:var(--ink-3)}
+.parr a{border-color:var(--blau);box-shadow:0 1px 2px rgba(13,27,51,.05),0 12px 26px -16px rgba(31,113,184,.5)}
+.parr a b{color:var(--blau)}
+.parr a span{color:var(--ink-2)}
+.parr a:hover{background:var(--blau-s)}
+.parr div{opacity:.72}
+footer{margin:56px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3)}
+footer p{margin:0 0 6px;max-width:80ch}
+footer .autor{margin-top:18px}
+footer .autor a{display:inline-flex;align-items:center;gap:6px;color:var(--ink-3);font-size:11.5px;font-weight:600;text-decoration:none}
+footer .autor a:hover{text-decoration:underline}
+@media (max-width:560px){.logo svg{width:110px}.logo h1{font-size:34px}.intro{font-size:16.5px}header{padding-top:32px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">${simbol.replace('class="logo-u" ', '')}<h1>Urba<b>cad</b></h1></div>
+  <p class="lema">ANDORRA&nbsp;&nbsp;|&nbsp;&nbsp;Urbanisme i cadastre</p>
+  <p class="intro">El pla urbanístic de cada parròquia (el POUP) i el cadastre, junts i en llenguatge planer:
+  què diu el pla de cada unitat d'actuació i de cada parcel·la, amb el plànol, la fitxa i l'article de la norma.</p>
+</header>
+<main>
+<h2>Tria la parròquia</h2>
+<ul class="parr">
+${PARR.map(([nom, url, txt]) => url
+  ? `<li><a href="${url}"><b>${nom}</b><span>${txt}</span></a></li>`
+  : `<li><div><b>${nom}</b><span>Properament</span></div></li>`).join('\n')}
+</ul>
+</main>
+<footer>
+  <p><strong>Web independent, feta a títol particular. No és una web oficial ni té cap valor administratiu: no substitueix
+  cap certificat urbanístic ni cap consulta oficial. Pot contenir errors i no s'assumeix cap responsabilitat per l'ús que se'n faci.</strong></p>
+  <p>Dades dels plans d'ordenació i urbanisme parroquials publicats al BOPA i dels cadastres dels comuns.</p>
+  <p class="autor"><a href="https://jordibabi.com" rel="author"><svg viewBox="0 0 64 64" width="18" height="18" aria-hidden="true">
+    <circle cx="32" cy="32" r="32" fill="#f2b84b"/><text x="32" y="33" text-anchor="middle" dominant-baseline="central"
+    font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" letter-spacing="-1" fill="#1a1405">JB</text></svg>jordibabi.com</a></p>
+</footer>
+</div>
+</body>
+</html>
+`);
+
+await writeFile(join(DIST, '404.html'), `<!doctype html><html lang="ca"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>No trobat · Urbacad</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="robots" content="noindex">
+<style>body{margin:0;background:#F6F8FA;color:#0D1B33;font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:64px 16px}a{color:#1F71B8}</style></head>
+<body><main><h1>Aquesta pàgina no existeix</h1><p>Potser l'adreça és antiga o té un error.</p>
+<p><a href="/">Urbacad: totes les parròquies</a> · <a href="/encamp/">POUP d'Encamp</a></p></main></body></html>
+`);
+
+// 4. cercadors: el sitemap de l'arrel apunta al de cada parròquia
+await writeFile(join(DIST, 'sitemap-arrel.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE}/</loc><priority>1.0</priority></url></urlset>
+`);
+await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<sitemap><loc>${SITE}/sitemap-arrel.xml</loc></sitemap>
+<sitemap><loc>${SITE}/encamp/sitemap.xml</loc></sitemap>
+</sitemapindex>
+`);
+await writeFile(join(DIST, 'robots.txt'), `User-agent: *
+Allow: /
+Disallow: /encamp/recintes.html
+
+Sitemap: ${SITE}/sitemap.xml
+`);
+
+// 5. redireccions: les adreces antigues de les unitats (les mateixes que vercel.json), les de
+//    poupencamp.site escrites sobre urbacad.ad, i els fitxers massa grans, a la còpia de Vercel
+const vercel = JSON.parse(await readFile(join(ARREL, 'vercel.json'), 'utf8'));
+const red = vercel.redirects.filter(r => !r.has && r.source.startsWith('/ua/'))
+  .map(r => `/encamp${r.source} /encamp${r.destination} 301`);
+red.push(...grans.map(g => `/encamp/${g} ${VELL}/${g} 302`));
+red.push('/ua/* /encamp/ua/:splat 301', '/explora /encamp/explora 301', '/esquema.html /encamp/esquema.html 301');
+await writeFile(join(DIST, '_redirects'), red.join('\n') + '\n');
+
+await writeFile(join(DIST, '_headers'), `/encamp/planols/*
+  Cache-Control: public, max-age=31536000, immutable
+/encamp/capes/*
+  Cache-Control: public, max-age=31536000, immutable
+/encamp/app.*
+  Cache-Control: public, max-age=31536000, immutable
+/encamp/fitxes/*
+  Cache-Control: public, max-age=86400
+  Content-Disposition: inline
+/encamp/data.json
+  Cache-Control: public, max-age=0, must-revalidate
+`);
+
+console.log(`dist/: portada d'Urbacad i ${n} pàgines d'Encamp amb la marca` +
+  (grans.length ? ` · fora per mida (enllaçats a ${VELL}): ${grans.join(', ')}` : ''));
