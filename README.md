@@ -156,7 +156,7 @@ protegits). Tot es calcula al navegador a partir de `data.json` (funció `dadesE
 
 ## Convenis urbanístics
 
-El volum XI del POUPE (convenis entre el Comú i les propietats) és a `public/fitxes/volum-XI-convenis.pdf`.
+El volum XI del POUPE (convenis entre el Comú i les propietats) és a `public/fitxes/`, un PDF per conveni (`conveni-CV01.pdf`…), perquè Cloudflare no serveix fitxers de més de 25 MiB i el volum sencer en fa 27.
 Al full, la pestanya **`convenis`** en porta una fila per conveni: títol (pel lloc, no pels noms de
 les persones), data, de què tracta, les unitats que afecta (`id_ua` separats per `;`), el document i
 les pàgines. Cada fitxa afectada en mostra un apartat amb l'enllaç a la pàgina del volum, i «Explora

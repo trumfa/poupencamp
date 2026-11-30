@@ -57,7 +57,7 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/:path((?!fitxes/volum-XI-convenis\\.pdf$|google7b9eca55de2443db\\.html$).*)",
+      "source": "/:path((?!google7b9eca55de2443db\\.html$).*)",
       "has": [
         {
           "type": "host",
@@ -68,7 +68,7 @@
       "permanent": true
     },
     {
-      "source": "/:path((?!fitxes/volum-XI-convenis\\.pdf$|google7b9eca55de2443db\\.html$).*)",
+      "source": "/:path((?!google7b9eca55de2443db\\.html$).*)",
       "has": [
         {
           "type": "host",
@@ -79,7 +79,7 @@
       "permanent": true
     },
     {
-      "source": "/:path((?!fitxes/volum-XI-convenis\\.pdf$|google7b9eca55de2443db\\.html$).*)",
+      "source": "/:path((?!google7b9eca55de2443db\\.html$).*)",
       "has": [
         {
           "type": "host",
