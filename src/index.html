@@ -529,11 +529,14 @@ details.glos summary::before{content:'+ ';color:var(--ink-3)}
 details.glos[open] summary::before{content:'− '}
 footer{margin:40px 0 56px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3)}
 footer p{margin:0 0 6px;max-width:64ch}
+footer .autor a{display:inline-flex;align-items:center;gap:8px;color:var(--ink-2);font-weight:600;text-decoration:none}
+footer .autor a:hover{text-decoration:underline}
+footer .autor svg{flex:none}
 /* a l'ordinador, l'avís a l'esquerra i els crèdits i l'enllaç a la dreta, a tota l'amplada */
 @media (min-width:900px){
   footer{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:56px;align-items:start}
   footer p{max-width:none}
-  footer p:first-child{grid-row:span 3;margin:0}
+  footer p:first-child{grid-row:span 4;margin:0}
 }
 /* el plànol gran, flotant */
 dialog.lupa{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);width:auto;
@@ -750,12 +753,7 @@ function vistaLlista(){
         </svg><span>${esc(T.mapa_promesa)}</span>
       </div>`}
     </div>
-    <footer>
-      <p><strong>${esc(T.avis_legal)}</strong></p>
-      <p>${esc(T.peu_credits)}</p>
-      <p><a href="esquema.html">Qui regula què</a> — quin nivell del pla decideix cada paràmetre,
-        amb el text de l'article.</p>
-    </footer>`;
+    ${htmlPeu()}`;
 
   arrencaPla();
 
@@ -1899,12 +1897,7 @@ function vistaUA(id, mantenirScroll){
     </details>
     </div></div>
     </div>
-    <footer>
-      <p><strong>${esc(T.avis_legal)}</strong></p>
-      <p>${esc(T.peu_credits)}</p>
-      <p><a href="esquema.html">Qui regula què</a> — quin nivell del pla decideix cada paràmetre,
-        amb el text de l'article.</p>
-    </footer>`;
+    ${htmlPeu()}`;
 
   // la miniatura obre el plànol gran en una finestra flotant
   const mini = document.getElementById('mini-planol');
@@ -2216,12 +2209,7 @@ function vistaExplora(){
           surten a la llista però no al plànol.</p>
       </div>
     </div>
-    <footer>
-      <p><strong>${esc(T.avis_legal)}</strong></p>
-      <p>${esc(T.peu_credits)}</p>
-      <p><a href="esquema.html">Qui regula què</a> — quin nivell del pla decideix cada paràmetre,
-        amb el text de l'article.</p>
-    </footer>`;
+    ${htmlPeu()}`;
   arrencaPla();
   document.getElementById('x-pinta').addEventListener('change', e => { XF.pinta = e.target.value; aplicaExplora(); });
   app.querySelectorAll('.x-vals input').forEach(inp => inp.addEventListener('change', () => {
@@ -2331,6 +2319,19 @@ document.addEventListener('click', e => {
 
 /* La finestra flotant, per al plànol de la fitxa i per a les figures de l'annex.
    Si la imatge no hi és, val més dir-ho que deixar-hi una icona trencada. */
+// el peu de totes les vistes: l'avís, els crèdits i l'autor (jordibabi.com)
+function htmlPeu(){
+  return `<footer>
+      <p><strong>${esc(T.avis_legal)}</strong></p>
+      <p>${esc(T.peu_credits)}</p>
+      <p><a href="esquema.html">Qui regula què</a> — quin nivell del pla decideix cada paràmetre,
+        amb el text de l'article.</p>
+      <p class="autor"><a href="https://jordibabi.com" rel="author"><svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true">
+        <circle cx="32" cy="32" r="32" fill="#f2b84b"/><text x="32" y="33" text-anchor="middle" dominant-baseline="central"
+        font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" letter-spacing="-1" fill="#1a1405">JB</text></svg>jordibabi.com</a></p>
+    </footer>`;
+}
+
 function obreLupa(url, peu, alt){
   const d = document.getElementById('lupa');
   if (!d) return;
