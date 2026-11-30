@@ -2030,7 +2030,13 @@ const USOS = [
   ['rural', 'Rural', /\brural\b/i],
   ['industrial', 'Industrial', /industrial/i],
   ['energetic', 'Energètic', /energètic/i],
-  ['equipaments', 'Equipaments', /equipament/i],
+  ['terciari', 'Activitats terciàries', /terciari/i],
+  ['primari', 'Agrícola, ramader, forestal', /primari/i],
+  ['proteccio', 'Protecció i espais naturals', /protecci/i],
+  ['refugi', 'Refugi', /refugi/i],
+  ['abocador', 'Abocador', /abocador/i],
+  ['telecom', 'Antenes i telecomunicacions', /antenes/i],
+  ['equipaments', 'Equipaments i serveis tècnics', /equipament/i],
 ];
 const nombre = t => { const m = String(t || '').match(/(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)/); return m ? parseFloat(m[1].replace(/\./g, '').replace(',', '.')) : null; };
 const fontClau = c => (D.valors[c] ? c : (String(c).match(/^\d+/) || [''])[0]);
@@ -2058,7 +2064,9 @@ function dadesExplora(){
     const um = S(p.um);
     const usos = Array.isArray(p.us) ? new Set(p.us.map(S).filter(k => k !== 'discoteques')) : null;
     const ux = (p.ux || []).map(S).join(' ');
-    const excl = um === 'propis' ? 'propis' : !um ? '' : /habitatge/.test(ux) ? 'habitatge' : /discot/.test(ux) ? 'discoteques' : ux ? 'altres' : 'cap';
+    // només per a les fitxes que parteixen dels usos de la subzona (o en donen la llista): les
+    // àrees diferenciades fixen els seus usos i no n'exclouen cap, i no entren en aquest filtre
+    const excl = um === 'propis' || !um ? '' : /habitatge/.test(ux) ? 'habitatge' : /discot/.test(ux) ? 'discoteques' : ux ? 'altres' : 'cap';
     const av = (p.av || []).map(a => S(a.x));
     return { cls: S(p.cls), zs, szs, alc, alcTxt: ia ? 's' : '', coefs, sostre: !!p.edif, pmins, ocups, gest,
       usos, excl, tf: S(p.tf) || S(u.tf), sup: nombre(p.sup),
@@ -2093,8 +2101,8 @@ const DIMS = [
   { id: 'usos', nom: 'Usos admesos', ord: false, filtreSol: true, tots: true, vals: p => p.usos ? [...p.usos] : [],
     nomV: v => (USOS.find(u => u[0] === v) || [, v])[1], ordre: USOS.map(u => u[0]) },
   { id: 'excl', nom: 'Usos que exclou la fitxa', ord: false, filtreSol: true, vals: p => [p.excl].filter(Boolean),
-    nomV: v => ({ cap: 'Cap', discoteques: 'Discoteques', habitatge: 'Habitatge (i discoteques)', propis: 'La fitxa fixa els seus usos', altres: 'Altres' })[v],
-    ordre: ['cap', 'discoteques', 'habitatge', 'propis', 'altres'] },
+    nomV: v => ({ cap: 'Cap: tots els usos de la subzona', discoteques: 'Discoteques', habitatge: 'Habitatge i discoteques', altres: 'Altres' })[v],
+    ordre: ['discoteques', 'habitatge', 'cap', 'altres'] },
   { id: 'marca', nom: 'Altres', ord: false, filtreSol: true, vals: p => [p.mod ? 'mod' : '', p.prot ? 'prot' : '', p.conv ? 'conv' : ''].filter(Boolean),
     nomV: v => ({ mod: 'Fitxa modificada', prot: 'Amb béns protegits', conv: 'Amb conveni urbanístic' })[v], ordre: ['conv', 'mod', 'prot'] },
 ];
