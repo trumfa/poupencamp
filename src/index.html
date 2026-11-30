@@ -529,7 +529,8 @@ details.glos summary::before{content:'+ ';color:var(--ink-3)}
 details.glos[open] summary::before{content:'− '}
 footer{margin:40px 0 56px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3)}
 footer p{margin:0 0 6px;max-width:64ch}
-footer .autor a{display:inline-flex;align-items:center;gap:8px;color:var(--ink-2);font-weight:600;text-decoration:none}
+footer .autor{margin-top:18px}
+footer .autor a{display:inline-flex;align-items:center;gap:6px;color:var(--ink-3);font-size:11.5px;font-weight:600;text-decoration:none}
 footer .autor a:hover{text-decoration:underline}
 footer .autor svg{flex:none}
 /* a l'ordinador, l'avís a l'esquerra i els crèdits i l'enllaç a la dreta, a tota l'amplada */
@@ -2326,7 +2327,7 @@ function htmlPeu(){
       <p>${esc(T.peu_credits)}</p>
       <p><a href="esquema.html">Qui regula què</a> — quin nivell del pla decideix cada paràmetre,
         amb el text de l'article.</p>
-      <p class="autor"><a href="https://jordibabi.com" rel="author"><svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true">
+      <p class="autor"><a href="https://jordibabi.com" rel="author"><svg viewBox="0 0 64 64" width="18" height="18" aria-hidden="true">
         <circle cx="32" cy="32" r="32" fill="#f2b84b"/><text x="32" y="33" text-anchor="middle" dominant-baseline="central"
         font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" letter-spacing="-1" fill="#1a1405">JB</text></svg>jordibabi.com</a></p>
     </footer>`;
