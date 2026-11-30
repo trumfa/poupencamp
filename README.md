@@ -654,3 +654,19 @@ l'extracció i no afecten res.
 - **Revisar els textos planers.** A `valors_public` i `claus_public` la majoria de files encara
   tenen `revisat = NO`: són redaccions fetes llegint la norma, però sense validar una per una.
   Cada frase corregida es propaga a totes les unitats que fan servir aquella clau.
+
+## urbacad.ad (Cloudflare)
+
+La mateixa web es publica també a **urbacad.ad**, amb Encamp a `urbacad.ad/encamp` i una portada
+per a totes les parròquies. `npm run build:cf` la genera a `dist/`:
+
+1. `build-data.mjs` amb `SITE_URL=https://urbacad.ad/encamp`: totes les pàgines porten
+   `<base href="/encamp/">` i els enllaços canònics a urbacad.ad. Els enllaços interns són
+   relatius, i la SPA treu i posa el prefix (`BASE`) a l'adreça.
+2. `scripts/cloudflare.mjs` copia `public/` a `dist/encamp/`, hi posa la marca d'Urbacad
+   (`static/urbacad/`), escriu la portada, el 404, el sitemap, el robots.txt, `_redirects`
+   (les adreces antigues de les unitats) i `_headers`.
+
+Cloudflare (Workers Builds, connectat a GitHub) executa `npm run build:cf` i `npx wrangler deploy`
+amb `wrangler.jsonc`. Cloudflare no serveix fitxers de més de 25 MiB: els que en passen es
+deixen fora i `_redirects` els envia a la còpia de poupencamp.site.

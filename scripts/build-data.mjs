@@ -193,7 +193,10 @@ const cfg = Object.fromEntries(C.config.map(r => [r.clau, r.valor]));
 // El domini on viu la web: per defecte www.poupencamp.site, però es pot sobreescriure amb
 // una fila «site_url» a la pestanya config si mai es canvia de domini —
 // afecta el sitemap, el robots.txt i les etiquetes canonical/OG de cada pàgina.
-const SITE_URL = (cfg.site_url || 'https://www.poupencamp.site').replace(/\/+$/, '');
+// Per a urbacad.ad, la mateixa web es genera dins de /encamp: SITE_URL=https://urbacad.ad/encamp
+// (vegeu scripts/cloudflare.mjs). El camí del domini (BASE) va al <base href> de cada pàgina.
+const SITE_URL = (process.env.SITE_URL || cfg.site_url || 'https://www.poupencamp.site').replace(/\/+$/, '');
+const BASE = new URL(SITE_URL).pathname.replace(/\/+$/, '');
 cfg.site_url = SITE_URL;
 
 // Interruptor de publicació: mentre s'entra una modificació al full, una fila
@@ -801,7 +804,7 @@ if (mapa) {
                    m: Number(c.ordre_menu) || Number(c.ordre) || 50,
                    a: String(c.amb_capa || '').split(/[;,]/).map(t => t.trim()).filter(Boolean),
                    k: c.clicable !== 'NO', f: c.font || '', e: c.etiquetes === 'lluny' ? 'lluny' : c.etiquetes === 'SÍ',
-                   u: `/capes/${c.id_capa}.json?v=${v}` });
+                   u: `capes/${c.id_capa}.json?v=${v}` });
       console.log(`  capa «${c.nom_public || c.id_capa}»: ${f.length} formes`
         + ` · ${Math.round(JSON.stringify(f).length / 1024)} KB`);
     } catch (e) {
@@ -832,7 +835,7 @@ if (mapa) {
     const cos = JSON.stringify(cerca);
     await mkdir(ARREL + 'public/capes', { recursive: true });
     await writeFile(ARREL + 'public/capes/cerca.json', cos);
-    mapa.cerca = `/capes/cerca.json?v=${createHash('sha1').update(cos).digest('hex').slice(0, 8)}`;
+    mapa.cerca = `capes/cerca.json?v=${createHash('sha1').update(cos).digest('hex').slice(0, 8)}`;
     console.log(`Cercador: ${cerca.length} elements de les capes · ${Math.round(cos.length / 1024)} KB`);
   }
   if (capes.length) console.log(`Capes: ${capes.length} damunt del plànol`);
@@ -896,7 +899,7 @@ console.log(`Sitemap: ${UA.length + 3} URL a public/sitemap.xml`);
 // src/*.html són només el cos de la pàgina; aquí els emboliquem en un document complet.
 // Les primeres línies (<title>, <link> de tipografies, <style>) van al <head>.
 // Com que és una SPA amb rutes per camí (/ua/xxx) servides totes pel mateix fitxer
-// (vegeu vercel.json), <base href="/"> fa que qualsevol ruta relativa —planols/,
+// (vegeu vercel.json), <base href="${BASE}/"> fa que qualsevol ruta relativa —planols/,
 // figures/, colors/, annex04/, data.json…— es resolgui sempre des de l'arrel, tant
 // se val a quina profunditat estigui la URL que ha demanat el navegador.
 const embolcalla = (brut, desc, desti = '/') => {
@@ -914,15 +917,15 @@ const embolcalla = (brut, desc, desti = '/') => {
 <html lang="ca">
 <head>
 <meta charset="utf-8">
-<base href="/">
+<base href="${BASE}/">
 <meta name="google-site-verification" content="${GSC}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="${desc}" id="meta-desc">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="${url}" id="canonical">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#FFFFFF">
 <!-- Cloudflare Web Analytics: visites sense galetes ni dades personals (es consulta al tauler de Cloudflare) -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "50c212e29eb14acda169a855d994416b"}'></script>
@@ -958,12 +961,12 @@ let doc = embolcalla(await readFile(ARREL + 'src/index.html', 'utf8'), DESC_INIC
   const css = doc.match(/<style>\n([\s\S]*?)<\/style>/);          // l'estil gran (el petit va en una línia)
   if (css) {
     await writeFile(ARREL + 'public/app.css', css[1]);
-    doc = doc.replace(css[0], () => `<link rel="stylesheet" href="/app.css?v=${ver(css[1])}">`);
+    doc = doc.replace(css[0], () => `<link rel="stylesheet" href="app.css?v=${ver(css[1])}">`);
   }
   const js = doc.match(/<script>\n([\s\S]*?)<\/script>\n\s*<\/body>/);
   if (js) {
     await writeFile(ARREL + 'public/app.js', js[1]);
-    doc = doc.replace(js[0], () => `<script src="/app.js?v=${ver(js[1])}"></script>\n</body>`);
+    doc = doc.replace(js[0], () => `<script src="app.js?v=${ver(js[1])}"></script>\n</body>`);
   }
 }
 
@@ -1011,8 +1014,8 @@ de la parròquia: el plànol hi porta i diu quina part del Pla d'Ordenació i Ur
 (POUPE) s'hi aplica: les normes urbanístiques, la classificació del sòl, les zones i
 subzones i els paràmetres d'edificació de cada unitat.</p>
 <h2>Unitats d'actuació</h2>
-<ul>${llistaUA.map(u => `<li><a href="/ua/${encodeURIComponent(u.id)}">${escH(u.n)}</a></li>`).join('')}</ul>
-<p><a href="/esquema.html">Qui regula què</a>: quin nivell del pla decideix cada paràmetre.</p>`;
+<ul>${llistaUA.map(u => `<li><a href="ua/${encodeURIComponent(u.id)}">${escH(u.n)}</a></li>`).join('')}</ul>
+<p><a href="esquema.html">Qui regula què</a>: quin nivell del pla decideix cada paràmetre.</p>`;
 await writeFile(ARREL + 'public/index.html', pagina({
   titol: "POUPE Encamp · Pla urbanístic d'Encamp: unitats d'actuació i cadastre",
   desc: DESC_INICI, cami: '/', img: 'og.jpg',
@@ -1029,7 +1032,7 @@ await writeFile(ARREL + 'public/explora.html', pagina({
   ld: ldJson({ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Explora el POUPE', url: SITE_URL + '/explora', inLanguage: 'ca' }),
   cos: `<h1>Explora el pla</h1><p>Un plànol d'Encamp que pinta les unitats d'actuació del POUPE segons
 l'alçada màxima, la classificació del sòl, la zona, el coeficient d'edificabilitat, la gestió, la parcel·la
-mínima, l'ocupació, la superfície o els usos admesos, i que permet filtrar-les.</p><p><a href="/">Tornar al plànol i al cercador</a></p>` }));
+mínima, l'ocupació, la superfície o els usos admesos, i que permet filtrar-les.</p><p><a href="./">Tornar al plànol i al cercador</a></p>` }));
 await mkdir(ARREL + 'public/ua', { recursive: true });
 const planols = new Set(await readdir(ARREL + 'public/planols').catch(() => []));
 for (const u of UA) {
@@ -1055,13 +1058,13 @@ for (const u of UA) {
       { '@type': 'ListItem', position: 1, name: 'POUP Encamp', item: SITE_URL + '/' },
       { '@type': 'ListItem', position: 2, name: u.n, item: SITE_URL + cami }] }] });
   const dl = l => l.map(([e, t]) => `<dt>${escH(e)}</dt><dd>${escH(t)}</dd>`).join('');
-  const cos = `<p><a href="/">← Totes les unitats</a></p>
+  const cos = `<p><a href="./">← Totes les unitats</a></p>
 <h1>${escH(u.n)}</h1>
 <p>Unitat d'actuació del Pla d'Ordenació i Urbanisme Parroquial d'Encamp (POUPE), el pla urbanístic de la parròquia.</p>
 <dl>${cls ? `<dt>Classificació</dt><dd>${escH(cls)}</dd>` : ''}${P.sup ? `<dt>Superfície</dt><dd>${escH(P.sup)} m²</dd>` : ''}${clau ? `<dt>Clau</dt><dd>${escH(clau)}</dd>` : ''}</dl>
 ${res.map(r => `<p>${escH(r)}</p>`).join('\n')}
 ${zones.length ? `<p>Zones i subzones: ${zones.map(z => escH(pv(z.n) && pv(z.n) !== pv(z.c) ? `${pv(z.c)} (${pv(z.n)})` : pv(z.c))).join(', ')}.</p>` : ''}
-${img ? `<p><img src="/${img}" alt="Plànol de la unitat d'actuació ${escH(u.n)}" width="600" loading="lazy"></p>` : ''}
+${img ? `<p><img src="${img}" alt="Plànol de la unitat d'actuació ${escH(u.n)}" width="600" loading="lazy"></p>` : ''}
 ${(u.cv || []).length ? `<h2>Convenis urbanístics</h2>${u.cv.map(i => convenis.find(c => c.i === i)).filter(Boolean).map(c =>
   `<p><b>${escH(c.t)}</b> (${escH(c.d)}): ${escH(c.o)}</p>`).join('')}` : ''}
 ${fitxa.length ? `<h2>El que diu la fitxa</h2><dl>${dl(fitxa)}</dl>` : ''}
