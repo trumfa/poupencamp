@@ -670,3 +670,13 @@ per a totes les parròquies. `npm run build:cf` la genera a `dist/`:
 Cloudflare (Workers Builds, connectat a GitHub) executa `npm run build:cf` i `npx wrangler deploy`
 amb `wrangler.jsonc`. Cloudflare no serveix fitxers de més de 25 MiB: els que en passen es
 deixen fora i `_redirects` els envia a la còpia de poupencamp.site.
+
+## Cadastre de les altres parròquies
+
+- **Ordino i La Massana:** `node scripts/cadastre-comu.mjs ordino` (o `massana`). Fan servir el mateix
+  visor de Tecnogeo que Encamp; les capes es desen a `data/<parròquia>/cadastre/`. Els informes PDF
+  de cada parcel·la i edifici segueixen el patró
+  `https://tecnogeows-documents.s3.amazonaws.com/storage-<parròquia>-ad/{parcel|edif}/<codi>.pdf`.
+- **Andorra la Vella:** `node scripts/cadastre-arcgis.mjs`, del servei ArcGIS obert del Comú
+  (sit.andorralavella.ad). Les observacions no es copien: sovint porten noms de propietaris.
+  L'informe cadastral d'aquest Comú es genera al moment des del seu visor; no té adreça fixa.
