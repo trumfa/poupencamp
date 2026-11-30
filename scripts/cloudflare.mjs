@@ -14,6 +14,8 @@ const ARREL = new URL('..', import.meta.url).pathname;
 const PUB = join(ARREL, 'public'), DIST = join(ARREL, 'dist'), ENC = join(DIST, 'encamp');
 const MARCA = join(ARREL, 'static/urbacad');
 const SITE = 'https://urbacad.ad';
+// Cloudflare Web Analytics: urbacad.ad té el seu propi lloc (el de poupencamp.site és un altre)
+const BEACON_VELL = '50c212e29eb14acda169a855d994416b', BEACON = '17116da1c55144a0851003045ac1b36f';
 const MAX = 25 * 1024 * 1024;        // Cloudflare no serveix fitxers de més de 25 MiB
 const VELL = 'https://www.poupencamp.site';
 
@@ -40,6 +42,7 @@ const simbol = (await readFile(join(MARCA, 'simbol.svg'), 'utf8'))
   .replace('<svg ', '<svg class="logo-u" aria-hidden="true" ');
 const estil = '<style>.brand .logo-u{height:26px;width:auto;flex:none;margin-right:5px;align-self:center}</style>';
 const marca = h => h
+  .replaceAll(BEACON_VELL, BEACON)
   .replace(/<a class="brand" href="\.\/">[\s\S]*?<\/a>/, `<a class="brand" href="./">${simbol}<span>Urbacad <small>Encamp</small></span></a>`)
   .replace('<h2>Anar a</h2>', `<h2>Anar a</h2>
     <a class="gran" href="/">Totes les parròquies<span>Urbacad: urbanisme i cadastre d'Andorra</span></a>`)
@@ -104,7 +107,7 @@ await writeFile(join(DIST, 'index.html'), `<!doctype html>
 <meta property="og:url" content="${SITE}/">
 <meta property="og:image" content="${SITE}/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "50c212e29eb14acda169a855d994416b"}'></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${BEACON}"}'></script>
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Urbacad',
   url: SITE + '/', inLanguage: 'ca', description: DESC }).replace(/</g, '\\u003c')}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -140,9 +143,7 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-
 .parr div{opacity:.72}
 footer{margin:56px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3)}
 footer p{margin:0 0 6px;max-width:80ch}
-footer .autor{margin-top:18px}
-footer .autor a{display:inline-flex;align-items:center;gap:6px;color:var(--ink-3);font-size:11.5px;font-weight:600;text-decoration:none}
-footer .autor a:hover{text-decoration:underline}
+footer .autor{margin-top:18px;line-height:0}
 @media (max-width:560px){.intro{font-size:16.5px}header{padding-top:28px}}
 </style>
 </head>
@@ -165,9 +166,9 @@ ${PARR.map(([nom, url, txt]) => url
   <p><strong>Web independent, feta a títol particular. No és una web oficial ni té cap valor administratiu: no substitueix
   cap certificat urbanístic ni cap consulta oficial. Pot contenir errors i no s'assumeix cap responsabilitat per l'ús que se'n faci.</strong></p>
   <p>Dades dels plans d'ordenació i urbanisme parroquials publicats al BOPA i dels cadastres dels comuns.</p>
-  <p class="autor"><a href="https://jordibabi.com" rel="author"><svg viewBox="0 0 64 64" width="18" height="18" aria-hidden="true">
+  <p class="autor"><svg viewBox="0 0 64 64" width="18" height="18" role="img" aria-label="JB">
     <circle cx="32" cy="32" r="32" fill="#f2b84b"/><text x="32" y="33" text-anchor="middle" dominant-baseline="central"
-    font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" letter-spacing="-1" fill="#1a1405">JB</text></svg>jordibabi.com</a></p>
+    font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" letter-spacing="-1" fill="#1a1405">JB</text></svg></p>
 </footer>
 </div>
 </body>
