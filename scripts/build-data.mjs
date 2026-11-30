@@ -137,20 +137,27 @@ const USOS_DEF = [
   ['habitatge', 'habitatge', /habitatge|unifamiliar|plurifamiliar|plurihabitatge/i],
   ['residencial', 'residencial', /residencial/i], ['hoteler', 'hoteler', /hoteler|hotel\b/i],
   ['oficines', 'oficines', /oficines/i], ['comercial', 'comercial', /comercial/i],
-  ['restauracio', 'restauració', /restauraci/i], ['educatiu', 'educatiu', /educatiu/i],
+  ['restauracio', 'restauració', /restauraci|restaurant|\bbar\b/i], ['educatiu', 'educatiu', /educatiu/i],
   ['cultural', 'cultural', /cultural/i], ['recreatiu', 'recreatiu', /recreatiu/i],
   ['esportiu', 'esportiu', /esportiu/i], ['sanitari', 'sanitari', /(?<!socio)sanitari/i],
   ['sociosanitari', 'sociosanitari', /sociosanitari/i], ['social', 'social', /\bsocial\b/i],
   ['religios', 'religiós', /religi/i], ['magatzem', 'magatzem', /magatzem/i],
-  ['aparcament', 'estacionament i aparcament', /aparcament|estacionament/i],
-  ['tallers', 'tallers de reparació de vehicles', /tallers/i], ['estacions', 'estacions de servei', /estacions de servei/i],
+  ['aparcament', 'estacionament i aparcament', /aparcament|estacionament|garatge/i],
+  ['tallers', 'tallers de reparació de vehicles', /tallers/i], ['estacions', 'estacions de servei', /estacions de servei|gasolinera/i],
   ['rural', 'rural', /\brural\b/i], ['industrial', 'industrial', /industrial/i],
-  ['energetic', 'energètic', /energètic/i], ['equipaments', 'equipaments i serveis tècnics', /equipament|serveis tècnics/i],
+  ['energetic', 'energètic', /energètic/i],
+  // els de les àrees diferenciades del sòl no urbanitzable
+  ['terciari', 'activitats terciàries', /terci[àa]ri/i],
+  ['primari', 'agrícola, ramader, forestal (primari)', /prim[àa]ri|agr[íi]col|ramader|forestal/i],
+  ['proteccio', 'protecció i espais naturals', /protecci|espais naturals/i],
+  ['refugi', 'refugi', /refugi/i], ['abocador', 'abocador', /abocador/i],
+  ['telecom', 'antenes i telecomunicacions', /antenes|telecomunicaci/i],
+  ['equipaments', 'equipaments i serveis tècnics', /equipament|serveis tècnics/i],
   ['discoteques', 'discoteques', /discot/i],
 ];
 const USOS_RE = Object.fromEntries(USOS_DEF.map(([k, , re]) => [k, re]));
 const USOS_NOM = Object.fromEntries(USOS_DEF.map(([k, n]) => [k, n]));
-const usosDe = txt => USOS_DEF.filter(([k, , re]) => re.test(txt)).map(([k]) => k);
+const usosDe = txt => { txt = txt.replace(/protecci[óo]\s+cultural/gi, 'protecció'); return USOS_DEF.filter(([k, , re]) => re.test(txt)).map(([k]) => k); };
 
 function alcades(ordenacio, zones) {
   if (!ordenacio) return [];
