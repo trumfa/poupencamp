@@ -886,7 +886,10 @@ function htmlConvenis(u){
   return `<section class="convenis"><h2>${cs.length > 1 ? 'Convenis urbanístics' : 'Conveni urbanístic'}</h2>
     <p class="cvnota">El POUPE inclou ${cs.length > 1 ? 'aquests convenis' : 'aquest conveni'} entre el Comú i la propietat, que cal tenir en compte en desenvolupar la unitat.</p>
     ${cs.map(c => `<article class="cv"><h3>${esc(c.t)}</h3><p class="cvd">${esc(c.d)}</p><p>${esc(c.o)}</p>${
-      c.doc ? `<a class="btn2" href="${esc(c.doc)}#page=${c.p0}" target="_blank" rel="noopener">Llegir el conveni (volum XI, pàg. ${c.p0}${c.p1 ? '–' + c.p1 : ''}) ↗</a>` : ''}</article>`).join('')}
+      // un PDF per conveni (abans, el volum XI sencer i les pàgines de cadascun)
+      c.doc ? (/volum-XI/.test(c.doc)
+        ? `<a class="btn2" href="${esc(c.doc)}#page=${c.p0}" target="_blank" rel="noopener">Llegir el conveni (volum XI, pàg. ${c.p0}${c.p1 ? '–' + c.p1 : ''}) ↗</a>`
+        : `<a class="btn2" href="${esc(c.doc)}" target="_blank" rel="noopener">Llegir el conveni (PDF${c.p1 ? ', ' + c.p1 + ' pàg.' : ''}) ↗</a>`) : ''}</article>`).join('')}
   </section>`;
 }
 
