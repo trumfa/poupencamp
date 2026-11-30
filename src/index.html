@@ -855,10 +855,13 @@ function regimActiu(codi){
 // o «ho marca la subzona». A la fitxa d'una unitat concreta, es diu què en diu la seva fitxa.
 function contextualitza(text, P){
   if (!text) return text;
-  const uf = S(P.uf);
-  const usos = uf === '+' ? "La fitxa d'aquesta unitat hi afegeix condicions: les trobaràs a «Excepcions d'aquesta unitat»."
-    : uf ? `La fitxa d'aquesta unitat n'exclou ${uf.replace(/\.$/, '')}.`
-    : "La fitxa d'aquesta unitat no n'exclou cap.";
+  // el que diu la fitxa dels usos (vegeu part.um a build-data.mjs)
+  const um = S(P.um), uxf = S(P.uxf);
+  const usos = um === 'llista' ? "Per a aquesta unitat, però, val la llista de la fitxa: la trobaràs a «Usos d'aquesta unitat»."
+    : um === 'propis' ? "Per a aquesta àrea valen els usos que fixa la fitxa (vegeu «Usos d'aquesta unitat»)."
+    : um === 'excepte' && uxf ? `La fitxa d'aquesta unitat no hi admet ${uxf}.`
+    : um ? "La fitxa d'aquesta unitat no n'exclou cap."
+    : "La fitxa d'aquesta unitat no en diu res.";
   return text
     .replace(/La fitxa d'aquesta unitat en pot excloure algun\./, usos)
     .replace(/,?\s*tret dels que la fitxa de la unitat exclogui expressament\./, '. ' + usos)
@@ -889,6 +892,16 @@ function itemsDe(u){
     const font = D.valors[reg] ? reg : (String(z.c).match(/^\d+/) || [''])[0];
     (D.valors[font] || []).forEach(v => {
       const pp = D.params[v.p]; if (!pp) return;
+      // si la fitxa dona la seva pròpia llista d'usos (o els usos propis d'una àrea), la llista
+      // general de la subzona no s'hi aplica: se'n mostren només les altres condicions, si n'hi ha
+      if (v.p === 'Usos' && /^(llista|propis)$/.test(S(P.um))){
+        const resta = (v.pl.match(/[^.]+(?:\.|$)/g) || []).map(f => f.trim())
+          .filter(f => f && !/admeten|^La resta pot ser|^A la resta|en pot excloure|exclogui expressament|^Com a mínim/i.test(f));
+        if (!resta.length) return;
+        posa({b: pp.b, o: pp.o, et: "Altres condicions d'ús de la subzona", aj: '', pl: resta.join(' '), no: v.no, art: v.a,
+              rem: v.r, im: v.im, m: v.m, h: v.h, c: z.c, niv: niv, nomClau: (D.claus[reg] || D.claus[z.c] || {}).n || z.n});
+        return;
+      }
       posa({b: pp.b, o: pp.o, et: pp.et, aj: pp.aj, pl: contextualitza(v.pl, P), no: v.no, art: v.a, rem: v.r, im: v.im,
             m: v.m, h: v.h,
             c: z.c, niv: niv, nomClau: (D.claus[reg] || D.claus[z.c] || {}).n || z.n});
@@ -2041,16 +2054,11 @@ function dadesExplora(){
     const ocups = [...new Set(szs.map(c => nombre((valorClau(c, 'Ocupació màxima de la parcel·la').match(/(\d+)\s*%/) || [])[1])).filter(v => v != null))];
     const g = S((p.raw || {}).g).toLowerCase();
     const gest = /pla parcial/.test(g) ? 'parcial' : /pla especial/.test(g) ? 'especial' : /directa/.test(g) ? 'directa' : '';
-    // usos: els de les subzones (o els propis de la fitxa), menys els que la fitxa exclou
-    const uf = S(p.uf);
-    let usos = null;
-    const textos = uf === '+' ? [S((p.raw || {}).u)] : szs.map(c => valorClau(c, 'Usos')).filter(Boolean);
-    if (textos.length){
-      usos = new Set();
-      for (const t of textos) for (const [k, , re] of USOS) if (re.test(t)) usos.add(k);
-      if (uf && uf !== '+') for (const [k, , re] of USOS) if (re.test(uf)) usos.delete(k);
-    }
-    const excl = uf === '+' ? 'propis' : !uf ? 'cap' : /habitatge/.test(uf) ? 'habitatge' : /discotec/.test(uf) ? 'discoteques' : 'altres';
+    // usos: els calcula el build (part.us), amb les mateixes regles que la fitxa
+    const um = S(p.um);
+    const usos = Array.isArray(p.us) ? new Set(p.us.map(S).filter(k => k !== 'discoteques')) : null;
+    const ux = (p.ux || []).map(S).join(' ');
+    const excl = um === 'propis' ? 'propis' : !um ? '' : /habitatge/.test(ux) ? 'habitatge' : /discot/.test(ux) ? 'discoteques' : ux ? 'altres' : 'cap';
     const av = (p.av || []).map(a => S(a.x));
     return { cls: S(p.cls), zs, szs, alc, alcTxt: ia ? 's' : '', coefs, sostre: !!p.edif, pmins, ocups, gest,
       usos, excl, tf: S(p.tf) || S(u.tf), sup: nombre(p.sup),
@@ -2084,7 +2092,7 @@ const DIMS = [
     nomV: v => trams[v][2] },
   { id: 'usos', nom: 'Usos admesos', ord: false, filtreSol: true, tots: true, vals: p => p.usos ? [...p.usos] : [],
     nomV: v => (USOS.find(u => u[0] === v) || [, v])[1], ordre: USOS.map(u => u[0]) },
-  { id: 'excl', nom: 'Usos que exclou la fitxa', ord: false, filtreSol: true, vals: p => [p.excl],
+  { id: 'excl', nom: 'Usos que exclou la fitxa', ord: false, filtreSol: true, vals: p => [p.excl].filter(Boolean),
     nomV: v => ({ cap: 'Cap', discoteques: 'Discoteques', habitatge: 'Habitatge (i discoteques)', propis: 'La fitxa fixa els seus usos', altres: 'Altres' })[v],
     ordre: ['cap', 'discoteques', 'habitatge', 'propis', 'altres'] },
   { id: 'marca', nom: 'Altres', ord: false, filtreSol: true, vals: p => [p.mod ? 'mod' : '', p.prot ? 'prot' : '', p.conv ? 'conv' : ''].filter(Boolean),

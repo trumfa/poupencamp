@@ -132,6 +132,26 @@ const triplet = seg => [
   (seg.match(new RegExp('\\bAM\\)\\s*de l[’\']edific(?:i|ació)(?:\\s+fins\\s+al?\\s+carener)?(?:\\s+dels\\s+edificis\\s+no\\s+catalogats\\s+o\\s+ressenyats)?\\s*(?:és\\s+)?de\\s*' + NUM)) || [])[1] || null,
 ];
 
+// Els usos que es reconeixen als textos (de la subzona o de la fitxa), amb el nom que es mostra
+const USOS_DEF = [
+  ['habitatge', 'habitatge', /habitatge|unifamiliar|plurifamiliar|plurihabitatge/i],
+  ['residencial', 'residencial', /residencial/i], ['hoteler', 'hoteler', /hoteler|hotel\b/i],
+  ['oficines', 'oficines', /oficines/i], ['comercial', 'comercial', /comercial/i],
+  ['restauracio', 'restauració', /restauraci/i], ['educatiu', 'educatiu', /educatiu/i],
+  ['cultural', 'cultural', /cultural/i], ['recreatiu', 'recreatiu', /recreatiu/i],
+  ['esportiu', 'esportiu', /esportiu/i], ['sanitari', 'sanitari', /(?<!socio)sanitari/i],
+  ['sociosanitari', 'sociosanitari', /sociosanitari/i], ['social', 'social', /\bsocial\b/i],
+  ['religios', 'religiós', /religi/i], ['magatzem', 'magatzem', /magatzem/i],
+  ['aparcament', 'estacionament i aparcament', /aparcament|estacionament/i],
+  ['tallers', 'tallers de reparació de vehicles', /tallers/i], ['estacions', 'estacions de servei', /estacions de servei/i],
+  ['rural', 'rural', /\brural\b/i], ['industrial', 'industrial', /industrial/i],
+  ['energetic', 'energètic', /energètic/i], ['equipaments', 'equipaments i serveis tècnics', /equipament|serveis tècnics/i],
+  ['discoteques', 'discoteques', /discot/i],
+];
+const USOS_RE = Object.fromEntries(USOS_DEF.map(([k, , re]) => [k, re]));
+const USOS_NOM = Object.fromEntries(USOS_DEF.map(([k, n]) => [k, n]));
+const usosDe = txt => USOS_DEF.filter(([k, , re]) => re.test(txt)).map(([k]) => k);
+
 function alcades(ordenacio, zones) {
   if (!ordenacio) return [];
   const parts = ordenacio.split(/En\s+Zona\s+Urban[a]?\s+/);
@@ -517,13 +537,46 @@ for (const u of F.unitats) {
                                   pl: fmt('sostre_fitxa', { edificabilitat: part.edif }), nk: 'o',
                                   c: '', niv: 'fitxa', src: 'fitxa' });
     // el que la fitxa diu dels usos, per completar el «la fitxa en pot excloure algun» de la subzona
-    part.uf = p.usos ? ((p.usos.match(/excepte\s+([\s\S]*?)\.?\s*$/) || [])[1] || '').trim() || '+' : '';
-    if (p.usos) {
-      const exc = p.usos.match(/excepte\s+([\s\S]*?)\.?\s*$/);
-      part.pr.push({ b: 'B2', o: 5, et: "Excepcions d'aquesta unitat",
-                     aj: 'Usos que la subzona permet però la fitxa exclou.',
-                     pl: exc ? fmt('usos_excepcio', { excepcio: exc[1].trim() }) : p.usos,
-                     nk: 'u', c: '', niv: 'fitxa', src: 'fitxa' });
+    // Els usos. Les fitxes els diuen de quatre maneres, i cadascuna es mostra d'una sola manera:
+    //   «excepte»: els de la subzona menys els que la fitxa exclou (la gran majoria: les discoteques);
+    //   «llista»:  la fitxa en dona la llista sencera, que substitueix la de la subzona (fitxes de la M04);
+    //   «tots»:    els de la subzona, sense exclusions;
+    //   «propis»:  àrees diferenciades amb els seus usos (abocador, equipaments…).
+    // part.us = claus dels usos admesos (per a «Explora el pla»), part.ux = el que s'exclou, en text.
+    {
+      const t = (p.usos || '').replace(/^\s*Usos\s*:\s*/i, '').trim();
+      const textSub = sz.map(x => ((valors[x.c] || valors[(String(x.c).match(/^\d+/) || [''])[0]] || [])
+        .find(v => v.p === 'Usos') || {}).pl || '').filter(Boolean).join(' ');
+      const exclosos = txt => [...txt.matchAll(/(?:l[’']ús|els usos)\s+(?:de\s+|d[’'])([^,.;]+?)(?=\s+i\s+l[’']ús|[,.;]|$)/gi)].map(m => m[1].trim());
+      let mode, us = null, ux = [];
+      if (!t) mode = '';
+      else if (/excepte/i.test(t) && /subzona|establerts/i.test(t)) {
+        mode = 'excepte'; ux = exclosos(t.split(/excepte/i)[1] || '');
+        us = textSub ? usosDe(textSub).filter(k => !ux.some(x => USOS_RE[k].test(x))) : null;
+      } else if (/s[’']admeten/i.test(t)) {
+        mode = 'llista';
+        const [admesos, no] = t.split(/No\s+s[’']admet\w*/i);
+        ux = no ? exclosos(no).length ? exclosos(no) : [no.replace(/^[\s:]+|[.\s]+$/g, '')] : [];
+        us = usosDe(admesos);
+      } else if (/subzona/i.test(t)) { mode = 'tots'; us = textSub ? usosDe(textSub) : null; }
+      else { mode = 'propis'; us = usosDe(t); }
+      part.um = mode; part.us = us; part.ux = ux;
+      const frase = x => /^[aeiouàèéíòóúh]/i.test(x) ? `l'ús d'${x}` : `l'ús de ${x}`;
+      const llistaUx = llista(ux.map(frase));
+      part.uxf = llistaUx;
+      if (mode === 'excepte' && ux.length)
+        part.pr.push({ b: 'B2', o: 5, et: 'Usos que exclou la fitxa',
+                       aj: 'Dels usos que permet la subzona, la fitxa d\'aquesta unitat en treu aquests.',
+                       pl: `La fitxa d'aquesta unitat no hi admet ${llistaUx}. La resta d'usos són els de la subzona.`,
+                       nk: 'u', c: '', niv: 'fitxa', src: 'fitxa' });
+      else if (mode === 'llista')
+        part.pr.push({ b: 'B2', o: 4, et: "Usos d'aquesta unitat",
+                       aj: "La fitxa d'aquesta unitat en dona la llista sencera: és la que val, en lloc de la general de la subzona.",
+                       pl: `S'hi admeten: ${llista(us.map(k => USOS_NOM[k]))}.` + (ux.length ? ` No s'hi admet ${llistaUx}.` : ''),
+                       nk: 'u', c: '', niv: 'fitxa', src: 'fitxa' });
+      else if (mode === 'propis')
+        part.pr.push({ b: 'B2', o: 4, et: "Usos d'aquesta unitat", aj: "Els usos que fixa la fitxa d'aquesta àrea.",
+                       pl: t.replace(/\s+/g, ' '), nk: 'u', c: '', niv: 'fitxa', src: 'fitxa' });
     }
     if (p.gestio) {
       const g = p.gestio.toLowerCase();
