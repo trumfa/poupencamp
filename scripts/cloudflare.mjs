@@ -62,6 +62,10 @@ await recorre(ENC);
 for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'og.jpg'])
   await cp(join(MARCA, f), join(DIST, f));
 await cp(join(MARCA, 'simbol.svg'), join(DIST, 'urbacad.svg'));
+// el logo sencer, amb el nom encavalcat al dibuix: els colors del text van per classe, per al mode fosc
+const logo = (await readFile(join(MARCA, 'logo.svg'), 'utf8'))
+  .replace('<path fill="#0b2a57" ', '<path class="l-urba" fill="#0b2a57" ')
+  .replace('<path fill="#5e6063" ', '<path class="l-lema" fill="#5e6063" ');
 const dades = JSON.parse(await readFile(join(PUB, 'data.json'), 'utf8'));
 const nUA = (dades.ua || dades.unitats || []).length || 397;
 const PARR = [
@@ -105,11 +109,11 @@ await writeFile(join(DIST, 'index.html'), `<!doctype html>
 body{background:var(--ground);color:var(--ink);font:16px/1.55 Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
 .wrap{max-width:1040px;margin:0 auto;padding:0 16px}
 header{padding:48px 0 28px;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
-.logo{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
-.logo svg{width:150px;height:auto}
-.logo h1{font-size:44px;line-height:1;font-weight:700;letter-spacing:-.03em}
-.logo h1 b{color:var(--blau);font-weight:700}
-.lema{font-size:15px;font-weight:600;letter-spacing:.02em;color:var(--ink-2)}
+.logo{margin:0;line-height:0}
+.logo svg{width:min(440px,100%);height:auto}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .l-urba{fill:#E8EDF5}:root:not([data-theme="light"]) .l-lema{fill:#B3BCCB}}
+:root[data-theme="dark"] .l-urba{fill:#E8EDF5}:root[data-theme="dark"] .l-lema{fill:#B3BCCB}
 .intro{font-size:18px;color:var(--ink-2);max-width:60ch}
 h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin:28px 0 12px}
 .parr{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
@@ -127,14 +131,13 @@ footer p{margin:0 0 6px;max-width:80ch}
 footer .autor{margin-top:18px}
 footer .autor a{display:inline-flex;align-items:center;gap:6px;color:var(--ink-3);font-size:11.5px;font-weight:600;text-decoration:none}
 footer .autor a:hover{text-decoration:underline}
-@media (max-width:560px){.logo svg{width:110px}.logo h1{font-size:34px}.intro{font-size:16.5px}header{padding-top:32px}}
+@media (max-width:560px){.intro{font-size:16.5px}header{padding-top:28px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <div class="logo">${simbol.replace('class="logo-u" ', '')}<h1>Urba<b>cad</b></h1></div>
-  <p class="lema">ANDORRA&nbsp;&nbsp;|&nbsp;&nbsp;Urbanisme i cadastre</p>
+  <h1 class="logo">${logo}<span class="vh">Urbacad · Andorra: urbanisme i cadastre</span></h1>
   <p class="intro">El pla urbanístic de cada parròquia (el POUP) i el cadastre, junts i en llenguatge planer:
   què diu el pla de cada unitat d'actuació i de cada parcel·la, amb el plànol, la fitxa i l'article de la norma.</p>
 </header>
