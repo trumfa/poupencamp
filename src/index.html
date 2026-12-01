@@ -1059,11 +1059,16 @@ function barraUA(u){
    mapes de fons) i desada com a deltes entre vèrtexs perquè ocupi poc. */
 const COLORS = {SUC:'#1F5C4A', SUCc:'#1F5C4A', SUNC:'#B45400', SUBLE:'#2E6E86', SUBLEc:'#5A4E8C',
                 SNU:'#78837D', SNUBLE:'#78837D'};
+function ortoGovern(z, x, y){ const m = 2 * Math.PI * 6378137 / 2 ** z, x0 = x * m - Math.PI * 6378137, y1 = Math.PI * 6378137 - y * m;
+  return 'https://sig.govern.ad/server/services/IDE/ortofotos/MapServer/WMSServer?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=8&STYLES=&CRS=EPSG:3857&FORMAT=image/jpeg&WIDTH=256&HEIGHT=256&BBOX=' + [x0, y1 - m, x0 + m, y1].map(v => v.toFixed(2)).join(','); }
 const FONS = {
   // fins al zoom 18: al 19, Esri fa servir unes altres imatges que a llocs com el Tarter
   // queden desplaçades 12-15 m; més a prop, s'amplien les del 18
-  orto: {u: z => `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z.z}/${z.y}/${z.x}`,
-         c: 'Imatges: Esri, Maxar, Earthstar Geographics', fosc: true, max: 18},
+  // ortofoto 2025 del Govern (IDE, servei WMS, capa Orto2025), demanada en rajoles de 256 px;
+  // si el servidor no respon, la rajola es torna a demanar a Esri (només fins al zoom 18: al 19,
+  // Esri fa servir unes altres imatges que a llocs com el Tarter queden desplaçades 12-15 m)
+  orto: {u: z => ortoGovern(z.z, z.x, z.y), r: z => z.z <= 18 ? `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z.z}/${z.y}/${z.x}` : null,
+         c: 'Ortofoto 2025: Govern d\'Andorra (IDE)', fosc: true, max: 20},
   mapa: {u: z => `https://tile.openstreetmap.org/${z.z}/${z.x}/${z.y}.png`,
          c: '© col·laboradors d\'OpenStreetMap', fosc: false, max: 19},
   cap:  null,
@@ -1202,8 +1207,9 @@ function arrencaPla(){
     const im = new Image();
     im.crossOrigin = 'anonymous';
     im.onload = () => pinta();
-    im.onerror = () => { im.fallat = true; };
-    im.src = FONS[capa].u({z, x, y});
+    const f = FONS[capa], reserva = f.r ? f.r({z, x, y}) : null;
+    im.onerror = () => { if (reserva && im.src !== reserva) im.src = reserva; else im.fallat = true; };
+    im.src = f.u({z, x, y});
     rajoles.set(k, im);
     if (rajoles.size > 400) for (const vell of [...rajoles.keys()].slice(0, 120)) rajoles.delete(vell);
     return im;

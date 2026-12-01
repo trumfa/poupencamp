@@ -422,9 +422,11 @@ function encaixa(c, marge){
 }
 
 const cau = new Map();
+function ortoGovern(z, x, y){ const m = 2 * Math.PI * 6378137 / 2 ** z, x0 = x * m - Math.PI * 6378137, y1 = Math.PI * 6378137 - y * m;
+  return 'https://sig.govern.ad/server/services/IDE/ortofotos/MapServer/WMSServer?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=8&STYLES=&CRS=EPSG:3857&FORMAT=image/jpeg&WIDTH=256&HEIGHT=256&BBOX=' + [x0, y1 - m, x0 + m, y1].map(v => v.toFixed(2)).join(','); }
 function mosaics(){
   if (!ambFons) return;
-  const z = Math.max(0, Math.min(18, Math.round(Math.log2(vista.e * 2 * MERC / 256))));
+  const z = Math.max(0, Math.min(20, Math.round(Math.log2(vista.e * 2 * MERC / 256))));
   const n = 2 ** z, m = 2 * MERC / n, w = lona.clientWidth, h = lona.clientHeight;
   const i0 = Math.floor(((0 - vista.x) / vista.e + MERC) / m);
   const i1 = Math.floor(((w - vista.x) / vista.e + MERC) / m);
@@ -436,8 +438,8 @@ function mosaics(){
       let im = cau.get(k);
       if (!im){
         im = new Image(); im.crossOrigin = 'anonymous';
-        im.src = `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${j}/${i}`;
-        im.onload = () => pinta(); im.onerror = () => { im.mal = true; };
+        im.src = ortoGovern(z, i, j);
+        im.onload = () => pinta(); im.onerror = () => { if (z <= 18 && !im.src.includes('arcgis')) im.src = `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${j}/${i}`; else im.mal = true; };
         cau.set(k, im);
       }
       if (im.complete && !im.mal && im.naturalWidth){
