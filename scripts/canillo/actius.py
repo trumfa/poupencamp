@@ -22,15 +22,22 @@ def talla(pagines, sortida):
     for p in pagines: d.insert_pdf(src, from_page=p - 1, to_page=p - 1)
     d.save(sortida, garbage=4, deflate=True)
 
-talla(range(6, 130), os.path.join(DIR, 'normes.pdf'))
+NOMES_PLANOLS = '--nomes-planols' in sys.argv
+if not NOMES_PLANOLS: talla(range(6, 130), os.path.join(DIR, 'normes.pdf'))
 for f in json.load(open(FITXES)):
     pgs = sorted(set(f['pagines'] + ([f['planol']] if f.get('planol') else [])))
-    talla(pgs, os.path.join(DIR, 'fitxes', f['id'] + '.pdf'))
-    # el plànol: la pàgina pròpia (SUNC, SUBLE) o la primera de la fitxa (PA i SUC, que el porten al costat)
+    if not NOMES_PLANOLS: talla(pgs, os.path.join(DIR, 'fitxes', f['id'] + '.pdf'))
+    # el plànol: la pàgina pròpia (SUNC, SUBLE), o bé, a les fitxes de PA i SUC, la imatge del plànol
+    # que porta la primera pàgina (una o dues peces, a la part de baix): només aquest requadre
     p = src[(f.get('planol') or f['pagines'][0]) - 1]
     r = p.rect
     clip = pymupdf.Rect(r.x0 + 60, r.y0 + 95, r.x1 - 40, r.y1 - 40)          # sense la capçalera ni el peu del BOPA
-    pix = p.get_pixmap(dpi=220, clip=clip)
+    if not f.get('planol'):
+        peces = [pymupdf.Rect(i['bbox']) for i in p.get_image_info() if i['width'] >= 500 and pymupdf.Rect(i['bbox']).y0 > r.height * 0.4]
+        if peces:
+            clip = peces[0]
+            for q in peces[1:]: clip |= q
+    pix = p.get_pixmap(dpi=300 if not f.get('planol') else 220, clip=clip)
     im = Image.open(io.BytesIO(pix.tobytes('png'))).convert('RGB').rotate(-90, expand=True)
     if im.width > 1600: im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
     im.save(os.path.join(DIR, 'planols', f['id'] + '.webp'), 'WEBP', quality=78)

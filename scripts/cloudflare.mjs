@@ -204,6 +204,7 @@ ${Object.values(fets).map(r => `<sitemap><loc>${SITE}/${r.id}/sitemap.xml</loc><
 await writeFile(join(DIST, 'robots.txt'), `User-agent: *
 Allow: /
 Disallow: /encamp/recintes.html
+Disallow: /canillo/recintes.html
 
 Sitemap: ${SITE}/sitemap.xml
 `);

@@ -121,8 +121,13 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   const supDibuix = {}, supFitxa = Object.fromEntries(fitxes.map(f => [f.id, f.superficie_m2]));
   for (const r of recintes.features) { const id = nomAId[r.properties.fitxa]; if (id) supDibuix[id] = (supDibuix[id] || 0) + r.properties.superficie_dibuix; }
   const dubtoses = new Set(Object.keys(supDibuix).filter(id => supFitxa[id] && (supDibuix[id] / supFitxa[id] > 1.4 || supDibuix[id] / supFitxa[id] < 0.4)));
+  // la revisió feta a recintes.html (data/canillo/revisio.json) mana: «correcte» es dibuixa encara que no
+  // quadri, «malament» no es dibuixa
+  const revisio = existsSync(D_('revisio.json')) ? await llegeix('revisio.json') : {};
+  const amaga = id => revisio[id] && revisio[id].v === 'malament' ? true
+    : revisio[id] && revisio[id].v === 'correcte' ? false : dubtoses.has(id);
   for (const r of recintes.features) {
-    const id = nomAId[r.properties.fitxa]; if (!id || dubtoses.has(id)) continue;
+    const id = nomAId[r.properties.fitxa]; if (!id || amaga(id)) continue;
     (perFitxa[id] ||= []).push(r.geometry.coordinates[0]);
   }
   if (dubtoses.size) console.log(`  Canillo: sense dibuixar per dubtoses (superfície molt diferent de la fitxa): ${[...dubtoses].join(', ')}`);
@@ -235,6 +240,21 @@ ${Object.entries(f.apartats || {}).map(([k, v]) => `<h2>${esc(k.charAt(0) + k.sl
 <p><img src="planols/${esc(u.id)}.webp" alt="Plànol de la unitat ${esc(u.n)}" width="600" loading="lazy"></p>`;
     await writeFile(join(OUT, 'ua', `${u.id}.html`), pagina(t, d, '/ua/' + encodeURIComponent(u.id), cos));
   }
+  // la pàgina de revisió dels perímetres (no s'indexa): totes les unitats, amb els recintes tal com
+  // han sortit dels plànols (també els que no es dibuixen) i l'estat de cadascuna
+  const anellsDe = {}, subsDe = {};
+  for (const r of recintes.features) { const id = nomAId[r.properties.fitxa]; if (!id) continue;
+    (anellsDe[id] ||= []).push(r.geometry.coordinates[0].map(c => [+c[0].toFixed(6), +c[1].toFixed(6)]));
+    if (r.properties.subunitat) (subsDe[id] ||= []).push(r.properties.subunitat); }
+  const rev = fitxes.map(f => {
+    const dib = supDibuix[f.id] || 0, sup = f.superficie_m2;
+    const dif = dib && sup ? (dib / sup - 1) * 100 : null;
+    const estat = !anellsDe[f.id] ? 'sense' : dubtoses.has(f.id) ? 'amagada' : dif != null && Math.abs(dif) >= 5 ? 'desviada' : 'be';
+    return { id: f.id, n: f.nom, cls: f.classificacio, sup, dib: dib || null, dif, estat, anells: anellsDe[f.id] || [], subs: subsDe[f.id] || [] };
+  }).sort((a, b) => a.n.localeCompare(b.n, 'ca', { numeric: true }));
+  const pagRev = await readFile(join(ARREL, 'src', 'canillo-recintes.html'), 'utf8');
+  await writeFile(join(OUT, 'recintes.html'), pagRev.replace('__DADES__', () =>
+    JSON.stringify({ ua: rev, rev: revisio }).replace(/</g, '\\u003c')));
   const url = c => `<url><loc>${SITE}/canillo${c}</loc></url>`;
   await writeFile(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
