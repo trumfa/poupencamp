@@ -66,6 +66,7 @@ dialog input{width:100%;padding:8px;border:1px solid var(--line);border-radius:8
     <div class="eines">
       <span class="nom" id="nom">—</span>
       <span class="desp" id="desp"></span>
+      <span class="est" id="font" title="D'on vénen les imatges de fons que es veuen ara"></span>
       <span class="fletxes" aria-label="Moure 0,5 m">
         <span></span><button type="button" data-m="0,1" aria-label="Amunt">↑</button><span></span>
         <button type="button" data-m="-1,0" aria-label="Esquerra">←</button><button type="button" data-m="0,-1" aria-label="Avall">↓</button><button type="button" data-m="1,0" aria-label="Dreta">→</button>
@@ -154,6 +155,7 @@ function rajola(z, x, y){
   const k = z + '/' + x + '/' + y; if (rajoles.has(k)) return rajoles.get(k);
   const im = new Image(); im.crossOrigin = 'anonymous'; im.onload = () => pinta();
   im.onerror = () => { if (z <= 18 && !im.src.includes('arcgis')) im.src = `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`; };
+  im.esri = () => im.src.includes('arcgis');
   im.src = ortoGovern(z, x, y);
   rajoles.set(k, im); if (rajoles.size > 500) for (const v of [...rajoles.keys()].slice(0, 150)) rajoles.delete(v);
   return im;
@@ -169,12 +171,17 @@ function dibuixa(){
   // ortofoto 2025 del Govern (WMS); si una rajola falla, la d'Esri (fins al zoom 18)
   const z = Math.max(1, Math.min(20, Math.round(Math.log2(escala * 2 * PI * R / 256)))), mida = 2 * PI * R / 2 ** z;
   const X0 = vx - W / 2 / escala + O[0], X1 = vx + W / 2 / escala + O[0], Y0 = vy - H / 2 / escala + O[1], Y1 = vy + H / 2 / escala + O[1];
+  let nG = 0, nE = 0;
   for (let tx = Math.floor((X0 + PI * R) / mida); tx <= Math.floor((X1 + PI * R) / mida); tx++)
     for (let ty = Math.floor((PI * R - Y1) / mida); ty <= Math.floor((PI * R - Y0) / mida); ty++){
       const im = rajola(z, tx, ty); if (!im.complete || !im.naturalWidth) continue;
+      if (im.esri()) nE++; else nG++;
       const [px, py] = P(tx * mida - PI * R - O[0], PI * R - ty * mida - O[1]);
       ctx.drawImage(im, px, py, mida * escala + 1, mida * escala + 1);
     }
+  const fo = document.getElementById('font');
+  fo.textContent = !nE && !nG ? '' : !nE ? 'Ortofoto 2025 del Govern' : !nG ? 'Esri (el Govern no respon)' : 'Govern 2025 + Esri en algunes zones';
+  fo.className = 'est ' + (nE ? 'pend' : 'fet');
   const [ccx, ccy] = centre(UA[sel]), cs = sc * Math.cos(gir * PI / 180), sn = sc * Math.sin(gir * PI / 180);
   const T = (x, y) => [ccx + dx + cs * (x - ccx) - sn * (y - ccy), ccy + dy + sn * (x - ccx) + cs * (y - ccy)];
   const traç = a => { ctx.beginPath(); a.forEach(([x, y], i) => { const [px, py] = P(...T(x, y)); i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); }); ctx.closePath(); };
