@@ -1199,6 +1199,15 @@ function arrencaPla(){
 
   /* ---- mosaics del mapa de fons */
   const rajoles = new Map();
+  // d'on han vingut les imatges de fons: el crèdit diu la veritat si s'ha hagut de tirar de la reserva
+  const fontsVistes = { principal: 0, reserva: 0 };
+  function creditFons(){
+    const f = FONS[capa];
+    credit.hidden = !f; if (!f) return;
+    credit.textContent = !f.r || !fontsVistes.reserva ? f.c
+      : !fontsVistes.principal ? 'Imatges: Esri, Maxar, Earthstar Geographics (el servidor del Govern no respon)'
+      : f.c + ' · algunes zones: Esri';
+  }
   function rajola(z, x, y){
     const n = 1 << z;
     if (x < 0 || y < 0 || x >= n || y >= n) return null;
@@ -1206,8 +1215,8 @@ function arrencaPla(){
     if (rajoles.has(k)) return rajoles.get(k);
     const im = new Image();
     im.crossOrigin = 'anonymous';
-    im.onload = () => pinta();
     const f = FONS[capa], reserva = f.r ? f.r({z, x, y}) : null;
+    im.onload = () => { if (im.src === reserva) fontsVistes.reserva++; else fontsVistes.principal++; creditFons(); pinta(); };
     im.onerror = () => { if (reserva && im.src !== reserva) im.src = reserva; else im.fallat = true; };
     im.src = f.u({z, x, y});
     rajoles.set(k, im);
@@ -1676,8 +1685,7 @@ function arrencaPla(){
   document.getElementById('plan-menys').addEventListener('click', () => puja(1 / 1.5));
   document.getElementById('plan-tot').addEventListener('click', () => { tot(); pinta(); });
   function posaCredit(){
-    credit.textContent = FONS[capa] ? FONS[capa].c : '';
-    credit.hidden = !FONS[capa];
+    creditFons();
   }
   for (const b of document.querySelectorAll('.fons button'))
     b.addEventListener('click', () => {
