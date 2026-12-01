@@ -692,6 +692,7 @@ El POUP de Canillo (POUPC) no ve d'un full de càlcul sinó directament del BOPA
 | `scripts/canillo/normes.py` | els 171 articles de les normes, amb apartats | `data/canillo/articles.json` |
 | `scripts/canillo/fulls-a-o7.py`, `georef-o7.py` | situa els plànols al mapa: cada full al plànol O.7 pels codis de parcel·la, i O.7 al món amb les adreces del Govern | `data/canillo/georef.json` |
 | `scripts/canillo/georef-bta.py` | afina O.7 → món fent coincidir els contorns d'edifici dels fulls O.4 amb els edificis de la BTA 2019 del Govern (`IDE/bta5c1m2019`, capa 4, `layer='carto_polygons_Canillo'`); mediana d'1,1 m (amb les adreces era de 7 m). Després cal tornar a executar `cadastre.py` i `perimetres.py` | `data/canillo/georef.json` |
+| `scripts/canillo/ajust.mjs` + `/admin/canillo/encaix` | correcció fina sobre l'ortofoto d'Esri: a l'eina s'arrosseguen unes quantes UA fins que quadren i es desa `data/canillo/encaix.json`; al build, `build.mjs` desplaça les UA i el cadastre amb la mitjana dels desplaçaments propers (ponderada per distància) | la web |
 | `scripts/canillo/perimetres.py` | el perímetre de cada unitat, omplint des de la seva etiqueta als plànols O.3 i O.4 | `data/canillo/recintes.geojson` |
 | `scripts/canillo/cadastre.py` | les parcel·les del plànol O.7 (cadastre a 13/09/2020), amb el seu codi | `data/canillo/cadastre/` |
 | `scripts/canillo/actius.py` | el PDF de cada fitxa, el plànol en imatge i el PDF de les normes | `static/canillo/` |

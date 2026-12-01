@@ -196,6 +196,7 @@ main{max-width:640px;margin:0 auto;padding:64px 16px}a{color:#1F71B8}</style></h
 const ADMIN = [
   ['encamp/recintes.html', 'encamp', 'Encamp · recintes del plànol', 'Assignar els recintes del plànol a les unitats d\'actuació del POUPE.'],
   ['canillo/recintes.html', 'canillo', 'Canillo · revisió dels perímetres', 'Validar els perímetres de les UA del POUPC dibuixats des dels plànols.'],
+  ['canillo/encaix.html', 'canillo', 'Canillo · encaix sobre l\'ortofoto', 'Arrossegar unes quantes UA fins que quadrin amb l\'ortofoto: la desviació mesurada corregeix les UA i el cadastre.'],
 ];
 await mkdir(join(DIST, 'admin'), { recursive: true });
 for (const [orig, par] of ADMIN) {
@@ -204,7 +205,7 @@ for (const [orig, par] of ADMIN) {
   if (!/<base\s/i.test(html)) html = html.replace(/<head>/i, `<head>\n<base href="/${par}/">`);
   html = html.replace(/<meta name="robots"[^>]*>/gi, '').replace(/<head>/i, '<head>\n<meta name="robots" content="noindex,nofollow">');
   await mkdir(join(DIST, 'admin', par), { recursive: true });
-  await writeFile(join(DIST, 'admin', par, 'recintes.html'), html);
+  await writeFile(join(DIST, 'admin', par, orig.split('/').pop()), html);
   await rm(join(DIST, orig));
 }
 await writeFile(join(DIST, 'admin', 'index.html'), `<!doctype html><html lang="ca"><head><meta charset="utf-8">
@@ -217,7 +218,7 @@ main{max-width:720px;margin:0 auto;padding:48px 16px}a{color:var(--link)}
 ul{list-style:none;padding:0;display:grid;gap:12px}li{background:var(--card);border:1px solid var(--vora);border-radius:10px;padding:16px}
 li a{font-weight:600;text-decoration:none}li p{margin:4px 0 0;color:var(--suau);font-size:14px}</style></head>
 <body><main><h1>Administració</h1><p style="color:var(--suau)">Eines internes d'Urbacad. Accés restringit.</p>
-<ul>${ADMIN.map(([, par, t, d]) => `<li><a href="/admin/${par}/recintes">${t}</a><p>${d}</p></li>`).join('')}</ul>
+<ul>${ADMIN.map(([orig, par, t, d]) => `<li><a href="/admin/${orig.replace(/\.html$/, '')}">${t}</a><p>${d}</p></li>`).join('')}</ul>
 <p><a href="/">← Urbacad</a></p></main></body></html>
 `);
 
