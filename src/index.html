@@ -2381,7 +2381,7 @@ function htmlPeu(){
   return `<footer>
       <p><strong>${esc(T.avis_legal)}</strong></p>
       <p>${esc(T.peu_credits)}</p>
-      ${senseUA() || !Object.keys(D.arts || {}).length ? '' : `<p><a href="esquema.html">Qui regula què</a> — quin nivell del pla decideix cada paràmetre,
+      ${senseUA() || PQ.id ? '' : `<p><a href="esquema.html">Qui regula què</a> — quin nivell del pla decideix cada paràmetre,
         amb el text de l'article.</p>`}
       <p class="autor"><svg viewBox="0 0 64 64" width="18" height="18" role="img" aria-label="JB">
         <circle cx="32" cy="32" r="32" fill="#f2b84b"/><text x="32" y="33" text-anchor="middle" dominant-baseline="central"

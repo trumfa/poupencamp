@@ -41,6 +41,8 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
   const OUT = join(DIST, 'ordino');
   const llegeix = async p => JSON.parse(await readFile(D_(p), 'utf8'));
   const fitxes = await llegeix('fitxes.json');
+  const articles = existsSync(D_('articles.json')) ? await llegeix('articles.json') : [];
+  const { claus: CLAUS } = existsSync(D_('claus.json')) ? await llegeix('claus.json') : { claus: {} };
   const recintes = existsSync(D_('recintes.geojson')) ? await llegeix('recintes.geojson') : { features: [] };
   const recintesOrig = JSON.parse(JSON.stringify(recintes));
   const camp = campDeCorreccio(D_('encaix.json'));
@@ -48,8 +50,27 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
   corregeixGeoJSON(recintes, camp);
   await mkdir(join(OUT, 'capes'), { recursive: true });
 
+  // ---------------------------------------------------------------- normes i claus de zona
+  const DOC = "POUP d'Ordino · Normes urbanístiques (vol. I, 1a modificació, febrer 2026)";
+  const arts = {};
+  for (const a of articles) arts['Article ' + a.n] = { t: a.titol, d: DOC, b: MOD1, u: '', p: String(a.pagina), x: a.apartats };
+  const claus = {}, valors = {};
+  for (const [c, k] of Object.entries(CLAUS)) {
+    if (!k.valors.length) continue;
+    claus[c] = { n: k.n, f: k.f, a: k.a, t: k.t, co: '' };
+    valors[c] = k.valors.map(v => ({ p: v.p, pl: v.pl, no: v.no, a: v.a, r: '', im: [] }));
+  }
   const params = { ...encampData.params,
+    "Sistema d'ordenació": { b: 'B4', o: 5, et: "Com s'ordena l'edifici", aj: '' },
+    'Profunditat edificable': { b: 'B4', o: 35, et: 'Profunditat edificable', aj: "Fins a quina distància del carrer pot arribar l'edifici." },
     'Cessions': { b: 'B3', o: 50, et: 'Terreny que cal cedir', aj: 'La part del terreny de la unitat que passa a ser pública quan es desenvolupa.' } };
+  const USOS = [
+    ['habitatge', /habitatge|unifamiliar|plurifamiliar/i], ['residencial', /residencial/i], ['hoteler', /hoteler|hotel\b|aparthotel/i],
+    ['oficines', /oficines/i], ['comercial', /comer[çc]/i], ['restauracio', /restauraci/i], ['educatiu', /educatiu|docent/i],
+    ['cultural', /cultural/i], ['recreatiu', /recreatiu/i], ['esportiu', /esportiu/i], ['sanitari', /sanitari/i], ['social', /\bsocial\b/i],
+    ['magatzem', /magatzem/i], ['aparcament', /aparcament/i], ['tallers', /tallers/i], ['rural', /\brural\b|agrícola|ramader/i], ['industrial', /ind[uú]stri/i],
+  ];
+  const netaClau = c => String(c || '').replace(/[*\/\s]+$/g, '').trim();
 
   // ---------------------------------------------------------------- unitats
   const ua = [];
@@ -78,7 +99,10 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
         if (k === '_text') { posa(/RISCOS/.test(sec) ? 'B8' : 'B7', 9, 'Altres determinacions', v.join(' ')); continue; }
         const a = apartat(k); if (a) posa(a[0], a[1], a[2], v);
       }
-    const zones = [...new Set((T.zones || []).map(z => z.codi).filter(Boolean))];
+    const zones = [...new Set((T.zones || []).map(z => netaClau(z.codi)).filter(Boolean))];
+    const sz = zones.filter(c => claus[c]).map(c => ({ c, n: claus[c].n }));
+    const textUsos = sz.map(z => (valors[z.c].find(v => v.p === 'Usos') || {}).no || '').join(' ');
+    const us = USOS.filter(([, rx]) => rx.test(textUsos)).map(([k]) => k);
     const sup = f.superficie_m2;
     const res = [
       `${TIPUS[f.cls]}${f.habitat ? ` (${HAB[f.habitat]})` : ''}${sup ? ` de ${fmt(sup)} m²` : ''}${f.ambit_territorial ? `, a ${f.ambit_territorial}` : ''}.`,
@@ -96,10 +120,10 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
       fx: [{ idf: f.id, m: mod ? 'M01' : 'POUP', v: 'II', vig: true, b: mod ? MOD1 : APROV, fase: mod ? MOD1 : APROV,
              pg: [...f.pagines, f.planol].filter(Boolean).join(', '), loc: true }],
       parts: [{ vol: 'II', idf: f.id, np: f.nom, cls, tf: TIPUS[f.cls], sup: sup ? fmt(sup) : '', cob: '', edif: '',
-        z: [], sz: [], clau: zones.join(' / '),
+        z: [], sz, clau: zones.join(' / '),
         raw: { o: (f.seccions?.["DETERMINACIONS FONAMENTALS DE L'ORDENACIÓ"] || {}).Edificació || '', u: P["Condicions d'ús (text)"] || '',
                g: (f.seccions?.["CONDICIONS DE GESTIÓ I EXECUCIÓ"] || {})["Sistema d'actuació"] || '' },
-        av, pr, res, um: '', us: [] }] });
+        av, pr, res, um: '', us }] });
   }
   ua.sort((a, b) => a.n.localeCompare(b.n, 'ca', { numeric: true }));
 
@@ -159,7 +183,7 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
     ua_intro: '', avis_bopa: "L'únic text vàlid és el publicat oficialment.",
     btn_fitxa_bopa: 'Fitxa original (PDF)',
     planol_nota: "Plànol de qualificació de la fitxa (POUP d'Ordino, volum II).",
-    historic_nota: "La revisió excepcional del POUP d'Ordino es va aprovar definitivament l'octubre del 2025; la 1a modificació (febrer del 2026) substitueix les fitxes de les UA 14a i 14c." };
+    historic_nota: "La revisió excepcional del POUP d'Ordino es va aprovar definitivament l'octubre del 2025; la 1a modificació (febrer del 2026) en refon les normes i substitueix les fitxes de les UA 14a i 14c." };
   const nUA = ua.length, nDib = Object.keys(mapaUa).length;
   const titol = "POUP Ordino · Pla urbanístic d'Ordino: unitats d'actuació, plànol i cadastre";
   const desc = `Consulta el POUP d'Ordino (revisió excepcional del 2025): què diu de cada una de les ${nUA} unitats d'actuació (PAU, SUNC i SUBLE), amb el plànol, la fitxa i el cadastre del Comú.`;
@@ -173,8 +197,8 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
     ['Cessió', "La part del terreny que s'ha de donar al Comú (carrers, espais lliures, equipaments, aparcaments) quan es desenvolupa la unitat."],
     ['Edificabilitat neta', "Els metres quadrats de sostre que es poden construir per cada metre quadrat de sòl privat (m²st/m²s)."],
   ].map(([t, d]) => ({ t, d }));
-  const data = { pool: [], cfg: { site_url: `${SITE}/ordino` }, T,
-    blocs: encampData.blocs, params, claus: {}, variants: {}, valors: {}, arts: {}, ua, convenis: [], glossari,
+  const data = { pool: [], cfg: { site_url: `${SITE}/ordino`, normativa_pdf: 'normes.pdf' }, T,
+    blocs: encampData.blocs, params, claus, variants: {}, valors, arts, ua, convenis: [], glossari,
     mapa: { o, ua: mapaUa, n: nDib, cerca: `capes/cerca.json?v=${v8(cosCerca)}` }, capes,
     parroquia: { id: 'ordino', nom: 'Ordino', de: "d'Ordino", pla: 'POUP', informe: TG, visor: VISOR, font: FONT_CAD, titol, desc },
     generat: new Date().toISOString() };
