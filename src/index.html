@@ -1060,8 +1060,10 @@ function barraUA(u){
 const COLORS = {SUC:'#1F5C4A', SUCc:'#1F5C4A', SUNC:'#B45400', SUBLE:'#2E6E86', SUBLEc:'#5A4E8C',
                 SNU:'#78837D', SNUBLE:'#78837D'};
 const FONS = {
-  orto: {u: z => `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z.z}/${z.y}/${z.x}`,
-         c: 'Imatges: Esri, Maxar, Earthstar Geographics', fosc: true, max: 19},
+  // ortofoto oficial del Govern (2018-2019): és la referència de la cartografia andorrana,
+  // i les d'Esri hi tenen uns metres de desfasament
+  orto: {u: z => `https://sig.govern.ad/server/rest/services/Hosted/Ortofoto_2018_2019/MapServer/tile/${z.z}/${z.y}/${z.x}`,
+         c: 'Ortofoto 2018-2019: Govern d\'Andorra', fosc: true, max: 19},
   mapa: {u: z => `https://tile.openstreetmap.org/${z.z}/${z.x}/${z.y}.png`,
          c: '© col·laboradors d\'OpenStreetMap', fosc: false, max: 19},
   cap:  null,
