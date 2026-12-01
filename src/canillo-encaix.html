@@ -147,11 +147,14 @@ function tria(id){
 }
 // ------------------------------------------------------------ el plànol
 const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+function ortoGovern(z, x, y){ const m = 2 * Math.PI * 6378137 / 2 ** z, x0 = x * m - Math.PI * 6378137, y1 = Math.PI * 6378137 - y * m;
+  return 'https://sig.govern.ad/server/services/IDE/ortofotos/MapServer/WMSServer?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=8&STYLES=&CRS=EPSG:3857&FORMAT=image/jpeg&WIDTH=256&HEIGHT=256&BBOX=' + [x0, y1 - m, x0 + m, y1].map(v => v.toFixed(2)).join(','); }
 const rajoles = new Map();
 function rajola(z, x, y){
   const k = z + '/' + x + '/' + y; if (rajoles.has(k)) return rajoles.get(k);
   const im = new Image(); im.crossOrigin = 'anonymous'; im.onload = () => pinta();
-  im.src = `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`;
+  im.onerror = () => { if (z <= 18 && !im.src.includes('arcgis')) im.src = `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`; };
+  im.src = ortoGovern(z, x, y);
   rajoles.set(k, im); if (rajoles.size > 500) for (const v of [...rajoles.keys()].slice(0, 150)) rajoles.delete(v);
   return im;
 }
@@ -163,8 +166,8 @@ function dibuixa(){
   W = r.width; H = r.height; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.fillStyle = '#222'; ctx.fillRect(0, 0, W, H);
   if (!sel){ ctx.fillStyle = '#bbb'; ctx.font = '16px Inter,sans-serif'; ctx.fillText('Tria una unitat a l\'esquerra.', 20, 34); return; }
   const P = (x, y) => [(x - vx) * escala + W / 2, H / 2 - (y - vy) * escala];
-  // ortofoto d'Esri: fins al zoom 18 (al 19 les imatges són unes altres i a llocs estan desplaçades), ampliada
-  const z = Math.max(1, Math.min(18, Math.round(Math.log2(escala * 2 * PI * R / 256)))), mida = 2 * PI * R / 2 ** z;
+  // ortofoto 2025 del Govern (WMS); si una rajola falla, la d'Esri (fins al zoom 18)
+  const z = Math.max(1, Math.min(20, Math.round(Math.log2(escala * 2 * PI * R / 256)))), mida = 2 * PI * R / 2 ** z;
   const X0 = vx - W / 2 / escala + O[0], X1 = vx + W / 2 / escala + O[0], Y0 = vy - H / 2 / escala + O[1], Y1 = vy + H / 2 / escala + O[1];
   for (let tx = Math.floor((X0 + PI * R) / mida); tx <= Math.floor((X1 + PI * R) / mida); tx++)
     for (let ty = Math.floor((PI * R - Y1) / mida); ty <= Math.floor((PI * R - Y0) / mida); ty++){
