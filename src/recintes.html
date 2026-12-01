@@ -424,7 +424,7 @@ function encaixa(c, marge){
 const cau = new Map();
 function mosaics(){
   if (!ambFons) return;
-  const z = Math.max(0, Math.min(19, Math.round(Math.log2(vista.e * 2 * MERC / 256))));
+  const z = Math.max(0, Math.min(18, Math.round(Math.log2(vista.e * 2 * MERC / 256))));
   const n = 2 ** z, m = 2 * MERC / n, w = lona.clientWidth, h = lona.clientHeight;
   const i0 = Math.floor(((0 - vista.x) / vista.e + MERC) / m);
   const i1 = Math.floor(((w - vista.x) / vista.e + MERC) / m);
