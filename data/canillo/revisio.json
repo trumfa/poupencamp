@@ -74,6 +74,11 @@
   "nota": "",
   "data": "2026-12-01"
  },
+ "PA_87_1": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-01"
+ },
  "PA_87_3": {
   "v": "correcte",
   "nota": "",
@@ -96,6 +101,11 @@
  },
  "PA_F2_2": {
   "v": "correcte",
+  "nota": "",
+  "data": "2026-12-01"
+ },
+ "PA_T6_2": {
+  "v": "malament",
   "nota": "",
   "data": "2026-12-01"
  },
@@ -144,6 +154,11 @@
   "nota": "",
   "data": "2026-12-01"
  },
+ "SUBLE_6": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-01"
+ },
  "SUBLE_62": {
   "v": "correcte",
   "nota": "",
@@ -177,6 +192,51 @@
  "SUBLE_99": {
   "v": "correcte",
   "nota": "",
+  "data": "2026-12-01"
+ },
+ "SUC_A_ALDOSA": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-01"
+ },
+ "SUC_F12_1": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-01"
+ },
+ "SUC_F13_1": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-01"
+ },
+ "SUC_F13_2": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-01"
+ },
+ "SUC_F2": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-01"
+ },
+ "SUC_F3_1_A_F3_7": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-01"
+ },
+ "SUC_F4_2": {
+  "v": "malament",
+  "nota": "Falten terrenys",
+  "data": "2026-12-01"
+ },
+ "SUC_F6": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-01"
+ },
+ "SUC_F7": {
+  "v": "malament",
+  "nota": "Falta un troç",
   "data": "2026-12-01"
  }
 }
