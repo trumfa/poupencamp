@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Encaix sobre l'ortofoto · Canillo</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap">
+<style>
+:root{--paper:#fff;--ground:#F6F7F4;--ink:#17211D;--ink-2:#4C5852;--ink-3:#78837D;--line:#E3E6DF;
+  --accent:#0C6B4F;--accent-soft:#E4EDE7;--avis:#B45400;--avis-soft:#FBEDE2;--gris-soft:#EEF0EC}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#151B18;--ground:#0F1412;--ink:#E9EDE9;--ink-2:#AAB5AF;
+  --ink-3:#7C8781;--line:#28312C;--accent:#7FC0A6;--accent-soft:#173028;--avis:#E09B76;--avis-soft:#33221A;--gris-soft:#1E2622}}
+:root[data-theme="dark"]{--paper:#151B18;--ground:#0F1412;--ink:#E9EDE9;--ink-2:#AAB5AF;--ink-3:#7C8781;--line:#28312C;
+  --accent:#7FC0A6;--accent-soft:#173028;--avis:#E09B76;--avis-soft:#33221A;--gris-soft:#1E2622}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:14px/1.5 Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+header{padding:12px 16px;border-bottom:1px solid var(--line);background:var(--paper);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+header h1{font-size:18px;margin:0;letter-spacing:-.01em}
+.barra{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.avis{font-size:12.5px;color:var(--ink-2)}
+button{font:inherit;padding:7px 12px;border-radius:9px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+button.ok{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+main{display:grid;grid-template-columns:290px minmax(0,1fr);height:calc(100vh - 58px)}
+@media (max-width:860px){main{grid-template-columns:1fr;height:auto}.costat{max-height:34vh}}
+.costat{border-right:1px solid var(--line);background:var(--paper);display:flex;flex-direction:column;min-height:0}
+.costat input{margin:10px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font:inherit}
+.llista{overflow:auto;flex:1}
+.llista h3{margin:0;padding:8px 14px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);background:var(--ground)}
+.llista button{display:flex;width:100%;gap:8px;align-items:center;padding:7px 14px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;text-align:left}
+.llista button:hover,.llista button[aria-current="true"]{background:var(--accent-soft)}
+.llista b{flex:1;font-weight:600}
+.est{font-size:11px;padding:2px 7px;border-radius:99px;white-space:nowrap;background:var(--gris-soft);color:var(--ink-3)}
+.est.fet{background:var(--accent-soft);color:var(--accent)}.est.pend{background:var(--avis-soft);color:var(--avis)}
+.zona{display:flex;flex-direction:column;min-height:0;min-width:0}
+.eines{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:10px 14px;background:var(--paper);border-bottom:1px solid var(--line)}
+.eines .nom{font-weight:700;font-size:16px;margin-right:6px}
+.eines .desp{font-variant-numeric:tabular-nums;color:var(--ink-2)}
+.fletxes{display:inline-grid;grid-template-columns:repeat(3,32px);gap:2px}
+.fletxes button{padding:3px 0}
+#cv{flex:1;width:100%;min-height:420px;display:block;background:#222;touch-action:none;cursor:grab}
+#cv.mou{cursor:grabbing}
+.ajuda{font-size:12.5px;color:var(--ink-3);padding:6px 14px;background:var(--paper);border-top:1px solid var(--line)}
+dialog{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--paper);color:var(--ink);max-width:460px}
+dialog label{display:block;margin-top:10px;font-size:12.5px;color:var(--ink-3)}
+dialog input{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit}
+.peu{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Encaix sobre l'ortofoto · Canillo</h1>
+  <span class="avis" id="compt"></span>
+  <div class="barra"><span class="avis" id="avis"></span>
+    <button type="button" id="baixa">Descarregar JSON</button>
+    <button type="button" id="desa" class="ok">Desar al repositori</button></div>
+</header>
+<main>
+  <div class="costat"><input id="q" type="search" placeholder="Una altra unitat (SUBLE 12, PA-22…)"><div class="llista" id="llista"></div></div>
+  <div class="zona">
+    <div class="eines">
+      <span class="nom" id="nom">—</span>
+      <span class="desp" id="desp"></span>
+      <span class="fletxes" aria-label="Moure 0,5 m">
+        <span></span><button type="button" data-m="0,1" aria-label="Amunt">↑</button><span></span>
+        <button type="button" data-m="-1,0" aria-label="Esquerra">←</button><button type="button" data-m="0,-1" aria-label="Avall">↓</button><button type="button" data-m="1,0" aria-label="Dreta">→</button>
+      </span>
+      <button type="button" id="mode" aria-pressed="false" title="Arrossegar mou la unitat (o el mapa, si està premut)">Moure el mapa</button>
+      <button type="button" id="zm" aria-label="Allunyar">−</button><button type="button" id="zp" aria-label="Acostar">+</button>
+      <button type="button" id="zero">Tornar a l'original</button>
+      <button type="button" id="ok" class="ok">Encaixa · desa</button>
+      <button type="button" id="treu">Treure la mesura</button>
+      <button type="button" id="seg">Següent →</button>
+    </div>
+    <canvas id="cv"></canvas>
+    <div class="ajuda">Arrossega la unitat (blau) i les parcel·les (groc) fins que quadrin amb l'ortofoto: vores de carrers, murs, edificis.
+      Roda per acostar-te. Fletxes del teclat: 0,5 m (amb Maj: 0,1 m). Després, «Encaixa · desa» i «Desar al repositori».</div>
+  </div>
+</main>
+<dialog id="jo">
+  <h2 style="margin:0">Desar al repositori</h2>
+  <p class="avis">Escriu <code>data/canillo/encaix.json</code> a GitHub. Cal un <b>token</b> <i>fine-grained</i> limitat a aquest
+    repositori amb permís <b>Contents: read and write</b> (el mateix de la revisió de perímetres). Queda desat en aquest navegador.</p>
+  <label for="j-repo">Repositori</label><input id="j-repo" autocomplete="off">
+  <label for="j-branca">Branca</label><input id="j-branca" autocomplete="off">
+  <label for="j-token">Token</label><input id="j-token" type="password" placeholder="github_pat_…" autocomplete="off">
+  <div class="peu"><button type="button" id="j-no">Cancel·lar</button><button type="button" id="j-si" class="ok">Desar-ho</button></div>
+</dialog>
+<script id="dades" type="application/json">__DADES__</script>
+<script>
+(function(){
+'use strict';
+const D = JSON.parse(document.getElementById('dades').textContent);
+const FITXER = 'data/canillo/encaix.json', CLAU = 'canillo-encaix', CLAU_CFG = 'canillo-revisio-cfg';
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const O = D.o, R = 6378137, PI = Math.PI;
+// els metres del Web Mercator no són metres a terra: a la latitud d'Andorra, 1 m real ≈ 1/K m de mapa
+const K = Math.cos(42.55 * PI / 180);
+const UA = Object.fromEntries(D.ua.map(u => [u.id, u]));
+const centre = u => { const p = u.a.flat(); return [p.reduce((s, q) => s + q[0], 0) / p.length, p.reduce((s, q) => s + q[1], 0) / p.length]; };
+// mesures: les del repositori i, per sobre, les d'aquest navegador encara no desades
+let ENC = Object.assign({}, D.encaix);
+try { Object.assign(ENC, JSON.parse(localStorage.getItem(CLAU) || '{}')); } catch (e) {}
+const pendents = () => Object.keys(ENC).filter(k => JSON.stringify(ENC[k]) !== JSON.stringify(D.encaix[k] || null) && !(ENC[k] === null && !D.encaix[k]));
+const desaLocal = () => { try { localStorage.setItem(CLAU, JSON.stringify(Object.fromEntries(pendents().map(k => [k, ENC[k]])))); } catch (e) {} };
+const net = () => Object.fromEntries(Object.entries(ENC).filter(([, v]) => v).sort());
+
+let sel = null, dx = 0, dy = 0, escala = 4, vx = 0, vy = 0, modeMapa = false;   // escala: píxels per metre; vx, vy: centre de la vista (relatiu a O)
+let PARC = [];
+fetch('/admin/canillo/encaix-parcelles.json').then(r => r.json()).then(p => {
+  PARC = p.map(a => { let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; for (const [x, y] of a){ if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } return { a, b: [x0, y0, x1, y1] }; });
+  pinta();
+}).catch(() => {});
+
+function capçalera(){
+  const fets = D.suggerides.filter(id => ENC[id]).length, tot = Object.values(ENC).filter(Boolean).length, n = pendents().length;
+  document.getElementById('compt').textContent = `${fets} de ${D.suggerides.length} suggerides encaixades · ${tot} mesures en total`;
+  document.getElementById('avis').textContent = n ? `${n} canvi${n > 1 ? 's' : ''} sense desar al repositori` : '';
+}
+const etiqueta = id => ENC[id] ? `<span class="est ${pendents().includes(id) ? 'pend' : 'fet'}">${(Math.hypot(ENC[id].dx, ENC[id].dy) * K).toFixed(1)} m</span>` : '<span class="est">pendent</span>';
+function llista(){
+  const t = document.getElementById('q').value.trim().toLowerCase();
+  const fila = id => `<button type="button" data-id="${esc(id)}" aria-current="${sel === id}"><b>${esc(UA[id].n)}</b>${etiqueta(id)}</button>`;
+  const altres = Object.keys(ENC).filter(id => ENC[id] && !D.suggerides.includes(id) && UA[id]);
+  document.getElementById('llista').innerHTML = t
+    ? D.ua.filter(u => u.n.toLowerCase().includes(t)).slice(0, 80).map(u => fila(u.id)).join('') || '<p style="padding:14px;color:var(--ink-3)">Cap unitat.</p>'
+    : '<h3>Suggerides (repartides per la parròquia)</h3>' + D.suggerides.filter(id => UA[id]).map(fila).join('')
+      + (altres.length ? '<h3>Altres mesurades</h3>' + altres.map(fila).join('') : '');
+}
+function tria(id){
+  sel = id; const u = UA[id]; const e = ENC[id];
+  dx = e ? e.dx : 0; dy = e ? e.dy : 0;
+  const p = u.a.flat(); let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  for (const [x, y] of p){ x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+  [vx, vy] = [(x0 + x1) / 2, (y0 + y1) / 2];
+  const r = cv.getBoundingClientRect();
+  escala = Math.max(0.5, Math.min(12, Math.min(r.width / ((x1 - x0) * 1.8 + 60), r.height / ((y1 - y0) * 1.8 + 60))));
+  document.getElementById('nom').textContent = u.n;
+  llista(); pinta();
+}
+// ------------------------------------------------------------ el plànol
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+const rajoles = new Map();
+function rajola(z, x, y){
+  const k = z + '/' + x + '/' + y; if (rajoles.has(k)) return rajoles.get(k);
+  const im = new Image(); im.crossOrigin = 'anonymous'; im.onload = () => pinta();
+  im.src = `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`;
+  rajoles.set(k, im); if (rajoles.size > 500) for (const v of [...rajoles.keys()].slice(0, 150)) rajoles.delete(v);
+  return im;
+}
+let W = 0, H = 0, pendent = false;
+function pinta(){ if (!pendent){ pendent = true; requestAnimationFrame(() => { pendent = false; dibuixa(); }); } }
+function dibuixa(){
+  const r = cv.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
+  if (cv.width !== Math.round(r.width * dpr) || cv.height !== Math.round(r.height * dpr)){ cv.width = Math.round(r.width * dpr); cv.height = Math.round(r.height * dpr); }
+  W = r.width; H = r.height; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.fillStyle = '#222'; ctx.fillRect(0, 0, W, H);
+  if (!sel){ ctx.fillStyle = '#bbb'; ctx.font = '16px Inter,sans-serif'; ctx.fillText('Tria una unitat a l\'esquerra.', 20, 34); return; }
+  const P = (x, y) => [(x - vx) * escala + W / 2, H / 2 - (y - vy) * escala];
+  // ortofoto d'Esri: fins al zoom 18 (al 19 les imatges són unes altres i a llocs estan desplaçades), ampliada
+  const z = Math.max(1, Math.min(18, Math.round(Math.log2(escala * 2 * PI * R / 256)))), mida = 2 * PI * R / 2 ** z;
+  const X0 = vx - W / 2 / escala + O[0], X1 = vx + W / 2 / escala + O[0], Y0 = vy - H / 2 / escala + O[1], Y1 = vy + H / 2 / escala + O[1];
+  for (let tx = Math.floor((X0 + PI * R) / mida); tx <= Math.floor((X1 + PI * R) / mida); tx++)
+    for (let ty = Math.floor((PI * R - Y1) / mida); ty <= Math.floor((PI * R - Y0) / mida); ty++){
+      const im = rajola(z, tx, ty); if (!im.complete || !im.naturalWidth) continue;
+      const [px, py] = P(tx * mida - PI * R - O[0], PI * R - ty * mida - O[1]);
+      ctx.drawImage(im, px, py, mida * escala + 1, mida * escala + 1);
+    }
+  const traç = a => { ctx.beginPath(); a.forEach(([x, y], i) => { const [px, py] = P(x + dx, y + dy); i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); }); ctx.closePath(); };
+  const bx0 = vx - W / 2 / escala - dx, bx1 = vx + W / 2 / escala - dx, by0 = vy - H / 2 / escala - dy, by1 = vy + H / 2 / escala - dy;
+  ctx.strokeStyle = 'rgba(255,214,0,.9)'; ctx.lineWidth = 1.2;
+  for (const p of PARC){ if (p.b[2] < bx0 || p.b[0] > bx1 || p.b[3] < by0 || p.b[1] > by1) continue; traç(p.a); ctx.stroke(); }
+  ctx.strokeStyle = '#00e5ff'; ctx.lineWidth = 3; ctx.fillStyle = 'rgba(0,229,255,.10)';
+  for (const a of UA[sel].a){ traç(a); ctx.fill(); ctx.stroke(); }
+  document.getElementById('desp').textContent = `desplaçament ${dx >= 0 ? '+' : ''}${(dx * K).toFixed(1)} m E, ${dy >= 0 ? '+' : ''}${(dy * K).toFixed(1)} m N` + (ENC[sel] ? '' : ' · sense desar');
+}
+// arrossegar (la unitat o el mapa), roda i dos dits per acostar
+const punts = new Map(); let dist0 = 0, esc0 = 0;
+cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); punts.set(e.pointerId, [e.clientX, e.clientY]); cv.classList.add('mou');
+  if (punts.size === 2){ const [a, b] = [...punts.values()]; dist0 = Math.hypot(a[0] - b[0], a[1] - b[1]); esc0 = escala; } });
+cv.addEventListener('pointermove', e => {
+  if (!punts.has(e.pointerId)) return;
+  const [px, py] = punts.get(e.pointerId); punts.set(e.pointerId, [e.clientX, e.clientY]);
+  if (punts.size === 2){ const [a, b] = [...punts.values()]; escala = Math.max(0.3, Math.min(40, esc0 * Math.hypot(a[0] - b[0], a[1] - b[1]) / dist0)); pinta(); return; }
+  const mx = (e.clientX - px) / escala, my = -(e.clientY - py) / escala;
+  if (modeMapa){ vx -= mx; vy -= my; } else { dx += mx; dy += my; }
+  pinta();
+});
+const deixa = e => { punts.delete(e.pointerId); if (!punts.size) cv.classList.remove('mou'); };
+cv.addEventListener('pointerup', deixa); cv.addEventListener('pointercancel', deixa);
+cv.addEventListener('wheel', e => { e.preventDefault(); escala = Math.max(0.3, Math.min(40, escala * (e.deltaY < 0 ? 1.25 : 0.8))); pinta(); }, { passive: false });
+const mou = (ex, ey, pas) => { if (!sel) return; dx += ex * pas; dy += ey * pas; pinta(); };
+document.querySelectorAll('.fletxes button').forEach(b => b.addEventListener('click', () => { const [ex, ey] = b.dataset.m.split(',').map(Number); mou(ex, ey, 0.5 / K); }));
+document.addEventListener('keydown', e => {
+  if (e.target.closest('input,textarea,dialog')) return;
+  const k = { ArrowUp: [0, 1], ArrowDown: [0, -1], ArrowLeft: [-1, 0], ArrowRight: [1, 0] }[e.key];
+  if (k){ e.preventDefault(); mou(k[0], k[1], (e.shiftKey ? 0.1 : 0.5) / K); }
+});
+document.getElementById('mode').addEventListener('click', e => { modeMapa = !modeMapa; e.currentTarget.setAttribute('aria-pressed', modeMapa); });
+document.getElementById('zp').addEventListener('click', () => { escala = Math.min(40, escala * 1.4); pinta(); });
+document.getElementById('zm').addEventListener('click', () => { escala = Math.max(0.3, escala / 1.4); pinta(); });
+document.getElementById('zero').addEventListener('click', () => { dx = 0; dy = 0; pinta(); });
+document.getElementById('ok').addEventListener('click', () => {
+  if (!sel) return; const [cx, cy] = centre(UA[sel]);
+  ENC[sel] = { x: Math.round(cx + O[0]), y: Math.round(cy + O[1]), dx: Math.round(dx * 10) / 10, dy: Math.round(dy * 10) / 10, data: new Date().toISOString().slice(0, 10) };
+  desaLocal(); capçalera(); llista(); pinta();
+});
+document.getElementById('treu').addEventListener('click', () => { if (!sel) return; ENC[sel] = null; desaLocal(); capçalera(); llista(); tria(sel); });
+document.getElementById('seg').addEventListener('click', () => {
+  const ll = D.suggerides.filter(id => UA[id]); const i = ll.indexOf(sel);
+  const nou = ll.slice(i + 1).concat(ll.slice(0, i + 1)).find(id => !ENC[id]) || ll[(i + 1) % ll.length];
+  tria(nou);
+});
+document.getElementById('llista').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) tria(b.dataset.id); });
+document.getElementById('q').addEventListener('input', llista);
+addEventListener('resize', pinta);
+// ------------------------------------------------------------ desar
+document.getElementById('baixa').addEventListener('click', () => {
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(net(), null, 1)], { type: 'application/json' }));
+  a.download = 'encaix.json'; a.click();
+});
+const cfg = () => { try { return JSON.parse(localStorage.getItem(CLAU_CFG) || '{}'); } catch (e) { return {}; } };
+const jo = document.getElementById('jo');
+document.getElementById('desa').addEventListener('click', () => {
+  const c = cfg(); document.getElementById('j-repo').value = c.repo || 'trumfa/poupencamp';
+  document.getElementById('j-branca').value = c.branca || 'main'; document.getElementById('j-token').value = c.token || ''; jo.showModal();
+});
+document.getElementById('j-no').addEventListener('click', () => jo.close());
+const b64 = s => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+document.getElementById('j-si').addEventListener('click', async () => {
+  const c = { repo: document.getElementById('j-repo').value.trim(), branca: document.getElementById('j-branca').value.trim() || 'main', token: document.getElementById('j-token').value.trim() };
+  try { localStorage.setItem(CLAU_CFG, JSON.stringify(c)); } catch (e) {}
+  jo.close(); const av = document.getElementById('avis'); av.textContent = 'Desant…';
+  try {
+    const h = { Authorization: 'Bearer ' + c.token, Accept: 'application/vnd.github+json' };
+    const url = `https://api.github.com/repos/${c.repo}/contents/${FITXER}`;
+    const g = await fetch(`${url}?ref=${encodeURIComponent(c.branca)}`, { headers: h, cache: 'no-store' });
+    const sha = g.ok ? (await g.json()).sha : undefined;
+    if (!g.ok && g.status !== 404) throw new Error('GitHub ha respost ' + g.status + (g.status === 401 ? ' (el token no val)' : ''));
+    const n = Object.keys(net()).length;
+    const p = await fetch(url, { method: 'PUT', headers: { ...h, 'Content-Type': 'application/json' }, body: JSON.stringify({
+      message: `Canillo: encaix sobre l'ortofoto (${n} mesures)`, content: b64(JSON.stringify(net(), null, 1) + '\n'), sha, branch: c.branca }) });
+    if (!p.ok) throw new Error('GitHub ha respost ' + p.status);
+    D.encaix = JSON.parse(JSON.stringify(net())); localStorage.removeItem(CLAU);
+    capçalera(); llista(); av.textContent = 'Desat. La correcció s\'aplicarà al proper desplegament (uns minuts).';
+  } catch (e) { av.textContent = 'No s\'ha pogut desar: ' + (e.message || e) + '. Pots descarregar el JSON i enviar-me\'l.'; }
+});
+capçalera(); llista(); pinta();
+})();
+</script>
+</body>
+</html>

@@ -12,6 +12,7 @@ import { existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { aMercator, simplifica, deltes, formesDeGeoJSON } from '../geo.mjs';
+import { campDeCorreccio, corregeixGeoJSON } from './ajust.mjs';
 
 const v8 = t => createHash('sha1').update(t).digest('hex').slice(0, 8);
 const esc = t => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -54,6 +55,12 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   const fitxes = await llegeix('fitxes.json'), articles = await llegeix('articles.json');
   const { claus: CLAUS } = await llegeix('claus.json');
   const recintes = existsSync(D_('recintes.geojson')) ? await llegeix('recintes.geojson') : { features: [] };
+  // la correcció mesurada a mà sobre l'ortofoto (data/canillo/encaix.json, vegeu ajust.mjs): s'aplica
+  // a tot el que es dibuixa; l'eina d'encaix treballa sobre les posicions originals
+  const recintesOrig = JSON.parse(JSON.stringify(recintes));
+  const camp = campDeCorreccio(D_('encaix.json'));
+  if (camp) console.log(`  Canillo: correcció de posició amb ${camp.n} mesures (mitjana ${camp.mitjana.map(v => v.toFixed(1)).join(', ')} m)`);
+  corregeixGeoJSON(recintes, camp);
   await mkdir(join(OUT, 'capes'), { recursive: true });
 
   // ---------------------------------------------------------------- normes
@@ -132,7 +139,8 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   }
   if (dubtoses.size) console.log(`  Canillo: sense dibuixar per dubtoses (superfície molt diferent de la fitxa): ${[...dubtoses].join(', ')}`);
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
-  const geoCad = JSON.parse(await readFile(D_('cadastre/parcelles.geojson'), 'utf8'));
+  const geoCadOrig = JSON.parse(await readFile(D_('cadastre/parcelles.geojson'), 'utf8'));
+  const geoCad = corregeixGeoJSON(JSON.parse(JSON.stringify(geoCadOrig)), camp);
   const amplia = c => { if (typeof c[0] === 'number') { const [x, y] = aMercator(c[0], c[1]);
     if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } else c.forEach(amplia); };
   geoCad.features.forEach(f => amplia(f.geometry.coordinates));
@@ -149,7 +157,7 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   ];
   const capes = [], cerca = [];
   for (const c of CAPES) {
-    const g = JSON.parse(await readFile(D_(`cadastre/${c.i}.geojson`), 'utf8'));
+    const g = corregeixGeoJSON(JSON.parse(await readFile(D_(`cadastre/${c.i}.geojson`), 'utf8')), camp);
     const cos = JSON.stringify(formesDeGeoJSON(g, o, c.i));
     await writeFile(join(OUT, 'capes', `${c.i}.json`), cos);
     capes.push({ i: c.i, n: c.n, c: c.c, o: c.o, p: c.p, m: c.m, a: c.a || [], k: c.k, f: FONT_CAD, e: c.e, u: `capes/${c.i}.json?v=${v8(cos)}` });
@@ -255,6 +263,28 @@ ${Object.entries(f.apartats || {}).map(([k, v]) => `<h2>${esc(k.charAt(0) + k.sl
   const pagRev = await readFile(join(ARREL, 'src', 'canillo-recintes.html'), 'utf8');
   await writeFile(join(OUT, 'recintes.html'), pagRev.replace('__DADES__', () =>
     JSON.stringify({ ua: rev, rev: revisio }).replace(/</g, '\\u003c')));
+  // l'eina d'encaix (/admin/canillo/encaix): les UA i les parcel·les en la posició original, en metres
+  // Web Mercator relatius a «o» (0,1 m), i 20 UA ben repartides per començar (les més allunyades entre si)
+  const encaix = existsSync(D_('encaix.json')) ? await llegeix('encaix.json') : {};
+  const aRel = a => a.map(c => { const [x, y] = aMercator(c[0], c[1]); return [Math.round((x - o[0]) * 10) / 10, Math.round((y - o[1]) * 10) / 10]; });
+  const uaE = {};
+  for (const r of recintesOrig.features) { const id = nomAId[r.properties.fitxa]; if (!id) continue; (uaE[id] ||= []).push(aRel(r.geometry.coordinates[0])); }
+  const centre = an => { const p = an.flat(); return [p.reduce((s, q) => s + q[0], 0) / p.length, p.reduce((s, q) => s + q[1], 0) / p.length]; };
+  const bones = rev.filter(u => u.estat === 'be' && uaE[u.id]).map(u => ({ id: u.id, c: centre(uaE[u.id]) }));
+  const tria = bones.length ? [bones[0]] : [];
+  while (tria.length < Math.min(20, bones.length)) {
+    let millor = null, dm = -1;
+    for (const b of bones) { if (tria.includes(b)) continue;
+      const d = Math.min(...tria.map(t => Math.hypot(t.c[0] - b.c[0], t.c[1] - b.c[1]))); if (d > dm) { dm = d; millor = b; } }
+    tria.push(millor);
+  }
+  const dadesE = { o, ua: rev.filter(u => uaE[u.id]).map(u => ({ id: u.id, n: u.n, a: uaE[u.id] })), suggerides: tria.map(t => t.id), encaix };
+  const parcE = geoCadOrig.features.map(f => aRel(f.geometry.coordinates[0]));
+  await mkdir(join(DIST, 'admin', 'canillo'), { recursive: true });
+  await writeFile(join(DIST, 'admin', 'canillo', 'encaix-parcelles.json'), JSON.stringify(parcE));
+  const pagE = await readFile(join(ARREL, 'src', 'canillo-encaix.html'), 'utf8');
+  await writeFile(join(OUT, 'encaix.html'), pagE.replace('__DADES__', () => JSON.stringify(dadesE).replace(/</g, '\\u003c')));
+
   const url = c => `<url><loc>${SITE}/canillo${c}</loc></url>`;
   await writeFile(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
