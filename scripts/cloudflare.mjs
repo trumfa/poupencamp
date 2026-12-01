@@ -190,6 +190,37 @@ main{max-width:640px;margin:0 auto;padding:64px 16px}a{color:#1F71B8}</style></h
 <p><a href="/">Urbacad: totes les parròquies</a> · <a href="/encamp/">POUP d'Encamp</a></p></main></body></html>
 `);
 
+// 3b. administració: les eines internes es mouen a /admin/, que protegeix Cloudflare Access
+//     (Zero Trust: només hi entren els correus autoritzats, amb el seu inici de sessió i 2FA).
+//     A les carpetes públiques no en queda cap còpia.
+const ADMIN = [
+  ['encamp/recintes.html', 'encamp', 'Encamp · recintes del plànol', 'Assignar els recintes del plànol a les unitats d\'actuació del POUPE.'],
+  ['canillo/recintes.html', 'canillo', 'Canillo · revisió dels perímetres', 'Validar els perímetres de les UA del POUPC dibuixats des dels plànols.'],
+];
+await mkdir(join(DIST, 'admin'), { recursive: true });
+for (const [orig, par] of ADMIN) {
+  let html = await readFile(join(DIST, orig), 'utf8');
+  // els enllaços relatius (plànols, fitxes, ua/…) continuen apuntant a la parròquia
+  if (!/<base\s/i.test(html)) html = html.replace(/<head>/i, `<head>\n<base href="/${par}/">`);
+  html = html.replace(/<meta name="robots"[^>]*>/gi, '').replace(/<head>/i, '<head>\n<meta name="robots" content="noindex,nofollow">');
+  await mkdir(join(DIST, 'admin', par), { recursive: true });
+  await writeFile(join(DIST, 'admin', par, 'recintes.html'), html);
+  await rm(join(DIST, orig));
+}
+await writeFile(join(DIST, 'admin', 'index.html'), `<!doctype html><html lang="ca"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Administració · Urbacad</title>
+<meta name="robots" content="noindex,nofollow"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>:root{--fons:#F6F8FA;--text:#0D1B33;--card:#fff;--vora:#DDE3EA;--link:#1F71B8;--suau:#5B6B80}
+@media (prefers-color-scheme:dark){:root{--fons:#0E141B;--text:#E6EDF5;--card:#151D26;--vora:#2A3542;--link:#6CB2F0;--suau:#9AA8B8}}
+body{margin:0;background:var(--fons);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 16px}a{color:var(--link)}
+ul{list-style:none;padding:0;display:grid;gap:12px}li{background:var(--card);border:1px solid var(--vora);border-radius:10px;padding:16px}
+li a{font-weight:600;text-decoration:none}li p{margin:4px 0 0;color:var(--suau);font-size:14px}</style></head>
+<body><main><h1>Administració</h1><p style="color:var(--suau)">Eines internes d'Urbacad. Accés restringit.</p>
+<ul>${ADMIN.map(([, par, t, d]) => `<li><a href="/admin/${par}/recintes">${t}</a><p>${d}</p></li>`).join('')}</ul>
+<p><a href="/">← Urbacad</a></p></main></body></html>
+`);
+
 // 4. cercadors: el sitemap de l'arrel apunta al de cada parròquia
 await writeFile(join(DIST, 'sitemap-arrel.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE}/</loc><priority>1.0</priority></url></urlset>
@@ -203,8 +234,7 @@ ${Object.values(fets).map(r => `<sitemap><loc>${SITE}/${r.id}/sitemap.xml</loc><
 `);
 await writeFile(join(DIST, 'robots.txt'), `User-agent: *
 Allow: /
-Disallow: /encamp/recintes.html
-Disallow: /canillo/recintes.html
+Disallow: /admin/
 
 Sitemap: ${SITE}/sitemap.xml
 `);
@@ -215,10 +245,17 @@ const vercel = JSON.parse(await readFile(join(ARREL, 'vercel.json'), 'utf8'));
 const red = vercel.redirects.filter(r => !r.has && r.source.startsWith('/ua/'))
   .map(r => `/encamp${r.source} /encamp${r.destination} 301`);
 red.push(...grans.map(g => `/encamp/${g} ${VELL}/${g} 302`));
+red.push('/encamp/recintes.html /admin/encamp/recintes 301', '/encamp/recintes /admin/encamp/recintes 301',
+  '/canillo/recintes.html /admin/canillo/recintes 301', '/canillo/recintes /admin/canillo/recintes 301', '/recintes.html /admin/encamp/recintes 301');
 red.push('/ua/* /encamp/ua/:splat 301', '/explora /encamp/explora 301', '/esquema.html /encamp/esquema.html 301');
 await writeFile(join(DIST, '_redirects'), red.join('\n') + '\n');
 
-await writeFile(join(DIST, '_headers'), `/encamp/planols/*
+await writeFile(join(DIST, '_headers'), `/admin/*
+  Cache-Control: private, no-store
+  X-Robots-Tag: noindex, nofollow
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+/encamp/planols/*
   Cache-Control: public, max-age=31536000, immutable
 /encamp/capes/*
   Cache-Control: public, max-age=31536000, immutable
