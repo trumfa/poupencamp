@@ -637,7 +637,7 @@ const S = v => (typeof v === 'number' ? (P[v] || '') : (v || ''));
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const nrm = s => (s||'').toLowerCase().normalize('NFD').replace(new RegExp('[\u0300-\u036f]','g'),'');
 const CLS = {SUC:'Sòl urbà consolidat', SUCc:'Sòl urbà consolidat', SUNC:'Sòl urbà no consolidat',
-             SUBLE:'Sòl urbanitzable', SNU:'Sòl no urbanitzable', SNUBLE:'Sòl no urbanitzable'};
+             SUBLE:'Sòl urbanitzable', SUBLEc:'Sòl urbanitzable condicionat', SNU:'Sòl no urbanitzable', SNUBLE:'Sòl no urbanitzable'};
 const TIP = {'UA per subzona':'Ordenada per subzones','UA per zona':'Ordenada per zones',
              'UA definició volumètrica':'Definició volumètrica','àrea diferenciada':'Àrea diferenciada',
              'document normatiu':'Document normatiu'};
@@ -672,6 +672,8 @@ let sel = {zona:'', subzona:'', variant:{}, part:0};
 // Les parròquies sense POUP (de moment, només cadastre): D.parroquia diu quina és i d'on surt
 // l'informe de cada parcel·la; no hi ha unitats d'actuació, ni Explora, ni fitxes.
 const PQ = D.parroquia || {};
+// el nom del pla i de la parròquia als títols (Encamp per defecte)
+const NOMP = PQ.nom || 'Encamp', PLAP = PQ.pla || 'POUPE', DEP = PQ.de || "d'Encamp";
 const senseUA = () => !(D.ua || []).length;
 const CLAU = k => PQ.id ? k + '-' + PQ.id : k;     // el que es recorda, per parròquia (comparteixen domini)
 const partDe = u => (u.parts || [])[Math.min(sel.part, (u.parts || []).length - 1)] || {};
@@ -1055,7 +1057,7 @@ function barraUA(u){
 /* ------------------------------------------------------------------ el plànol
    La geometria ve del DWG cadastral, projectada a Web Mercator (els metres dels
    mapes de fons) i desada com a deltes entre vèrtexs perquè ocupi poc. */
-const COLORS = {SUC:'#1F5C4A', SUCc:'#1F5C4A', SUNC:'#B45400', SUBLE:'#2E6E86',
+const COLORS = {SUC:'#1F5C4A', SUCc:'#1F5C4A', SUNC:'#B45400', SUBLE:'#2E6E86', SUBLEc:'#5A4E8C',
                 SNU:'#78837D', SNUBLE:'#78837D'};
 const FONS = {
   orto: {u: z => `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z.z}/${z.y}/${z.x}`,
@@ -1761,9 +1763,9 @@ function vistaUA(id, mantenirScroll){
   const P = partDe(u);
   // els mateixos títol i descripció que la pàgina estàtica que en genera build-data.mjs
   const cls = (CLS[S(P.cls)] || S(P.cls) || '').replace(/^S/, 's');
-  metaSEO(`${u.n} · Unitat d'actuació · POUPE Encamp`,
-    `${u.n} (Encamp): ${cls ? cls + ', ' : ''}${P.sup ? P.sup + ' m², ' : ''}${P.clau ? 'clau ' + P.clau + '. ' : ''}` +
-    "Què s'hi pot construir segons el POUPE (pla urbanístic d'Encamp): usos, alçades, sostre, parcel·la mínima i plànol.",
+  metaSEO(`${u.n} · Unitat d'actuació · ${PLAP} ${NOMP}`,
+    `${u.n} (${NOMP}): ${cls ? cls + ', ' : ''}${P.sup ? P.sup + ' m², ' : ''}${P.clau ? 'clau ' + P.clau + '. ' : ''}` +
+    `Què s'hi pot construir segons el ${PLAP} (pla urbanístic ${DEP}): usos, alçades, sostre, parcel·la mínima i plànol.`,
     '/ua/' + encodeURIComponent(u.id));
   const zs = P.z || [], szs = P.sz || [];
   const ambRegims = [...zs, ...szs].filter(z => regims(z.c));
@@ -2071,7 +2073,10 @@ function dadesExplora(){
     const ia = pr.find(i => i.et === 'Alçada màxima');
     let alc = ia && ia.al ? nombre(ia.al) : null;
     if (alc == null) for (const c of szs){ const t = valorClau(c, 'Alçades reguladores'); const m = t.match(/(\d+(?:,\d+)?)\s*m\b/); if (m && !/no la fixa/.test(t)){ alc = nombre(m[1]); break; } }
-    const coefs = [...new Set(zs.map(c => nombre((valorClau(c, "Coeficient màxim d'edificabilitat").match(/per\s+(\d+(?:,\d+)?)/) || [])[1])).filter(v => v != null))];
+    // el nombre màxim de plantes pis (Canillo regula l'alçada així: «PB+2+SC» → 2)
+    let plantes = null;
+    for (const c of [...szs, ...zs]){ const m = valorClau(c, 'Alçades reguladores').match(/PB\s*\+\s*(?:(\d)\s*\+\s*)?SC/); if (m){ plantes = m[1] ? +m[1] : 0; break; } }
+    const coefs = [...new Set([...zs, ...szs].map(c => nombre((valorClau(c, "Coeficient màxim d'edificabilitat").match(/per\s+(\d+(?:,\d+)?)/) || [])[1])).filter(v => v != null))];
     const pmins = [...new Set(szs.map(c => { const t = valorClau(c, 'Parcel·la mínima'); if (!t) return null;
       const m = t.match(/(\d{1,3}(?:\.\d{3})*|\d+)\s*m²/); return m ? nombre(m[1]) : (/exist|ja hi ha/i.test(t) ? 'existent' : null); }).filter(v => v != null))];
     const ocups = [...new Set(szs.map(c => nombre((valorClau(c, 'Ocupació màxima de la parcel·la').match(/(\d+)\s*%/) || [])[1])).filter(v => v != null))];
@@ -2085,7 +2090,7 @@ function dadesExplora(){
     // àrees diferenciades fixen els seus usos i no n'exclouen cap, i no entren en aquest filtre
     const excl = um === 'propis' || !um ? '' : /habitatge/.test(ux) ? 'habitatge' : /discot/.test(ux) ? 'discoteques' : ux ? 'altres' : 'cap';
     const av = (p.av || []).map(a => S(a.x));
-    return { cls: S(p.cls), zs, szs, alc, alcTxt: ia ? 's' : '', coefs, sostre: !!p.edif, pmins, ocups, gest,
+    return { cls: S(p.cls), zs, szs, alc, alcTxt: ia ? 's' : '', plantes, coefs, sostre: !!p.edif, pmins, ocups, gest,
       usos, excl, tf: S(p.tf) || S(u.tf), sup: nombre(p.sup),
       mod: av.some(t => /modificada/i.test(t)), prot: av.some(t => /protegits/i.test(t)), conv: !!(u.cv || []).length };
   }) }));
@@ -2104,8 +2109,10 @@ const DIMS = [
     nomV: v => CLS[v] || v, ordre: ['SUC', 'SUNC', 'SUBLE', 'SNUBLE'], color: v => COLORS[v] },
   { id: 'alc', nom: "Alçada màxima de l'edifici", ord: true, vals: p => [p.alc != null ? p.alc : (p.alcTxt ? 'sx' : '')].filter(v => v !== ''),
     nomV: v => v === 'sx' ? 'La fitxa no dona xifra' : fmtN(v) + ' m' },
+  { id: 'plantes', nom: 'Nombre màxim de plantes', ord: true, vals: p => [p.plantes].filter(v => v != null),
+    nomV: v => v ? `PB + ${v} pis${v > 1 ? 'os' : ''} + sotacoberta` : 'PB + sotacoberta' },
   { id: 'zona', nom: 'Zona', ord: false, vals: p => p.zs, nomV: v => NOMZONA[v] || v },
-  { id: 'subzona', nom: 'Subzona', ord: false, filtreSol: true, vals: p => p.szs, nomV: v => 'Subzona ' + v },
+  { id: 'subzona', nom: 'Subzona', ord: false, filtreSol: true, vals: p => p.szs, nomV: v => (D.claus[v] && D.claus[v].t === 'subzona' && PQ.id ? D.claus[v].n + ' (' + v + ')' : 'Subzona ' + v) },
   { id: 'coef', nom: "Coeficient d'edificabilitat", ord: true, vals: p => p.coefs.length ? p.coefs : (p.sostre ? ['fix'] : []),
     nomV: v => v === 'fix' ? 'Sostre fixat a la fitxa' : fmtN(v) + ' m²/m²' },
   { id: 'gest', nom: 'Gestió', ord: false, vals: p => [p.gest].filter(Boolean),
@@ -2195,11 +2202,13 @@ function aplicaExplora(){
 function vistaExplora(){
   document.body.classList.remove('portada', 'fitxa', 'plangran');
   document.body.classList.add('explora');
-  metaSEO("Explora el POUPE · Mapa de paràmetres urbanístics d'Encamp",
-    "Pinta el plànol d'Encamp segons l'alçada màxima, la classificació del sòl, la zona, l'edificabilitat, la parcel·la mínima o els usos admesos de cada unitat d'actuació del POUPE.", '/explora');
+  metaSEO(`Explora el ${PLAP} · Mapa de paràmetres urbanístics ${DEP}`,
+    `Pinta el plànol ${DEP} segons l'alçada màxima, la classificació del sòl, la zona, l'edificabilitat, la parcel·la mínima o els usos admesos de cada unitat d'actuació del ${PLAP}.`, '/explora');
   // l'estat surt de l'adreça (si s'hi arriba per un enllaç compartit)
   const q = new URLSearchParams(location.search);
-  XF = { pinta: DIMS.some(d => d.id === q.get('pinta') && !d.filtreSol) ? q.get('pinta') : 'alc', f: {} };
+  // per defecte es pinta la primera dimensió que té dades (a Canillo no hi ha alçades en metres)
+  const perDefecte = ((PQ.id ? ['plantes', 'cls', 'alc'] : ['alc', 'plantes', 'cls']).map(id => DIMS.find(d => d.id === id)).find(d => valorsDim(d).length) || DIMS[0]).id;
+  XF = { pinta: DIMS.some(d => d.id === q.get('pinta') && !d.filtreSol) ? q.get('pinta') : perDefecte, f: {} };
   for (const d of DIMS) if (q.get(d.id)) XF.f[d.id] = q.get(d.id).split(',');
   const grups = DIMS.map(d => {
     const vs = valorsDim(d);
@@ -2220,7 +2229,7 @@ function vistaExplora(){
     <div class="x-graella">
       <aside class="x-panell">
         <label class="x-pinta">Pinta per
-          <select id="x-pinta">${DIMS.filter(d => !d.filtreSol).map(d => `<option value="${d.id}"${d.id === XF.pinta ? ' selected' : ''}>${esc(d.nom)}</option>`).join('')}</select>
+          <select id="x-pinta">${DIMS.filter(d => !d.filtreSol && valorsDim(d).length).map(d => `<option value="${d.id}"${d.id === XF.pinta ? ' selected' : ''}>${esc(d.nom)}</option>`).join('')}</select>
         </label>
         <div class="x-filtres"><div class="x-ft"><b>Filtres</b><button type="button" id="x-neteja">Treu els filtres</button></div>${grups}</div>
         <div class="x-res" id="x-res"></div>

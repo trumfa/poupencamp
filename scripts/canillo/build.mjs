@@ -1,0 +1,245 @@
+// La web del POUP de Canillo (urbacad.ad/canillo): la mateixa aplicació que Encamp, amb les dades
+// que surten del text refós de la modificació 5 del POUPC (BOPA núm. 33 del 2026).
+//
+// Llegeix data/canillo/ (fitxes.json, articles.json, claus.json, recintes.geojson, cadastre/) i
+// static/canillo/ (PDF de les fitxes i de les normes, plànols en imatge), i escriu dist/canillo/:
+// data.json, les capes, una pàgina estàtica per unitat (per als cercadors), index.html, explora.html
+// i sitemap.xml. La crida scripts/cloudflare.mjs amb la pàgina d'Encamp com a plantilla.
+//
+// Com s'han fet les dades d'entrada: scripts/canillo/*.py (README, apartat «Canillo»).
+import { cp, mkdir, readFile, writeFile, readdir } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { join } from 'node:path';
+import { aMercator, simplifica, deltes, formesDeGeoJSON } from '../geo.mjs';
+
+const v8 = t => createHash('sha1').update(t).digest('hex').slice(0, 8);
+const esc = t => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const fmt = n => n == null ? '' : Math.round(n).toLocaleString('ca-ES').replace(/\s/g, '.');
+const BOPA = "BOPA núm. 33, 1 d'abril del 2026";
+const DOC = 'POUPC · Normes urbanístiques (text refós, modificació 5)';
+
+// apartats de la fitxa → apartats de la web (bloc, ordre, títol)
+const AP = {
+  'ÀMBIT': ['B7', 1, "L'àmbit"], 'OBJECTIUS': ['B7', 2, 'Objectius'],
+  'Sistema viari': ['B7', 3, 'Carrers i accessos'], 'Cessió': ['B7', 4, 'Cessions'], 'Cessions': ['B7', 4, 'Cessions'],
+  'CONDICIONS DE GESTIÓ': ['B7', 5, 'Gestió'], 'Altres condicions': ['B7', 6, 'Altres condicions'],
+  'Condicions d’ordenació i de l’edificació': ['B4', 1, "Ordenació de l'edificació (fitxa)"],
+  'Condicions d’ordenació i edificació': ['B4', 1, "Ordenació de l'edificació (fitxa)"],
+  'Condicions d’edificació': ['B4', 2, "Condicions d'edificació (fitxa)"],
+  'Condicions d’ús': ['B2', 1, "Usos (fitxa)"],
+  "Pla sectorial d'infraestructures energètiques d'Andorra": ['B8', 5, 'Línia elèctrica (PSIEA)'],
+  'RISCOS': ['B8', 1, 'Riscos naturals'], 'HIDROGRAFIA': ['B8', 2, 'Rius i torrents'],
+  'PATRIMONI CULTURAL': ['B8', 3, 'Patrimoni cultural'], 'FACTORS AMBIENTALS': ['B8', 4, 'Medi ambient'],
+  'FACTORS AMBIENTALS, RISCOS I HIDROLOGIA': ['B8', 4, 'Medi ambient i riscos'],
+  'ALTRES DETERMINACIONS': ['B7', 7, 'Altres determinacions'], 'OBSERVACIONS': ['B7', 8, 'Observacions'],
+};
+// el paràgraf genèric dels factors ambientals és el mateix a totes les fitxes: només es deixa el que és propi
+const generic = t => t.replace(/Per al correcte desenvolupament[^.]*?(?:ambiental|biològica i de sostenibilitat ambiental)\./, '').trim();
+
+const USOS = [
+  ['habitatge', /habitatge|unifamiliar|plurifamiliar|plurihabitatge|unihabitatge/i], ['residencial', /residencial/i],
+  ['hoteler', /hoteler|hotel\b|aparthotel/i], ['oficines', /oficines/i], ['comercial', /comer[çc]/i],
+  ['restauracio', /restauraci/i], ['educatiu', /educatiu/i], ['cultural', /cultural/i], ['recreatiu', /recreatiu/i],
+  ['esportiu', /esportiu/i], ['sanitari', /sanitari/i], ['social', /\bsocial\b/i], ['magatzem', /magatzem/i],
+  ['aparcament', /aparcament/i], ['tallers', /tallers/i], ['estacions', /estació de servei|estacions de servei/i],
+  ['rural', /\brural\b|agrícola/i], ['industrial', /ind[uú]stria/i],
+];
+const TIPUS = { PA: "Polígon d'actuació", SUC: 'UA de sòl urbà consolidat', SUNC: 'UA de sòl urbà no consolidat', SUBLE: 'UA de sòl urbanitzable' };
+
+export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, appFitxers }) {
+  const D_ = p => join(ARREL, 'data', 'canillo', p);
+  const OUT = join(DIST, 'canillo');
+  const llegeix = async p => JSON.parse(await readFile(D_(p), 'utf8'));
+  const fitxes = await llegeix('fitxes.json'), articles = await llegeix('articles.json');
+  const { claus: CLAUS } = await llegeix('claus.json');
+  const recintes = existsSync(D_('recintes.geojson')) ? await llegeix('recintes.geojson') : { features: [] };
+  await mkdir(join(OUT, 'capes'), { recursive: true });
+
+  // ---------------------------------------------------------------- normes
+  const arts = {};
+  for (const a of articles) arts['Article ' + a.n] = { t: a.titol, d: DOC, b: BOPA, u: '', p: String(a.pagina - 5), x: a.apartats };
+  const claus = {}, valors = {};
+  for (const [c, k] of Object.entries(CLAUS)) {
+    const coef = (k.valors.find(v => v.p === "Coeficient màxim d'edificabilitat" && /0,80/.test(v.pl)) ? '0,80' : '');
+    claus[c] = { n: k.n, f: k.f, a: k.a, t: k.t, co: coef };
+    valors[c] = k.valors.map(v => ({ p: v.p, pl: v.pl, no: v.no, a: v.a, r: '', im: [] }));
+  }
+  const params = { ...encampData.params,
+    "Sistema d'ordenació": { b: 'B4', o: 5, et: "Com s'ordena l'edifici", aj: '' },
+    'Cessions': { b: 'B7', o: 50, et: 'Terreny que cal cedir', aj: 'El percentatge del terreny de la unitat que passa a ser públic quan es desenvolupa.' } };
+  params['Alçades reguladores'] = { ...params['Alçades reguladores'], et: 'Alçada màxima (plantes)' };
+
+  // ---------------------------------------------------------------- unitats
+  const ua = [];
+  for (const f of fitxes) {
+    const cls = f.classificacio, sz = (f.claus || []).filter(c => CLAUS[c]).map(c => ({ c, n: CLAUS[c].n }));
+    const pr = [];
+    const posa = (k, text) => {
+      const [b, o, et] = AP[k] || []; if (!b || !text) return;
+      const t = k.startsWith('FACTORS') ? generic(text) : text;
+      // les frases que només remeten a la clau ja surten a «Les teves claus»: no es repeteixen
+      if (/^Es regularà segons els usos definits en la clau/i.test(t) && t.length < 160) return;
+      if (/^L'edificació en aquest(a|es) unitat(s)? d'actuació es regularà segons [^.]*\.?\s*S'identifica en els plànols d'ordenació amb la clau [\d.]+\.?$/i.test(t)) return;
+      if (t && t.length > 3) pr.push({ b, o, et, aj: '', pl: t, nk: null, c: '', niv: 'fitxa' });
+    };
+    for (const [k, t] of Object.entries(f.apartats || {})) posa(k, t);
+    for (const [k, t] of Object.entries(f.condicions || {})) posa(k, t);
+    const sup = f.superficie_m2;
+    const nomsClaus = sz.map(z => `${z.c} (${z.n.toLowerCase()})`);
+    const res = [
+      `${TIPUS[f.cls] || 'Unitat d\'actuació'}${sup ? ` de ${fmt(sup)} m²` : ''}${f.cls === 'PA' ? ' en sòl urbà consolidat' : ''}.`,
+      nomsClaus.length ? `L'edificació es regula per la clau ${nomsClaus.join(' i ')} de les normes urbanístiques.`
+        : (/plànols d'ordenació/i.test(JSON.stringify(f.condicions || {})) ? "L'edificació es regula per les zones que marquen els plànols d'ordenació (sèrie O.4)." : ''),
+      (f.apartats || {}).OBJECTIUS ? f.apartats.OBJECTIUS.split(/(?<=\.)\s/)[0] : '',
+    ].filter(Boolean);
+    const av = [];
+    if (cls === 'SUBLE' || cls === 'SUBLEc') av.push({ to: 'atencio', x: "Sòl urbanitzable: abans de construir-hi cal aprovar un pla parcial i fer la reparcel·lació i la urbanització de la unitat." });
+    if (cls === 'SUNC') av.push({ to: 'atencio', x: "Sòl urbà no consolidat: abans d'edificar cal completar la urbanització i les cessions de la unitat (normalment, amb un pla parcial)." });
+    if (f.cls === 'PA') av.push({ to: 'info', x: "Polígon d'actuació: les parcel·les ja són sòl urbà, però cal completar la urbanització i fer les cessions que diu la fitxa." });
+    if (/gran moviment del Forn/i.test(JSON.stringify(f.apartats || {}))) av.push({ to: 'atencio', x: "Dins de l'àmbit de l'estudi del gran moviment del Forn: cal tenir-ne en compte les restriccions per edificar." });
+    if (f.pla_parcial) av.push({ to: 'info', x: 'La unitat ja té un pla parcial aprovat: valen les condicions més restrictives entre el pla parcial i la clau.' });
+    // els usos: els de la clau (o claus) de la unitat, més els que la fitxa hi afegeix
+    const textUsos = sz.map(z => (CLAUS[z.c].valors.find(v => v.p === 'Usos') || {}).no || '').join(' ') + ' ' + ((f.condicions || {})['Condicions d’ús'] || '');
+    const us = USOS.filter(([, rx]) => rx.test(textUsos)).map(([k]) => k);
+    const pagines = [...new Set([...(f.planol ? [f.planol] : []), ...f.pagines])].sort((a, b) => a - b);
+    ua.push({ id: f.id, n: f.nom, tf: TIPUS[f.cls] || '',
+      fx: [{ idf: f.id, m: 'M05', v: f.vol, vig: true, b: BOPA, fase: 'Aprovació definitiva (text refós)', pg: pagines.join(', '), loc: true }],
+      parts: [{ vol: f.vol, idf: f.id, np: f.nom, cls, tf: TIPUS[f.cls] || '', sup: sup ? fmt(sup) : '', cob: '', edif: '',
+        z: [], sz, clau: (f.claus || []).join(' / '),
+        raw: { o: (f.condicions || {})['Condicions d’ordenació i de l’edificació'] || '', u: (f.condicions || {})['Condicions d’ús'] || '',
+               g: (f.apartats || {})['CONDICIONS DE GESTIÓ'] || '' },
+        av, pr, res, um: '', us }] });
+  }
+  ua.sort((a, b) => a.n.localeCompare(b.n, 'ca', { numeric: true }));
+
+  // ---------------------------------------------------------------- plànol
+  const perFitxa = {};
+  const nomAId = Object.fromEntries(fitxes.map(f => [f.nom, f.id]));
+  // Un perímetre que surt molt més gran o molt més petit que la fitxa vol dir que l'ompliment s'ha
+  // escapat o s'ha quedat curt: val més no dibuixar la unitat que dibuixar-la malament.
+  const supDibuix = {}, supFitxa = Object.fromEntries(fitxes.map(f => [f.id, f.superficie_m2]));
+  for (const r of recintes.features) { const id = nomAId[r.properties.fitxa]; if (id) supDibuix[id] = (supDibuix[id] || 0) + r.properties.superficie_dibuix; }
+  const dubtoses = new Set(Object.keys(supDibuix).filter(id => supFitxa[id] && (supDibuix[id] / supFitxa[id] > 1.4 || supDibuix[id] / supFitxa[id] < 0.4)));
+  for (const r of recintes.features) {
+    const id = nomAId[r.properties.fitxa]; if (!id || dubtoses.has(id)) continue;
+    (perFitxa[id] ||= []).push(r.geometry.coordinates[0]);
+  }
+  if (dubtoses.size) console.log(`  Canillo: sense dibuixar per dubtoses (superfície molt diferent de la fitxa): ${[...dubtoses].join(', ')}`);
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  const geoCad = JSON.parse(await readFile(D_('cadastre/parcelles.geojson'), 'utf8'));
+  const amplia = c => { if (typeof c[0] === 'number') { const [x, y] = aMercator(c[0], c[1]);
+    if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } else c.forEach(amplia); };
+  geoCad.features.forEach(f => amplia(f.geometry.coordinates));
+  const o = [Math.round((x0 + x1) / 2), Math.round((y0 + y1) / 2)];
+  const mapaUa = {};
+  for (const [id, anells] of Object.entries(perFitxa))
+    mapaUa[id] = anells.map(a => deltes(simplifica(a.slice(0, -1).map(c => aMercator(c[0], c[1])), 0.8), o)).filter(d => d.length >= 6);
+
+  // capes: el cadastre del plànol O.7 (parcel·les i codis) i el cercador
+  const FONT_CAD = "POUPC, plànol O.7: cadastre a 13/09/2020";
+  const CAPES = [
+    { i: 'parcelles', n: 'Parcel·les (plànol O.7 del POUPC)', c: '#8C6A4F', o: 20, m: 2, p: false, k: true, e: false, cerca: ['codi'] },
+    { i: 'codis', n: 'Codis cadastrals', c: '#3B3F45', o: 30, m: 30, p: true, k: false, e: true, a: ['parcelles'] },
+  ];
+  const capes = [], cerca = [];
+  for (const c of CAPES) {
+    const g = JSON.parse(await readFile(D_(`cadastre/${c.i}.geojson`), 'utf8'));
+    const cos = JSON.stringify(formesDeGeoJSON(g, o, c.i));
+    await writeFile(join(OUT, 'capes', `${c.i}.json`), cos);
+    capes.push({ i: c.i, n: c.n, c: c.c, o: c.o, p: c.p, m: c.m, a: c.a || [], k: c.k, f: FONT_CAD, e: c.e, u: `capes/${c.i}.json?v=${v8(cos)}` });
+    if (c.cerca) for (const ft of g.features) {
+      const an = ft.geometry.coordinates[0], pr = ft.properties;
+      const lon = an.reduce((s, p) => s + p[0], 0) / an.length, lat = an.reduce((s, p) => s + p[1], 0) / an.length;
+      const [mx, my] = aMercator(lon, lat);
+      cerca.push([c.i, pr.codi, `${pr.codi} · ${pr.tipus || ''}`, Math.round(mx - o[0]), Math.round(my - o[1])]);
+    }
+  }
+  const cosCerca = JSON.stringify(cerca);
+  await writeFile(join(OUT, 'capes', 'cerca.json'), cosCerca);
+
+  // ---------------------------------------------------------------- textos
+  const T = { ...encampData.T,
+    home_titol: 'El POUP de Canillo',
+    home_subtitol: "Consulta què diu el Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC) sobre qualsevol unitat d'actuació, en llenguatge planer i amb l'article de la norma a cada punt.",
+    cerca_placeholder: 'Unitat (PA, SUC, SUNC, SUBLE) o codi de parcel·la',
+    cerca_ajuda: "Busca la unitat pel codi (per exemple «SUBLE 12» o «PA-22») o el codi cadastral de la parcel·la (1P…): el plànol t'hi portarà i et dirà de quina unitat és.",
+    peu_credits: 'Projecte independent · Dades del POUP de Canillo (text refós de la modificació 5, BOPA núm. 33 del 2026)',
+    ua_intro: '', avis_bopa: "L'únic text vàlid és el publicat al BOPA.",
+    planol_nota: 'Plànol de la fitxa urbanística (modificació 5 del POUPC, BOPA núm. 33 del 2026).',
+    historic_nota: "El POUPC (revisió del 2023) s'ha modificat cinc vegades; la modificació 5 és un text refós que substitueix totes les anteriors." };
+  const nUA = ua.length, nDib = Object.keys(mapaUa).length;
+  const titol = "POUP Canillo · Pla urbanístic de Canillo (POUPC): unitats d'actuació i plànol";
+  const desc = `Consulta el POUPC, el pla d'ordenació i urbanisme de Canillo: què diu de cada una de les ${nUA} unitats d'actuació, amb el plànol, les claus i l'article de la norma a cada punt.`;
+  const glossari = [
+    ["Unitat d'actuació (UA)", "L'àmbit en què el pla divideix el sòl urbà i urbanitzable. Cada unitat té una fitxa amb la superfície, la clau i les condicions per desenvolupar-la."],
+    ["Polígon d'actuació (PA)", "Un tros de sòl urbà consolidat on encara cal completar la urbanització o fer cessions abans d'obtenir la condició de solar."],
+    ['Clau', "El número que identifica la zona al plànol (1 casc antic, 2 i 3 urbana, 4 eixample, 5 residencial, 6 suburbana, 7 protecció) i que diu quins paràmetres s'hi apliquen."],
+    ['Sòl urbà consolidat (SUC)', 'Sòl que ja té carrers i serveis: s\'hi pot construir directament amb llicència.'],
+    ['Sòl urbà no consolidat (SUNC)', 'Sòl urbà on falta urbanització o cessions: cal un planejament o projecte previ.'],
+    ['Sòl urbanitzable (SUBLE)', 'Sòl que es pot urbanitzar, però abans cal un pla parcial que l\'ordeni.'],
+    ['Pla parcial', "El document que ordena una unitat de sòl urbanitzable: carrers, parcel·les, cessions i edificabilitat."],
+    ['Cessió', "La part del terreny que el propietari ha de donar al Comú (per a carrers, places o equipaments) quan es desenvolupa la unitat."],
+    ['Sotacoberta (SC)', "L'espai sota la teulada, que es compta a part de les plantes pis."],
+    ['Ocupació', "La part de la parcel·la que pot cobrir l'edifici, vist des de dalt."],
+  ].map(([t, d]) => ({ t, d }));
+  const data = { pool: [], cfg: { site_url: `${SITE}/canillo`, normativa_pdf: 'normes.pdf' }, T,
+    blocs: encampData.blocs, params, claus, variants: {}, valors, arts, ua, convenis: [], glossari,
+    mapa: { o, ua: mapaUa, n: nDib, cerca: `capes/cerca.json?v=${v8(cosCerca)}` }, capes,
+    parroquia: { id: 'canillo', nom: 'Canillo', de: 'de Canillo', pla: 'POUPC', informe: null, visor: null,
+                 font: FONT_CAD, titol, desc },
+    generat: new Date().toISOString() };
+  await writeFile(join(OUT, 'data.json'), JSON.stringify(data));
+
+  // ---------------------------------------------------------------- fitxers
+  for (const f of appFitxers) await cp(f, join(OUT, f.split('/').pop()));
+  const ST = join(ARREL, 'static', 'canillo');
+  if (existsSync(ST)) await cp(ST, OUT, { recursive: true });
+
+  // ---------------------------------------------------------------- pàgines
+  const ld = (t, u, d) => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage',
+    name: t, url: u, inLanguage: 'ca', description: d, isPartOf: { '@type': 'WebSite', name: 'Urbacad', url: SITE + '/' },
+    about: { '@type': 'AdministrativeArea', name: 'Canillo', containedInPlace: { '@type': 'Country', name: 'Andorra' } } }).replace(/</g, '\\u003c')}</script>`;
+  const pagina = (t, d, cami, pre) => plantilla
+    .replace('<base href="/encamp/">', '<base href="/canillo/">')
+    .replace(/<title>[^<]*<\/title>/, `<title>${esc(t)}</title>`)
+    .replace(/(<meta name="description" content=")[^"]*/, `$1${esc(d)}`)
+    .replace(/(<link rel="canonical" href=")[^"]*/, `$1${SITE}/canillo${cami}`)
+    .replace(/(<meta property="og:title" content=")[^"]*/, `$1${esc(t)}`)
+    .replace(/(<meta property="og:description" content=")[^"]*/, `$1${esc(d)}`)
+    .replace(/(<meta property="og:url" content=")[^"]*/, `$1${SITE}/canillo${cami}`)
+    .replace(/(<meta property="og:image" content=")[^"]*/, `$1${SITE}/og.jpg`)
+    .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')
+    .replace('</head>', ld(t, `${SITE}/canillo${cami}`, d) + '\n</head>')
+    .replace('<span>Urbacad <small>Encamp</small></span>', '<span>Urbacad <small>Canillo</small></span>')
+    .replace('<b>Urbacad · Encamp</b>', '<b>Urbacad · Canillo</b>')
+    .replace(/\s*<a class="gran" href="esquema\.html">[\s\S]*?<\/a>/, '')
+    .replace(/<div class="pre">[\s\S]*?<\/div><\/main>/, `<div class="pre">${pre}</div></main>`);
+  const llista = ua.map(u => `<li><a href="ua/${encodeURIComponent(u.id)}">${esc(u.n)}</a></li>`).join('');
+  await writeFile(join(OUT, 'index.html'), pagina(titol, desc, '/', `<h1>El POUP de Canillo</h1><p>${esc(T.home_subtitol)}</p>
+<h2>Unitats d'actuació</h2><ul>${llista}</ul><p><a href="/">Totes les parròquies</a></p>`));
+  const dExp = "Pinta el plànol de Canillo segons la classificació del sòl, la clau, el nombre de plantes, la parcel·la mínima, l'ocupació o els usos admesos de cada unitat d'actuació del POUPC.";
+  await writeFile(join(OUT, 'explora.html'), pagina('Explora el POUPC · Mapa de paràmetres urbanístics de Canillo', dExp, '/explora',
+    `<h1>Explora el pla</h1><p>${esc(dExp)}</p><p><a href="./">Tornar al plànol i al cercador</a></p>`));
+  await mkdir(join(OUT, 'ua'), { recursive: true });
+  const CLSN = { SUC: 'sòl urbà consolidat', SUNC: 'sòl urbà no consolidat', SUBLE: 'sòl urbanitzable', SUBLEc: 'sòl urbanitzable condicionat' };
+  for (const u of ua) {
+    const P = u.parts[0], f = fitxes.find(x => x.id === u.id);
+    const t = `${u.n} · Unitat d'actuació · POUPC Canillo`;
+    const d = `${u.n} (Canillo): ${CLSN[P.cls] || P.cls}${P.sup ? ', ' + P.sup + ' m²' : ''}${P.clau ? ', clau ' + P.clau : ''}. Què s'hi pot construir segons el POUPC (pla urbanístic de Canillo): usos, plantes, ocupació, parcel·la mínima i plànol.`.slice(0, 300);
+    const cos = `<p><a href="./">← Totes les unitats</a></p><h1>${esc(u.n)}</h1>
+<p>${esc(u.tf)} del Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC).</p>
+<dl><dt>Classificació</dt><dd>${esc(CLSN[P.cls] || P.cls)}</dd>${P.sup ? `<dt>Superfície</dt><dd>${esc(P.sup)} m²</dd>` : ''}${P.clau ? `<dt>Clau</dt><dd>${esc(P.clau)}</dd>` : ''}</dl>
+${P.res.map(r => `<p>${esc(r)}</p>`).join('')}
+${Object.entries(f.apartats || {}).map(([k, v]) => `<h2>${esc(k.charAt(0) + k.slice(1).toLowerCase())}</h2><p>${esc(v)}</p>`).join('\n')}
+<p><img src="planols/${esc(u.id)}.webp" alt="Plànol de la unitat ${esc(u.n)}" width="600" loading="lazy"></p>`;
+    await writeFile(join(OUT, 'ua', `${u.id}.html`), pagina(t, d, '/ua/' + encodeURIComponent(u.id), cos));
+  }
+  const url = c => `<url><loc>${SITE}/canillo${c}</loc></url>`;
+  await writeFile(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${[url('/'), url('/explora'), ...ua.map(u => url('/ua/' + encodeURIComponent(u.id)))].join('\n')}
+</urlset>
+`);
+  return { id: 'canillo', nom: 'Canillo', unitats: nUA, dibuixades: nDib };
+}

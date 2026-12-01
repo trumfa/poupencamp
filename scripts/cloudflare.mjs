@@ -9,6 +9,7 @@
 import { cp, mkdir, readFile, writeFile, readdir, stat, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { PARROQUIES, generaParroquia } from './parroquies.mjs';
+import { generaCanillo } from './canillo/build.mjs';
 
 const ARREL = new URL('..', import.meta.url).pathname;
 const PUB = join(ARREL, 'public'), DIST = join(ARREL, 'dist'), ENC = join(DIST, 'encamp');
@@ -81,9 +82,14 @@ for (const P of PARROQUIES) {
   fets[P.nom] = r;
   console.log(`  ${P.nom}: ${r.parcelles} parcel·les i ${r.edificis} edificis`);
 }
+// 3c. Canillo: el POUPC sencer (scripts/canillo/build.mjs)
+const can = await generaCanillo({ ARREL, DIST, SITE, plantilla, encampData: dades,
+  appFitxers: [join(PUB, 'app.js'), join(PUB, 'app.css'), ...['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'].map(f => join(MARCA, f))] });
+fets.Canillo = can;
+console.log(`  Canillo: ${can.unitats} unitats d'actuació, ${can.dibuixades} amb perímetre`);
 const cad = n => fets[n] ? [`/${fets[n].id}/`, `Cadastre · ${fets[n].parcelles.toLocaleString('ca')} parcel·les`] : [];
 const PARR = [
-  ['Canillo'], ['Encamp', '/encamp/', `POUPE 2019 · ${nUA} unitats d'actuació`], ['Ordino', ...cad('Ordino')],
+  ['Canillo', '/canillo/', `POUPC (text refós 2026) · ${can.unitats} unitats d'actuació`], ['Encamp', '/encamp/', `POUPE 2019 · ${nUA} unitats d'actuació`], ['Ordino', ...cad('Ordino')],
   ['La Massana', ...cad('La Massana')], ['Andorra la Vella', ...cad('Andorra la Vella')],
   ['Sant Julià de Lòria'], ['Escaldes-Engordany']];
 const DESC = "Urbacad: el pla urbanístic (POUP) i el cadastre de les parròquies d'Andorra, en llenguatge planer. " +
