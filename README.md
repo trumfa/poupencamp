@@ -680,3 +680,24 @@ deixen fora i `_redirects` els envia a la còpia de poupencamp.site.
 - **Andorra la Vella:** `node scripts/cadastre-arcgis.mjs`, del servei ArcGIS obert del Comú
   (sit.andorralavella.ad). Les observacions no es copien: sovint porten noms de propietaris.
   L'informe cadastral d'aquest Comú es genera al moment des del seu visor; no té adreça fixa.
+
+## Canillo (urbacad.ad/canillo)
+
+El POUP de Canillo (POUPC) no ve d'un full de càlcul sinó directament del BOPA: la modificació 5
+(BOPA núm. 33, 1 d'abril del 2026) és un text refós amb tot el pla. Tot surt d'aquest PDF:
+
+| Guió | Què fa | Escriu |
+|---|---|---|
+| `scripts/canillo/fitxes.py` | parteix les 251 fitxes (PA, SUC, SUNC, SUBLE) en apartats | `data/canillo/fitxes.json` |
+| `scripts/canillo/normes.py` | els 171 articles de les normes, amb apartats | `data/canillo/articles.json` |
+| `scripts/canillo/fulls-a-o7.py`, `georef-o7.py` | situa els plànols al mapa: cada full al plànol O.7 pels codis de parcel·la, i O.7 al món amb les adreces del Govern | `data/canillo/georef.json` |
+| `scripts/canillo/perimetres.py` | el perímetre de cada unitat, omplint des de la seva etiqueta als plànols O.3 i O.4 | `data/canillo/recintes.geojson` |
+| `scripts/canillo/cadastre.py` | les parcel·les del plànol O.7 (cadastre a 13/09/2020), amb el seu codi | `data/canillo/cadastre/` |
+| `scripts/canillo/actius.py` | el PDF de cada fitxa, el plànol en imatge i el PDF de les normes | `static/canillo/` |
+
+`data/canillo/claus.json` és escrit a mà: per a cada clau (1, 2, 3, 4, 5.1, 5.2, 6.1, 6.2, 7.1, 7.2),
+el text de la norma i la versió planera de cada paràmetre. `scripts/canillo/build.mjs` ho ajunta
+tot en la mateixa forma que les dades d'Encamp i genera `dist/canillo/` (el crida `cloudflare.mjs`).
+
+Quan surti una modificació nova del POUPC amb text refós, n'hi ha prou de tornar a passar els guions
+amb el PDF nou (i revisar claus.json si canvien les normes de les zones).
