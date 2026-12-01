@@ -123,7 +123,7 @@ function mapa(cv, u){
   const m = Math.max(x1 - x0, y1 - y0) * 0.35 + 40; x0 -= m; x1 += m; y0 -= m; y1 += m;
   const esc_ = Math.min(W / (x1 - x0), H / (y1 - y0)), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
   const P = (x, y) => [(x - cx) * esc_ + W / 2, H / 2 - (y - cy) * esc_];
-  const z = Math.max(1, Math.min(19, Math.round(Math.log2(esc_ * 2 * Math.PI * R / 256))));
+  const z = Math.max(1, Math.min(18, Math.round(Math.log2(esc_ * 2 * Math.PI * R / 256))));
   const mida = 2 * Math.PI * R / 2 ** z;
   const tx0 = Math.floor((cx - W / 2 / esc_ + Math.PI * R) / mida), tx1 = Math.floor((cx + W / 2 / esc_ + Math.PI * R) / mida);
   const ty0 = Math.floor((Math.PI * R - (cy + H / 2 / esc_)) / mida), ty1 = Math.floor((Math.PI * R - (cy - H / 2 / esc_)) / mida);
