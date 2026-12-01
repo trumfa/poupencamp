@@ -1869,7 +1869,7 @@ function vistaUA(id, mantenirScroll){
   const cossos = D.blocs.map(b => {
     let cos;
     if (b.id === 'B1') return '';          // fos amb la capçalera de la fitxa
-    else if (b.id === 'B15') cos = clausHtml;
+    else if (b.id === 'B15') { if (!Object.keys(D.claus || {}).length) return ''; cos = clausHtml; }   // sense normes carregades, no hi ha claus
     else if (b.id === 'B9') cos = documents;
     else {
       const its = items.filter(i => i.b === b.id).sort((x, y) => (x.o - y.o) || x.et.localeCompare(y.et));
@@ -2381,7 +2381,7 @@ function htmlPeu(){
   return `<footer>
       <p><strong>${esc(T.avis_legal)}</strong></p>
       <p>${esc(T.peu_credits)}</p>
-      ${senseUA() ? '' : `<p><a href="esquema.html">Qui regula què</a> — quin nivell del pla decideix cada paràmetre,
+      ${senseUA() || PQ.id ? '' : `<p><a href="esquema.html">Qui regula què</a> — quin nivell del pla decideix cada paràmetre,
         amb el text de l'article.</p>`}
       <p class="autor"><svg viewBox="0 0 64 64" width="18" height="18" role="img" aria-label="JB">
         <circle cx="32" cy="32" r="32" fill="#f2b84b"/><text x="32" y="33" text-anchor="middle" dominant-baseline="central"
