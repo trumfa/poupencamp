@@ -719,3 +719,22 @@ tot en la mateixa forma que les dades d'Encamp i genera `dist/canillo/` (el crid
 
 Quan surti una modificació nova del POUPC amb text refós, n'hi ha prou de tornar a passar els guions
 amb el PDF nou (i revisar claus.json si canvien les normes de les zones).
+
+## Ordino (urbacad.ad/ordino)
+
+El POUP d'Ordino és la **revisió excepcional** (aprovació definitiva, octubre del 2025), amb la
+**1a modificació** (febrer del 2026), que substitueix les fitxes de les UA 14a i 14c. Surt dels PDF
+del volum II (*Normes urbanístiques. Fitxes unitats d'actuació*) i de la modificació; el cadastre és
+el del Comú d'Ordino (`data/ordino/cadastre/`, `scripts/cadastre-comu.mjs ordino`).
+
+| Guió | Què fa | Escriu |
+|---|---|---|
+| `scripts/ordino/fitxes.py VOLII.pdf MODIFICACIO.pdf` | llegeix les 171 fitxes (13 PAU, 16 SUNC, 140 SUBLE, 2 SUC) per posició: les pàgines són girades, a dues columnes d'etiqueta i valor, amb la taula de sistemes i zones; la modificació substitueix les fitxes que repeteix | `data/ordino/fitxes.json` |
+| `scripts/ordino/georef.py VOLII.pdf` | situa els plànols índex (pàgines 6–13, 1:5.000) pel parcel·lari dibuixat (blau fosc fi) contra el cadastre del Comú: correlació i ICP (mediana 0,3–0,9 m) | `data/ordino/georef.json` |
+| `scripts/ordino/perimetres.py VOLII.pdf MODIFICACIO.pdf data/ordino/fitxes.json data/ordino/recintes.geojson` | el perímetre de cada UA, des del plànol de qualificació de la seva fitxa, on la unitat és l'única ressaltada amb el límit gruixut: es situa amb les etiquetes dels plànols índex, se'n troba l'escala i la posició pel parcel·lari (ICP amb el cadastre del Comú) i es tanca el contorn ressaltat | `data/ordino/recintes.geojson`, `data/ordino/georef-fitxes.json` |
+| `scripts/ordino/actius.py VOLII.pdf MODIFICACIO.pdf` | el PDF de cada fitxa (pàgina de text + plànol en imatge) i el plànol retallat al voltant de la unitat | `static/ordino/fitxes/`, `static/ordino/planols/` |
+| `scripts/ordino/build.mjs` | la web, amb la mateixa aplicació i les capes del cadastre del Comú (parcel·les, edificis, codis i l'informe de cada element); les eines d'administració són les de Canillo | `dist/ordino/`, `/admin/ordino/…` |
+
+**Falta el volum I (normes urbanístiques):** sense el text dels articles no hi ha claus de zona
+(ZU1, ZP2…) amb paràmetres ni «Qui regula què». Quan es tingui el PDF, es pot fer com a Canillo
+(`normes.py` i un `claus.json`).

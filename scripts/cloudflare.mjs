@@ -10,6 +10,7 @@ import { cp, mkdir, readFile, writeFile, readdir, stat, rm } from 'node:fs/promi
 import { join } from 'node:path';
 import { PARROQUIES, generaParroquia } from './parroquies.mjs';
 import { generaCanillo } from './canillo/build.mjs';
+import { generaOrdino } from './ordino/build.mjs';
 
 const ARREL = new URL('..', import.meta.url).pathname;
 const PUB = join(ARREL, 'public'), DIST = join(ARREL, 'dist'), ENC = join(DIST, 'encamp');
@@ -76,7 +77,7 @@ const nUA = (dades.ua || dades.unitats || []).length || 397;
 // 3b. les parròquies que de moment només tenen el cadastre (scripts/parroquies.mjs)
 const plantilla = await readFile(join(ENC, 'index.html'), 'utf8');
 const fets = {};
-for (const P of PARROQUIES) {
+for (const P of PARROQUIES.filter(P => P.id !== 'ordino')) {   // Ordino ja té el POUP (scripts/ordino/build.mjs)
   const r = await generaParroquia(P, { ARREL, DIST, SITE, plantilla, encampData: dades,
     appFitxers: [join(PUB, 'app.js'), join(PUB, 'app.css'), ...['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'].map(f => join(MARCA, f))] });
   fets[P.nom] = r;
@@ -87,9 +88,14 @@ const can = await generaCanillo({ ARREL, DIST, SITE, plantilla, encampData: dade
   appFitxers: [join(PUB, 'app.js'), join(PUB, 'app.css'), ...['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'].map(f => join(MARCA, f))] });
 fets.Canillo = can;
 console.log(`  Canillo: ${can.unitats} unitats d'actuació, ${can.dibuixades} amb perímetre`);
+// 3d. Ordino: el POUP (revisió excepcional del 2025) amb el cadastre del Comú (scripts/ordino/build.mjs)
+const ord = await generaOrdino({ ARREL, DIST, SITE, plantilla, encampData: dades,
+  appFitxers: [join(PUB, 'app.js'), join(PUB, 'app.css'), ...['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'].map(f => join(MARCA, f))] });
+fets.Ordino = ord;
+console.log(`  Ordino: ${ord.unitats} unitats d'actuació, ${ord.dibuixades} amb perímetre`);
 const cad = n => fets[n] ? [`/${fets[n].id}/`, `Cadastre · ${fets[n].parcelles.toLocaleString('ca')} parcel·les`] : [];
 const PARR = [
-  ['Canillo', '/canillo/', `POUPC (text refós 2026) · ${can.unitats} unitats d'actuació`], ['Encamp', '/encamp/', `POUPE 2019 · ${nUA} unitats d'actuació`], ['Ordino', ...cad('Ordino')],
+  ['Canillo', '/canillo/', `POUPC (text refós 2026) · ${can.unitats} unitats d'actuació`], ['Encamp', '/encamp/', `POUPE 2019 · ${nUA} unitats d'actuació`], ['Ordino', '/ordino/', `POUP 2025 · ${ord.unitats} unitats d'actuació`],
   ['La Massana', ...cad('La Massana')], ['Andorra la Vella', ...cad('Andorra la Vella')],
   ['Sant Julià de Lòria'], ['Escaldes-Engordany']];
 const DESC = "Urbacad: el pla urbanístic (POUP) i el cadastre de les parròquies d'Andorra, en llenguatge planer. " +
@@ -196,6 +202,8 @@ main{max-width:640px;margin:0 auto;padding:64px 16px}a{color:#1F71B8}</style></h
 const ADMIN = [
   ['encamp/recintes.html', 'encamp', 'Encamp · recintes del plànol', 'Assignar els recintes del plànol a les unitats d\'actuació del POUPE.'],
   ['canillo/recintes.html', 'canillo', 'Canillo · revisió dels perímetres', 'Validar els perímetres de les UA del POUPC dibuixats des dels plànols.'],
+  ['ordino/recintes.html', 'ordino', 'Ordino · revisió dels perímetres', 'Validar els perímetres de les UA del POUP d\'Ordino dibuixats des dels plànols de les fitxes.'],
+  ['ordino/encaix.html', 'ordino', 'Ordino · encaix sobre l\'ortofoto', 'Arrossegar unes quantes UA fins que quadrin amb l\'ortofoto: la desviació mesurada corregeix les UA.'],
   ['canillo/encaix.html', 'canillo', 'Canillo · encaix sobre l\'ortofoto', 'Arrossegar unes quantes UA fins que quadrin amb l\'ortofoto: la desviació mesurada corregeix les UA i el cadastre.'],
 ];
 await mkdir(join(DIST, 'admin'), { recursive: true });
