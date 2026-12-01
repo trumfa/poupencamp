@@ -671,6 +671,22 @@ Cloudflare (Workers Builds, connectat a GitHub) executa `npm run build:cf` i `np
 amb `wrangler.jsonc`. Cloudflare no serveix fitxers de més de 25 MiB: els que en passen es
 deixen fora i `_redirects` els envia a la còpia de poupencamp.site.
 
+### Administració (`urbacad.ad/admin/`)
+
+Les eines internes (recintes d'Encamp, revisió i encaix de Canillo) són a `/admin/`, protegit amb
+**Cloudflare Access** (Zero Trust, pla Free): aplicació «Urbacad · administració» sobre
+`urbacad.ad/admin`, entrada amb codi per correu i **2FA amb una app d'autenticació** (TOTP), i una
+política que només deixa passar el correu de l'administrador.
+
+Per desar, les pàgines criden `/admin/api/fitxer` (GET per llegir, PUT per escriure), que atén
+`src/worker.mjs`: torna a validar el testimoni d'Access (signatura, emissor, audiència i caducitat),
+només accepta escriptures des de la mateixa web i només els fitxers de la seva llista
+(`data/recintes.csv`, `data/canillo/revisio.json`, `data/canillo/encaix.json`). Escriu a GitHub
+amb el secret **`GITHUB_TOKEN`** del worker `urbacad` (un token *fine-grained* limitat a aquest
+repositori amb *Contents: read and write*), que es posa al panell de Cloudflare: Workers →
+urbacad → Configuració → Variables i secrets. Cada desament és un commit a `main`, i Workers Builds
+torna a publicar la web.
+
 ## Cadastre de les altres parròquies
 
 - **Ordino i La Massana:** `node scripts/cadastre-comu.mjs ordino` (o `massana`). Fan servir el mateix

@@ -72,21 +72,12 @@ dialog input{width:100%;padding:8px;border:1px solid var(--line);border-radius:8
     Compara el dibuix sobre l'ortofoto amb el plànol de la fitxa i marca si és correcte. Les marques es tenen en compte al proper desplegament:
     una unitat <b>correcta</b> es dibuixa encara que la superfície no quadri, i una <b>malament</b> no es dibuixa.</p></div></div>
 </main>
-<dialog id="jo">
-  <h2 style="margin:0">Desar al repositori</h2>
-  <p class="avis">Escriu <code>data/canillo/revisio.json</code> a GitHub. Cal un <b>token</b> <i>fine-grained</i> limitat a aquest
-    repositori amb permís <b>Contents: read and write</b>. Queda desat en aquest navegador i no surt d'aquí.</p>
-  <label for="j-repo">Repositori</label><input id="j-repo" placeholder="usuari/repositori" autocomplete="off">
-  <label for="j-branca">Branca</label><input id="j-branca" placeholder="main" autocomplete="off">
-  <label for="j-token">Token</label><input id="j-token" type="password" placeholder="github_pat_…" autocomplete="off">
-  <div class="peu"><button type="button" id="j-no">Cancel·lar</button><button type="button" id="j-si" class="ok">Desar-ho</button></div>
-</dialog>
 <script id="dades" type="application/json">__DADES__</script>
 <script>
 (function(){
 'use strict';
 const D = JSON.parse(document.getElementById('dades').textContent);
-const FITXER = 'data/canillo/revisio.json', CLAU = 'canillo-revisio', CLAU_CFG = 'canillo-revisio-cfg';
+const FITXER = 'data/canillo/revisio.json', CLAU = 'canillo-revisio';
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt = n => n == null ? '—' : Math.round(n).toLocaleString('ca-ES');
 // les marques: les del repositori (D.rev), i per sobre les que s'han fet en aquest navegador i encara no s'han desat
@@ -182,31 +173,31 @@ document.getElementById('baixa').addEventListener('click', () => {
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(net(), null, 1)], { type: 'application/json' }));
   a.download = 'revisio.json'; a.click();
 });
-const cfg = () => { try { return JSON.parse(localStorage.getItem(CLAU_CFG) || '{}'); } catch (e) { return {}; } };
-const jo = document.getElementById('jo');
-document.getElementById('desa').addEventListener('click', () => {
-  const c = cfg(); document.getElementById('j-repo').value = c.repo || 'trumfa/poupencamp';
-  document.getElementById('j-branca').value = c.branca || 'main'; document.getElementById('j-token').value = c.token || ''; jo.showModal();
-});
-document.getElementById('j-no').addEventListener('click', () => jo.close());
-const b64 = s => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
-document.getElementById('j-si').addEventListener('click', async () => {
-  const c = { repo: document.getElementById('j-repo').value.trim(), branca: document.getElementById('j-branca').value.trim() || 'main', token: document.getElementById('j-token').value.trim() };
-  try { localStorage.setItem(CLAU_CFG, JSON.stringify(c)); } catch (e) {}
-  jo.close(); const av = document.getElementById('avis'); av.textContent = 'Desant…';
+// desar: el servei /admin/api/fitxer del worker escriu al repositori (el token de GitHub és a
+// Cloudflare, no aquí); n'hi ha prou amb haver entrat a /admin/ amb el 2FA
+async function apiRepo(metode, cami, cos){
+  let r;
   try {
-    const h = { Authorization: 'Bearer ' + c.token, Accept: 'application/vnd.github+json' };
-    const url = `https://api.github.com/repos/${c.repo}/contents/${FITXER}`;
-    const g = await fetch(`${url}?ref=${encodeURIComponent(c.branca)}`, { headers: h, cache: 'no-store' });
-    const sha = g.ok ? (await g.json()).sha : undefined;
-    if (!g.ok && g.status !== 404) throw new Error('GitHub ha respost ' + g.status + (g.status === 401 ? ' (el token no val)' : ''));
+    r = await fetch('/admin/api/fitxer' + (metode === 'GET' ? '?cami=' + encodeURIComponent(cami) : ''), metode === 'GET'
+      ? { cache: 'no-store', credentials: 'same-origin', redirect: 'manual' }
+      : { method: 'PUT', credentials: 'same-origin', redirect: 'manual', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.assign({ cami }, cos)) });
+  } catch (e) { throw new Error('la sessió ha caducat o no hi ha connexió: recarrega la pàgina'); }
+  if (r.type === 'opaqueredirect' || r.status === 0) throw new Error('la sessió ha caducat: recarrega la pàgina');
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || ('error ' + r.status));
+  return j;
+}
+document.getElementById('desa').addEventListener('click', async () => {
+  const av = document.getElementById('avis'), bt = document.getElementById('desa');
+  bt.disabled = true; av.textContent = 'Desant…';
+  try {
+    const { sha } = await apiRepo('GET', FITXER);
     const n = pendents().length;
-    const p = await fetch(url, { method: 'PUT', headers: { ...h, 'Content-Type': 'application/json' }, body: JSON.stringify({
-      message: `Canillo: revisió de perímetres (${n} ${n === 1 ? 'marca' : 'marques'})`, content: b64(JSON.stringify(net(), null, 1) + '\n'), sha, branch: c.branca }) });
-    if (!p.ok) throw new Error('GitHub ha respost ' + p.status);
+    await apiRepo('PUT', FITXER, { sha, missatge: `Canillo: revisió de perímetres (${n} ${n === 1 ? 'marca' : 'marques'})`, contingut: JSON.stringify(net(), null, 1) + '\n' });
     D.rev = JSON.parse(JSON.stringify(net())); localStorage.removeItem(CLAU);
     capçalera(); av.textContent = 'Desat. Es veurà a la web al proper desplegament (uns minuts).';
   } catch (e) { av.textContent = 'No s\'ha pogut desar: ' + (e.message || e) + '. Pots descarregar el JSON i enviar-lo.'; }
+  finally { bt.disabled = false; }
 });
 document.getElementById('compt').addEventListener('click', e => { const b = e.target.closest('[data-f]'); if (b){ filtre = b.dataset.f; capçalera(); llista(); } });
 document.getElementById('llista').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b){ sel = b.dataset.id; llista(); detall(); window.scrollTo(0, 0); } });
