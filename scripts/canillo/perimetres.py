@@ -39,7 +39,7 @@ def a_mon(pg):
 
 # 1. tots els segments de límit, en coordenades del món
 segs = []
-for pg in FULLS:
+for pg in FULLS + [692]:
     T = a_mon(pg)
     for x in doc[pg - 1].get_drawings():
         col = tuple(round(v, 2) for v in (x.get('color') or ()))
@@ -58,9 +58,9 @@ mig = (S[:, :2] + S[:, 2:]) / 2
 
 # 2. les etiquetes d'unitat
 fitxes = json.load(open(FITXES)); per_nom = {f['nom']: f for f in fitxes}
-# els nuclis de sòl urbà consolidat s'etiqueten amb el nom del poble (plànol O.4, pàgina 692)
-NUCLIS = {'SOLDEU': 'SUC S-SOLDEU', 'TARTER': 'SUC T-TARTER', 'RANSOL': 'SUC R-RANSOL', "L'ALDOSA": 'SUC A-ALDOSA',
-          'MERITXELL': 'SUC M-MERITXELL', 'PRATS': 'SUC P-PRATS', 'RIBAGROSSA': 'SUC F1.1-Ribagrossa',
+# els nuclis de sòl urbà consolidat s'etiqueten amb el nom del poble
+NUCLIS = {'SOLDEU': 'SUC S-SOLDEU', 'TARTER': 'SUC T-TARTER', 'EL TARTER': 'SUC T-TARTER', 'RANSOL': 'SUC R-RANSOL',
+          "L'ALDOSA": 'SUC A-ALDOSA', 'MERITXELL': 'SUC M-MERITXELL', 'PRATS': 'SUC P-PRATS', 'RIBAGROSSA': 'SUC F1.1-Ribagrossa',
           "BORDES D'ENVALIRA": "SUC LES BORDES D'ENVALIRA"}
 # fitxes de SUC que agrupen diverses unitats («F3.1 a F3.7»): cada etiqueta F3.n n'és una part
 GRUPS = {}
@@ -68,7 +68,12 @@ for f in fitxes:
     m = re.match(r'^SUC ([A-Z])(\d+)\.(\d+) a [A-Z]\d+\.(\d+)$', f['nom'])
     if m:
         for k in range(int(m.group(3)), int(m.group(4)) + 1): GRUPS[f'{m.group(1)}{m.group(2)}.{k}'] = f['nom']
-def norm(t):
+def suc(codi):
+    """«C1.1» → «SUC C1.1-CANILLO»: el nom de la fitxa pot portar el del nucli darrere"""
+    if 'SUC ' + codi in per_nom: return 'SUC ' + codi
+    return next((n for n in per_nom if n.startswith('SUC ' + codi + '-') or n.startswith('SUC ' + codi + ' ')), None)
+CLAUS_ZONA = {'1', '2', '3', '4', '5', '5.1', '5.2', '6', '6.1', '6.2', '7', '7.1', '7.2', '8', '9', '10', '11'}
+def norm(t, color):
     t = t.replace('–', '-').replace('’', "'").strip()
     m = re.match(r'^(?:UA\s*)?SU[Bb][Ll][Ee]c?\s*(.+)$', t)
     if m: return 'SUBLE ' + m.group(1).replace(' ', '')
@@ -76,22 +81,30 @@ def norm(t):
     if m: return 'SUNC ' + m.group(1).replace(' ', '')
     m = re.match(r'^PA\s*-?\s*(.+)$', t)
     if m: return 'PA-' + m.group(1).replace(' ', '')
+    m = re.match(r'^(?:UA\s*)?SUC\s*-?\s*([A-Z]\d+(?:\.\d+)?)([a-z]?)$', t)        # «UA SUC-C1.1», «SUC F12.1a»
+    if m and suc(m.group(1)): return suc(m.group(1)) + (m.group(2) and '|' + m.group(2))
     m = re.match(r'^(?:UA\s*)?SUC\s*(.+)$', t)
     if m: return 'SUC ' + m.group(1).strip()
     if t.upper() in NUCLIS: return NUCLIS[t.upper()]
-    m = re.match(r'^([A-Z]\d+(?:\.\d+)?)([a-z]?)$', t)             # «F12.1», «R7», «F3.4»: unitats de SUC
+    m = re.match(r'^([A-Z]\d+(?:\.\d+)?)([a-z]?)$', t)             # «F12.1», «R7», «F2a»: unitats de SUC
     if m:
-        if 'SUC ' + m.group(1) in per_nom: return 'SUC ' + t
+        if suc(m.group(1)): return suc(m.group(1)) + (m.group(2) and '|' + m.group(2))
         if m.group(1) in GRUPS: return GRUPS[m.group(1)] + '|' + m.group(1)
+    # només el número («66», «72.1a», «63.1b»): gris fosc als PA, negre a les SUBLE; mai una clau de zona
+    m = re.match(r'^(\d+(?:\.\d+)?)([a-z]?)$', t)
+    if m and m.group(1) not in CLAUS_ZONA:
+        pa, sb = 'PA-' + m.group(1), 'SUBLE ' + m.group(1)
+        if color == 0x333333 and pa in per_nom: return pa + m.group(2)
+        if color in (0x000000, 0x231f20) and sb in per_nom: return sb + m.group(2)
     return None
 etiq = collections.defaultdict(list)
-for pg in FULLS + [692]:
+# primer els fulls a 1:2.000 (O.4), després els d'1:5.000 (O.3) i el general (O.4, pàgina 692)
+for pg in list(range(693, 703)) + list(range(683, 692)) + [692]:
     T = a_mon(pg)
     for b in doc[pg - 1].get_text('dict')['blocks']:
         for l in b.get('lines', []):
-            t = ' '.join(s['text'] for s in l['spans']).strip(); n = norm(t)
-            if not n or l['spans'][0]['size'] < 1.5: continue
-            if pg == 692 and n not in NUCLIS.values(): continue     # del plànol general, només els noms dels nuclis
+            t = ' '.join(s['text'] for s in l['spans']).strip(); n = norm(t, l['spans'][0]['color'])
+            if not n or l['spans'][0]['size'] < 0.3: continue
             x0, y0, x1, y1 = l['bbox']
             etiq[n].append((pg, T([((x0 + x1) / 2, (y0 + y1) / 2)])[0]))
 print('etiquetes', len(etiq))
@@ -135,29 +148,55 @@ def clau_fitxa(n):          # «SUBLE 4.2a» → «SUBLE 4.2», «PA-22a» → �
     return None, None
 
 feats, informe = [], []
+from shapely.geometry import Polygon as Pol, Point as Pt
 noms = PROVA or sorted(etiq)
 for n in noms:
     if n not in etiq: informe.append((n, 'sense etiqueta')); continue
     nf, sub = clau_fitxa(n)
+    if nf not in per_nom: informe.append((n, 'no és cap fitxa')); continue      # «PA-TRIMONI», «SUC -R»…
     total = (per_nom.get(nf) or {}).get('superficie_m2')
-    W, err = None, 'no tanca'
-    for pg, c in etiq[n]:                     # la mateixa etiqueta pot sortir a més d'un full
+    # Una unitat pot ser feta de diverses peces separades, cadascuna amb la seva etiqueta: s'omple des de
+    # totes les etiquetes i es guarda cada regió diferent. Una etiqueta que cau dins d'una regió ja feta no
+    # en fa cap de nova; els fulls a més escala van primer.
+    peces, errs = [], []
+    for pg, c in etiq[n]:
+        if any(q.buffer(3).contains(Pt(*c)) for q, _ in peces): continue
         W, err = regio(c)
-        if W is None: continue
-        if total and area_real(W) > 2.5 * total: W, err = None, 'surt del límit (massa gran)'; continue
-        break
-    if W is None: informe.append((n, err)); continue
-    eps = 0.6 / PX
-    W2 = cv2.approxPolyDP(((W - W.min(0)) / PX).astype(np.float32).reshape(-1, 1, 2), eps, True).reshape(-1, 2) * PX + W.min(0)
-    a = area_real(W2)
+        if W is None: errs.append(err); continue
+        if total and area_real(W) > 2.5 * total: errs.append('surt del límit (massa gran)'); continue
+        q = Pol(W).buffer(0)
+        if any(q.intersection(r).area > 0.5 * min(q.area, r.area) for r, _ in peces): continue
+        peces.append((q, pg))
+    if not peces: informe.append((n, errs[0] if errs else 'no tanca')); continue
     sup = (per_nom.get(nf) or {}).get('superficie_m2')
     if sub and nf: sup = next((s['superficie_m2'] for s in per_nom[nf].get('subunitats', []) if s['id'] == sub), sup)
-    dif = (a / sup - 1) * 100 if sup else None
-    informe.append((n, f'{a:,.0f} m² · fitxa {sup or 0:,.0f} m²' + (f' · {dif:+.1f} %' if dif is not None else '')))
-    ll = [list(to4326.transform(x, y)) for x, y in W2]; ll.append(ll[0])
-    feats.append({'type': 'Feature', 'properties': {'etiqueta': n, 'fitxa': nf, 'subunitat': sub, 'full': pg,
-                  'superficie_dibuix': round(a, 1), 'superficie_fitxa': sup, 'diferencia_pct': round(dif, 2) if dif is not None else None},
-                  'geometry': {'type': 'Polygon', 'coordinates': [ll]}})
+    atot = 0
+    for q, pg in peces:
+        W = np.asarray(q.exterior.coords)[:-1] if q.geom_type == 'Polygon' else np.asarray(max(q.geoms, key=lambda g: g.area).exterior.coords)[:-1]
+        eps = 0.6 / PX
+        W2 = cv2.approxPolyDP(((W - W.min(0)) / PX).astype(np.float32).reshape(-1, 1, 2), eps, True).reshape(-1, 2) * PX + W.min(0)
+        a = area_real(W2); atot += a
+        ll = [list(to4326.transform(x, y)) for x, y in W2]; ll.append(ll[0])
+        feats.append({'type': 'Feature', 'properties': {'etiqueta': n, 'fitxa': nf, 'subunitat': sub, 'full': pg, 'peces': len(peces),
+                      'superficie_dibuix': round(a, 1), 'superficie_fitxa': sup, 'diferencia_pct': None},
+                      'geometry': {'type': 'Polygon', 'coordinates': [ll]}})
+    dif = (atot / sup - 1) * 100 if sup else None
+    for f in feats[-len(peces):]: f['properties']['diferencia_pct'] = round(dif, 2) if dif is not None else None
+    informe.append((n, f'{len(peces)} peça(es) · {atot:,.0f} m² · fitxa {sup or 0:,.0f} m²' + (f' · {dif:+.1f} %' if dif is not None else '')))
+# Dues peces que es trepitgen (una etiqueta que ha omplert la peça del costat, com el 7a dins del 7b): es
+# queda la que quadra millor amb la seva superfície i l'altra es treu.
+from shapely.geometry import shape
+G = [shape(f['geometry']) for f in feats]
+err_ = lambda f: abs(f['properties']['diferencia_pct']) if f['properties']['diferencia_pct'] is not None else 50
+treure = set()
+for i in range(len(feats)):
+    for j in range(i + 1, len(feats)):
+        if i in treure or j in treure or not G[i].intersects(G[j]): continue
+        if G[i].intersection(G[j]).area > 0.6 * G[i].union(G[j]).area:          # gairebé la mateixa zona (una dins de l'altra és normal: un PA dins d'un nucli)
+            treure.add(i if err_(feats[i]) > err_(feats[j]) else j)
+if treure:
+    print('peces tretes perquè en trepitgen una altra:', ', '.join(feats[k]['properties']['etiqueta'] for k in sorted(treure)))
+    feats = [f for k, f in enumerate(feats) if k not in treure]
 for n, r in informe: print(f'  {n:22s} {r}')
 per_fitxa = collections.defaultdict(float)
 for f in feats: per_fitxa[f['properties']['fitxa']] += f['properties']['superficie_dibuix']
