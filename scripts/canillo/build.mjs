@@ -59,7 +59,7 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   // a tot el que es dibuixa; l'eina d'encaix treballa sobre les posicions originals
   const recintesOrig = JSON.parse(JSON.stringify(recintes));
   const camp = campDeCorreccio(D_('encaix.json'));
-  if (camp) console.log(`  Canillo: correcció de posició amb ${camp.n} mesures (mitjana ${camp.mitjana.map(v => v.toFixed(1)).join(', ')} m)`);
+  if (camp) console.log(`  Canillo: correcció de posició amb ${camp.n} mesures (mitjana ${camp.mitjana.map(v => v.toFixed(1)).join(', ')} m, escala ${((camp.escala - 1) * 100).toFixed(2)} %, gir ${camp.gir.toFixed(2)}°)`);
   corregeixGeoJSON(recintes, camp);
   await mkdir(join(OUT, 'capes'), { recursive: true });
 

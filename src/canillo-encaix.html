@@ -42,6 +42,7 @@ main{display:grid;grid-template-columns:290px minmax(0,1fr);height:calc(100vh - 
 .eines .desp{font-variant-numeric:tabular-nums;color:var(--ink-2)}
 .fletxes{display:inline-grid;grid-template-columns:repeat(3,32px);gap:2px}
 .fletxes button{padding:3px 0}
+.grup{display:inline-flex;gap:3px;align-items:center;color:var(--ink-2)}.grup button{padding:5px 10px}
 #cv{flex:1;width:100%;min-height:420px;display:block;background:#222;touch-action:none;cursor:grab}
 #cv.mou{cursor:grabbing}
 .ajuda{font-size:12.5px;color:var(--ink-3);padding:6px 14px;background:var(--paper);border-top:1px solid var(--line)}
@@ -69,8 +70,10 @@ dialog input{width:100%;padding:8px;border:1px solid var(--line);border-radius:8
         <span></span><button type="button" data-m="0,1" aria-label="Amunt">↑</button><span></span>
         <button type="button" data-m="-1,0" aria-label="Esquerra">←</button><button type="button" data-m="0,-1" aria-label="Avall">↓</button><button type="button" data-m="1,0" aria-label="Dreta">→</button>
       </span>
+      <span class="grup">Escala <button type="button" data-s="-1" aria-label="Escala més petita">−</button><button type="button" data-s="1" aria-label="Escala més gran">+</button></span>
+      <span class="grup">Gir <button type="button" data-g="1" aria-label="Girar a l'esquerra">⟲</button><button type="button" data-g="-1" aria-label="Girar a la dreta">⟳</button></span>
       <button type="button" id="mode" aria-pressed="false" title="Arrossegar mou la unitat (o el mapa, si està premut)">Moure el mapa</button>
-      <button type="button" id="zm" aria-label="Allunyar">−</button><button type="button" id="zp" aria-label="Acostar">+</button>
+      <button type="button" id="zm">Allunya</button><button type="button" id="zp">Acosta</button>
       <button type="button" id="zero">Tornar a l'original</button>
       <button type="button" id="ok" class="ok">Encaixa · desa</button>
       <button type="button" id="treu">Treure la mesura</button>
@@ -78,7 +81,7 @@ dialog input{width:100%;padding:8px;border:1px solid var(--line);border-radius:8
     </div>
     <canvas id="cv"></canvas>
     <div class="ajuda">Arrossega la unitat (blau) i les parcel·les (groc) fins que quadrin amb l'ortofoto: vores de carrers, murs, edificis.
-      Roda per acostar-te. Fletxes del teclat: 0,5 m (amb Maj: 0,1 m). Després, «Encaixa · desa» i «Desar al repositori».</div>
+      Roda per acostar-te. Fletxes del teclat: 0,5 m (amb Maj: 0,1 m). Escala: 0,2 % per clic (amb Maj: 1 %); gir: 0,2° per clic (amb Maj: 1°), tots dos al voltant del centre de la unitat. Després, «Encaixa · desa» i «Desar al repositori».</div>
   </div>
 </main>
 <dialog id="jo">
@@ -109,7 +112,7 @@ const pendents = () => Object.keys(ENC).filter(k => JSON.stringify(ENC[k]) !== J
 const desaLocal = () => { try { localStorage.setItem(CLAU, JSON.stringify(Object.fromEntries(pendents().map(k => [k, ENC[k]])))); } catch (e) {} };
 const net = () => Object.fromEntries(Object.entries(ENC).filter(([, v]) => v).sort());
 
-let sel = null, dx = 0, dy = 0, escala = 4, vx = 0, vy = 0, modeMapa = false;   // escala: píxels per metre; vx, vy: centre de la vista (relatiu a O)
+let sel = null, dx = 0, dy = 0, sc = 1, gir = 0, escala = 4, vx = 0, vy = 0, modeMapa = false;   // escala: píxels per metre; vx, vy: centre de la vista (relatiu a O)
 let PARC = [];
 fetch('/admin/canillo/encaix-parcelles.json').then(r => r.json()).then(p => {
   PARC = p.map(a => { let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; for (const [x, y] of a){ if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } return { a, b: [x0, y0, x1, y1] }; });
@@ -133,7 +136,7 @@ function llista(){
 }
 function tria(id){
   sel = id; const u = UA[id]; const e = ENC[id];
-  dx = e ? e.dx : 0; dy = e ? e.dy : 0;
+  dx = e ? e.dx : 0; dy = e ? e.dy : 0; sc = e && e.s ? e.s : 1; gir = e && e.r ? e.r : 0;
   const p = u.a.flat(); let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
   for (const [x, y] of p){ x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
   [vx, vy] = [(x0 + x1) / 2, (y0 + y1) / 2];
@@ -169,13 +172,15 @@ function dibuixa(){
       const [px, py] = P(tx * mida - PI * R - O[0], PI * R - ty * mida - O[1]);
       ctx.drawImage(im, px, py, mida * escala + 1, mida * escala + 1);
     }
-  const traç = a => { ctx.beginPath(); a.forEach(([x, y], i) => { const [px, py] = P(x + dx, y + dy); i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); }); ctx.closePath(); };
-  const bx0 = vx - W / 2 / escala - dx, bx1 = vx + W / 2 / escala - dx, by0 = vy - H / 2 / escala - dy, by1 = vy + H / 2 / escala - dy;
+  const [ccx, ccy] = centre(UA[sel]), cs = sc * Math.cos(gir * PI / 180), sn = sc * Math.sin(gir * PI / 180);
+  const T = (x, y) => [ccx + dx + cs * (x - ccx) - sn * (y - ccy), ccy + dy + sn * (x - ccx) + cs * (y - ccy)];
+  const traç = a => { ctx.beginPath(); a.forEach(([x, y], i) => { const [px, py] = P(...T(x, y)); i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); }); ctx.closePath(); };
+  const marge = 0.1 * Math.max(W, H) / escala, bx0 = vx - W / 2 / escala - dx - marge, bx1 = vx + W / 2 / escala - dx + marge, by0 = vy - H / 2 / escala - dy - marge, by1 = vy + H / 2 / escala - dy + marge;
   ctx.strokeStyle = 'rgba(255,214,0,.9)'; ctx.lineWidth = 1.2;
   for (const p of PARC){ if (p.b[2] < bx0 || p.b[0] > bx1 || p.b[3] < by0 || p.b[1] > by1) continue; traç(p.a); ctx.stroke(); }
   ctx.strokeStyle = '#00e5ff'; ctx.lineWidth = 3; ctx.fillStyle = 'rgba(0,229,255,.10)';
   for (const a of UA[sel].a){ traç(a); ctx.fill(); ctx.stroke(); }
-  document.getElementById('desp').textContent = `desplaçament ${dx >= 0 ? '+' : ''}${(dx * K).toFixed(1)} m E, ${dy >= 0 ? '+' : ''}${(dy * K).toFixed(1)} m N` + (ENC[sel] ? '' : ' · sense desar');
+  document.getElementById('desp').textContent = `desplaçament ${dx >= 0 ? '+' : ''}${(dx * K).toFixed(1)} m E, ${dy >= 0 ? '+' : ''}${(dy * K).toFixed(1)} m N · escala ${sc >= 1 ? '+' : ''}${((sc - 1) * 100).toFixed(1)} % · gir ${gir >= 0 ? '+' : ''}${gir.toFixed(1)}°` + (ENC[sel] ? '' : ' · sense desar');
 }
 // arrossegar (la unitat o el mapa), roda i dos dits per acostar
 const punts = new Map(); let dist0 = 0, esc0 = 0;
@@ -202,10 +207,12 @@ document.addEventListener('keydown', e => {
 document.getElementById('mode').addEventListener('click', e => { modeMapa = !modeMapa; e.currentTarget.setAttribute('aria-pressed', modeMapa); });
 document.getElementById('zp').addEventListener('click', () => { escala = Math.min(40, escala * 1.4); pinta(); });
 document.getElementById('zm').addEventListener('click', () => { escala = Math.max(0.3, escala / 1.4); pinta(); });
-document.getElementById('zero').addEventListener('click', () => { dx = 0; dy = 0; pinta(); });
+document.getElementById('zero').addEventListener('click', () => { dx = 0; dy = 0; sc = 1; gir = 0; pinta(); });
+document.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', e => { if (sel){ sc = Math.round((sc + (e.shiftKey ? 0.01 : 0.002) * b.dataset.s) * 1e4) / 1e4; pinta(); } }));
+document.querySelectorAll('[data-g]').forEach(b => b.addEventListener('click', e => { if (sel){ gir = Math.round((gir + (e.shiftKey ? 1 : 0.2) * b.dataset.g) * 10) / 10; pinta(); } }));
 document.getElementById('ok').addEventListener('click', () => {
   if (!sel) return; const [cx, cy] = centre(UA[sel]);
-  ENC[sel] = { x: Math.round(cx + O[0]), y: Math.round(cy + O[1]), dx: Math.round(dx * 10) / 10, dy: Math.round(dy * 10) / 10, data: new Date().toISOString().slice(0, 10) };
+  ENC[sel] = { x: Math.round(cx + O[0]), y: Math.round(cy + O[1]), dx: Math.round(dx * 10) / 10, dy: Math.round(dy * 10) / 10, s: sc, r: gir, data: new Date().toISOString().slice(0, 10) };
   desaLocal(); capçalera(); llista(); pinta();
 });
 document.getElementById('treu').addEventListener('click', () => { if (!sel) return; ENC[sel] = null; desaLocal(); capçalera(); llista(); tria(sel); });
