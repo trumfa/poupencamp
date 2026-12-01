@@ -1555,7 +1555,7 @@ function arrencaPla(){
     boxInfo.scrollTop = 0;
     marcaMes();
     const a = boxInfo.querySelector('a.obre');
-    if (a) a.addEventListener('click', e => { e.preventDefault(); va(a.getAttribute('href')); });
+    if (a) a.addEventListener('click', e => { e.preventDefault(); va('/' + a.getAttribute('href').replace(/^\.?\//, '')); });
   }
   // Si s'ha clicat una parcel·la o un edifici, s'hi afegeix l'altre: la parcel·la del punt i els
   // edificis que hi ha a dins (o l'edifici clicat). Si la capa de l'altre no s'ha baixat, es baixa.
@@ -2288,6 +2288,8 @@ function metaSEO(titol, desc, cami){
 const BASE = new URL(document.baseURI).pathname.replace(/\/+$/, '');
 const camiApp = () => (location.pathname.startsWith(BASE) ? location.pathname.slice(BASE.length) : location.pathname) || '/';
 function va(cami){
+  // els enllaços de la web són relatius al <base href> («ua/X»): el camí de l'aplicació comença per «/»
+  if (cami.charAt(0) !== '/') cami = '/' + cami.replace(/^\.\//, '');
   if (CAMI){ if (camiApp() !== cami) history.pushState(null, '', BASE + cami); }
   else if (location.hash !== '#' + cami) location.hash = '#' + cami;
   ruta();
