@@ -272,22 +272,6 @@ dialog .tanca{position:absolute;top:8px;right:10px;border:0;background:rgba(0,0,
   </div>
 </dialog>
 
-<dialog class="caixa" id="jo">
-  <h2>Desar al repositori</h2>
-  <p>Per escriure <code>data/recintes.csv</code> a GitHub cal un <b>token</b> teu. Fes-ne un de
-    <i>fine-grained</i> limitat a aquest repositori, amb permís <b>Contents: read and write</b>.
-    Queda desat en aquest navegador i no surt d'aquí.</p>
-  <label for="j-repo">Repositori</label>
-  <input id="j-repo" placeholder="usuari/repositori" autocomplete="off">
-  <label for="j-branca">Branca</label>
-  <input id="j-branca" placeholder="main" autocomplete="off">
-  <label for="j-token">Token</label>
-  <input id="j-token" type="password" placeholder="github_pat_…" autocomplete="off">
-  <div class="peu">
-    <button type="button" class="tanca-jo">Cancel·lar</button>
-    <button type="button" class="ple" id="j-desa">Desar-ho</button>
-  </div>
-</dialog>
 
 <dialog id="lupa"><button type="button" class="tanca">Tancar</button><img alt="Plànol de la fitxa"></dialog>
 
@@ -818,23 +802,6 @@ function aCSV(files, cols){
   // l'obre amb els accents bons si mai el mires directament
   return '\ufeff' + [cols.join(','), ...files.map(f => cols.map(c => cel(f[c])).join(','))].join('\n') + '\n';
 }
-function b64(s){
-  const b = new TextEncoder().encode(s);
-  let x = '';
-  for (let i = 0; i < b.length; i += 0x8000) x += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000));
-  return btoa(x);
-}
-function deB64(s){
-  return new TextDecoder().decode(Uint8Array.from(atob(String(s).replace(/\s/g, '')), c => c.charCodeAt(0)));
-}
-function explica(codi){
-  if (codi === 401) return 'el token no val (o ha caducat)';
-  if (codi === 403) return 'al token li falta el permís «Contents: read and write» en aquest repositori';
-  if (codi === 404) return 'no es troba el repositori, la branca o el fitxer';
-  if (codi === 409) return 'algú ha tocat el fitxer mentrestant: torna-ho a provar';
-  if (codi === 422) return 'GitHub ha rebutjat el contingut';
-  return 'GitHub ha contestat ' + codi;
-}
 
 // La xarxa de seguretat: el CSV sencer, fet aquí mateix amb la taula que porta
 // la pàgina. Serveix tant si GitHub falla com si prefereixes enganxar-ho a mà.
@@ -855,18 +822,19 @@ function obreEixida(){
   document.getElementById('eixida').showModal();
 }
 
-const CLAU_CFG = 'poupe-gh';
-function config(){
-  try { return JSON.parse(localStorage.getItem(CLAU_CFG) || '{}'); } catch (e) { return {}; }
-}
-function guardaConfig(c){ try { localStorage.setItem(CLAU_CFG, JSON.stringify(c)); } catch (e) {} }
-
-function obreConfig(){
-  const c = config();
-  document.getElementById('j-repo').value = c.repo || '';
-  document.getElementById('j-branca').value = c.branca || 'main';
-  document.getElementById('j-token').value = c.token || '';
-  document.getElementById('jo').showModal();
+// desar: el servei /admin/api/fitxer del worker escriu al repositori (el token de GitHub és a
+// Cloudflare, no aquí); n'hi ha prou amb haver entrat a /admin/ amb el 2FA
+async function apiRepo(metode, cami, cos){
+  let r;
+  try {
+    r = await fetch('/admin/api/fitxer' + (metode === 'GET' ? '?cami=' + encodeURIComponent(cami) : ''), metode === 'GET'
+      ? { cache: 'no-store', credentials: 'same-origin', redirect: 'manual' }
+      : { method: 'PUT', credentials: 'same-origin', redirect: 'manual', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.assign({ cami }, cos)) });
+  } catch (e) { throw new Error('la sessió ha caducat o no hi ha connexió: recarrega la pàgina'); }
+  if (r.type === 'opaqueredirect' || r.status === 0) throw new Error('la sessió ha caducat: recarrega la pàgina');
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || ('error ' + r.status));
+  return j;
 }
 
 let desant = false, missatge = null;
@@ -877,19 +845,13 @@ function avis(text, mal){
 }
 
 async function desaAlRepo(){
-  const c = config();
-  if (!c.repo || !c.token) return obreConfig();
   const tocades = canvis();
   if (!tocades.length || desant) return;
   desant = true; missatge = null; barra();
   try {
-    const h = { Authorization: 'Bearer ' + c.token, Accept: 'application/vnd.github+json' };
-    const url = `https://api.github.com/repos/${c.repo}/contents/${FITXER}`;
-    const branca = c.branca || 'main';
-    const g = await fetch(`${url}?ref=${encodeURIComponent(branca)}`, { headers: h, cache: 'no-store' });
-    if (!g.ok) throw new Error(explica(g.status));
-    const j = await g.json();
-    const taula = aObjectes(parseCSV(deB64(j.content)));
+    const j = await apiRepo('GET', FITXER);
+    if (j.contingut == null) throw new Error(FITXER + ' no és al repositori');
+    const taula = aObjectes(parseCSV(j.contingut));
     const cols = Object.keys(taula[0] || {});
     if (!cols.includes('id_recinte')) throw new Error('el CSV del repositori no té la columna id_recinte');
     const perId = new Map(taula.map(f => [f.id_recinte, f]));
@@ -901,13 +863,8 @@ async function desaAlRepo(){
       if (cols.includes('assignat_per')) f.assignat_per = EST.get(r.i).rev ? 'revisat' : 'proposta';
     }
     const n = tocades.length - perduts.length;
-    const p = await fetch(url, {
-      method: 'PUT', headers: { ...h, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        message: `Recintes: ${n} ${n === 1 ? 'canvi' : 'canvis'} fets a recintes.html`,
-        content: b64(aCSV(taula, cols)), sha: j.sha, branch: branca }),
-    });
-    if (!p.ok) throw new Error(explica(p.status));
+    await apiRepo('PUT', FITXER, { sha: j.sha, contingut: aCSV(taula, cols),
+      missatge: `Recintes: ${n} ${n === 1 ? 'canvi' : 'canvis'} fets a recintes.html` });
     for (const r of tocades) BASE.set(r.i, { u: EST.get(r.i).u.slice(), rev: EST.get(r.i).rev });
     desaLocal();
     avis(`Desat: ${n} ${n === 1 ? 'recinte' : 'recintes'} a ${FITXER}.`
@@ -932,8 +889,7 @@ function barra(){
     + (n ? `<span class="pendent">${n} sense desar</span>` : '')
     + `<button type="button" id="b-desar" class="${n ? 'ple' : ''}"${n && !desant ? '' : ' disabled'}>${
         desant ? 'Desant…' : n ? 'Desar al repositori' : 'Tot desat'}</button>`
-    + `<button type="button" id="b-csv" title="Copiar o descarregar el CSV sencer">CSV</button>`
-    + `<button type="button" id="b-config" title="Repositori i token">⚙</button>`;
+    + `<button type="button" id="b-csv" title="Copiar o descarregar el CSV sencer">CSV</button>`;
 }
 
 /* ------------------------------------------------------------ navegació */
@@ -1045,7 +1001,6 @@ document.addEventListener('click', e => {
   if (t.id === 'desfes-r' && selR){ desfes(selR.i); refresca(); return; }
 
   if (t.id === 'b-desar'){ desaAlRepo(); return; }
-  if (t.id === 'b-config'){ obreConfig(); return; }
   if (t.id === 'b-csv'){ obreEixida(); return; }
   if (t.classList.contains('tanca-eixida')){ document.getElementById('eixida').close(); return; }
   if (t.id === 'e-copia'){
@@ -1063,17 +1018,6 @@ document.addEventListener('click', e => {
     a.href = URL.createObjectURL(new Blob([csvComplet()], { type: 'text/csv' }));
     a.download = 'recintes.csv'; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-    return;
-  }
-  if (t.classList.contains('tanca-jo')){ document.getElementById('jo').close(); return; }
-  if (t.id === 'j-desa'){
-    guardaConfig({
-      repo: document.getElementById('j-repo').value.trim().replace(/^https?:\/\/github\.com\//, '').replace(/\.git$/, '').replace(/\/$/, ''),
-      branca: document.getElementById('j-branca').value.trim() || 'main',
-      token: document.getElementById('j-token').value.trim(),
-    });
-    document.getElementById('jo').close();
-    if (canvis().length) desaAlRepo(); else barra();
     return;
   }
 

@@ -1,12 +1,23 @@
-// urbacad.ad a Cloudflare: una web estàtica (sense codi de servidor), generada a dist/ per
-// «npm run build:cf». Vegeu scripts/cloudflare.mjs.
+// urbacad.ad a Cloudflare: una web estàtica generada a dist/ per «npm run build:cf» (vegeu
+// scripts/cloudflare.mjs), i un worker petit (src/worker.mjs) que només atén /admin/api/*, el
+// servei amb què les eines d'administració desen al repositori. /admin/* el protegeix Cloudflare
+// Access (2FA); el token de GitHub és el secret GITHUB_TOKEN del worker (no és en aquest fitxer).
 {
   "name": "urbacad",
+  "main": "src/worker.mjs",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/admin/api/*"]
+  },
+  "vars": {
+    "ACCESS_TEAM": "proud-haze-0412.cloudflareaccess.com",
+    "ACCESS_AUD": "0f059cb458070054c177b1e7252fbe5a1fd246919cedcbbc880f1fec5f8704e7",
+    "REPO": "trumfa/poupencamp",
+    "BRANCA": "main"
   },
   "routes": [
     { "pattern": "urbacad.ad", "custom_domain": true },
