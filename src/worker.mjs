@@ -67,6 +67,8 @@ async function github(env, cami, opcions = {}) {
 }
 
 async function api(req, env) {
+  // el secret es va crear amb el nom «GTIHUB_TOKEN» (lletres canviades): s'accepten tots dos
+  env = { ...env, GITHUB_TOKEN: env.GITHUB_TOKEN || env.GTIHUB_TOKEN };
   const url = new URL(req.url);
   if (url.pathname !== '/admin/api/fitxer') return json({ error: 'no existeix' }, 404);
   const qui = await usuari(req, env);
