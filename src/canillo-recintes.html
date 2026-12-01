@@ -138,7 +138,7 @@ function mapa(cv, u){
       if (im.naturalWidth){ const [px, py] = P(tx * mida - Math.PI * R, Math.PI * R - ty * mida); ctx.drawImage(im, px, py, mida * esc_ + 1, mida * esc_ + 1); }
       if (--falten === 0) dibuixa();
     };
-    im.src = `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${ty}/${tx}`;
+    im.src = `https://sig.govern.ad/server/rest/services/Hosted/Ortofoto_2018_2019/MapServer/tile/${z}/${ty}/${tx}`;
   }
 }
 function detall(){
