@@ -119,6 +119,11 @@
   "nota": "",
   "data": "2026-12-01"
  },
+ "PA_87_1": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-02"
+ },
  "PA_87_2": {
   "v": "correcte",
   "nota": "",
@@ -293,5 +298,75 @@
   "v": "correcte",
   "nota": "",
   "data": "2026-12-01"
+ },
+ "SUC_A_ALDOSA": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUC_C1_1_CANILLO": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUC_F12_1": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUC_F13_1": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUC_F13_2": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUC_F14": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUC_F2": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUC_F3_1_A_F3_7": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUC_F4_2": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUC_F6": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUC_F7": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUC_P1": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUNC_158": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUNC_C13": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
  }
 }
