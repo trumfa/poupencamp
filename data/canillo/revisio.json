@@ -199,6 +199,11 @@
   "nota": "",
   "data": "2026-12-01"
  },
+ "PA_F17": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-02"
+ },
  "PA_F2_1": {
   "v": "correcte",
   "nota": "",
@@ -213,6 +218,11 @@
   "v": "correcte",
   "nota": "",
   "data": "2026-12-01"
+ },
+ "PA_T6_2": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-02"
  },
  "SUBLE_100": {
   "v": "correcte",
@@ -263,6 +273,11 @@
   "v": "correcte",
   "nota": "",
   "data": "2026-12-01"
+ },
+ "SUBLE_6": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-02"
  },
  "SUBLE_62": {
   "v": "correcte",
