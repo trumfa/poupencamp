@@ -219,8 +219,48 @@
   "nota": "",
   "data": "2026-12-01"
  },
+ "PA_M4": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "PA_M6": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "PA_R1": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "PA_R3": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "PA_S2": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "PA_S6": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
  "PA_T6_2": {
   "v": "malament",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "PA_T6_3": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUBLE_1": {
+  "v": "correcte",
   "nota": "",
   "data": "2026-12-02"
  },
@@ -249,6 +289,11 @@
   "nota": "",
   "data": "2026-12-01"
  },
+ "SUBLE_2": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
  "SUBLE_3": {
   "v": "correcte",
   "nota": "",
@@ -268,6 +313,16 @@
   "v": "correcte",
   "nota": "",
   "data": "2026-12-01"
+ },
+ "SUBLE_4_1": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
+ },
+ "SUBLE_4_2": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
  },
  "SUBLE_5": {
   "v": "correcte",
@@ -293,6 +348,11 @@
   "v": "correcte",
   "nota": "",
   "data": "2026-12-01"
+ },
+ "SUBLE_7": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-02"
  },
  "SUBLE_88_1": {
   "v": "correcte",
