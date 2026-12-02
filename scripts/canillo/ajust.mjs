@@ -14,9 +14,13 @@
 // a cada punt de control es reparteix per proximitat: a cada punt, la mitjana dels residus ponderada
 // per la distància (gaussiana de L metres), amb un pes W0 cap a zero perquè lluny de les mesures
 // només quedi la semblança.
+//
+// Les UA que s'han encaixat una a una no fan servir el camp: cadascuna va exactament on s'ha deixat a
+// l'eina (el seu desplaçament, escala i gir al voltant del seu centre). El camp és per a les UA que no
+// s'han mesurat i per al cadastre.
 import { existsSync, readFileSync } from 'node:fs';
 
-const R = 6378137, L = 1200, W0 = 0.05, D = 150;
+const R = 6378137, L = 400, W0 = 0.05, D = 150;   // L: amb mesures cada pocs centenars de metres, la correcció ha de ser local
 const aMerc = (lon, lat) => [R * lon * Math.PI / 180, R * Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360))];
 const aGeo = (x, y) => [x / R * 180 / Math.PI, (2 * Math.atan(Math.exp(y / R)) - Math.PI / 2) * 180 / Math.PI];
 
@@ -53,18 +57,31 @@ export function campDeCorreccio(fitxer) {
     return [g[0] - x + sx / sw, g[1] - y + sy / sw];
   };
   const mitjana = [m.reduce((s, v) => s + v.dx, 0) / m.length, m.reduce((s, v) => s + v.dy, 0) / m.length];
-  return { n: m.length, mitjana, escala: Math.hypot(S.a, S.b), gir: Math.atan2(S.b, S.a) * 180 / Math.PI, desp };
+  // la transformació pròpia de cada UA mesurada (identificador → funció)
+  const propies = {};
+  for (const [id, v] of Object.entries(JSON.parse(readFileSync(fitxer, 'utf8')))) {
+    if (!v || !isFinite(v.dx) || !isFinite(v.dy)) continue;
+    const s = v.s || 1, r = (v.r || 0) * Math.PI / 180, cs = s * Math.cos(r), sn = s * Math.sin(r);
+    propies[id] = (x, y) => [v.x + v.dx + cs * (x - v.x) - sn * (y - v.y) - x, v.y + v.dy + sn * (x - v.x) + cs * (y - v.y) - y];
+  }
+  return { n: m.length, mitjana, escala: Math.hypot(S.a, S.b), gir: Math.atan2(S.b, S.a) * 180 / Math.PI, desp, propies };
 }
 
-// mou totes les coordenades (lon, lat) d'un GeoJSON segons el camp
-export function corregeixGeoJSON(g, camp) {
+// mou totes les coordenades (lon, lat) d'un GeoJSON: amb la transformació pròpia de la UA, si se n'ha
+// encaixat (idDe(feature) → identificador de la fitxa), o amb el camp
+export function corregeixGeoJSON(g, camp, idDe = null) {
   if (!camp) return g;
-  const mou = c => {
-    if (typeof c[0] === 'number') {
-      const [x, y] = aMerc(c[0], c[1]), [dx, dy] = camp.desp(x, y), [lon, lat] = aGeo(x + dx, y + dy);
-      c[0] = +lon.toFixed(7); c[1] = +lat.toFixed(7);
-    } else c.forEach(mou);
-  };
-  for (const f of g.features) if (f.geometry) mou(f.geometry.coordinates);
+  for (const f of g.features) {
+    if (!f.geometry) continue;
+    const id = idDe && idDe(f);
+    const desp = (id && camp.propies && camp.propies[id]) || camp.desp;
+    const mou = c => {
+      if (typeof c[0] === 'number') {
+        const [x, y] = aMerc(c[0], c[1]), [dx, dy] = desp(x, y), [lon, lat] = aGeo(x + dx, y + dy);
+        c[0] = +lon.toFixed(7); c[1] = +lat.toFixed(7);
+      } else c.forEach(mou);
+    };
+    mou(f.geometry.coordinates);
+  }
   return g;
 }

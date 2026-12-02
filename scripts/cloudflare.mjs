@@ -204,6 +204,7 @@ const ADMIN = [
   ['canillo/recintes.html', 'canillo', 'Canillo · revisió dels perímetres', 'Validar els perímetres de les UA del POUPC dibuixats des dels plànols.'],
   ['ordino/recintes.html', 'ordino', 'Ordino · revisió dels perímetres', 'Validar els perímetres de les UA del POUP d\'Ordino dibuixats des dels plànols de les fitxes.'],
   ['ordino/encaix.html', 'ordino', 'Ordino · encaix sobre l\'ortofoto', 'Arrossegar unes quantes UA fins que quadrin amb l\'ortofoto: la desviació mesurada corregeix les UA.'],
+  ['canillo/editor.html', 'canillo', 'Canillo · editor de perímetres', 'Redibuixar a mà el perímetre de les UA que surten malament (vèrtexs, peces noves), amb el plànol de la fitxa al costat.'],
   ['canillo/encaix.html', 'canillo', 'Canillo · encaix sobre l\'ortofoto', 'Arrossegar unes quantes UA fins que quadrin amb l\'ortofoto: la desviació mesurada corregeix les UA i el cadastre.'],
 ];
 await mkdir(join(DIST, 'admin'), { recursive: true });

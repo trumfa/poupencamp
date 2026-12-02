@@ -47,7 +47,8 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
   const recintesOrig = JSON.parse(JSON.stringify(recintes));
   const camp = campDeCorreccio(D_('encaix.json'));
   if (camp) console.log(`  Ordino: correcció de posició amb ${camp.n} mesures`);
-  corregeixGeoJSON(recintes, camp);
+  const idDeNom = Object.fromEntries(fitxes.map(f => [f.nom, f.id]));
+  corregeixGeoJSON(recintes, camp, f => idDeNom[f.properties.fitxa]);
   await mkdir(join(OUT, 'capes'), { recursive: true });
 
   // ---------------------------------------------------------------- normes i claus de zona
