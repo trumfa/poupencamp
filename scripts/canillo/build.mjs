@@ -60,7 +60,23 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   const recintesOrig = JSON.parse(JSON.stringify(recintes));
   const camp = campDeCorreccio(D_('encaix.json'));
   if (camp) console.log(`  Canillo: correcció de posició amb ${camp.n} mesures (mitjana ${camp.mitjana.map(v => v.toFixed(1)).join(', ')} m, escala ${((camp.escala - 1) * 100).toFixed(2)} %, gir ${camp.gir.toFixed(2)}°)`);
-  corregeixGeoJSON(recintes, camp);
+  const idDeNom = Object.fromEntries(fitxes.map(f => [f.nom, f.id]));
+  corregeixGeoJSON(recintes, camp, f => idDeNom[f.properties.fitxa]);
+  // els perímetres dibuixats a mà a l'editor (/admin/canillo/editor, data/canillo/perimetres-manuals.json):
+  // ja són en la posició final, substitueixen els automàtics i es dibuixen sempre
+  const recintesAuto = JSON.parse(JSON.stringify(recintes));
+  const manuals = existsSync(D_('perimetres-manuals.json')) ? await llegeix('perimetres-manuals.json') : {};
+  const nomDeId = Object.fromEntries(fitxes.map(f => [f.id, f.nom]));
+  const areaGeo = a => { const k = Math.cos(a[0][1] * Math.PI / 180) ** 2; const p = a.map(c => aMercator(c[0], c[1])); let s = 0;
+    for (let i = 0; i < p.length; i++) { const [x1, y1] = p[i], [x2, y2] = p[(i + 1) % p.length]; s += x1 * y2 - x2 * y1; } return Math.abs(s) / 2 * k; };
+  const ambManual = new Set(Object.keys(manuals).filter(id => manuals[id] && manuals[id].peces && manuals[id].peces.length && nomDeId[id]));
+  recintes.features = recintes.features.filter(f => !ambManual.has(idDeNom[f.properties.fitxa]));
+  for (const id of ambManual) for (const a of manuals[id].peces) {
+    const an = a[0][0] === a[a.length - 1][0] && a[0][1] === a[a.length - 1][1] ? a : [...a, a[0]];
+    recintes.features.push({ type: 'Feature', properties: { etiqueta: nomDeId[id], fitxa: nomDeId[id], subunitat: null, manual: true,
+      superficie_dibuix: Math.round(areaGeo(an.slice(0, -1)) * 10) / 10 }, geometry: { type: 'Polygon', coordinates: [an] } });
+  }
+  if (ambManual.size) console.log(`  Canillo: ${ambManual.size} unitats amb el perímetre dibuixat a mà`);
   await mkdir(join(OUT, 'capes'), { recursive: true });
 
   // ---------------------------------------------------------------- normes
@@ -131,7 +147,7 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   // la revisió feta a recintes.html (data/canillo/revisio.json) mana: «correcte» es dibuixa encara que no
   // quadri, «malament» no es dibuixa
   const revisio = existsSync(D_('revisio.json')) ? await llegeix('revisio.json') : {};
-  const amaga = id => revisio[id] && revisio[id].v === 'malament' ? true
+  const amaga = id => ambManual.has(id) ? false : revisio[id] && revisio[id].v === 'malament' ? true
     : revisio[id] && revisio[id].v === 'correcte' ? false : dubtoses.has(id);
   for (const r of recintes.features) {
     const id = nomAId[r.properties.fitxa]; if (!id || amaga(id)) continue;
@@ -284,6 +300,17 @@ ${Object.entries(f.apartats || {}).map(([k, v]) => `<h2>${esc(k.charAt(0) + k.sl
   await writeFile(join(DIST, 'admin', 'canillo', 'encaix-parcelles.json'), JSON.stringify(parcE));
   const pagE = await readFile(join(ARREL, 'src', 'canillo-encaix.html'), 'utf8');
   await writeFile(join(OUT, 'encaix.html'), pagE.replace('__DADES__', () => JSON.stringify(dadesE).replace(/</g, '\\u003c')));
+
+  // l'editor de perímetres (/admin/canillo/editor): la forma automàtica (ja corregida) de cada UA, els dibuixos
+  // a mà i el cadastre corregit, en metres Web Mercator relatius a «o»
+  const autoDe = {};
+  for (const r of recintesAuto.features) { const id = nomAId[r.properties.fitxa]; if (id) (autoDe[id] ||= []).push(aRel(r.geometry.coordinates[0]).slice(0, -1)); }
+  const dadesEd = { o, manuals, parcelles: '/admin/canillo/editor-parcelles.json',
+    ua: rev.map(u => ({ id: u.id, n: u.n, sup: u.sup, dif: u.dif, a: autoDe[u.id] || [], rev: (revisio[u.id] || {}).v || '', nota: (revisio[u.id] || {}).nota || '',
+      planol: `planols/${encodeURIComponent(u.id)}.webp`, pdf: `fitxes/${encodeURIComponent(u.id)}.pdf`, web: `ua/${encodeURIComponent(u.id)}` })) };
+  await writeFile(join(DIST, 'admin', 'canillo', 'editor-parcelles.json'), JSON.stringify(geoCad.features.map(f => aRel(f.geometry.coordinates[0]))));
+  const pagEd = await readFile(join(ARREL, 'src', 'canillo-editor.html'), 'utf8');
+  await writeFile(join(OUT, 'editor.html'), pagEd.replace('__DADES__', () => JSON.stringify(dadesEd).replace(/</g, '\\u003c')));
 
   const url = c => `<url><loc>${SITE}/canillo${c}</loc></url>`;
   await writeFile(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
