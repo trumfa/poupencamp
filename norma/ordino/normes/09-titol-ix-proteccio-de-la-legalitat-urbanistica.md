@@ -23,7 +23,7 @@ D’acord amb allò que estableix l’article 154.1 de la LGOTU, constitueix inf
 <a id="art-272"></a>
 #### Article 272. Classes d’infraccions
 
-**1.** D’acord amb allò que estableix l’article 155 de la LGOTU, les infraccions urbanístiques poden ser, molt greus, greus i lleus.
+**1.** D’acord amb allò que estableix l’[article 155 de la LGOTU](../../andorra/lgotu/normes/11-titol-xi-proteccio-de-la-legalitat-urbanistica.md#art-155), les infraccions urbanístiques poden ser, molt greus, greus i lleus.
 
 **2.** Són infraccions molt greus les accions o omissions que constitueixen incompliment de les disposicions relatives a parcel·lacions urbanístiques, obres d’urbanització o d’edificació que siguin contràries a la planificació, o que afectin superfície destinada a domini públic, infraestructures, equipaments socials, serveis públics, zones verdes o llocs, espais i béns protegits.
 
@@ -36,7 +36,7 @@ D’acord amb allò que estableix l’article 154.1 de la LGOTU, constitueix inf
 <a id="art-273"></a>
 #### Article 273. Responsables de les infraccions
 
-Són responsables de les accions o omissions tipificades com a infracció urbanística les persones intervinents d’acord amb allò que estableix l’article 157 de la LGOTU.
+Són responsables de les accions o omissions tipificades com a infracció urbanística les persones intervinents d’acord amb allò que estableix l’[article 157 de la LGOTU](../../andorra/lgotu/normes/11-titol-xi-proteccio-de-la-legalitat-urbanistica.md#art-157).
 
 *Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 116*
 
@@ -49,7 +49,7 @@ Les infraccions urbanístiques seran sancionades amb les multes següents:
 
 **b)** Infraccions greus, multa de 5.001 euros fins a 50.000 euros.
 
-**c)** Infraccions lleus, multa de 1.000 euros fins a 5.000 euros. Per a la graduació de les sancions es tindrà en compte allò que disposa l’article 159 de la LGOTU.
+**c)** Infraccions lleus, multa de 1.000 euros fins a 5.000 euros. Per a la graduació de les sancions es tindrà en compte allò que disposa l’[article 159 de la LGOTU](../../andorra/lgotu/normes/11-titol-xi-proteccio-de-la-legalitat-urbanistica.md#art-159).
 
 *Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 116*
 

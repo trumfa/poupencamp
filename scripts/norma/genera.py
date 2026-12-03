@@ -18,8 +18,12 @@ import json, os, re, sys, glob, hashlib, shutil, unicodedata
 ARREL = os.path.join(os.path.dirname(__file__), '..', '..')
 NORMA = os.path.normpath(os.path.join(ARREL, 'norma'))
 FIGURES = '--figures' in sys.argv
-PQS = [a for a in sys.argv[1:] if not a.startswith('--')] or sorted(
-    d for d in os.listdir(NORMA) if os.path.isfile(os.path.join(NORMA, d, 'document.json')))
+def carpetes(norma):
+    """les carpetes amb document.json: norma/<parròquia>/ i norma/andorra/<llei>/"""
+    return sorted(os.path.relpath(dp, norma) for dp, _, fs in os.walk(norma) if 'document.json' in fs)
+
+
+PQS = [a for a in sys.argv[1:] if not a.startswith('--')] or carpetes(NORMA)
 
 
 def slug(s):
@@ -130,6 +134,31 @@ def text_article(a):
 ART_FITXER = {}
 
 
+# remissions a les normes generals: «article 71 de la LGOTU», «article 6 del RU», «art. 31 del Reglament de construcció»
+LLEIS = [('andorra/lgotu', r"(?:de la )?(?:Llei general d.ordenació del territori i urbanisme|LGOTU)"),
+         ('andorra/reglament-urbanistic', r"(?:del )?(?:Reglament urbanístic|RU)\b"),
+         # el Reglament de construcció NO s'enllaça: el que hi ha és el nou (Decret 449/2026, del 4-11-2026) i els POUP
+         # carregats són anteriors i citen la numeració del reglament anterior. Quan un POUP es publiqui després del
+         # 4-11-2026 i citi el nou, s'hi pot afegir: ('andorra/reglament-construccio', r"(?:del )?(?:Reglament de construcció|RC)\b")
+         ('andorra/reglament-urbanitzacio', r"(?:del )?Reglament d.urbanització")]
+
+
+def enllaca_lleis(text, pq):
+    """converteix les remissions a articles de les normes generals en enllaços al seu .md"""
+    if pq.startswith('andorra/'):
+        return text
+    for llei, nom in LLEIS:
+        def sub(m):
+            n = m.group(2).strip()
+            clau = int(n) if n.isdigit() else n
+            f = ART_FITXER.get((llei, clau))
+            if not f:
+                return m.group(0)
+            return f'[{m.group(1)} {n} {m.group(3)}](../../{llei}/{f}#{ancora(clau)})'
+        text = re.sub(r'(?i)\b(articles?|art\.)\s+(\d+(?: bis| ter)?)\s+(' + nom + ')', sub, text)
+    return text
+
+
 def normes(pq, doc, articles, figs):
     dir_ = os.path.join(NORMA, pq, 'normes')
     neteja(dir_)
@@ -166,7 +195,7 @@ def normes(pq, doc, articles, figs):
                 cos.append(f'> Nota: {a["nota"]}\n')
             if a.get('derogat'):
                 cos.append(f'> **Derogat** per {a["derogat"].get("per")} ({a["derogat"].get("data", "")}).\n')
-            cos.append(text_article(a) + '\n')
+            cos.append(enllaca_lleis(text_article(a), pq) + '\n')
             for f in per_art.get(a['n'], []):
                 cos.append(f'![Figura de la pàgina {f["pagina"]}](../figures/{f["fitxer"]})\n')
             hist = a.get('historial') or []
@@ -337,7 +366,7 @@ for pq in PQS:
 
 # l'índex general manté les parròquies que no s'han regenerat ara
 p = os.path.join(NORMA, 'index.json')
-if os.path.exists(p) and len(PQS) < len([d for d in os.listdir(NORMA) if os.path.isfile(os.path.join(NORMA, d, 'document.json'))]):
+if os.path.exists(p) and len(PQS) < len(carpetes(NORMA)):
     vell = json.load(open(p, encoding='utf-8'))
     for clau in ('articles', 'claus', 'fitxes'):
         index[clau] = [x for x in vell[clau] if x['parroquia'] not in PQS] + index[clau]

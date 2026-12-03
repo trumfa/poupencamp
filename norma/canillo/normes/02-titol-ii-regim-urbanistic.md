@@ -16,7 +16,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 <a id="art-40"></a>
 #### Article 40. Classificació del sòl
 
-D'acord amb allò previst a l’article 24 de la LGOTU i a l’article 6 del RU, es classifica el sòl del terme parroquial de Canillo en sòl urbà, sòl urbanitzable o sòl no urbanitzable. La delimitació de les tres classes de sòl s'especifica en la documentació gràfica del POUP.
+D'acord amb allò previst a l’[article 24 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-24) i a l’[article 6 del RU](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-6), es classifica el sòl del terme parroquial de Canillo en sòl urbà, sòl urbanitzable o sòl no urbanitzable. La delimitació de les tres classes de sòl s'especifica en la documentació gràfica del POUP.
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 30*
 
@@ -44,7 +44,7 @@ Els destins que el POUP adjudica als diferents sòls del seu àmbit, en funció 
 <a id="art-42"></a>
 #### Article 42. Zonificació
 
-**1.** El POUP determina el destí ⎯públic o privat⎯ i els usos permesos dels terrenys mitjançant la seva zonificació, d’acord amb les disposicions de l’article 30 del RU.
+**1.** El POUP determina el destí ⎯públic o privat⎯ i els usos permesos dels terrenys mitjançant la seva zonificació, d’acord amb les disposicions de l’[article 30 del RU](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-30).
 
 **2.** El POUP zonifica com a sistemes urbanístics —de caràcter general o local—, els terrenys reservats a usos públics i comunitaris i com a zones els terrenys destinats a acollir els aprofitaments privats, públics i col·lectius.
 
@@ -55,7 +55,7 @@ Els destins que el POUP adjudica als diferents sòls del seu àmbit, en funció 
 <a id="art-43"></a>
 #### Article 43. Sistemes urbanístics
 
-**1.** Els sistemes urbanístics estan integrats pels terrenys que el POUP reserva per a ser destinats a comunicacions, espais lliures públics, equipaments comunitaris, infrastructures i serveis col·lectius, d’acord a tot allò disposat en l’article 31 del RU.
+**1.** Els sistemes urbanístics estan integrats pels terrenys que el POUP reserva per a ser destinats a comunicacions, espais lliures públics, equipaments comunitaris, infrastructures i serveis col·lectius, d’acord a tot allò disposat en l’[article 31 del RU](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-31).
 
 **2.** Dins dels sistemes urbanístics generals s’inclouen els terrenys que els diferents instruments d’ordenació del Govern ⎯siguin directrius d’ordenació, projectes d’interès nacional o plans sectorials amb incidència supracomunal⎯ i el POUP reserven al servei de tota la població per a les finalitats següents:
 
@@ -84,7 +84,7 @@ Els destins que el POUP adjudica als diferents sòls del seu àmbit, en funció 
 <a id="art-44"></a>
 #### Article 44. Les zones
 
-Les zones estan integrades pels terrenys que el POUP i els plans parcials o especials destinen a la implantació dels usos i aprofitaments privats, de conformitat a les disposicions de l’article 32 del RU.
+Les zones estan integrades pels terrenys que el POUP i els plans parcials o especials destinen a la implantació dels usos i aprofitaments privats, de conformitat a les disposicions de l’[article 32 del RU](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-32).
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 31*
 
@@ -124,7 +124,7 @@ D’acord amb l’article 40.e del RU, l'estructura general i orgànica del terr
 <a id="art-48"></a>
 #### Article 48. Titularitat i afectació de sòl per sistemes
 
-**1.** La qualificació d'un sòl com a sistema podrà implicar la declaració d'utilitat pública del mateix i la necessitat d'ocupació, així com de les obres, edificis o instal·lacions corresponents als fins d'expropiació, a l'empara d'allò disposat a l’article 125 de la LGOTU.
+**1.** La qualificació d'un sòl com a sistema podrà implicar la declaració d'utilitat pública del mateix i la necessitat d'ocupació, així com de les obres, edificis o instal·lacions corresponents als fins d'expropiació, a l'empara d'allò disposat a l’[article 125 de la LGOTU](../../andorra/lgotu/normes/06-titol-vi-actuacio-urbanistica-i-posada-en-execucio-de-la-pla.md#art-125).
 
 **2.** Els equipaments existents a l'entrada en vigor de la revisió del POUP i que presenten titularitat i domini privats podran mantenir aquesta situació en tant no es modifiqui el destí o ús dels terrenys.
 
@@ -169,7 +169,7 @@ Les zones queden determinades en els plànols d'ordenació, sens perjudici del s
 <a id="art-51"></a>
 #### Article 51. Nomenclatura i codi de les qualificacions en sòl no urbanitzable
 
-**1.** D’acord als criteris fixats en l’article 17 del RU i en funció del seu destí, el sòl no urbanitzable es divideix en les següents categories:
+**1.** D’acord als criteris fixats en l’[article 17 del RU](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-17) i en funció del seu destí, el sòl no urbanitzable es divideix en les següents categories:
 
 **a)** Zona forestal 8
 
@@ -188,7 +188,7 @@ Les zones queden determinades en els plànols d'ordenació, sens perjudici del s
 <a id="art-52"></a>
 #### Article 52. Règim dels sistemes urbanístics
 
-**1.** En aquest capítol s'estableix el règim jurídic o específic dels sistemes generals, definits en l’article 31 RU, que podrà completar-se, però no modificar-se, en els plans especials que s’aprovin en el desenvolupament del POUP.
+**1.** En aquest capítol s'estableix el règim jurídic o específic dels sistemes generals, definits en l’[article 31 RU](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-31), que podrà completar-se, però no modificar-se, en els plans especials que s’aprovin en el desenvolupament del POUP.
 
 **2.** El règim establert serà també aplicable als corresponents sistemes locals, pels que els plans parcials o especials respectius podran completar i especificar la seva regulació, respectant les regles establertes en les presents normes.
 
@@ -439,7 +439,7 @@ Queden incorporats al POUP els espais reservats per les infraestructures dels se
 
 **4.** La delimitació definitiva de les canes haurà de sol·licitar-se al Comú en el procés de redacció del Planejament Derivat que desenvolupi la Unitat d’Actuació. Restarà sotmesa al que estableixen els articles 8, 92, 93 i 94 del Reglament de Construcció.
 
-**5.** En els indrets i espais ocupats per brolladors o captacions d’aigües superficials o subterrànies, marges i riberes de rius, torrents o corrents d’aigua continus o discontinus, llits i fons de llacs, estanys, embassaments i aiguamolls, s’estableix un perímetre de protecció obligatòria. Els perímetres de protecció venen regulats per l’article 45 de la LGOTU, i hi són aplicables les disposicions específiques contingudes a la Llei de policia i protecció de les aigües. S’incorporen en els plànols d’ordenació i en les fitxes urbanístiques de les unitats d’actuació els perímetres de protecció de les captacions d’aigua potable de la xarxa comunal de la parròquia de Canillo. Els nous perímetres de protecció es delimitaran, junt amb la identificació de les principals zones amb potencial de captació d'aigua, en l’Estudi hídric de la parròquia, i en els futurs estudis específics.
+**5.** En els indrets i espais ocupats per brolladors o captacions d’aigües superficials o subterrànies, marges i riberes de rius, torrents o corrents d’aigua continus o discontinus, llits i fons de llacs, estanys, embassaments i aiguamolls, s’estableix un perímetre de protecció obligatòria. Els perímetres de protecció venen regulats per l’[article 45 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-45), i hi són aplicables les disposicions específiques contingudes a la Llei de policia i protecció de les aigües. S’incorporen en els plànols d’ordenació i en les fitxes urbanístiques de les unitats d’actuació els perímetres de protecció de les captacions d’aigua potable de la xarxa comunal de la parròquia de Canillo. Els nous perímetres de protecció es delimitaran, junt amb la identificació de les principals zones amb potencial de captació d'aigua, en l’Estudi hídric de la parròquia, i en els futurs estudis específics.
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 41*
 
@@ -722,7 +722,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **d)** No desviament, minva o pol·lució dels corrents d'aigua, superficials o soterrats.
 
-**6.** De conformitat a les disposicions de l’article 39 de la LGOTU, i de l’article 18.1 del RU, no es pot realitzar cap mena de treballs o activitats que comportin modificació de l’estat natural de les terres, extraccions de pedra, grava, sorra, tala d’arbres, obertura de pistes o camins, en els sòls no urbanitzables, qualsevol que sigui la seva qualificació, així com també restaran prohibits en els sòls urbans i urbanitzables, els moviments de terres que perjudiquin zones arbrades, elements naturals, històrics, arqueològics i/o arquitectònics.
+**6.** De conformitat a les disposicions de l’[article 39 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-39), i de l’article 18.1 del RU, no es pot realitzar cap mena de treballs o activitats que comportin modificació de l’estat natural de les terres, extraccions de pedra, grava, sorra, tala d’arbres, obertura de pistes o camins, en els sòls no urbanitzables, qualsevol que sigui la seva qualificació, així com també restaran prohibits en els sòls urbans i urbanitzables, els moviments de terres que perjudiquin zones arbrades, elements naturals, històrics, arqueològics i/o arquitectònics.
 
 **7.** Per modificar l’estat actual del terreny es compliran els preceptes de la legislació sectorial aplicable sobre la realització de treballs o activitats que modifiquin l’estat del terreny, la resta de normativa sectorial sobre barrinades, mesures de precaució i condicions de seguretat, que siguin d’aplicació.
 
@@ -1240,7 +1240,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **c)** L’espai lliure d’ús privat, podrà assignar-se privadament als habitatges, separat de l’espai comunitari amb tancaments vegetals d’una alçada màxima de 2,00 metres.
 
-**16.** Accessos, vialitat interna i estacionaments a) A efectes d’accessos i vialitat interna l’ordenació s’ajustarà les disposicions generals sobre tipologies de carrers definides en l’article 6 del Reglament d’urbanització, i a l’apartat 6.5.e del mateix Article en respecte als accessos rodats de caràcter privat.
+**16.** Accessos, vialitat interna i estacionaments a) A efectes d’accessos i vialitat interna l’ordenació s’ajustarà les disposicions generals sobre tipologies de carrers definides en l’[article 6 del Reglament d’urbanització](../../andorra/reglament-urbanitzacio/normes/01-text.md#art-6), i a l’apartat 6.5.e del mateix Article en respecte als accessos rodats de caràcter privat.
 
 **b)** Aquestes ordenacions s’ajustaran als requeriments d’aparcament assenyalats en l’article 27 i següents del Reglament de Construcció.
 
@@ -1265,7 +1265,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **c)** Les parcel·les mínimes, o les que no tinguin el doble de les condicions establertes com a mínimes, es consideraran indivisibles.
 
-**d)** Perquè una parcel·la tingui la condició de solar deurà complir les condicions mínimes d’urbanització assenyalades en l’article 25 de la LGOTU.
+**d)** Perquè una parcel·la tingui la condició de solar deurà complir les condicions mínimes d’urbanització assenyalades en l’[article 25 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-25).
 
 **3.** Es defineix com a façana mínima de parcel·la, la mínima distància d’alineació de vial pertanyent a una mateixa parcel·la. Quan la parcel·la doni front a dos carrers, formant cantonada o xamfrà, serà suficient que aquesta condició s’acompleixi en qualsevol dels dos fronts. Article 109bis Espais lliures de la parcel·la
 
@@ -1544,7 +1544,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **2.** Segons les disposicions dels articles 25 i 26 de la LGOTU i 8 del RU, en els sòls urbans es distingeixen les següents categories:
 
-**a)** sòl urbà consolidat, que està integrat pels terrenys que disposen dels serveis urbans bàsics i que el Pla ordena directament —sense remetre a la ulterior aprovació de planejament derivat— i en conseqüència s’inclou en una unitat d’actuació de gestió directa. Tanmateix, no s’exclou la necessitat de planejament derivat en sòl urbà consolidat en els casos en què, pel seu estat de conservació, algunes àrees hagin de ser objecte d’operacions de renovació, reforma, millora i/o integració en el medi. Es delimiten en el Sòl Urbà diferents Polígons d’Actuació d’acord amb les determinacions de l’article 87 del RU, en els que cal completar la urbanització existent, per dur a terme la distribució entre els propietaris dels costos de la urbanització pendent. Dins del sòl urbà consolidat també s’inclouen els terrenys sense urbanitzar, però amb una urbanització aprovada amb anterioritat a l’entrada en vigor de la LGOTU que, d’acord amb l’article 83 de l’esmentada Llei, el POUP inclou dins del sòl urbà, en una unitat d’actuació de gestió directa, en la que s’ha delimitat un Polígon d’Actuació per tal de completar la urbanització i regularització de finques si s’escau per tal de que els terrenys compleixin amb les condicions per a ser edificats.
+**a)** sòl urbà consolidat, que està integrat pels terrenys que disposen dels serveis urbans bàsics i que el Pla ordena directament —sense remetre a la ulterior aprovació de planejament derivat— i en conseqüència s’inclou en una unitat d’actuació de gestió directa. Tanmateix, no s’exclou la necessitat de planejament derivat en sòl urbà consolidat en els casos en què, pel seu estat de conservació, algunes àrees hagin de ser objecte d’operacions de renovació, reforma, millora i/o integració en el medi. Es delimiten en el Sòl Urbà diferents Polígons d’Actuació d’acord amb les determinacions de l’[article 87 del RU](../../andorra/reglament-urbanistic/normes/04-titol-iv-l-execucio-del-planejament.md#art-87), en els que cal completar la urbanització existent, per dur a terme la distribució entre els propietaris dels costos de la urbanització pendent. Dins del sòl urbà consolidat també s’inclouen els terrenys sense urbanitzar, però amb una urbanització aprovada amb anterioritat a l’entrada en vigor de la LGOTU que, d’acord amb l’article 83 de l’esmentada Llei, el POUP inclou dins del sòl urbà, en una unitat d’actuació de gestió directa, en la que s’ha delimitat un Polígon d’Actuació per tal de completar la urbanització i regularització de finques si s’escau per tal de que els terrenys compleixin amb les condicions per a ser edificats.
 
 **b)** Sòl urbà no consolidat, que comprèn els terrenys inclosos en una unitat d’actuació de sòl urbà pel fet d’estar en àrees urbanitzades en el 40% o més de la seva superfície i no es classifiquin com a sòl urbà consolidat per no tenir definida l’ordenació i no tractar-se d’àrees consolidades per l’edificació.
 
@@ -1869,9 +1869,9 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 <a id="art-145"></a>
 #### Article 145. Definició
 
-**1.** Tindran la condició de sòl urbanitzable —d'acord amb els articles 28 i concordants de la LGOTU i de l’article 14 del Reglament Urbanístic—, tots aquells terrenys situats en unitats d’actuació que no hagin sigut qualificats de sòls urbans ni de sòls no urbanitzables pel present Pla, i per tant que es consideren aptes per a ser urbanitzats, ja que no estan inclosos en les zones afectades per perillositat alta per riscos naturals ni són de titularitat comunal.
+**1.** Tindran la condició de sòl urbanitzable —d'acord amb els articles 28 i concordants de la LGOTU i de l’[article 14 del Reglament Urbanístic](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-14)—, tots aquells terrenys situats en unitats d’actuació que no hagin sigut qualificats de sòls urbans ni de sòls no urbanitzables pel present Pla, i per tant que es consideren aptes per a ser urbanitzats, ja que no estan inclosos en les zones afectades per perillositat alta per riscos naturals ni són de titularitat comunal.
 
-**2.** També tenen la classificació de sòls urbanitzables aquells terrenys que requereixin obres d’urbanització en més del seixanta per cent de la seva superfície, als quals fa esment l’article 29 de la LGOTU.
+**2.** També tenen la classificació de sòls urbanitzables aquells terrenys que requereixin obres d’urbanització en més del seixanta per cent de la seva superfície, als quals fa esment l’[article 29 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-29).
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 111*
 
@@ -2135,9 +2135,9 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 <a id="art-161"></a>
 #### Article 161. Actuacions excepcionals en sòl no urbanitzable
 
-**1.** Constitueixen excepcions a les prohibicions de caràcter general establertes pels sòls no urbanitzables, l'execució de projectes d'Interès Nacional —definits per l’article 61 de la LGOTU—, i els treballs necessaris per dotar d'accés i serveis del sòl als terrenys qualificats com a sòls urbanitzables.
+**1.** Constitueixen excepcions a les prohibicions de caràcter general establertes pels sòls no urbanitzables, l'execució de projectes d'Interès Nacional —definits per l’[article 61 de la LGOTU](../../andorra/lgotu/normes/03-titol-iii-instruments-d-ordenacio-del-govern.md#art-61)—, i els treballs necessaris per dotar d'accés i serveis del sòl als terrenys qualificats com a sòls urbanitzables.
 
-**2.** També constitueixen excepcions les obres, usos i activitats descrites en l'Apartat 2 de l’article 51 de la LGOTU que, sintèticament, són:
+**2.** També constitueixen excepcions les obres, usos i activitats descrites en l'Apartat 2 de l’[article 51 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-51) que, sintèticament, són:
 
 **a)** Pistes, camins de muntanya i obertura de tallafocs necessaris per la prevenció i extinció d'incendis.
 
@@ -2158,7 +2158,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 <a id="art-162"></a>
 #### Article 162. Actuacions no sotmeses a autorització
 
-Són actuacions permeses en sòls forestals, agrícoles i ramaders, sense necessitat d'obtenir autorització prèvia, la crema de vegetació i el desbrossament per aprofitar la llenya que no comporti la tala d'arbres, segons les disposicions de l’article 52 de la LGOTU.
+Són actuacions permeses en sòls forestals, agrícoles i ramaders, sense necessitat d'obtenir autorització prèvia, la crema de vegetació i el desbrossament per aprofitar la llenya que no comporti la tala d'arbres, segons les disposicions de l’[article 52 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-52).
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 123*
 
@@ -2235,7 +2235,7 @@ Aquesta zona s'estableix per protegir les formacions físiques, geològiques, bi
 <a id="art-169"></a>
 #### Article 169. Usos
 
-Es mantindran els usos agrícoles i ramaders existents, admetent-se només canvis en relació a les disposicions de caràcter general establertes en aquest Pla. L’autorització d’altre usos admesos es farà mitjançant el tràmit de l’article 139 de la LGOTU.
+Es mantindran els usos agrícoles i ramaders existents, admetent-se només canvis en relació a les disposicions de caràcter general establertes en aquest Pla. L’autorització d’altre usos admesos es farà mitjançant el tràmit de l’[article 139 de la LGOTU](../../andorra/lgotu/normes/09-titol-ix-regim-d-atorgament-de-llicencies.md#art-139).
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 126*
 
