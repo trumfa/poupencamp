@@ -353,7 +353,7 @@ Per a la definició de l’aprofitament privat de les finques que resulta del pr
 
 **2.** L’aprofitament urbanístic d’un terreny depèn de l’edificabilitat, del valor que aquesta té en funció dels usos admesos pel planejament i de les despeses d’urbanització i les altres necessàries perquè el terreny es transformi en un solar en què es pugui materialitzar l’edificabilitat.
 
-**3.** L’aprofitament pot expressar-se en diners o en unitats d’aprofitament, normalment equivalents al m 2 de sostre edificable de la zona que tingui més valor. També pot expressar-se en valors absoluts quan es refereixi a l’aprofitament total d’un àmbit, o per m 2 de sòl quan es refereixi a l’aprofitament urbanístic unitari d’una unitat d’actuació o d’una propietat.
+**3.** L’aprofitament pot expressar-se en diners o en unitats d’aprofitament, normalment equivalents al m 2 de sostre edificable de la zona que tingui més valor. També pot expressar-se en valors absoluts quan es refereixi a l’aprofitament total d’un àmbit, o per m de sòl quan es refereixi a l’aprofitament urbanístic unitari d’una unitat d’actuació o d’una propietat.
 
 *Font: Decret d'aprovació de la modificació del Reglament urbanístic, text del Portal jurídic (consultat el 3-12-2026), pàgina 19*
 

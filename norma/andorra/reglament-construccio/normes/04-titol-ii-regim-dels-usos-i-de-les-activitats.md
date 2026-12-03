@@ -122,7 +122,7 @@ ramader o apícola en règim d’ús provisional
 *Font: Decret 449/2026, del 4-11-2026, d'aprovació del Reglament de construcció (Portal jurídic, consultat el 3-12-2026), pàgina 21*
 
 <a id="art-27"></a>
-#### Article 27. Actuacions excepcionals en sòl no urbanitzable.
+#### Article 27. Actuacions excepcionals en sòl no urbanitzable
 
 **1.** Poden acollir-se a la condició d’usos provisionals en sòl no urbanitzable les actuacions excepcionals destinades a la construcció de bordes i cabanes de tipologia de muntanya no destinades a habitatge permanent, sempre que compleixin les condicions establertes a l’apartat 1 de l’article 25.
 

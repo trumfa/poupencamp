@@ -1,0 +1,40 @@
+# Seguiment de les modificacions del POUPEE (Escaldes-Engordany)
+
+Base: **primera revisió del POUPEE**, aprovada definitivament pel Comú el 25-6-2018 (BOPA núm. 44, del 18-7-2018).
+Documents de la carpeta del Drive «Escaldes Engordany» (`incial/`, `Modificació 1` … `Modificació 8`).
+
+Aquest fitxer és el registre de treball de la consolidació (vegeu `../INSTRUCCIONS.md`, procediment B): què
+canvia cada modificació, en quin estat és i si ja és aplicada a `articles.json`, `fitxes.json` i als plànols.
+
+Llegenda:
+- ✅ aplicat;
+- ⏳ pendent d'aplicar;
+- ⚠️ falta document o confirmació.
+
+| Mod. | Data i estat | Què canvia | Documents a la carpeta | Estat |
+|---|---|---|---|---|
+| **I** | Decret 26-2-2019 (definitiva; acord provisional BOPA 66 del 7-11-2018) | Fitxa UA-SUble-11 Étang Salé (dades físiques i de desenvolupament) | Decret (txt) i annexos 1 i 2 (PDF) | ⏳ |
+| **II** | Acord del 4-2-2019 (publicació de fitxes modificades per resolucions fermes de la CTU sobre recursos contra el POUPEE) | Fitxes UA-SUble-02, UA-SUble-10, UA-SUble-45 i UA-SUC-01 | Acord (PDF) i fitxes (PDF) | ⏳ |
+| **III** | Decret 19-8-2019 (definitiva; acord provisional BOPA 13 del 13-2-2019; Govern 10-4-2019, **excepte la modificació «quinzena»**, que cal tornar a aprovar) | Fitxes UA-SUble-21, PA-14, UA-SUNC-08, UA-SUNC-09, UA-SUble-25, UA-SUble-30, UA-SUble-13 i UA-SUble-08; art. 18 (croquis 10 bis), art. 24.2, art. 175, art. 119, 121 i 127; croquis 19, 23 i 24; plànols O4.a, O4.b, O4.c i O.10 (UA-SUC-1.3, 1.5, 1.13, 1.15; fora d'ordenació Hortalets de Ribot 6 i 8) | Decret (txt) i 19 annexos (PDF) | ⏳ |
+| **IV** | **Acord provisional** del 19-8-2019 | Art. 172: amplada dels camins (6 m; 3,25 m en sòl urbà consolidat i clau 1a) | Només l'acord provisional (txt) | ⚠️ falta l'aprovació definitiva |
+| **V** | **Acord provisional** del 19-8-2019 | PA-06 (exclusió d'una parcel·la → UA-SUC-1.5); límits UA-SUC-1.11; art. 117.4.2 (fondària); art. 118.8.1 i 8.4; art. 174.3 (contenidors soterrats Clot d'Emprivat); límits a Can Diumenge; art. 19.2 (alçades 7 plantes) i 117.4.1, 119.4.1, 127.4.3; elimina el PA-14 (→ UA-SUC-1.3) | Acord provisional (txt) i annexos 1a, 1b i 2 (PDF) | ⚠️ falta l'aprovació definitiva |
+| **VI** | **Acord provisional** | Art. 124: parcel·la mínima, densitat i superfície màxima edificable | Acord provisional (PDF, 13 pàgines) | ⚠️ falta l'aprovació definitiva |
+| **VII** | Decret 8-6-2022 (definitiva; amb exclusions de la CTU: cul de sac de la Plana i de Sacalma, escales del Falgueró i del carrer Peces Caldes, avinguda de les Escoles) | Plànols O.5 (sistema viari), O.12 (resum) i O.10 (fora d'ordenació: av. del Pessebre 1 i 1b) | Decret (txt) | ⚠️ **falten els annexos 1, 2 i 3 (plànols)** |
+| **VIII** | Decret 20-3-2023 (definitiva; acord provisional 1-8-2022) | Art. 118 (Clot d'Emprivat, clau 2b, gran part del text), art. 25.1 i 25.5, art. 19.3, art. 121 i art. 129; catàleg: Pont de la CG2 passa d'Eli 19 a Edoc | Decret (txt, amb el text nou) i annexos 1 i 2 (PDF) | ⏳ |
+
+## Ordre i criteris de la consolidació
+1. Es carrega el text del 2018 (`articles-2018.json`, fitxes 03A–03D, plànols d'ordenació 1–12).
+2. S'apliquen les modificacions **definitives**, per ordre: I, II, III, VII, VIII.
+   - Cada article o fitxa modificat guarda a `historial` el text d'abans.
+   - Quan un text ha canviat més d'una vegada (art. 118, 119, 121, 127), val el de la darrera modificació.
+3. Les modificacions IV, V i VI només s'aplicaran quan se'n tingui l'aprovació definitiva (BOPA), que pot diferir
+   de l'acord provisional. Mentrestant, a la web es mostren com a «modificació en tràmit» al costat de l'article.
+4. **Plànols finals:** per a cada full d'ordenació es guarda quines modificacions el toquen (O4.a, O4.b, O4.c, O.5,
+   O.10, O.12) i es fa el plànol consolidat superposant les zones modificades sobre el del 2018. Cada canvi es
+   revisa visualment abans de donar-lo per bo.
+5. No es copien noms de particulars que surten als acords (recursos, al·legacions).
+
+## Pendent de l'usuari
+- Aprovació definitiva (BOPA) de les modificacions IV, V i VI, o confirmació que no es van aprovar.
+- Annexos de la modificació VII (plànols O.5, O.12 i O.10).
+- Si hi ha modificacions posteriors a la VIII (2023 →), els documents.
