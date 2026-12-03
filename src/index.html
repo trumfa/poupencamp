@@ -1258,7 +1258,21 @@ function arrencaPla(){
   }
   const tot = () => encaixa(M.bb);
   // al mòbil (pantalla estreta i alta) el nucli encaixat queda petit: s'hi acosta una mica més
-  const inici = () => { encaixa(M.nucli); if (w < 640) escala *= 1.8; };
+  // ?c=lon,lat&z=zoom (des del plànol d'Andorra de la portada d'urbacad.ad): s'obre centrat en aquell punt,
+  // a l'escala d'aquell nivell de zoom; després els paràmetres es treuen de l'adreça
+  let anarA = null;
+  try {
+    const q = new URLSearchParams(location.search), c = (q.get('c') || '').split(',').map(Number), z = +q.get('z');
+    if (c.length === 2 && c.every(isFinite) && z >= 10 && z <= 20){
+      anarA = [MERCATOR * c[0] / 180 - M.o[0], 6378137 * Math.log(Math.tan(Math.PI / 4 + c[1] * Math.PI / 360)) - M.o[1], 256 * 2 ** z / (2 * MERCATOR)];
+      q.delete('c'); q.delete('z');
+      history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
+    }
+  } catch (err) {}
+  const inici = () => {
+    if (anarA){ [cx, cy, escala] = anarA; anarA = null; return; }
+    encaixa(M.nucli); if (w < 640) escala *= 1.8;
+  };
   const aPant = (x, y) => [(x - cx) * escala + w / 2, h / 2 - (y - cy) * escala];
   const aMon = (px, py) => [(px - w / 2) / escala + cx, cy - (py - h / 2) / escala];
 
