@@ -49,6 +49,21 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
   if (camp) console.log(`  Ordino: correcció de posició amb ${camp.n} mesures`);
   const idDeNom = Object.fromEntries(fitxes.map(f => [f.nom, f.id]));
   corregeixGeoJSON(recintes, camp, f => idDeNom[f.properties.fitxa]);
+  // els perímetres dibuixats a mà (/admin/ordino/editor, data/ordino/perimetres-manuals.json): en la posició
+  // final, substitueixen els automàtics i es dibuixen sempre
+  const recintesAuto = JSON.parse(JSON.stringify(recintes));
+  const manuals = existsSync(D_('perimetres-manuals.json')) ? await llegeix('perimetres-manuals.json') : {};
+  const nomDeId = Object.fromEntries(fitxes.map(f => [f.id, f.nom]));
+  const areaGeo = a => { const k = Math.cos(a[0][1] * Math.PI / 180) ** 2; const p = a.map(c => aMercator(c[0], c[1])); let s = 0;
+    for (let i = 0; i < p.length; i++) { const [x1, y1] = p[i], [x2, y2] = p[(i + 1) % p.length]; s += x1 * y2 - x2 * y1; } return Math.abs(s) / 2 * k; };
+  const ambManual = new Set(Object.keys(manuals).filter(id => manuals[id] && manuals[id].peces && manuals[id].peces.length && nomDeId[id]));
+  recintes.features = recintes.features.filter(f => !ambManual.has(idDeNom[f.properties.fitxa]));
+  for (const id of ambManual) for (const a of manuals[id].peces) {
+    const an = a[0][0] === a[a.length - 1][0] && a[0][1] === a[a.length - 1][1] ? a : [...a, a[0]];
+    recintes.features.push({ type: 'Feature', properties: { etiqueta: nomDeId[id], fitxa: nomDeId[id], manual: true,
+      superficie_dibuix: Math.round(areaGeo(an.slice(0, -1)) * 10) / 10 }, geometry: { type: 'Polygon', coordinates: [an] } });
+  }
+  if (ambManual.size) console.log(`  Ordino: ${ambManual.size} unitats amb el perímetre dibuixat a mà`);
   await mkdir(join(OUT, 'capes'), { recursive: true });
 
   // ---------------------------------------------------------------- normes i claus de zona
@@ -135,7 +150,7 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
   for (const r of recintes.features) { const id = nomAId[r.properties.fitxa]; if (id) supDibuix[id] = (supDibuix[id] || 0) + r.properties.superficie_dibuix; }
   const dubtoses = new Set(Object.keys(supDibuix).filter(id => supFitxa[id] && (supDibuix[id] / supFitxa[id] > 1.4 || supDibuix[id] / supFitxa[id] < 0.4)));
   const revisio = existsSync(D_('revisio.json')) ? await llegeix('revisio.json') : {};
-  const amaga = id => revisio[id] && revisio[id].v === 'malament' ? true : revisio[id] && revisio[id].v === 'correcte' ? false : dubtoses.has(id);
+  const amaga = id => ambManual.has(id) ? false : revisio[id] && revisio[id].v === 'malament' ? true : revisio[id] && revisio[id].v === 'correcte' ? false : dubtoses.has(id);
   for (const r of recintes.features) { const id = nomAId[r.properties.fitxa]; if (!id || amaga(id)) continue; (perFitxa[id] ||= []).push(r.geometry.coordinates[0]); }
   if (dubtoses.size) console.log(`  Ordino: sense dibuixar per dubtoses: ${[...dubtoses].join(', ')}`);
 
@@ -248,7 +263,7 @@ ${P.pr.map(x => `<h2>${esc(x.et)}</h2><p>${esc(x.pl)}</p>`).join('\n')}
     await writeFile(join(OUT, 'ua', `${u.id}.html`), pagina(t, d, '/ua/' + encodeURIComponent(u.id), cos));
   }
   // les eines d'administració (/admin/ordino/…): les mateixes de Canillo, amb les dades d'Ordino
-  const perOrdino = h => h.replace(/canillo/g, 'ordino').replace(/Canillo/g, 'Ordino')
+  const perOrdino = h => h.replace(/canillo/g, 'ordino').replace(/Canillo/g, 'Ordino').replace(/Fitxa del BOPA/g, 'Fitxa original')
     .replace(/modificació 5 del POUPC/g, "POUP d'Ordino, volum II").replace(/POUPC/g, "POUP d'Ordino");
   const anellsDe = {};
   for (const r of recintes.features) { const id = nomAId[r.properties.fitxa]; if (id) (anellsDe[id] ||= []).push(r.geometry.coordinates[0].map(c => [+c[0].toFixed(6), +c[1].toFixed(6)])); }
@@ -279,6 +294,17 @@ ${P.pr.map(x => `<h2>${esc(x.et)}</h2><p>${esc(x.pl)}</p>`).join('\n')}
   await writeFile(join(OUT, 'encaix.html'), perOrdino(await readFile(join(ARREL, 'src', 'canillo-encaix.html'), 'utf8'))
     .replace('__DADES__', () => JSON.stringify({ o, ua: rev.filter(u => uaE[u.id]).map(u => ({ id: u.id, n: u.n, a: uaE[u.id] })),
       suggerides: tria.map(t => t.id), encaix }).replace(/</g, '\\u003c')));
+
+  // l'editor de perímetres (/admin/ordino/editor): el mateix de Canillo
+  const autoDe = {};
+  for (const r of recintesAuto.features) { const id = nomAId[r.properties.fitxa]; if (id) (autoDe[id] ||= []).push(aRel(r.geometry.coordinates[0]).slice(0, -1)); }
+  const dadesEd = { o, manuals, parcelles: '/admin/ordino/editor-parcelles.json',
+    ua: rev.map(u => ({ id: u.id, n: u.n, sup: u.sup, dif: u.dif, a: autoDe[u.id] || [], rev: (revisio[u.id] || {}).v || '', nota: (revisio[u.id] || {}).nota || '',
+      planol: `planols/${encodeURIComponent(u.id)}.webp`, pdf: `fitxes/${encodeURIComponent(u.id)}.pdf`, web: `ua/${encodeURIComponent(u.id)}` })) };
+  await writeFile(join(DIST, 'admin', 'ordino', 'editor-parcelles.json'), JSON.stringify(geo.parcelles.features
+    .filter(f => f.geometry && f.geometry.type === 'Polygon').map(f => aRel(f.geometry.coordinates[0]).slice(0, -1))));
+  await writeFile(join(OUT, 'editor.html'), perOrdino(await readFile(join(ARREL, 'src', 'canillo-editor.html'), 'utf8'))
+    .replace('__DADES__', () => JSON.stringify(dadesEd).replace(/</g, '\\u003c')));
 
   const url = c => `<url><loc>${SITE}/ordino${c}</loc></url>`;
   await writeFile(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>

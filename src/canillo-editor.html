@@ -334,6 +334,9 @@ document.getElementById('desa').addEventListener('click', async () => {
   finally { bt.disabled = false; }
 });
 capçalera(); llista(); pinta();
+// «?ua=ID»: s'hi arriba des de la revisió de perímetres
+const demanada = new URLSearchParams(location.search).get('ua');
+if (demanada && UA[demanada]) requestAnimationFrame(() => tria(demanada));
 })();
 </script>
 </body>
