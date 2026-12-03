@@ -44,6 +44,53 @@ def aprox(etiq, text):
     return None
 
 
+ESQ_SUBLE = [('superficie_m2', "Superfície de la unitat d'actuació"), ('index_edificabilitat_net', 'Índex edificabilitat net'),
+             ('sostre_maxim_residencial', 'Sostre màxim residencial'), ('sostre_maxim_activitat', "Sostre màxim d'activitat"),
+             ('idoneitat_territorial', 'Idoneïtat territorial'), ('cessio_obligatoria', 'Cessió obligatòria')]
+DRE_SUBLE = [('riscos_geologics', 'Afectació riscos geològics (Nivell)'), ('riscos_allaus', 'Afectació riscos allaus (Nivell)'),
+             ('consideracions_mediambientals', 'Consideracions medioambientals'), ('proximitat_bic_epa', 'Proximitat BIC / EPA'),
+             ('conveni', 'Conveni amb el Comú de La Massana'), ('zonificacions', 'Zonificacions')]
+
+
+def fitxa_suble(im, taula, codi, quart, tit, font, pagina):
+    """la taula de les fitxes de sòl urbanitzable: dues columnes d'etiqueta i valor, que es llegeixen per separat"""
+    f = {'id': re.sub(r'[^A-Za-z0-9]+', '_', codi).strip('_'), 'nom': codi, 'quart': quart, 'cls': 'SUBLE', 'pagina': pagina, 'font': 'REV2-PRO-05c'}
+    W, H = im.size
+    norm = lambda x: re.sub(r'[^a-z]', '', x.lower().replace('ï', 'i').replace('í', 'i').replace('ò', 'o').replace('ó', 'o').replace('è', 'e').replace('é', 'e').replace('à', 'a').replace('ú', 'u'))
+    for (x0, x1), etiqs in (((0, .445), ESQ_SUBLE), ((.452, 1), DRE_SUBLE)):
+        col = ocr(im.crop((int(W * x0) + 10, int(H * .755), int(W * x1) - 10, int(H * .965))), 6)
+        act = None
+        for l in [l.strip() for l in col.split('\n') if l.strip()]:
+            paraules = l.split()
+            # l'etiqueta que hi coincideix en més paraules del començament (com a mínim dues; tolera errors d'OCR)
+            millor = (0, None)
+            for k, e in etiqs:
+                ep = e.split()
+                n = 0
+                while n < min(len(ep), len(paraules)) and norm(paraules[n]) == norm(ep[n]):
+                    n += 1
+                if n >= min(2, len(ep)) and n > millor[0]:
+                    millor = (n, k)
+            if millor[1]:
+                act = millor[1]
+                f[act] = ' '.join(paraules[millor[0]:]).strip(' .:')
+            else:
+                if act and not re.match(r'^(DIN|E\s*1:)', l):
+                    f[act] = (f.get(act, '') + ' ' + l).strip()
+    if f.get('conveni'):
+        f['conveni'] = re.sub(r'\bMassana\b', '', re.sub(r'^(de )?La\b', '', f['conveni'])).strip()   # l'etiqueta fa dues línies
+    if f.get('superficie_m2') is not None:
+        f['superficie_m2'] = m2(f['superficie_m2'])
+    for k in ('sostre_maxim_residencial', 'sostre_maxim_activitat'):
+        if isinstance(f.get(k), str) and m2(f[k]) is not None:
+            f[k] = m2(f[k])
+    c = f.get('cessio_obligatoria')
+    if c and '%' not in c and (m := re.match(r'^(\d{1,2})[34]\b(.*)$', c)):
+        f['cessio_obligatoria'] = m.group(1) + '%' + m.group(2)
+        f['_revisar'] = 'percentatge de cessió deduït'
+    return f
+
+
 def fitxa(im, font, pagina):
     W, H = im.size
     codi = ocr(im.crop((20, 20, int(W * .2), int(H * .062))), 7).strip()
@@ -52,6 +99,8 @@ def fitxa(im, font, pagina):
     quart = next((q[k + 1] for k, l in enumerate(q[:-1]) if l.lower().startswith('quart')), q[-1] if q else '')
     tit = ocr(im.crop((int(W * .33), 20, int(W * .62), int(H * .075))), 6)
     taula = ocr(im.crop((0, int(H * .755), W, int(H * .965))), 6)
+    if re.search(r'Superf.cie de la unitat', taula):
+        return fitxa_suble(im, taula, codi, quart, tit, font, pagina)
     if not re.search(r'Urbanitzaci', taula):
         return None                      # pàgina en blanc: només la capçalera
     linies = [l.strip() for l in taula.split('\n') if l.strip()]
@@ -116,7 +165,13 @@ def fitxa(im, font, pagina):
     f['total_zones_m2'] = zon.get('Total')
     # comprovació: sistemes + zones = total de la unitat
     if f.get('superficie_m2') and f['total_sistemes_m2'] is not None and f['total_zones_m2'] is not None:
-        f['quadra'] = abs(f['total_sistemes_m2'] + f['total_zones_m2'] - f['superficie_m2']) < 2
+        tot = f['total_sistemes_m2'] + f['total_zones_m2']
+        f['quadra'] = abs(tot - f['superficie_m2']) < 2 or abs(tot + (sis.get('Cessió') or 0) - f['superficie_m2']) < 2
+    elif f.get('superficie_m2') is None and f['total_sistemes_m2'] is not None and f['total_zones_m2'] is not None:
+        f['superficie_m2'] = f['total_sistemes_m2'] + f['total_zones_m2']
+        f['_revisar'] = 'superfície total no llegida: suma de sistemes i zones'
+    if f.get('quadra') is False:
+        f['_revisar'] = 'els totals llegits no sumen la superfície de la unitat'
     return f
 
 
@@ -127,12 +182,15 @@ def text_fitxa(p):
     for l in t.split('\n'):
         l = l.strip()
         cap = re.sub(r'\s+', ' ', l).upper()
-        if cap in ('ÀMBIT', 'ÀMBIT TERRITORIAL', 'DETERMINACIONS FONAMENTALS DE L’ORDENACIÓ', "DETERMINACIONS FONAMENTALS DE L'ORDENACIÓ",
-                   'ALTRES PRESCRIPCIONS', 'OBJECTIUS', 'CONDICIONS DE GESTIÓ', 'CONDICIONS D’ORDENACIÓ', 'PARÀMETRES'):
+        if cap in ('ÀMBIT', 'DETERMINACIONS FONAMENTALS DE L’ORDENACIÓ', "DETERMINACIONS FONAMENTALS DE L'ORDENACIÓ",
+                   'ALTRES PRESCRIPCIONS', 'IDONEÏTAT TERRITORIAL', 'PROTECCIONS I RISCOS', 'OBJECTIUS', 'CONDICIONS DE GESTIÓ'):
             act = cap.capitalize().replace('’', "'"); seccions.setdefault(act, ''); continue
+        if act and l and l.upper() == l and re.search(r'[A-ZÀ-Ú]{3}', l) and len(l) < 70:
+            seccions[act] = (seccions[act] + f'\n\n**{l.capitalize()}**\n').lstrip(); continue     # subapartat («SISTEMA VIARI», «CESSIÓ 15%»)
         if act and l:
-            seccions[act] = (seccions[act] + ' ' + l).strip()
+            seccions[act] = (seccions[act] + (' ' if seccions[act] and not seccions[act].endswith('\n') else '') + l).strip()
     seccions.pop('Àmbit', None)
+    seccions = {k: re.sub(r'\n{3,}', '\n\n', v).strip() for k, v in seccions.items()}
     return {k: (v if v not in ('-', '–') else '') for k, v in seccions.items()}
 
 
