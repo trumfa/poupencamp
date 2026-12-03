@@ -4,7 +4,7 @@
 Un registre per article: número, títol, títol i capítol on és, pàgina del PDF i els apartats
 («1.», «2.», «a)»…) amb el seu text.
 
-    python scripts/ordino/normes.py VOLI.pdf data/ordino/articles.json
+    python scripts/ordino/normes.py VOLI.pdf norma/ordino/articles.json
 """
 import json, re, sys
 import pymupdf

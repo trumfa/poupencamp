@@ -49,7 +49,8 @@ const USOS = [
 const TIPUS = { PA: "Polígon d'actuació", SUC: 'UA de sòl urbà consolidat', SUNC: 'UA de sòl urbà no consolidat', SUBLE: 'UA de sòl urbanitzable' };
 
 export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, appFitxers }) {
-  const D_ = p => join(ARREL, 'data', 'canillo', p);
+  // la norma (articles, claus, fitxes) és a norma/canillo/ (vegeu norma/INSTRUCCIONS.md); la resta, a data/canillo/
+  const D_ = p => /^(articles|claus|fitxes)\.json$/.test(p) ? join(ARREL, 'norma', 'canillo', p) : join(ARREL, 'data', 'canillo', p);
   const OUT = join(DIST, 'canillo');
   const llegeix = async p => JSON.parse(await readFile(D_(p), 'utf8'));
   const fitxes = await llegeix('fitxes.json'), articles = await llegeix('articles.json');

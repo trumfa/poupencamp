@@ -5,7 +5,7 @@
   static/canillo/planols/<ID>.webp  el plànol de la fitxa, girat i en imatge (1600 px)
   static/canillo/normes.pdf         el volum II (normes urbanístiques), pàgines 6-129
 
-    python scripts/canillo/actius.py M05.pdf data/canillo/fitxes.json static/canillo
+    python scripts/canillo/actius.py M05.pdf norma/canillo/fitxes.json static/canillo
 
 Cal  pip install pymupdf pillow
 """

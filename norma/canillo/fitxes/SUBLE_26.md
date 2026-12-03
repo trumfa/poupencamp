@@ -1,0 +1,47 @@
+---
+parroquia: canillo
+id: "SUBLE_26"
+generat: scripts/norma/genera.py (no editar a mà)
+---
+
+# SUBLE 26
+
+*Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC) · Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026*
+
+- **Classificació (codi)**: SUBLE
+- **Volum**: IVa
+- **Pàgines**: 398, 399
+- **Títol original**: UA- SUBLE - 26
+- **Classificació**: SUBLE
+- **Superfície (m²)**: 25990.61
+
+## subunitats
+
+| id | Superfície (m²) |
+|---|---|
+| a | 8958.39 |
+| b | 17032.22 |
+
+
+## Apartats
+
+- **ÀMBIT**: La unitat està dividida per la carretera de Prats CS-250 en 2 subunitats: 26a i 26b. La subunitat 26a limita a l’oest amb zona de risc geològic i d’allaus, al nord amb el nucli urbà de Canillo, a l’est amb la carretera de Prats i al sud amb el nucli urbà de Prats. La subunitat 26b limita a nord amb el nucli urbà de Canillo, la UA SUble 27 i la UA SUble 28; a l’est amb la UA SUble 29.1 i a sud amb la UA SUble 18b. La superfície de l’àmbit és de 25.990,61 m².
+- **OBJECTIUS**: La unitat d’actuació té per objecte consolidar i ordenar l’àmbit.
+- **CONDICIONS DE GESTIÓ**: La unitat d’actuació es desenvoluparà segons el Pla parcial d’iniciativa privada i els corresponents projectes de Reparcel·lació i urbanització.
+- **FACTORS AMBIENTALS**: Per al correcte desenvolupament de les Unitats d’Actuació caldrà tenir en compte les consideracions ambientals paleses a la “Diagnosi Ambiental del Pla d’Ordenació i Urbanisme Parroquial” incorporada a la Revisió del POUPC on s’analitzen i descriuen els diferents factors ambientals presents a la parròquia (elements naturals, botànics, faunístics, ecològics, paisatgístics, etc.), les seves singularitats, els nivells de protecció i, les propostes o directrius generals d’ordenació i planificació urbanística amb els objectius cabdals de conservació de la diversitat biològica i de sostenibilitat ambiental.
+- **RISCOS**: La unitat d’actuació està inclosa dintre de l’àmbit d’estudi de detall del gran moviment del Forn. En el desenvolupament de l’àmbit s’hauran de tenir en compte els requeriments i restriccions per a l’edificació definits en l’estudi. El plànol I.9h recull l’estudi de detall del gran moviment del Forn i la resta de plànols d’informació I.9 contenen tota la informació relativa a Riscos Geològics i d’Allaus que puguin afectar la UA. La delimitació definitiva i més actualitzada haurà de sol·licitar-se a Govern en el moment de la redacció del Planejament Derivat que desenvolupi la UA.
+- **HIDROGRAFIA**: Unitat d’actuació afectada pel pas del Riu de Prats. En el procés de redacció del Planejament Derivat que desenvolupi la Unitat d’Actuació, es sol·licitarà l’assenyalament dels límits d’edificació en els marges dels rius i torrents. Restarà sotmesa al que estableixen els articles 8, 92, 93 i 94 del Reglament de Construcció.
+- **PATRIMONI CULTURAL**: Unitat d’actuació afectada per la delimitació dels Espais de Presumpció Arqueològica (EPA) de Prats i de Sant Miquel de Prats; i de l’entorn cautelar de l’Església de Sant Miquel de Prats segons la Llei 9/2003 del Patrimoni Cultural d’Andorra i la Llei 15/2014, de modificació de la Llei 9/2003. D’acord amb l'article 14.1 de la llei 9/2003 de Patrimoni Cultural d'Andorra qualsevol obra o intervenció, tant si és de promoció pública com si és de promoció privada, que es pretengui realitzar en un monument, en una zona arqueològica o paleontològica, o en els entorns de protecció respectius ha de ser autoritzada pel ministeri titular de la cultura, prèviament a la concessió de la llicencia d'obra o d'edificació, i se n'ha de controlar l'execució. El ministeri pot determinar, com a requisit previ a l'autorització de l'obra, la necessitat de realitzar una intervenció arqueològica. Si l'obra és de promoció privada, l'Estat ha de finançar el cost d'execució de la intervenció arqueològica. El tractament en un EPA i un EPP, com en l'entorn d'un BIC on s'afecti subsòl / paraments calen unes mesures específiques relatives al patrimoni arqueològic i paleontològic citades en la Llei 9/2003 del Patrimoni Cultural d'Andorra, concretament deis articles 23 i 24 de la citada Llei (relatives específicament a la protecció i la intervenció sobre el patrimoni arqueològic i paleontològic), l'Àrea de Béns lmmobles del Departament de Patrimoni Cultural d'Andorra conclou que per tal que el projecte d'obra es pugui dur a terme cal aplicar les mesures següents:  Presencia d'un tècnic arqueòleg de l'Àrea de Béns lmmobles a les reunions de plantejament prèvies a l'inici de les obres.  En funció d'aquestes reunions es dura a terme una programació de seguiment i control arqueològic de les obres i dels moviments de terres per part d'un tècnic arqueòleg amb la finalitat de documentar qualsevol indici de restes de caràcter arqueològic d’interès.  En el cas que hi apareguessin restes arqueològiques se'n farà l'excavació o sostracció i la documentació d'aquestes (articles 24 i 25).  Caldrà comunicar l'inici de les obres amb un termini mínim de 3 setmanes d'antelació al tècnic arqueòleg de l'Àrea de Béns lmmobles del Departament de Patrimoni Cultural, al telèfon 844 141.
+
+
+## Condicions
+
+- **Sistema viari**: La connexió viària de la unitat es farà a través de la carretera de Prats. El Pla Parcial determinarà les alineacions i rasants del sistema viari. Resoldrà la urbanització interna de l’àmbit i buscarà la continuïtat viària amb els sistemes existents tractant d’integrar l’estructura funcional i orgànica del conjunt de la parròquia, procurant minimitzar l’impacte visual i ambiental. S’incorpora en aquest Pla els límits d’edificació de la carretera de Prats definits pel Comú. S’hauran de respectar en la mesura que sigui possible els camins existents. Cas que en l’àmbit de la UA s’hi trobin radicats camins de titularitat pública, aquests hauran de ser respectats en el seu traçat i superfície. No obstant, motivadament, podran proposar-se solucions alternatives que garanteixin la connectivitat del camí per terrenys de titularitat pública o que esdevinguin de titularitat pública, com a vialitat, i en superfície equivalent a la preexistent., o almenys, se n’haurà de garantir la continuïtat a través de terrenys públics resultants que hauran de tenir una superfície equivalent.
+- **Cessió**: Les cessions obligatòries es destinaran preferentment a sistema local d'espais lliures. La seva situació tindrà en compte la seva connexió amb els espais lliures cedits en les unitats d'actuació adjacents, de forma que configurin un sistema integrat i coherent. Aquests espais lliures, en tot allò que sigui possible, se situaran en les zones arbrades, en les riberes de rius i torrents, i en sòl confrontant amb terreny comunal. En cas que les cessions obligatòries siguin amb destinació a equipaments comunitaris, se situaran de tal manera que conjuntament amb les cessions de les unitats d'actuació adjacents configurin terrenys que permetin la realització d'equipaments complerts en funció del seu destí i ús.
+- **Condicions d’ordenació i de l’edificació**: L'edificació en aquesta unitat d'actuació es regularà segons Zona Suburbana. S'identifica en els plànols d'ordenació amb la clau 6.2.
+- **Altres condicions**: Per a la tramitació del Pla Parcial seran necessaris els documents determinats en el reglament amb la delimitació prèvia dels límits de propietat, tant entre propietats privades com públiques, i la definició acurada de l’àmbit. Aquesta revisió pot fer recalcular les superfícies i les condicions d’ordenació de cada unitat d’actuació.
+- **Condicions d’ús**: Es regularà segons els usos definits en la clau corresponent en les Normes Urbanístiques de la present modificació.
+
+- **Claus**: 6.2
+- **Zona**: Zona Suburbana
+- **Pla parcial**: No

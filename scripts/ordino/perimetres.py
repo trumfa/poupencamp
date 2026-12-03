@@ -13,7 +13,7 @@ situar-lo al mapa contra el cadastre del Comú:
   3. el perímetre: els traços ressaltats en una imatge (0,5 m/píxel), es tanquen els forats dels traços
      discontinus, s'omplen les zones tancades i se'n treu el contorn (cada peça, si n'hi ha diverses).
 
-    python scripts/ordino/perimetres.py VOLII.pdf MODIFICACIO.pdf data/ordino/fitxes.json data/ordino/recintes.geojson [--prova NOM...]
+    python scripts/ordino/perimetres.py VOLII.pdf MODIFICACIO.pdf norma/ordino/fitxes.json data/ordino/recintes.geojson [--prova NOM...]
 """
 import json, re, sys, math, collections
 import numpy as np, cv2, pymupdf

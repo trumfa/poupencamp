@@ -4,7 +4,7 @@
 Un registre per article: número, títol, títol, capítol i secció on és, pàgina del BOPA i els
 apartats («1.», «2.», «a)»…) amb el seu text.
 
-    python scripts/canillo/normes.py M05.pdf data/canillo/articles.json
+    python scripts/canillo/normes.py M05.pdf norma/canillo/articles.json
 """
 import json, re, sys
 import pymupdf

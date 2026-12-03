@@ -704,8 +704,8 @@ El POUP de Canillo (POUPC) no ve d'un full de càlcul sinó directament del BOPA
 
 | Guió | Què fa | Escriu |
 |---|---|---|
-| `scripts/canillo/fitxes.py` | parteix les 251 fitxes (PA, SUC, SUNC, SUBLE) en apartats | `data/canillo/fitxes.json` |
-| `scripts/canillo/normes.py` | els 171 articles de les normes, amb apartats | `data/canillo/articles.json` |
+| `scripts/canillo/fitxes.py` | parteix les 251 fitxes (PA, SUC, SUNC, SUBLE) en apartats | `norma/canillo/fitxes.json` |
+| `scripts/canillo/normes.py` | els 171 articles de les normes, amb apartats | `norma/canillo/articles.json` |
 | `scripts/canillo/fulls-a-o7.py`, `georef-o7.py` | situa els plànols al mapa: cada full al plànol O.7 pels codis de parcel·la, i O.7 al món amb les adreces del Govern | `data/canillo/georef.json` |
 | `scripts/canillo/georef-bta.py` | afina O.7 → món fent coincidir els contorns d'edifici dels fulls O.4 amb els edificis de la BTA 2019 del Govern (`IDE/bta5c1m2019`, capa 4, `layer='carto_polygons_Canillo'`); mediana d'1,1 m (amb les adreces era de 7 m). Després cal tornar a executar `cadastre.py` i `perimetres.py` | `data/canillo/georef.json` |
 | `scripts/canillo/ajust.mjs` + `/admin/canillo/encaix` | correcció fina sobre l'ortofoto d'Esri: a l'eina s'arrosseguen unes quantes UA fins que quadren i es desa `data/canillo/encaix.json`; al build, cada UA encaixada va exactament on s'ha deixat (el seu desplaçament, escala i gir), i les altres i el cadastre es desplacen amb la mitjana dels desplaçaments propers (ponderada per distància, 400 m) | la web |
@@ -715,7 +715,7 @@ El POUP de Canillo (POUPC) no ve d'un full de càlcul sinó directament del BOPA
 | `scripts/canillo/cadastre.py` | les parcel·les del plànol O.7 (cadastre a 13/09/2020), amb el seu codi | `data/canillo/cadastre/` |
 | `scripts/canillo/actius.py` | el PDF de cada fitxa, el plànol en imatge i el PDF de les normes | `static/canillo/` |
 
-`data/canillo/claus.json` és escrit a mà: per a cada clau (1, 2, 3, 4, 5.1, 5.2, 6.1, 6.2, 7.1, 7.2),
+`norma/canillo/claus.json` és escrit a mà: per a cada clau (1, 2, 3, 4, 5.1, 5.2, 6.1, 6.2, 7.1, 7.2),
 el text de la norma i la versió planera de cada paràmetre. `scripts/canillo/build.mjs` ho ajunta
 tot en la mateixa forma que les dades d'Encamp i genera `dist/canillo/` (el crida `cloudflare.mjs`).
 
@@ -731,9 +731,9 @@ el del Comú d'Ordino (`data/ordino/cadastre/`, `scripts/cadastre-comu.mjs ordin
 
 | Guió | Què fa | Escriu |
 |---|---|---|
-| `scripts/ordino/fitxes.py VOLII.pdf MODIFICACIO.pdf` | llegeix les 171 fitxes (13 PAU, 16 SUNC, 140 SUBLE, 2 SUC) per posició: les pàgines són girades, a dues columnes d'etiqueta i valor, amb la taula de sistemes i zones; la modificació substitueix les fitxes que repeteix | `data/ordino/fitxes.json` |
+| `scripts/ordino/fitxes.py VOLII.pdf MODIFICACIO.pdf` | llegeix les 171 fitxes (13 PAU, 16 SUNC, 140 SUBLE, 2 SUC) per posició: les pàgines són girades, a dues columnes d'etiqueta i valor, amb la taula de sistemes i zones; la modificació substitueix les fitxes que repeteix | `norma/ordino/fitxes.json` |
 | `scripts/ordino/georef.py VOLII.pdf` | situa els plànols índex (pàgines 6–13, 1:5.000) pel parcel·lari dibuixat (blau fosc fi) contra el cadastre del Comú: correlació i ICP (mediana 0,3–0,9 m) | `data/ordino/georef.json` |
-| `scripts/ordino/perimetres.py VOLII.pdf MODIFICACIO.pdf data/ordino/fitxes.json data/ordino/recintes.geojson` | el perímetre de cada UA, des del plànol de qualificació de la seva fitxa, on la unitat és l'única ressaltada amb el límit gruixut: es situa amb les etiquetes dels plànols índex, se'n troba l'escala i la posició pel parcel·lari (ICP amb el cadastre del Comú) i es tanca el contorn ressaltat | `data/ordino/recintes.geojson`, `data/ordino/georef-fitxes.json` |
+| `scripts/ordino/perimetres.py VOLII.pdf MODIFICACIO.pdf norma/ordino/fitxes.json data/ordino/recintes.geojson` | el perímetre de cada UA, des del plànol de qualificació de la seva fitxa, on la unitat és l'única ressaltada amb el límit gruixut: es situa amb les etiquetes dels plànols índex, se'n troba l'escala i la posició pel parcel·lari (ICP amb el cadastre del Comú) i es tanca el contorn ressaltat | `data/ordino/recintes.geojson`, `data/ordino/georef-fitxes.json` |
 | `scripts/ordino/actius.py VOLII.pdf MODIFICACIO.pdf` | el PDF de cada fitxa (pàgina de text + plànol en imatge) i el plànol retallat al voltant de la unitat | `static/ordino/fitxes/`, `static/ordino/planols/` |
 | `scripts/ordino/build.mjs` | la web, amb la mateixa aplicació i les capes del cadastre del Comú (parcel·les, edificis, codis i l'informe de cada element); les eines d'administració són les de Canillo | `dist/ordino/`, `/admin/ordino/…` |
 

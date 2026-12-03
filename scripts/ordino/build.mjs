@@ -37,7 +37,8 @@ const apartat = k => AP[k] || (/^Cessió/.test(k) ? ['B7', 4, 'Cessions (' + k.r
 const pct = s => s ? s.replace(/\s/g, '') : '';
 
 export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, appFitxers }) {
-  const D_ = p => join(ARREL, 'data', 'ordino', p);
+  // la norma (articles, claus, fitxes) és a norma/ordino/ (vegeu norma/INSTRUCCIONS.md); la resta, a data/ordino/
+  const D_ = p => /^(articles|claus|fitxes)\.json$/.test(p) ? join(ARREL, 'norma', 'ordino', p) : join(ARREL, 'data', 'ordino', p);
   const OUT = join(DIST, 'ordino');
   const llegeix = async p => JSON.parse(await readFile(D_(p), 'utf8'));
   const fitxes = await llegeix('fitxes.json');

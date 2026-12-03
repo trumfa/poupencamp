@@ -11,7 +11,7 @@ plànol en una pàgina a part, just abans. Aquest guió:
   - separa cada fitxa en apartats (Àmbit, Objectius, Condicions d'ordenació…, Gestió, Riscos…);
   - n'extreu la superfície, les subunitats, les claus (5.2, 6.1…) i els béns protegits.
 
-    python scripts/canillo-fitxes.py M05.pdf data/canillo/fitxes.json
+    python scripts/canillo-fitxes.py M05.pdf norma/canillo/fitxes.json
 
 Cal  pip install pymupdf
 """

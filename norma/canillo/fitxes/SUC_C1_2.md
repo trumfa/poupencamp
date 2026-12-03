@@ -1,0 +1,28 @@
+---
+parroquia: canillo
+id: "SUC_C1_2"
+generat: scripts/norma/genera.py (no editar a mà)
+---
+
+# SUC C1.2
+
+*Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC) · Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026*
+
+- **Classificació (codi)**: SUC
+- **Volum**: IIIb
+- **Pàgines**: 238
+- **Títol original**: SUC C1.2
+- **Classificació**: SUC
+
+## Apartats
+
+- **CONDICIONS DE GESTIÓ**: Les parcel·les de sòl urbà consolidat compreses en aquesta unitat d’actuació són de gestió directa.
+
+
+## Condicions
+
+- **Sistema viari**: Es determinen les alineacions del sistema viari previst en el gràfic adjunt de la present fitxa i en els plànols d’ordenació. S’incorpora en aquest Pla els límits d’edificació de la Carretera General CG-2 de Govern.
+- **Condicions d’ordenació i de l’edificació**: L'edificació en aquesta unitat d'actuació es regularà segons zonificació establerta en la sèrie de plànols d'ordenació O.4.
+- **Condicions d’ús**: Es regularà segons els usos definits en la clau corresponent en les Normes Urbanístiques de la present modificació.
+
+- **Pla parcial**: No

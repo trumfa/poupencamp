@@ -35,7 +35,7 @@ LIMITS = {(1.0, 0.0, 0.0), (0.59, 0.2, 0.0), (1.0, 0.55, 0.0), (0.0, 0.75, 0.0),
 col = lambda c: tuple(round(v, 2) for v in (c or ()))
 
 doc = pymupdf.open(PDF)
-fitxes = json.load(open('data/canillo/fitxes.json'))
+fitxes = json.load(open('norma/canillo/fitxes.json'))
 antics = json.load(open('data/canillo/recintes.geojson'))['features']
 
 def area_real(W):
@@ -90,7 +90,7 @@ def traços(page, pred):
 
 # les etiquetes d'unitat dels fulls O.3/O.4, situades al món (les mateixes que fa servir perimetres.py)
 _src = open('scripts/canillo/perimetres.py').read().split('# 3. ompliment')[0]
-_src = _src.replace("PDF, FITXES, SORTIDA = sys.argv[1:4]", "PDF, FITXES, SORTIDA = sys.argv[1], 'data/canillo/fitxes.json', '/dev/null'")
+_src = _src.replace("PDF, FITXES, SORTIDA = sys.argv[1:4]", "PDF, FITXES, SORTIDA = sys.argv[1], 'norma/canillo/fitxes.json', '/dev/null'")
 _g = {'__name__': 'etiq'}
 exec(_src, _g)
 ETIQ, NORM = _g['etiq'], _g['norm']

@@ -1,15 +1,15 @@
 # -*- coding: utf-8 -*-
 """Ordino: les claus de zona (Z1, Z2A, ZU1, ZR, ZP1a…) amb els seus paràmetres, a partir dels articles de
-les normes (data/ordino/articles.json, articles 105–121): cada article de zona té la definició, el tipus
+les normes (norma/ordino/articles.json, articles 105–121): cada article de zona té la definició, el tipus
 d'edificació i els paràmetres (parcel·la mínima, ocupació, edificabilitat, alçada, separacions, usos…).
 
-    python scripts/ordino/claus.py > data/ordino/claus.json
+    python scripts/ordino/claus.py > norma/ordino/claus.json
 
 Cada paràmetre porta el text de la norma («no») i una versió curta («pl»: les primeres frases).
 """
 import json, re, sys
 
-arts = {a['n']: a for a in json.load(open('data/ordino/articles.json'))}
+arts = {a['n']: a for a in json.load(open('norma/ordino/articles.json'))}
 # títol de l'apartat → paràmetre de la web (els mateixos noms que Encamp i Canillo)
 PARAM = [
     (r'^Tipus d.edificació', "Sistema d'ordenació"),
