@@ -1,0 +1,74 @@
+{
+  "parroquia": "La Massana",
+  "nom": "Pla d'Ordenació i Urbanisme Parroquial de la Massana (POUP), segona revisió",
+  "pla": "POUPM",
+  "versio": "Segona revisió, document per a l'aprovació provisional (octubre del 2026)",
+  "estat": "en tràmit: aprovació provisional, encara no vigent",
+  "estat_nota": "Aquest és el document de la segona revisió per a l'aprovació provisional. Fins que no se'n publiqui l'aprovació definitiva al BOPA, el pla vigent és l'anterior.",
+  "vigent_des_de": null,
+  "normes_pdf": "static/massana/normes.pdf",
+  "desfasament_pagines": 0,
+  "fonts": [
+    {
+      "id": "REV2-PRO-02a",
+      "titol": "Normes urbanístiques (02a)",
+      "tipus": "normes",
+      "bopa": {
+        "num": null,
+        "data": "2026-10"
+      },
+      "url": "https://drive.google.com/file/d/1_KexLNwEXt7-XYbfSjcsTuUItsNdHjmj/view",
+      "extracte_local": {
+        "fitxer": "static/massana/normes.pdf",
+        "sha256": "e0ff7714d92f8fde2d1e5c5cdd95dbbdc39be73fb1b53f9edc6fe34b1a66c3aa"
+      }
+    },
+    {
+      "id": "REV2-PRO-05a",
+      "titol": "Fitxes de les unitats d'actuació en sòl urbà consolidat (05a, SUC)",
+      "tipus": "fitxes",
+      "url": "https://drive.google.com/file/d/1lvW7jYJ22xjLPKP2q7mnbGwg4YEugNsG/view"
+    },
+    {
+      "id": "REV2-PRO-05b",
+      "titol": "Fitxes de les unitats d'actuació en sòl urbà no consolidat (05b, SUNC)",
+      "tipus": "fitxes",
+      "url": "https://drive.google.com/file/d/1zMGPX0U-ZisYF86hF-eTtXYvRSIXEjx0/view"
+    },
+    {
+      "id": "REV2-PRO-05c",
+      "titol": "Fitxes de les unitats d'actuació en sòl urbanitzable (05c, SUBLE)",
+      "tipus": "fitxes",
+      "url": "https://drive.google.com/file/d/15a24CJuVBPOFJOcuH1zCJrKMt78oi_dW/view"
+    },
+    {
+      "id": "REV2-PRO-06",
+      "titol": "Estudi d'edificabilitat global (06)",
+      "tipus": "annex",
+      "url": "https://drive.google.com/file/d/1_2FlhXp0AffLxc3bFw4MYpB_jZ2WTtm1/view"
+    },
+    {
+      "id": "REV2-PRO-07",
+      "titol": "Plànols d'ordenació (07)",
+      "tipus": "plànols",
+      "url": "https://drive.google.com/file/d/13ywS4cV4LaKXglLWkI4szWaCRola1SM_/view"
+    },
+    {
+      "id": "REV2-PRO-10",
+      "titol": "Catàleg comunal de béns arquitectònics, arqueològics, socioculturals-etnològics, naturals, ambientals i paisatgístics (10)",
+      "tipus": "catàleg",
+      "url": "https://drive.google.com/file/d/1v50Ni9WoRxOAwTG4YbrBUOd-lKIauOpT/view"
+    }
+  ],
+  "altres_documents": "Memòries (01, 02, 03), atles d'informació (04), estudi ambiental (08) i de mobilitat (09): al Drive, carpeta https://drive.google.com/drive/folders/1QkSp_l6W3Z62wph3feX6kDBQCWAKmfVP. No són normatius.",
+  "dades": {
+    "articles": "articles.json",
+    "claus": "claus.json (scripts/massana/claus.py, articles de zona del capítol 6 i 9)",
+    "fitxes": "pendent (05a, 05b, 05c)",
+    "planols": "pendent (07)"
+  },
+  "guions": {
+    "articles": "scripts/massana/normes.py",
+    "claus": "scripts/massana/claus.py"
+  }
+}

@@ -51,6 +51,9 @@ for pq in PQS:
             for m in re.finditer(r'(?:Article|art\.)\s*(\d+)', str(v.get('a') or '')):
                 if int(m.group(1)) not in existents:
                     errors.append(f'{pq}: clau {k}, «{v.get("p", "definició")}» cita l\'article {m.group(1)}, que no existeix')
+    sensepl = sum(1 for c in cl.values() for v in c.get('valors', []) if not v.get('pl'))
+    if sensepl:
+        avisos.append(f'{pq}: {sensepl} paràmetres de claus sense versió planera («pl»)')
     fx = L('fitxes.json', [])
     ids = [f.get('id') for f in fx]
     for i in {i for i in ids if ids.count(i) > 1}:

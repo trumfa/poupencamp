@@ -28,6 +28,11 @@ def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')[:60]
 
 
+def ancora(n):
+    """31 → art-31; «208 bis» → art-208-bis"""
+    return 'art-' + slug(str(n))
+
+
 def llegeix(pq, f, defecte=None):
     p = os.path.join(NORMA, pq, f)
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else defecte
@@ -102,7 +107,7 @@ def figures(pq, doc, articles):
             os.remove(tmp)
             sortida.append({'pagina': i + 1 + desf, 'fitxer': nom})
     # cada figura, a l'últim article que comença en aquella pàgina o abans
-    per_pag = sorted((a['pagina'], a['n']) for a in articles)
+    per_pag = [(a['pagina'], a['n']) for a in articles]   # en l'ordre del document
     for f in sortida:
         abans = [n for pg, n in per_pag if pg <= f['pagina']]
         f['article'] = abans[-1] if abans else None
@@ -120,6 +125,9 @@ def text_article(a):
             linies.append(f'**{n}** {t}' if n else t)
         return '\n\n'.join(linies)
     return (a.get('text') or '').strip()
+
+
+ART_FITXER = {}
 
 
 def normes(pq, doc, articles, figs):
@@ -140,16 +148,24 @@ def normes(pq, doc, articles, figs):
         arts = grups[t]
         cos = [f'---\nparroquia: {pq}\npla: {doc["pla"]}\nversio: {doc["versio"]}\ntitol: "{titol_bonic(t)}"\n'
                f'articles: {arts[0]["n"]}-{arts[-1]["n"]}\ngenerat: scripts/norma/genera.py (no editar a mà)\n---\n',
-               f'# {titol_bonic(t)}\n', f'*{doc["nom"]} · {doc["versio"]}*\n']
-        cap = sec = None
+               f'# {titol_bonic(t)}\n', f'*{doc["nom"]} · {doc["versio"]}*\n'] + \
+              ([f'> **{doc["estat"].capitalize()}:** {doc.get("estat_nota", "")}\n'] if doc.get('estat') else [])
+        cap = sec = sub = None
         for a in arts:
             if a.get('capitol') and a['capitol'] != cap:
                 cap = a['capitol']; sec = None
                 cos.append(f'## {titol_bonic(cap)}\n')
             if a.get('seccio') and a['seccio'] != sec:
-                sec = a['seccio']
+                sec = a['seccio']; sub = None
                 cos.append(f'### {titol_bonic(sec)}\n')
-            cos.append(f'<a id="art-{a["n"]}"></a>\n#### Article {a["n"]}. {a["titol"]}\n')
+            if a.get('subseccio') and a['subseccio'] != sub:
+                sub = a['subseccio']
+                cos.append(f'**{sub}**\n')
+            cos.append(f'<a id="{ancora(a["n"])}"></a>\n#### Article {a["n"]}. {a["titol"]}\n')
+            if a.get('nota'):
+                cos.append(f'> Nota: {a["nota"]}\n')
+            if a.get('derogat'):
+                cos.append(f'> **Derogat** per {a["derogat"].get("per")} ({a["derogat"].get("data", "")}).\n')
             cos.append(text_article(a) + '\n')
             for f in per_art.get(a['n'], []):
                 cos.append(f'![Figura de la pàgina {f["pagina"]}](../figures/{f["fitxer"]})\n')
@@ -160,6 +176,8 @@ def normes(pq, doc, articles, figs):
             cos.append(nota + '\n')
         escriu(os.path.join(dir_, nom), '\n'.join(cos))
         fitxers.append((nom, titol_bonic(t), arts[0]['n'], arts[-1]['n']))
+        for a in arts:
+            ART_FITXER[(pq, a['n'])] = f'normes/{nom}'
     return fitxers
 
 
@@ -191,7 +209,7 @@ def enllac_art(a, art_fitxer):
     def sub(m):
         n = int(m.group(1))
         f = art_fitxer.get(n)
-        return f'[{m.group(0)}]({f}#art-{n})' if f else m.group(0)
+        return f'[{m.group(0)}]({f}#{ancora(n)})' if f else m.group(0)
     return re.sub(r'(?:Article|art\.)\s*(\d+)', lambda m: sub(m), str(a))
 
 
@@ -259,7 +277,10 @@ def fitxes(pq, doc, fx):
 # ------------------------------------------------------------------ índex de la parròquia
 def readme(pq, doc, fitxers, ncl, fx):
     cos = [f'# {doc["nom"]}\n', '> Generat per `scripts/norma/genera.py` a partir dels JSON d\'aquesta carpeta. No s\'edita a mà.\n',
-           f'**Versió vigent:** {doc["versio"]}  ', f'**Parròquia:** {doc["parroquia"]}\n', '## Documents d\'origen\n']
+           f'**{"Versió" if doc.get("estat") else "Versió vigent"}:** {doc["versio"]}  ', f'**Parròquia:** {doc["parroquia"]}\n']
+    if doc.get('estat'):
+        cos.append(f'> **Atenció: {doc["estat"]}.** {doc.get("estat_nota", "")}\n')
+    cos.append('## Documents d\'origen\n')
     for d in doc.get('fonts', []):
         bopa = d.get('bopa') or {}
         b = f'BOPA núm. {bopa["num"]}, {bopa["data"]}' if bopa.get('num') else (bopa.get('data') or '')
@@ -286,19 +307,15 @@ for pq in PQS:
     fx = llegeix(pq, 'fitxes.json', [])
     figs = figures(pq, doc, articles) if FIGURES else (llegeix(pq, 'figures.json', []) or [])
     fitxers = normes(pq, doc, articles, figs)
-    art_fitxer = {}
-    for nom, t, a0, a1 in fitxers:
-        for a in articles:
-            if a0 <= a['n'] <= a1:
-                art_fitxer.setdefault(a['n'], f'normes/{nom}')
+    art_fitxer = {n: f for (p_, n), f in ART_FITXER.items() if p_ == pq}
     ncl = claus(pq, doc, cl, art_fitxer)
     nfx = fitxes(pq, doc, fx)
     readme(pq, doc, fitxers, ncl, fx)
     index['parroquies'][pq] = {'nom': doc['nom'], 'versio': doc['versio'], 'articles': len(articles), 'claus': ncl, 'fitxes': nfx, 'figures': len(figs)}
     for a in articles:
-        index['articles'].append({'id': f'{pq}/art-{a["n"]}', 'parroquia': pq, 'n': a['n'], 'titol': a['titol'],
+        index['articles'].append({'id': f'{pq}/{ancora(a["n"])}', 'parroquia': pq, 'n': a['n'], 'titol': a['titol'],
                                   'ubicacio': ' › '.join(titol_bonic(x) for x in (a.get('titol_doc'), a.get('capitol'), a.get('seccio')) if x),
-                                  'fitxer': f'{pq}/{art_fitxer.get(a["n"])}#art-{a["n"]}', 'text': text_article(a)})
+                                  'fitxer': f'{pq}/{art_fitxer.get(a["n"])}#{ancora(a["n"])}', 'text': text_article(a)})
     for k, c in ((cl or {}).get('claus') or {}).items():
         index['claus'].append({'id': f'{pq}/clau-{k}', 'parroquia': pq, 'clau': k, 'nom': c.get('n'),
                                'parametres': [{'p': v.get('p'), 'norma': v.get('no'), 'planer': v.get('pl'), 'article': v.get('a')} for v in c.get('valors', [])]})
