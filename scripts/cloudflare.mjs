@@ -11,7 +11,7 @@ import { join } from 'node:path';
 import { PARROQUIES, generaParroquia } from './parroquies.mjs';
 import { generaCanillo } from './canillo/build.mjs';
 import { generaOrdino } from './ordino/build.mjs';
-import { generaMapaGeneral, MAPA_GENERAL_CSS, MAPA_GENERAL_HTML, MAPA_GENERAL_JS } from './mapa-general.mjs';
+import { PARRS, TONS as TONS_LLISTA, navGlobal, NAV_CSS, mapaAndorra, MAPA_CSS, MAPA_JS, CONTACTE_HTML, CONTACTE_CSS, CONTACTE_JS } from './portada.mjs';
 
 const ARREL = new URL('..', import.meta.url).pathname;
 const PUB = join(ARREL, 'public'), DIST = join(ARREL, 'dist'), ENC = join(DIST, 'encamp');
@@ -95,13 +95,22 @@ const ord = await generaOrdino({ ARREL, DIST, SITE, plantilla, encampData: dades
 fets.Ordino = ord;
 console.log(`  Ordino: ${ord.unitats} unitats d'actuació, ${ord.dibuixades} amb perímetre`);
 const cad = n => fets[n] ? [`/${fets[n].id}/`, `Cadastre · ${fets[n].parcelles.toLocaleString('ca')} parcel·les`] : [];
-// 3e. el plànol general de la portada: totes les UA de les parròquies amb el POUP (scripts/mapa-general.mjs)
-const mg = await generaMapaGeneral(DIST, [['encamp', 'Encamp'], ['canillo', 'Canillo'], ['ordino', 'Ordino']]);
-console.log(`  Plànol general: ${mg.unitats} unitats (${mg.kb} KB)`);
+// 3e. el plànol d'Andorra de la portada (scripts/portada.mjs, dades de scripts/mapa-andorra.py)
+const svgAndorra = mapaAndorra(JSON.parse(await readFile(join(ARREL, 'data/andorra/mapa.json'), 'utf8')));
+const marcaNav = `<a class="gn-marca" href="/">${simbol.replace('class="logo-u"', 'class="gn-logo"')}<span>Urbacad</span></a>`;
 const PARR = [
   ['Canillo', '/canillo/', `POUPC (text refós 2026) · ${can.unitats} unitats d'actuació`], ['Encamp', '/encamp/', `POUPE 2019 · ${nUA} unitats d'actuació`], ['Ordino', '/ordino/', `POUP 2025 · ${ord.unitats} unitats d'actuació`],
   ['La Massana', ...cad('La Massana')], ['Andorra la Vella', ...cad('Andorra la Vella')],
   ['Sant Julià de Lòria'], ['Escaldes-Engordany']];
+const PEU = `<footer>
+  <p><strong>Web independent, feta a títol particular. No és una web oficial ni té cap valor administratiu: no substitueix
+  cap certificat urbanístic ni cap consulta oficial. Pot contenir errors i no s'assumeix cap responsabilitat per l'ús que se'n faci.</strong></p>
+  <p>Dades dels plans d'ordenació i urbanisme parroquials publicats al BOPA, dels cadastres dels comuns i de l'IDE del Govern d'Andorra
+  (límits parroquials i nuclis). <a href="/contacte/">Contacte</a></p>
+  <p class="autor"><svg viewBox="0 0 64 64" width="18" height="18" role="img" aria-label="JB">
+    <circle cx="32" cy="32" r="32" fill="#f2b84b"/><text x="32" y="33" text-anchor="middle" dominant-baseline="central"
+    font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" letter-spacing="-1" fill="#1a1405">JB</text></svg></p>
+</footer>`;
 const DESC = "Urbacad: el pla urbanístic (POUP) i el cadastre de les parròquies d'Andorra, en llenguatge planer. " +
   "Què diu el pla de cada unitat d'actuació i parcel·la, amb el plànol, les fitxes i la norma.";
 await writeFile(join(DIST, 'index.html'), `<!doctype html>
@@ -131,23 +140,40 @@ await writeFile(join(DIST, 'index.html'), `<!doctype html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap">
 <style>
 :root{--ground:#F6F8FA;--paper:#FFFFFF;--ink:#0D1B33;--ink-2:#4A5568;--ink-3:#7A8494;--line:#E1E6EC;
-  --blau:#1F71B8;--cian:#1FB9D7;--blau-s:#E6F1FA}
+  --blau:#1F71B8;--cian:#1FB9D7;--blau-s:#E6F1FA;--blau-f:#1F5FAF;
+  --gn-paper:var(--paper);--gn-line:var(--line);--gn-ink:var(--ink);--gn-ink3:var(--ink-3);--gn-hover:var(--blau-s);--gn-blau:var(--blau)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ground:#0E1420;--paper:#161E2C;--ink:#E8EDF5;
-  --ink-2:#B3BCCB;--ink-3:#8590A2;--line:#273246;--blau:#7DB8EC;--cian:#5FD3EA;--blau-s:#15263B}}
+  --ink-2:#B3BCCB;--ink-3:#8590A2;--line:#273246;--blau:#7DB8EC;--cian:#5FD3EA;--blau-s:#15263B;--blau-f:#2F6FBF}}
 :root[data-theme="dark"]{--ground:#0E1420;--paper:#161E2C;--ink:#E8EDF5;--ink-2:#B3BCCB;--ink-3:#8590A2;--line:#273246;
-  --blau:#7DB8EC;--cian:#5FD3EA;--blau-s:#15263B}
+  --blau:#7DB8EC;--cian:#5FD3EA;--blau-s:#15263B;--blau-f:#2F6FBF}
 *{box-sizing:border-box;margin:0}
 body{background:var(--ground);color:var(--ink);font:16px/1.55 Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
 .wrap{max-width:1040px;margin:0 auto;padding:0 16px}
-header{padding:48px 0 28px;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
-.logo{margin:0;line-height:0}
-.logo svg{width:min(440px,100%);height:auto}
+.wrap{max-width:1240px}
+.barra{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--ground) 88%,transparent);backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.barra .gn{min-height:60px}
+.gn-marca{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font-weight:700;font-size:17px;letter-spacing:-.01em}
+.gn-logo{height:28px;width:auto;color:var(--blau)}
+.heroi{display:grid;grid-template-columns:minmax(280px,360px) 1fr;gap:20px 44px;align-items:start;padding:34px 0 10px;
+  grid-template-areas:"t m" "l m"}
+.heroi-t{grid-area:t}.heroi .and{grid-area:m}.heroi .parr{grid-area:l}
+.logo{margin:0 0 16px;line-height:0}
+.logo svg{width:min(330px,100%);height:auto}
+@media (max-width:860px){.heroi{grid-template-columns:1fr;grid-template-areas:"t" "m" "l";padding-top:22px}}
+@media (max-width:720px){.gn-marca span{display:none}.gn{gap:6px}.gn-l>a,.gn-dd>button{padding:9px 9px}}
+.pagina{padding:40px 0 10px;max-width:760px}
+.pagina h1{font-size:34px;letter-spacing:-.02em;margin-bottom:10px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .l-urba{fill:#E8EDF5}:root:not([data-theme="light"]) .l-lema{fill:#B3BCCB}}
 :root[data-theme="dark"] .l-urba{fill:#E8EDF5}:root[data-theme="dark"] .l-lema{fill:#B3BCCB}
 .intro{font-size:18px;color:var(--ink-2);max-width:60ch}
 h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin:28px 0 12px}
-.parr{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.parr{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.heroi .parr{grid-template-columns:1fr}
+@media (max-width:860px){.heroi .parr{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}
+.parr li>*{padding:13px 16px!important}
+.parr i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px;vertical-align:0}
 .parr li>*{display:block;height:100%;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--paper);
   text-decoration:none;color:inherit}
 .parr b{display:block;font-size:18px;letter-spacing:-.01em}
@@ -157,7 +183,9 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-
 .parr a span{color:var(--ink-2)}
 .parr a:hover{background:var(--blau-s)}
 .parr div{opacity:.72}
-${MAPA_GENERAL_CSS}
+${NAV_CSS}
+${MAPA_CSS}
+${CONTACTE_CSS}
 footer{margin:56px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3)}
 footer p{margin:0 0 6px;max-width:80ch}
 footer .autor{margin-top:18px;line-height:0}
@@ -165,34 +193,48 @@ footer .autor{margin-top:18px;line-height:0}
 </style>
 </head>
 <body>
+<header class="barra"><div class="wrap">${navGlobal('inici', { marca: marcaNav })}</div></header>
 <div class="wrap">
-<header>
-  <h1 class="logo">${logo}<span class="vh">Urbacad · Andorra: urbanisme i cadastre</span></h1>
-  <p class="intro">El pla urbanístic de cada parròquia (el POUP) i el cadastre, junts i en llenguatge planer:
-  què diu el pla de cada unitat d'actuació i de cada parcel·la, amb el plànol, la fitxa i l'article de la norma.</p>
-</header>
-<main>
-<h2>Tria la parròquia</h2>
-<ul class="parr">
-${PARR.map(([nom, url, txt]) => url
-  ? `<li><a href="${url}"><b>${nom}</b><span>${txt}</span></a></li>`
-  : `<li><div><b>${nom}</b><span>Properament</span></div></li>`).join('\n')}
-</ul>
-${MAPA_GENERAL_HTML(mg.unitats)}
+<main class="heroi">
+  <div class="heroi-t">
+    <h1 class="logo">${logo}<span class="vh">Urbacad · Andorra: urbanisme i cadastre</span></h1>
+    <p class="intro">El pla urbanístic de cada parròquia (el POUP) i el cadastre, junts i en llenguatge planer.
+    Clica on vulguis del plànol per anar-hi.</p>
+  </div>
+  <div class="and">${svgAndorra}<div class="and-tip"></div></div>
+  <ul class="parr">
+${PARR.map(([nom, url, txt]) => { const p = PARRS.find(q => q[1] === nom), c = p ? TONS_LLISTA[p[0]] : '#ccc'; return url
+  ? `<li><a href="${url}"><b><i style="background:${c}"></i>${nom}</b><span>${txt}</span></a></li>`
+  : `<li><div><b><i style="background:${c}"></i>${nom}</b><span>Properament</span></div></li>`; }).join('\n')}
+  </ul>
 </main>
-<footer>
-  <p><strong>Web independent, feta a títol particular. No és una web oficial ni té cap valor administratiu: no substitueix
-  cap certificat urbanístic ni cap consulta oficial. Pot contenir errors i no s'assumeix cap responsabilitat per l'ús que se'n faci.</strong></p>
-  <p>Dades dels plans d'ordenació i urbanisme parroquials publicats al BOPA i dels cadastres dels comuns.</p>
-  <p class="autor"><svg viewBox="0 0 64 64" width="18" height="18" role="img" aria-label="JB">
-    <circle cx="32" cy="32" r="32" fill="#f2b84b"/><text x="32" y="33" text-anchor="middle" dominant-baseline="central"
-    font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" letter-spacing="-1" fill="#1a1405">JB</text></svg></p>
-</footer>
+${PEU}
 </div>
-<script>${MAPA_GENERAL_JS}</script>
+<div class="and-vel"></div>
+<script>${MAPA_JS}</script>
 </body>
 </html>
 `);
+
+// 3f. contacte: la mateixa capçalera i estil que la portada; el formulari envia a /api/contacte (src/worker.mjs)
+{
+  const port = await readFile(join(DIST, 'index.html'), 'utf8');
+  const cap = port.slice(0, port.indexOf('<body>'))
+    .replace(/<title>[^<]*<\/title>/, '<title>Contacte · Urbacad</title>')
+    .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="Escriu a Urbacad: dubtes sobre les dades, errors, suggeriments o col·laboracions.">')
+    .replace(`<link rel="canonical" href="${SITE}/">`, `<link rel="canonical" href="${SITE}/contacte/">`)
+    .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>\n/, '');
+  await mkdir(join(DIST, 'contacte'), { recursive: true });
+  await writeFile(join(DIST, 'contacte', 'index.html'), `${cap}<body>
+<header class="barra"><div class="wrap">${navGlobal('contacte', { marca: marcaNav })}</div></header>
+<div class="wrap"><main class="pagina">${CONTACTE_HTML}</main>
+${PEU}
+</div>
+<script>${CONTACTE_JS}</script>
+</body>
+</html>
+`);
+}
 
 await writeFile(join(DIST, '404.html'), `<!doctype html><html lang="ca"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>No trobat · Urbacad</title>
@@ -256,6 +298,34 @@ ${Object.entries(NOM_PARR).map(([par, nom]) => `<h2>${nom} <a class="web" href="
 <ul>${ADMIN.filter(e => e[1] === par).map(([orig, , t, d]) => `<li><a href="/admin/${orig.replace(/\.html$/, '')}">${t.split(' · ')[1].replace(/^./, c => c.toUpperCase())}</a><p>${d}</p></li>`).join('')}</ul>`).join('\n')}
 </main></body></html>
 `);
+
+// 3g. el menú global a les pàgines de cada parròquia: a l'ordinador, a la dreta de la capçalera
+//     (Inici · Parròquies · Contacte), perquè sigui una sola web; al mòbil, dins el menú de l'hamburguesa
+{
+  const css = `<style>${NAV_CSS}
+.topline .gn{margin-left:auto}.topline .gn-l{display:none}
+@media (min-width:900px){.topline .gn-l{display:flex}}
+.topline .gn-l>a,.topline .gn-dd>button{font-size:14px;padding:8px 11px}
+.gn-mob{display:block;margin-top:6px}
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.32s}</style>`;
+  let n = 0;
+  async function posaMenu(dir, pq) {
+    for (const e of await readdir(dir, { withFileTypes: true })) {
+      const p = join(dir, e.name);
+      if (e.isDirectory()) { if (!/^(fitxes|planols|capes|figures|colors|annex04|static)$/.test(e.name)) await posaMenu(p, pq); continue; }
+      if (!e.name.endsWith('.html')) continue;
+      const h = await readFile(p, 'utf8');
+      if (!h.includes('<span class="chips" id="ubar-claus"></span>') || h.includes('class="gn"')) continue;
+      const m = h.replace('<span class="chips" id="ubar-claus"></span>', `<span class="chips" id="ubar-claus"></span>\n    ${navGlobal(pq)}`)
+        .replace(/(<a class="gran" href="\/">Totes les parròquies<span>[^<]*<\/span><\/a>)/, '$1\n    <a class="gran gn-mob" href="/contacte/">Contacte<span>Dubtes, errors i suggeriments</span></a>')
+        .replace('</head>', css + '\n</head>');
+      await writeFile(p, m); n++;
+    }
+  }
+  for (const [pq] of PARRS) { try { await stat(join(DIST, pq)); } catch { continue; } await posaMenu(join(DIST, pq), pq); }
+  console.log(`  Menú global a ${n} pàgines de les parròquies`);
+}
 
 // 4. cercadors: el sitemap de l'arrel apunta al de cada parròquia
 await writeFile(join(DIST, 'sitemap-arrel.xml'), `<?xml version="1.0" encoding="UTF-8"?>

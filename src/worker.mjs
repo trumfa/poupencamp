@@ -1,5 +1,5 @@
-// urbacad.ad: la web és estàtica (dist/, servida com a «assets»). Aquest worker només atén
-// /admin/api/*, el petit servei amb què les eines d'administració desen al repositori sense que
+// urbacad.ad: la web és estàtica (dist/, servida com a «assets»). Aquest worker atén /api/contacte (el
+// formulari de contacte, al final) i /admin/api/*, el petit servei amb què les eines d'administració desen al repositori sense que
 // calgui tenir un token de GitHub al navegador.
 //
 // Seguretat, en dues capes:
@@ -109,9 +109,45 @@ async function api(req, env) {
   return json({ error: 'mètode no permès' }, 405);
 }
 
+// /api/contacte: el formulari de /contacte/. El missatge s'envia per correu amb Cloudflare Email Routing
+// (enllaç send_email CORREU) a l'adreça del secret CONTACTE_A, que no surt mai a la web ni al repositori.
+// Contra el correu brossa: mateix origen, un camp parany que les persones no veuen (web), un temps mínim
+// per omplir el formulari i mides màximes.
+const b64 = s => aB64(s);
+const capcalera = s => `=?UTF-8?B?${b64(s)}?=`;
+async function contacte(req, env) {
+  if (req.method !== 'POST') return json({ error: 'mètode no permès' }, 405);
+  const url = new URL(req.url);
+  if (req.headers.get('Origin') !== url.origin) return json({ error: 'origen no permès' }, 403);
+  let c;
+  try { c = await req.json(); } catch { return json({ error: 'cos no vàlid' }, 400); }
+  const nom = String(c.nom || '').trim().slice(0, 120), correu = String(c.correu || '').trim().slice(0, 160);
+  const tema = String(c.tema || '').trim().slice(0, 80), text = String(c.missatge || '').trim().slice(0, 6000);
+  // el parany ple o un formulari omplert en menys de 3 s: es fa veure que ha anat bé i no s'envia res
+  if (c.web || !(Date.now() - Number(c.t) > 3000)) return json({ ok: true });
+  if (!/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(correu)) return json({ error: 'Cal una adreça de correu vàlida per poder-te respondre.' }, 400);
+  if (text.length < 10) return json({ error: 'El missatge és massa curt.' }, 400);
+  if (!env.CORREU || !env.CONTACTE_A) return json({ error: 'El correu no està configurat. Torna-ho a provar més tard.' }, 503);
+  const de = 'contacte@urbacad.ad', net = s => s.replace(/[\r\n]+/g, ' ');
+  const cos = `Missatge des del formulari de contacte d'urbacad.ad\n\nNom: ${nom || '(sense nom)'}\nCorreu: ${correu}\nTema: ${tema || '(cap)'}\n` +
+    `Pàgina d'origen: ${String(c.des || '').slice(0, 200)}\n\n${text}\n`;
+  const raw = [
+    `From: ${capcalera('Urbacad · contacte')} <${de}>`, `To: <${env.CONTACTE_A}>`, `Reply-To: ${capcalera(net(nom || correu))} <${net(correu)}>`,
+    `Subject: ${capcalera('Urbacad · ' + net(tema || 'Missatge de contacte') + (nom ? ' · ' + net(nom) : ''))}`,
+    `Date: ${new Date().toUTCString()}`, `Message-ID: <${crypto.randomUUID()}@urbacad.ad>`, 'MIME-Version: 1.0',
+    'Content-Type: text/plain; charset=UTF-8', 'Content-Transfer-Encoding: base64', '', b64(cos).replace(/.{76}/g, '$&\r\n'),
+  ].join('\r\n');
+  try {
+    const { EmailMessage } = await import('cloudflare:email');
+    await env.CORREU.send(new EmailMessage(de, env.CONTACTE_A, raw));
+  } catch (e) { return json({ error: 'No s\'ha pogut enviar el missatge. Torna-ho a provar més tard.' }, 502); }
+  return json({ ok: true });
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    if (url.pathname === '/api/contacte') return contacte(req, env);
     if (url.pathname.startsWith('/admin/api/')) return api(req, env);
     return env.ASSETS.fetch(req);
   },
