@@ -304,17 +304,29 @@ def repassa(fitxes, pdfs):
 # correccions manuals, comprovades a la imatge (vegeu norma/massana/historial.md)
 QUART = {'A-13': 'Pal', 'A-14': 'Pal', 'A-15': 'Pal'}               # «Pal» és massa curt per a l'OCR
 PAGINES_TEXT = {'SUBLE': {'E-144': [265], 'E-146': [266, 268]}}    # al PDF, la pàgina de text de l'E-146 va abans de la fitxa
-DUPLICADES = {'A-33'}                                               # la mateixa fitxa dues vegades al document
+DUPLICADES = {'A-33'}
+CESSIO = {'N-12': '-'}                                              # al document hi ha un guió
+# El percentatge de cessió deduït («154» → «15%») s'ha comprovat a la imatge en totes les fitxes el 2026-12-03
+# (retalls de la cel·la de les 132 fitxes): coincideix en totes. Si es torna a llegir un document nou, cal tornar-ho a comprovar.
+PCT_COMPROVAT = True                                               # la mateixa fitxa dues vegades al document
 NOTES_DOC = {   # errades del document mateix (no de lectura): es conserven les xifres tal com hi són
     'AE-048': "Errada al document: el total de zones diu 14.560 m², però la zona de serveis és de 24.560 m² (amb 24.560 quadra el total de la unitat, 36.174 m²).",
     'AE-108': "Errada al document: sistemes (2.728 m²) + cessió (3.836 m²) + zones (10.880 m²) fan 17.444 m², i el total de la unitat diu 15.531 m².",
     'A-16': "El document no indica el total de la unitat ni cap superfície de zona; només sistemes (1.647 m²).",
+    'A-18': "El document no indica el total de la unitat ni el total de zones. Sistemes (15.632 m²) + zona de serveis (1.554 m²) fan 17.186 m².",
+    'A-48': "El document no indica el total de la unitat ni el total de sistemes. Sistemes (2.240 m²) + zones (1.569 m², tot i que el total de zones diu 1.557 m²) fan 3.809 m².",
+    'A-57': "El document no indica cap total. Comunicacions (2.856 m²) + zona urbana (4.673 m²) fan 7.529 m².",
+    'A-58': "El document no indica el total de la unitat ni cap zona; només sistemes (10.760 m²).",
 }
 
 
 def correccions(fitxes, pdfs):
     docs = {('SUBLE' if 'suble' in p.lower() else 'SUNC' if 'sunc' in p.lower() else 'SUC'): pymupdf.open(p) for p in pdfs}
     for f in fitxes:
+        if f['nom'] in CESSIO:
+            f['cessio_obligatoria'] = CESSIO[f['nom']]
+        if PCT_COMPROVAT:
+            f['_revisar'] = '; '.join(x for x in f.get('_revisar', '').split('; ') if x and x != 'percentatge de cessió deduït')
         if f['nom'] in NOTES_DOC:
             f['nota'] = NOTES_DOC[f['nom']]
             f['_revisar'] = '; '.join(x for x in f.get('_revisar', '').split('; ') if x and x not in ('els totals llegits no sumen la superfície de la unitat', 'superfície no llegida'))
