@@ -15,7 +15,8 @@ import json, os, re, sys
 import pymupdf
 
 ID, PDF = sys.argv[1], sys.argv[2]
-SORT = os.path.join('norma', 'andorra', ID)
+# per defecte, norma/andorra/<id>; un tercer argument la posa en una altra carpeta (ordinacions d'un POUP, per exemple)
+SORT = sys.argv[3] if len(sys.argv) > 3 else os.path.join('norma', 'andorra', ID)
 doc = pymupdf.open(PDF)
 
 linies = []
@@ -26,10 +27,14 @@ for i, p in enumerate(doc):
     while ls and (not ls[0].strip() or ls[0].startswith('Portal jurídic') or re.fullmatch(r'\s*\d{1,2}-\d{1,2}-\d{4}\s*', ls[0]) or re.fullmatch(r'\s*\d{1,3}\s*', ls[0])):
         ls.pop(0)
     for l in ls:
-        if l.strip() and l.strip() != '[Mostra/Amaga]':
+        st = l.strip()
+        # capçaleres d'altres documents: «P L A   D ’ O R D E N A C I Ó …» (lletres espaiades), «ORDINACIONS REGULADORES - 10»
+        if re.fullmatch(r'(\S ){8,}\S?.*', st) or re.fullmatch(r'ORDINACIONS [A-ZÀ-Ú ]+\s*-\s*\d+', st) or re.fullmatch(r'\d{1,3}', st):
+            continue
+        if st and st != '[Mostra/Amaga]':
             linies.append((l.rstrip(), i + 1))
 
-ART = re.compile(r'^Article (\d+(?: (?:bis|ter|quater))?)(?:\.\s*(.*))?$')
+ART = re.compile(r'^Article (\d+(?: (?:bis|ter|quater))?)(?:\.\s*(.*)|\s{2,}(.*)|\s+(?=[A-ZÀ-Ú])(.*))?$')
 DISP = re.compile(r'^(Disposici(?:ó|ons) (?:addicional|transitòria|derogatòria|final)s?(?: [a-zà-ú]+)?)\.?\s*(.*)$')
 ANNEX = re.compile(r'^(Annex(?: [IVX\d]+)?)\.?\s*(.*)$')
 CAP = [(re.compile(r'^(Títol (?:[IVXL]+|preliminar))\.?\s*(.*)$'), 'titol_doc'),
@@ -42,7 +47,7 @@ for l, pg in linies:
     s = l.strip()
     m = ART.match(s)
     if m:
-        cur = {'n': m.group(1) if ' ' in m.group(1) else int(m.group(1)), 'titol': (m.group(2) or '').strip(), **ctx, 'pagina': pg, 'linies': []}
+        cur = {'n': m.group(1) if ' ' in m.group(1) else int(m.group(1)), 'titol': (m.group(2) or m.group(3) or m.group(4) or '').strip().rstrip('.'), **ctx, 'pagina': pg, 'linies': []}
         arts.append(cur); esperant_titol = not cur['titol']; continue
     m = DISP.match(s)
     if m and len(s) < 120:
