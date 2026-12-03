@@ -64,11 +64,12 @@
   "dades": {
     "articles": "articles.json",
     "claus": "claus.json (scripts/massana/claus.py, articles de zona del capítol 6 i 9)",
-    "fitxes": "pendent (05a, 05b, 05c)",
+    "fitxes": "fitxes.json (scripts/massana/fitxes.py: OCR de les pàgines escanejades; «_revisar» marca el que no és segur)",
     "planols": "pendent (07)"
   },
   "guions": {
     "articles": "scripts/massana/normes.py",
-    "claus": "scripts/massana/claus.py"
+    "claus": "scripts/massana/claus.py",
+    "fitxes": "scripts/massana/fitxes.py"
   }
 }

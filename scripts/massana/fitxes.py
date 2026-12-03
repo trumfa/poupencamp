@@ -194,6 +194,173 @@ def text_fitxa(p):
     return {k: (v if v not in ('-', '–') else '') for k, v in seccions.items()}
 
 
+QUARTS = ['Arinsal', 'Erts', 'La Massana', 'Anyós', 'Sispony', 'Aldosa', 'Pal', 'Xixerella', 'Escàs', 'Quart mitger', 'Les Salines']
+
+
+def neteja(fitxes):
+    """errors d'OCR als codis i als quarts; identificadors únics"""
+    for f in fitxes:
+        c = f['nom'].replace(' ', '')
+        m = re.match(r'^(AE|AN|A|N|E)-?(.*)$', c)
+        if m:
+            pre, resta = m.groups()
+            resta = resta.replace('O', '0').replace('o', '0')
+            if pre != 'AE':
+                # en aquesta tipografia l'OCR llegeix el «7» com a «/»: «E-00/» és E-007, «E-0/5» és E-075; a la segona
+                # pàgina de vegades surt «/7» per «7» («E-0/72a»). Als codis AE la barra hi és de debò (AE-17/2).
+                resta = resta.replace('/7', '7').replace('/', '7')
+            nou = f'{pre}-{resta}'
+            if nou != f['nom']:
+                f.setdefault('nom_ocr', f['nom']); f['nom'] = nou
+        q = f.get('quart', '')
+        if not any(q.lower() == x.lower() for x in QUARTS):
+            prop = next((x for x in QUARTS if x.lower() in q.lower()), None)
+            if prop:
+                f['quart'] = prop
+            else:
+                f['quart_ocr'] = q; f['quart'] = ''
+                f['_revisar'] = (f.get('_revisar', '') + '; quart no llegit').lstrip('; ')
+        # les pàgines de text amb el codi mal llegit: si després de netejar coincideix, no cal revisar
+        if f.get('_revisar', '').startswith('pàgina') and 'amb codi' in f['_revisar']:
+            pc = f['_revisar'].split('amb codi ')[1].split(';')[0].replace(' ', '').replace('O', '0')
+            if pc.replace('/', '').rstrip('/') == f['nom'].replace('/', '') or pc.rstrip('/') == f['nom']:
+                f['_revisar'] = f['_revisar'].split(';', 1)[1].strip() if ';' in f['_revisar'] else ''
+        if f.get('superficie_m2') is None:
+            f['_revisar'] = (f.get('_revisar', '') + '; superfície no llegida').lstrip('; ')
+        if 'riscos_allaus' in f and 'Consideracions' in f['riscos_allaus']:
+            a_, b_ = f['riscos_allaus'].split('Consideracions', 1)
+            f['riscos_allaus'] = a_.strip(' :')
+            f['consideracions_mediambientals'] = (re.sub(r'^\s*medi\w*', '', b_).strip(' :') + ' ' + f.get('consideracions_mediambientals', '')).strip()
+        if 'riscos_allaus' in f and re.search(r'(: ){2,}', f['riscos_allaus']):
+            a_, b_ = re.split(r'(?:\s*:){2,}', f['riscos_allaus'], 1)
+            f['riscos_allaus'] = a_.strip()
+            f['consideracions_mediambientals'] = (b_.strip() + ' ' + f.get('consideracions_mediambientals', '')).strip()
+        f['_revisar'] = '; '.join(dict.fromkeys(x for x in f.get('_revisar', '').split('; ') if x))
+        if f['quart'].lower() == 'quart mitger':
+            f['quart'] = 'Quart mitger'
+        if not f.get('_revisar'):
+            f.pop('_revisar', None)
+        f['id'] = re.sub(r'[^A-Za-z0-9]+', '_', f['nom']).strip('_')
+    ids = [f['id'] for f in fitxes]
+    for k in {x for x in ids if ids.count(x) > 1}:
+        n = 0
+        for f in fitxes:
+            if f['id'] == k:
+                n += 1
+                if n > 1:
+                    f['id'] = f'{k}_{n}'
+                    f['_revisar'] = (f.get('_revisar', '') + f'; codi repetit ({k})').lstrip('; ')
+    return fitxes
+
+
+def repassa(fitxes, pdfs):
+    """segona passada: el quart, del text real de la segona pàgina («Quart d'Arinsal»); els codis dubtosos,
+    rellegits ampliats i només amb els caràcters possibles"""
+    docs = {('SUBLE' if 'suble' in p.lower() else 'SUNC' if 'sunc' in p.lower() else 'SUC'): pymupdf.open(p) for p in pdfs}
+    for f in fitxes:
+        d = docs.get(f['cls'])
+        if d is None:
+            continue
+        for pg in (f.get('pagines') or [])[1:]:
+            m = re.search(r'Quart (?:d[’\']|de (?:la |les )?)\s*([^\n]+)', d[pg - 1].get_text())
+            if m:
+                q = m.group(1).strip()
+                f['quart'] = {'Massana': 'La Massana', 'Aldosa': 'Aldosa'}.get(q, q[:1].upper() + q[1:])
+                f.pop('quart_ocr', None)
+                if f.get('_revisar'):
+                    f['_revisar'] = '; '.join(x for x in f['_revisar'].split('; ') if x != 'quart no llegit')
+                break
+        valid = {'SUBLE': r'E-\d{3}[a-zA-Z]?', 'SUNC': r'N-\d{2}[a-zA-Z]?', 'SUC': r'(A-\d{2}[a-zA-Z]?|AE-\d{1,3}[a-zA-Z]*(/\d)?|AN-\d{2})'}[f['cls']]
+        # el codi llegit a la capçalera de la segona pàgina (renderitzada a 200 ppp) sol ser millor
+        mc = re.search(r'pàgina \d+ amb codi ([^;]+)', f.get('_revisar', ''))
+        if mc and not re.fullmatch(valid, f['nom']):
+            alt = mc.group(1).strip().replace(' ', '').replace('O', '0')
+            if not alt.startswith('AE'):
+                alt = alt.replace('/7', '7').replace('/', '7')
+            if re.fullmatch(valid, alt):
+                f.setdefault('nom_ocr', f['nom']); f['nom'] = alt
+                f['id'] = re.sub(r'[^A-Za-z0-9]+', '_', alt).strip('_')
+        if mc and re.fullmatch(valid, f['nom']) and (f['nom'].startswith('AE') or mc.group(1).strip().replace('O', '0').replace('/7', '7').replace('/', '7') == f['nom']):
+            f['_revisar'] = '; '.join(x for x in f['_revisar'].split('; ') if not x.startswith('pàgina '))
+        if not re.fullmatch(valid, f['nom']):
+            x = d[f['pagina'] - 1].get_images(full=True)[0][0]
+            im = Image.open(io.BytesIO(pymupdf.Pixmap(d, x).tobytes('png'))).convert('L')
+            W, H = im.size
+            cap = im.crop((20, 20, int(W * .2), int(H * .062)))
+            cap = cap.resize((cap.width * 2, cap.height * 2))
+            t = ocr(cap, 7, ('-c', 'tessedit_char_whitelist=AENabcdBC-0123456789/')).strip().replace(' ', '')
+            if not t.startswith('AE'):
+                t = t.replace('/7', '7').replace('/', '7')
+            if re.fullmatch(valid, t):
+                f.setdefault('nom_ocr', f['nom']); f['nom'] = t
+                f['id'] = re.sub(r'[^A-Za-z0-9]+', '_', t).strip('_')
+            else:
+                f['_revisar'] = (f.get('_revisar', '') + f'; codi dubtós ({t})').lstrip('; ')
+        if not f.get('_revisar'):
+            f.pop('_revisar', None)
+    return neteja(fitxes)
+
+
+# correccions manuals, comprovades a la imatge (vegeu norma/massana/historial.md)
+QUART = {'A-13': 'Pal', 'A-14': 'Pal', 'A-15': 'Pal'}               # «Pal» és massa curt per a l'OCR
+PAGINES_TEXT = {'SUBLE': {'E-144': [265], 'E-146': [266, 268]}}    # al PDF, la pàgina de text de l'E-146 va abans de la fitxa
+DUPLICADES = {'A-33'}                                               # la mateixa fitxa dues vegades al document
+NOTES_DOC = {   # errades del document mateix (no de lectura): es conserven les xifres tal com hi són
+    'AE-048': "Errada al document: el total de zones diu 14.560 m², però la zona de serveis és de 24.560 m² (amb 24.560 quadra el total de la unitat, 36.174 m²).",
+    'AE-108': "Errada al document: sistemes (2.728 m²) + cessió (3.836 m²) + zones (10.880 m²) fan 17.444 m², i el total de la unitat diu 15.531 m².",
+    'A-16': "El document no indica el total de la unitat ni cap superfície de zona; només sistemes (1.647 m²).",
+}
+
+
+def correccions(fitxes, pdfs):
+    docs = {('SUBLE' if 'suble' in p.lower() else 'SUNC' if 'sunc' in p.lower() else 'SUC'): pymupdf.open(p) for p in pdfs}
+    for f in fitxes:
+        if f['nom'] in NOTES_DOC:
+            f['nota'] = NOTES_DOC[f['nom']]
+            f['_revisar'] = '; '.join(x for x in f.get('_revisar', '').split('; ') if x and x not in ('els totals llegits no sumen la superfície de la unitat', 'superfície no llegida'))
+        if f.get('quart', '').startswith(('L’', "L'")):
+            f['quart'] = f['quart'][2:]
+        if f['nom'] in QUART:
+            f['quart'] = QUART[f['nom']]
+            f['_revisar'] = '; '.join(x for x in f.get('_revisar', '').split('; ') if x and x != 'quart no llegit')
+        pt = PAGINES_TEXT.get(f['cls'], {}).get(f['nom'])
+        if pt and f['cls'] in docs:
+            f['text'] = {}
+            for pg in pt:
+                f['text'].update(text_fitxa(docs[f['cls']][pg - 1]))
+                m = re.search(r'Quart (?:d[’\']|de (?:la |les )?)\s*([^\n]+)', docs[f['cls']][pg - 1].get_text())
+                if m:
+                    f['quart'] = m.group(1).strip()[:1].upper() + m.group(1).strip()[1:]
+            f['pagines'] = [f['pagina']] + pt
+            f['_revisar'] = '; '.join(x for x in f.get('_revisar', '').split('; ') if x and not x.startswith('pàgina ') and x != 'quart no llegit')
+        if not f.get('_revisar'):
+            f.pop('_revisar', None)
+    for f in fitxes:
+        if f.get('quart', '').startswith(('L’', "L'")):
+            f['quart'] = f['quart'][2:]
+    vistos, sortida = set(), []
+    for f in fitxes:
+        base = re.sub(r'_\d+$', '', f['id'])
+        if f['nom'] in DUPLICADES and base in vistos:
+            continue
+        vistos.add(f['id'])
+        if f['nom'] in DUPLICADES:
+            f['nota'] = 'Al document, aquesta fitxa surt repetida en dues pàgines.'
+            f['_revisar'] = '; '.join(x for x in f.get('_revisar', '').split('; ') if x and not x.startswith('codi repetit'))
+            if not f['_revisar']:
+                f.pop('_revisar')
+        sortida.append(f)
+    return sortida
+
+
+if sys.argv[1] == '--repassa':         # python3 fitxes.py --repassa fitxes.json SUC.pdf SUNC.pdf SUBLE.pdf
+    print(json.dumps(correccions(repassa(json.load(open(sys.argv[2], encoding='utf-8')), sys.argv[3:]), sys.argv[3:]), ensure_ascii=False, indent=1))
+    sys.exit()
+
+if sys.argv[1] == '--neteja':          # només la neteja, sobre un JSON ja llegit
+    print(json.dumps(neteja(json.load(open(sys.argv[2], encoding='utf-8'))), ensure_ascii=False, indent=1))
+    sys.exit()
+
 fitxes, blanques = [], []
 for pdf in sys.argv[1:]:
     font = 'SUBLE' if 'suble' in pdf.lower() else 'SUNC' if 'sunc' in pdf.lower() else 'SUC'
@@ -222,13 +389,6 @@ for pdf in sys.argv[1:]:
         fitxes.append(f)
         print(f'{font} p.{i + 1}: {f["nom"]} · {f.get("superficie_m2")} m² · quadra={f.get("quadra")}', file=sys.stderr)
 
-ids = [f['id'] for f in fitxes]
-for k in {x for x in ids if ids.count(x) > 1}:
-    n = 0
-    for f in fitxes:
-        if f['id'] == k:
-            n += 1
-            if n > 1:
-                f['id'] = f'{k}_{n}'
+fitxes = correccions(repassa(fitxes, sys.argv[1:]), sys.argv[1:])
 print(json.dumps(fitxes, ensure_ascii=False, indent=1))
 print(f'{len(fitxes)} fitxes; pàgines en blanc: {", ".join(blanques)}', file=sys.stderr)

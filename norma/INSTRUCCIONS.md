@@ -229,7 +229,7 @@ Si una parròquia regula alguna cosa que no hi és, s'hi afegeix aquí el nom no
 | Canillo | 171 articles (M05 refós) | 10 | 251 | sí | model de referència |
 | Ordino | 275 articles (POUP 2025 + M01) | 17 | 171 | sí | |
 | Encamp | al full de càlcul (vegeu el README de l'arrel) | sí | 397 | sí | cal passar-la aquí; el PDF és escanejat: buscar text llegible |
-| La Massana | 222 articles (2a revisió, **aprovació provisional, no vigent**) | 30 (sense versió planera) | pendent | cadastre | fitxes 05a/b/c i plànols 07 al Drive |
+| La Massana | 222 articles (2a revisió, **aprovació provisional, no vigent**) | 30 (73/148 paràmetres en planer) | 236 (OCR) | cadastre | plànols 07 al Drive, pendents |
 | Andorra la Vella | — | — | — | cadastre | |
 | Escaldes-Engordany, Sant Julià de Lòria | — | — | — | — | |
 | Normes generals | — | | | | LGOTU, Reglament urbanístic, Reglament de construcció: pendents |
