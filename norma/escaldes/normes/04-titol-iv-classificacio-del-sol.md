@@ -213,7 +213,7 @@ Respecte al sòl urbanitzable, aquest Pla d’Ordenació i Urbanisme Parroquial 
 
 **4.** Els plans parcials o especials podran completar les previsions establertes en aquest Pla d’Ordenació i Urbanisme Parroquial, però no modificar-les.
 
-**5.** Els plans parcials o especials hauran de respectar i incorporar les determinacions sobre sistemes, estàndards urbanístics i altres precisions que per a cada unitat determini aquest Pla. En cap cas els sòls destinats a finalitats públiques no podran ser inferiors als assenyalats en aquest Pla i, en defecte seu, a allò que es preveu a l’article 33 de la Llei general d’ordenació del territori i urbanisme.
+**5.** Els plans parcials o especials hauran de respectar i incorporar les determinacions sobre sistemes, estàndards urbanístics i altres precisions que per a cada unitat determini aquest Pla. En cap cas els sòls destinats a finalitats públiques no podran ser inferiors als assenyalats en aquest Pla i, en defecte seu, a allò que es preveu a l’[article 33 de la Llei general d’ordenació del territori i urbanisme](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-33).
 
 **6.** Les determinacions del planejament parcial o especial hauran de tenir la precisió suficient per a permetre’n l’execució immediata. Així mateix, i si fa al cas, hauran de preveure la delimitació de sectors i el sistema d’actuació aplicable a cada pla i fixar l’ordre de prioritat d’execució entre ells.
 

@@ -70,7 +70,7 @@ Tant l’Administració com els particulars estan obligats a complir les determi
 <a id="art-5"></a>
 #### Article 5. Vigència, publicitat i dret d’informació
 
-**1.** El Pla entra en vigor el mateix dia de la publicació de l’acord d’aprovació definitiva al Butlletí Oficial del Principat d’Andorra, i mantindrà la seva vigència mentre no se’n produeixi la revisió, tal com preveu la disposició final. Tal com es preveu a l’article 102 de la Llei general d’ordenació del territori i urbanisme, aquest Pla i les seves ordinacions reguladores de la normativa subsidiària tenen una vigència indefinida i es redacten amb una pretensió d’ordenació i planificació del territori de la parròquia que romangui en el temps, sense perjudici que es pugui revisar i modificar.
+**1.** El Pla entra en vigor el mateix dia de la publicació de l’acord d’aprovació definitiva al Butlletí Oficial del Principat d’Andorra, i mantindrà la seva vigència mentre no se’n produeixi la revisió, tal com preveu la disposició final. Tal com es preveu a l’[article 102 de la Llei general d’ordenació del territori i urbanisme](../../andorra/lgotu/normes/05-titol-v-redaccio-i-aprovacio-dels-plans-d-ordenacio-i-urbani.md#art-102), aquest Pla i les seves ordinacions reguladores de la normativa subsidiària tenen una vigència indefinida i es redacten amb una pretensió d’ordenació i planificació del territori de la parròquia que romangui en el temps, sense perjudici que es pugui revisar i modificar.
 
 **2.** Els particulars, individualment o per mitjà de les entitats representatives dels interessos col·lectius, participaran en el procediment d’aprovació del present Pla segons el que estableixen els articles 96 i 97 del text refós de la Llei general d’ordenació del territori i urbanisme i el títol III del seu Reglament urbanístic.
 
@@ -146,7 +146,7 @@ Tant l’Administració com els particulars estan obligats a complir les determi
 
 **2.** El planejament derivat es redactarà d’acord amb el que es preveu en aquestes Normes urbanístiques i de conformitat amb les determinacions assenyalades per la legislació urbanística vigent.
 
-**3.** Quan no sigui necessària o no estigui prevista la prèvia aprovació dels documents esmentats als paràgrafs anteriors, o si es tracta de poblats, urbanitzacions ja existents o aprovades o zones urbanes consolidades, i amb l’objectiu de simplificar el procés urbanístic, les determinacions d’aquest Pla d’Ordenació i Urbanisme Parroquial seran d’aplicació directa i immediata, d’acord amb l’article 83 de la Llei general d’ordenació del territori i urbanisme.
+**3.** Quan no sigui necessària o no estigui prevista la prèvia aprovació dels documents esmentats als paràgrafs anteriors, o si es tracta de poblats, urbanitzacions ja existents o aprovades o zones urbanes consolidades, i amb l’objectiu de simplificar el procés urbanístic, les determinacions d’aquest Pla d’Ordenació i Urbanisme Parroquial seran d’aplicació directa i immediata, d’acord amb l’[article 83 de la Llei general d’ordenació del territori i urbanisme](../../andorra/lgotu/normes/04-titol-iv-instruments-d-ordenacio-dels-comuns.md#art-83).
 
 **4.** A fi de completar la regulació urbanística del Pla, el Comú aprovarà les ordinacions reguladores de la normativa complementària aplicable a cada unitat d’actuació, les de rehabilitació d’edificis i les destinades als programes de reforma interior urbana i als de protecció i sanejament.
 
