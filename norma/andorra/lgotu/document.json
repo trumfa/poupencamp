@@ -1,0 +1,29 @@
+{
+  "parroquia": "Andorra (normativa general)",
+  "nom": "Llei general d'ordenació del territori i urbanisme",
+  "pla": "LGOTU",
+  "tipus": "llei",
+  "versio": "Text refós sense caràcter oficial (Portal jurídic del Principat d'Andorra, consultat el 3-12-2026)",
+  "vigent_des_de": null,
+  "normes_pdf": "static/andorra/lgotu.pdf",
+  "desfasament_pagines": 0,
+  "fonts": [
+    {
+      "id": "PJ-2026-12-03",
+      "titol": "Llei general d'ordenació del territori i urbanisme: text consolidat del Portal jurídic del Principat d'Andorra",
+      "tipus": "text consolidat",
+      "url": "https://drive.google.com/file/d/17SfzJVXEOdMuUH7ytsHBK_ign3PBM6Xd/view",
+      "extracte_local": {
+        "fitxer": "static/andorra/lgotu.pdf",
+        "sha256": "bf3bf56f9dee644605428dadb3a3490aec3fa082830a9959f6e6cbf2081bc1e5"
+      }
+    }
+  ],
+  "avis": "El text consolidat del Portal jurídic no té caràcter oficial: el que val és el publicat al BOPA.",
+  "dades": {
+    "articles": "articles.json"
+  },
+  "guions": {
+    "articles": "scripts/andorra/lleis.py"
+  }
+}

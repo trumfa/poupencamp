@@ -18,7 +18,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **1.** El Pla d'Ordenació i Urbanisme Parroquial constitueix l'instrument d’ordenació urbana i territorial integral de tot el terme de la Parròquia de Canillo, en el que fa referència a l’ús i les condicions d’ordenació urbanística i de construcció.
 
-**2.** Aquestes Normes urbanístiques, juntament amb les ordinacions de la normativa subsidiària ⎯aplicables a les unitats d’actuació⎯ i els altres documents exigits en l’article 71 de la Llei General d'Ordenació del Territori i Urbanisme (LGOTU) i dels determinats en l’article 53 del Reglament Urbanístic (RU) constitueixen el Pla d'Ordenació i Urbanisme Parroquial de Canillo.
+**2.** Aquestes Normes urbanístiques, juntament amb les ordinacions de la normativa subsidiària ⎯aplicables a les unitats d’actuació⎯ i els altres documents exigits en l’[article 71 de la Llei General d'Ordenació del Territori i Urbanisme](../../andorra/lgotu/normes/04-titol-iv-instruments-d-ordenacio-dels-comuns.md#art-71) (LGOTU) i dels determinats en l’[article 53 del Reglament Urbanístic](../../andorra/reglament-urbanistic/normes/03-titol-iii-el-planejament-urbanistic.md#art-53) (RU) constitueixen el Pla d'Ordenació i Urbanisme Parroquial de Canillo.
 
 **3.** Aquestes Normes urbanístiques i les ordinacions de la normativa subsidiària tenen preferència d’aplicació sobre qualsevol altra disposició parroquial que reguli l’ús i l’ordenació del territori, dins el seu àmbit d’aplicació.
 
@@ -31,9 +31,9 @@ generat: scripts/norma/genera.py (no editar a mà)
 <a id="art-2"></a>
 #### Article 2. Vigència i revisió del Pla
 
-**1.** La Revisió del POUP de Canillo entrarà en vigor, de conformitat a l’article 100 de la LGOTU, el mateix dia de la publicació de l’aprovació definitiva en el Butlletí Oficial del Principat d'Andorra.
+**1.** La Revisió del POUP de Canillo entrarà en vigor, de conformitat a l’[article 100 de la LGOTU](../../andorra/lgotu/normes/05-titol-v-redaccio-i-aprovacio-dels-plans-d-ordenacio-i-urbani.md#art-100), el mateix dia de la publicació de l’aprovació definitiva en el Butlletí Oficial del Principat d'Andorra.
 
-**2.** Segons les disposicions de l’article 102 de la LGOTU, la vigència del POUP serà indefinida fins que no es procedeixi a la seva revisió, en el cas que es donin les circumstàncies anunciades en l’article 103 de la LGOTU.
+**2.** Segons les disposicions de l’[article 102 de la LGOTU](../../andorra/lgotu/normes/05-titol-v-redaccio-i-aprovacio-dels-plans-d-ordenacio-i-urbani.md#art-102), la vigència del POUP serà indefinida fins que no es procedeixi a la seva revisió, en el cas que es donin les circumstàncies anunciades en l’[article 103 de la LGOTU](../../andorra/lgotu/normes/05-titol-v-redaccio-i-aprovacio-dels-plans-d-ordenacio-i-urbani.md#art-103).
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 14*
 
@@ -47,7 +47,7 @@ Les possibles modificacions del POUP, per fer correccions de caràcter tècnic �
 <a id="art-4"></a>
 #### Article 4. Obligatorietat de l’observància del Pla
 
-De conformitat a les determinacions de l’article 5 de la LGOTU, el POUP és obligatori per als administrats i per l'administració, de tal forma que qualsevol actuació dins el terme de la Parròquia, ja sigui amb caràcter provisional o definitiu, ja sigui d'iniciativa pública o privada, ha d'ajustar-se als seus preceptes.
+De conformitat a les determinacions de l’[article 5 de la LGOTU](../../andorra/lgotu/normes/01-titol-i-disposicions-generals.md#art-5), el POUP és obligatori per als administrats i per l'administració, de tal forma que qualsevol actuació dins el terme de la Parròquia, ja sigui amb caràcter provisional o definitiu, ja sigui d'iniciativa pública o privada, ha d'ajustar-se als seus preceptes.
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 14*
 
@@ -111,18 +111,18 @@ A l’enunciat de cada sistema, zona, subzona o unitat d’actuació, s’asseny
 <a id="art-10"></a>
 #### Article 10. Desplegament de les unitats d’actuació
 
-Pel desplegament de les unitats d’actuació delimitades en els plànols normatius, s'elaboraran plans parcials, plans especials i ordinacions i programes de Rehabilitació, Reforma Interior, Protecció i Sanejament, segons preveu l’article 82 de la LGOTU, d’acord amb les disposicions dels articles 44 al 50 del RU, en els termes establerts en les Normes urbanístiques i en les ordinacions de la normativa subsidiària, aplicable a cadascuna de les unitats d’actuació previstes en el POUP.
+Pel desplegament de les unitats d’actuació delimitades en els plànols normatius, s'elaboraran plans parcials, plans especials i ordinacions i programes de Rehabilitació, Reforma Interior, Protecció i Sanejament, segons preveu l’[article 82 de la LGOTU](../../andorra/lgotu/normes/04-titol-iv-instruments-d-ordenacio-dels-comuns.md#art-82), d’acord amb les disposicions dels articles 44 al 50 del RU, en els termes establerts en les Normes urbanístiques i en les ordinacions de la normativa subsidiària, aplicable a cadascuna de les unitats d’actuació previstes en el POUP.
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 16*
 
 <a id="art-11"></a>
 #### Article 11. Desplegament del planejament en el sòl urbà
 
-**1.** D’acord amb els supòsits de classificació indicats a l’article 7 del RU, el POUP en el sòl urbà hi distingeix dues categories: sòl urbà consolidat i sòl urbà no consolidat.
+**1.** D’acord amb els supòsits de classificació indicats a l’[article 7 del RU](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-7), el POUP en el sòl urbà hi distingeix dues categories: sòl urbà consolidat i sòl urbà no consolidat.
 
-**2.** En les unitats d’actuació delimitades en sòl urbà consolidat —de nuclis, urbanitzacions ja existents o aprovades o zones urbanes consolidades que no tinguin per objectiu la cessió de sòls públics i que disposin de tots els serveis urbans exigits per la legislació urbanística aplicable⎯, les previsions del planejament seran d'execució immediata i directa, segons determina l’article 83 de la LGOTU, i es desenvoluparan d’acord amb tot allò disposat en la normativa d’aplicació, sense perjudici del compliment de les obligacions de cessió.
+**2.** En les unitats d’actuació delimitades en sòl urbà consolidat —de nuclis, urbanitzacions ja existents o aprovades o zones urbanes consolidades que no tinguin per objectiu la cessió de sòls públics i que disposin de tots els serveis urbans exigits per la legislació urbanística aplicable⎯, les previsions del planejament seran d'execució immediata i directa, segons determina l’[article 83 de la LGOTU](../../andorra/lgotu/normes/04-titol-iv-instruments-d-ordenacio-dels-comuns.md#art-83), i es desenvoluparan d’acord amb tot allò disposat en la normativa d’aplicació, sense perjudici del compliment de les obligacions de cessió.
 
-**3.** Quan en les unitats d’actuació de sòl urbà consolidat de gestió directa hi hagi àrees en què els terrenys no tinguin tots els serveis urbans requerits per gaudir de la condició de solar, el Comú, d’acord amb l’article 104 del RU pot delimitar polígons d’actuació destinats a completar la urbanització pendent.
+**3.** Quan en les unitats d’actuació de sòl urbà consolidat de gestió directa hi hagi àrees en què els terrenys no tinguin tots els serveis urbans requerits per gaudir de la condició de solar, el Comú, d’acord amb l’[article 104 del RU](../../andorra/reglament-urbanistic/normes/04-titol-iv-l-execucio-del-planejament.md#art-104) pot delimitar polígons d’actuació destinats a completar la urbanització pendent.
 
 **4.** En els polígons d’actuació per completar la urbanització que es delimitin en les unitats d’actuació de sòl urbà consolidat de gestió directa, l’edificació està condicionada a:
 
@@ -134,7 +134,7 @@ Pel desplegament de les unitats d’actuació delimitades en els plànols normat
 
 **d)** L’aprovació del projecte d’urbanització de les obres pendents .
 
-**5.** Tanmateix, de conformitat amb l’article 87 de la LGOTU, en el sòl urbà consolidat es podran formular ordinacions i programes de Rehabilitació d'Edificis, de Reforma Interior Urbana, de Protecció i de Sanejament, en aspectes concrets —com la preservació i rehabilitació de la trama urbana existent, operacions de renovació urbana, protecció del patrimoni arquitectònic i la millora, reforma, acondicionament i reequipament dels diferents nuclis antics—, segons disposen els articles 123 i 124 del LGOTU, i el Títol III, Capítol 5 del RU.
+**5.** Tanmateix, de conformitat amb l’[article 87 de la LGOTU](../../andorra/lgotu/normes/04-titol-iv-instruments-d-ordenacio-dels-comuns.md#art-87), en el sòl urbà consolidat es podran formular ordinacions i programes de Rehabilitació d'Edificis, de Reforma Interior Urbana, de Protecció i de Sanejament, en aspectes concrets —com la preservació i rehabilitació de la trama urbana existent, operacions de renovació urbana, protecció del patrimoni arquitectònic i la millora, reforma, acondicionament i reequipament dels diferents nuclis antics—, segons disposen els articles 123 i 124 del LGOTU, i el Títol III, Capítol 5 del RU.
 
 **6.** El Comú també podrà efectuar actuacions aïllades d’execució de vials, equipaments, instal·lació de serveis, etc., a l’empara dels programes esmentats en el paràgraf anterior, segons disposa l’article 89.2 del RU.
 
@@ -163,7 +163,7 @@ El sòl no urbanitzable es regularà segons les disposicions dels articles 38 al
 
 **1.** El desplegament del POUP en les unitats d’actuació promogudes pel sector privat, tant en sòl urbà com en sòl urbanitzable, es realitzarà a través de plans parcials, amb la delimitació assenyalada en els plànols normatius, d'acord amb les disposicions dels articles 107 al 114, de la LGOTU i del Títol III, Capítol 4, Seccions 1 i 2 del RU.
 
-**2.** D’acord amb les disposicions de l’article 60 del RU, els plans parcials desenvolupen i completen l’ordenació urbanística establerta en el POUP en les unitats d’actuació de sòl urbà no consolidat i de sòl urbanitzable i porten a terme les operacions de regularització de les finques i de distribució equitativa dels beneficis i càrregues del planejament entre els propietaris afectats que siguin necessàries per materialitzar les determinacions del planejament en cada unitat d’actuació.
+**2.** D’acord amb les disposicions de l’[article 60 del RU](../../andorra/reglament-urbanistic/normes/03-titol-iii-el-planejament-urbanistic.md#art-60), els plans parcials desenvolupen i completen l’ordenació urbanística establerta en el POUP en les unitats d’actuació de sòl urbà no consolidat i de sòl urbanitzable i porten a terme les operacions de regularització de les finques i de distribució equitativa dels beneficis i càrregues del planejament entre els propietaris afectats que siguin necessàries per materialitzar les determinacions del planejament en cada unitat d’actuació.
 
 **3.** Així mateix, també podran tramitar-se plans parcials per desenvolupar i executar operacions de renovació urbana que el POUP assenyali a les unitats d’actuació de sòl urbà consolidat, promogudes pels propietaris.
 
@@ -175,7 +175,7 @@ El sòl no urbanitzable es regularà segons les disposicions dels articles 38 al
 
 **5.** En els àmbits limítrofs amb les zones exposades a riscos naturals s'inclouran les obres i mitjans de seguretat als que fa referència la legislació sectorial aplicable, que es consideraran com a despesa d'urbanització a càrrec dels subjectes que hagin d'assumir la de les obres d'urbanització.
 
-**6.** En virtut de les disposicions de l’article 114 de la LGOTU, i dels articles 62 i 63 del RU, l'execució d'un Pla parcial es pot fer en una sola actuació o bé en fases, mitjançant la presentació i l'aprovació de projectes d'urbanització.
+**6.** En virtut de les disposicions de l’[article 114 de la LGOTU](../../andorra/lgotu/normes/06-titol-vi-actuacio-urbanistica-i-posada-en-execucio-de-la-pla.md#art-114), i dels articles 62 i 63 del RU, l'execució d'un Pla parcial es pot fer en una sola actuació o bé en fases, mitjançant la presentació i l'aprovació de projectes d'urbanització.
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 18*
 
@@ -188,7 +188,7 @@ El sòl no urbanitzable es regularà segons les disposicions dels articles 38 al
 
 **3.** En tot cas, la formulació del Pla especial serà procedent quan tingui per objecte el desenvolupament del sistema general de comunicacions, d’espais lliures, d’equipaments, de proteccions de serveis i de subministraments col·lectius, en qualsevol tipus de sòl, promogut pel sector públic i d'acord a les disposicions dels articles del 115 al 118 de la LGOTU i dels articles 65 a 67 del RU.
 
-**4.** Quan de la no execució d'un Pla especial, per raó de dificultats de solució amb propietats particulars, es pugui derivar perjudici a la comunitat o a l'interès general, s'emprarà el procediment d'expropiació forçosa, de conformitat a l’article 125 de la LGOTU i a la Llei d'Expropiació.
+**4.** Quan de la no execució d'un Pla especial, per raó de dificultats de solució amb propietats particulars, es pugui derivar perjudici a la comunitat o a l'interès general, s'emprarà el procediment d'expropiació forçosa, de conformitat a l’[article 125 de la LGOTU](../../andorra/lgotu/normes/06-titol-vi-actuacio-urbanistica-i-posada-en-execucio-de-la-pla.md#art-125) i a la Llei d'Expropiació.
 
 **5.** Per raons d'importància, de dificultat o de complexitat, es poden acumular, estudiar i resoldre conjuntament un Pla parcial i un Pla especial.
 
@@ -230,7 +230,7 @@ El sòl no urbanitzable es regularà segons les disposicions dels articles 38 al
 <a id="art-17"></a>
 #### Article 17. Protecció d'edificis i elements d'interès
 
-**1.** Segons les disposicions de l’article 77 de la LGOTU, i de l’article 53.e del RU, el POUP incorpora el Catàleg comunal d’edificis, espais o elements d’interès històric, monumental, cultural o ambiental, amb la informació i la documentació especificada.
+**1.** Segons les disposicions de l’[article 77 de la LGOTU](../../andorra/lgotu/normes/04-titol-iv-instruments-d-ordenacio-dels-comuns.md#art-77), i de l’article 53.e del RU, el POUP incorpora el Catàleg comunal d’edificis, espais o elements d’interès històric, monumental, cultural o ambiental, amb la informació i la documentació especificada.
 
 **2.** Així mateix, es podran redactar i executar programes de Protecció per salvaguardar els paisatges, jardins i elements d'interès del territori, la protecció dels quals no quedi expressament consolidada pel POUP, d’acord a les disposicions dels articles 77 al 80 del RU.
 
@@ -300,7 +300,7 @@ L’execució de les unitats d’actuació s’ajustarà a les disposicions del 
 <a id="art-23"></a>
 #### Article 23. Transmissions de sòl de cessió obligatòria i gratuïta
 
-La reparcel·lació facilitarà la transmissió de sòls de cessió obligatòria a favor del Comú, i es produirà, d'acord amb allò previst en l’article 122 de la LGOTU.
+La reparcel·lació facilitarà la transmissió de sòls de cessió obligatòria a favor del Comú, i es produirà, d'acord amb allò previst en l’[article 122 de la LGOTU](../../andorra/lgotu/normes/06-titol-vi-actuacio-urbanistica-i-posada-en-execucio-de-la-pla.md#art-122).
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 22*
 
@@ -334,7 +334,7 @@ En la vigilància directiva o d'adequació del planejament als fins establerts, 
 
 **2.** El Comú i la Comissió Tècnica d'Urbanisme exerciran les potestats que a cadascú li corresponen, d'acord amb els articles 149 i 147 de la LGOTU respectivament, i adoptaran com a mesura preventiva la suspensió dels actes o la suspensió de les obres.
 
-**3.** Deure de conservació dels propietaris. Els propietaris d’edificis, instal·lacions i terrenys de tota mena tenen l’obligació de destinar-los efectivament als usos establerts en la planificació urbanística i a conservar-los i mantenir-los en les degudes condicions de salubritat, higiene i seguretat d’acord amb l’article 127 de la LGOTU.
+**3.** Deure de conservació dels propietaris. Els propietaris d’edificis, instal·lacions i terrenys de tota mena tenen l’obligació de destinar-los efectivament als usos establerts en la planificació urbanística i a conservar-los i mantenir-los en les degudes condicions de salubritat, higiene i seguretat d’acord amb l’[article 127 de la LGOTU](../../andorra/lgotu/normes/07-titol-vii-deures-d-us-i-conservacio-estat-de-ruina-i-edifica.md#art-127).
 
 **4.** Ordres d’execució. En cas que un propietari incomplís els deures de conservació i manteniment establerts a l’article anterior, el Comú podrà ordenar l’execució del treballs necessaris per al seu compliment. En el supòsit de que el propietari incomplís l’ordre d’execució els treballs podran ser executats subsidiàriament pel Comú amb càrrec al propietari infractor.
 
@@ -385,7 +385,7 @@ Està subjecta a llicència de parcel·lació, la segregació i/o l’agregació
 
 **2.** Les llicències d’enderroc i la documentació de la sol·licitud de la corresponent llicència s’ajustarà a les assenyalades en els articles 104 i 105 del RC.
 
-**3.** En el cas de voler computar els metres edificats com a sostre de substitució, d’acord amb l’article 33 de la LGOTU, caldrà acompanyar la sol·licitud d’un aixecament detallat de l’edifici a enderrocar que justifiqui la superfície edificada existent.
+**3.** En el cas de voler computar els metres edificats com a sostre de substitució, d’acord amb l’[article 33 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-33), caldrà acompanyar la sol·licitud d’un aixecament detallat de l’edifici a enderrocar que justifiqui la superfície edificada existent.
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 24*
 
@@ -483,11 +483,11 @@ d’actuació amb clau 7 en sòl urbanitzable.
 
 **1.** No es deixaran fer cap tipus de construccions en sòl no urbanitzable o computar part d’aquest per cap construcció, excepte en règim d’obres i actuacions provisionals la construcció de les instal·lacions pròpies de les activitats forestal, agrícola i ramadera (com granges, pletes, corrals, pallers, vivers i hivernacles) ; l’obertura de pistes d’esquí amb les infraestructures i els equipaments necessaris; l’agençament d’indrets per a excursions o per practicar-hi l’escalada, i l’habilitació d’instal·lacions esportives, refugis de muntanya i tots els equipaments tècnics destinats als serveis públics.
 
-**2.** El procediment d'autorització per a les actuacions i usos d'excepció en sòl no urbanitzable previstos a l’article 51 de la LGOTU, s'haurà d'ajustar als tràmits i als continguts, en cada cas, assenyalats en l’article 139 de la mateixa Llei, als articles 20 i 21 del RU i als articles 83 al 87 del RC.
+**2.** El procediment d'autorització per a les actuacions i usos d'excepció en sòl no urbanitzable previstos a l’[article 51 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-51), s'haurà d'ajustar als tràmits i als continguts, en cada cas, assenyalats en l’article 139 de la mateixa Llei, als articles 20 i 21 del RU i als articles 83 al 87 del RC.
 
 **3.** Aquest mateix procediment s'aplicarà en els sòls pendents d’aprovació de planejament derivat, segons les determinacions dels articles 27.2 i 30.2 de la LGOTU.
 
-**4.** Segons allò disposat en l’article 52 de la LGOTU i en l’article 18.3 del RU, no necessiten d'autorització, en els sòls no urbanitzables de tipus forestal, agrícola o ramader, la crema de vegetació i el desbrossament per aprofitar la llenya que no comporti tala d'arbres. La crema de vegetació s'ha d'ajustar a les condicions establertes en la reglamentació reguladora de la matèria.
+**4.** Segons allò disposat en l’[article 52 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-52) i en l’article 18.3 del RU, no necessiten d'autorització, en els sòls no urbanitzables de tipus forestal, agrícola o ramader, la crema de vegetació i el desbrossament per aprofitar la llenya que no comporti tala d'arbres. La crema de vegetació s'ha d'ajustar a les condicions establertes en la reglamentació reguladora de la matèria.
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 27*
 

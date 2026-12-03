@@ -16,7 +16,12 @@ Avisos:
 import json, os, re, sys
 
 NORMA = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..', 'norma'))
-PQS = sys.argv[1:] or sorted(d for d in os.listdir(NORMA) if os.path.isfile(os.path.join(NORMA, d, 'document.json')))
+def carpetes(norma):
+    """les carpetes amb document.json: norma/<parròquia>/ i norma/andorra/<llei>/"""
+    return sorted(os.path.relpath(dp, norma) for dp, _, fs in os.walk(norma) if 'document.json' in fs)
+
+
+PQS = sys.argv[1:] or carpetes(NORMA)
 errors, avisos = [], []
 
 for pq in PQS:

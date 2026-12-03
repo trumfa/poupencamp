@@ -1,0 +1,29 @@
+{
+  "parroquia": "Andorra (normativa general)",
+  "nom": "Reglament de construcció",
+  "pla": "RC",
+  "tipus": "reglament",
+  "versio": "Decret 449/2026, del 4-11-2026, d'aprovació del Reglament de construcció (Portal jurídic, consultat el 3-12-2026)",
+  "vigent_des_de": "2026-11-04",
+  "normes_pdf": "static/andorra/reglament-construccio.pdf",
+  "desfasament_pagines": 0,
+  "fonts": [
+    {
+      "id": "PJ-2026-12-03",
+      "titol": "Reglament de construcció: text consolidat del Portal jurídic del Principat d'Andorra",
+      "tipus": "text consolidat",
+      "url": "https://drive.google.com/file/d/1HvF78rCf71i2ut5VzFRhp8iYkZH8jzls/view",
+      "extracte_local": {
+        "fitxer": "static/andorra/reglament-construccio.pdf",
+        "sha256": "146a49d9d0b2a00f3329d240970cccff611332565aab65b78e3cf9a8a71a9233"
+      }
+    }
+  ],
+  "avis": "El text consolidat del Portal jurídic no té caràcter oficial: el que val és el publicat al BOPA.",
+  "dades": {
+    "articles": "articles.json"
+  },
+  "guions": {
+    "articles": "scripts/andorra/lleis.py"
+  }
+}

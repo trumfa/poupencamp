@@ -1,0 +1,29 @@
+{
+  "parroquia": "Andorra (normativa general)",
+  "nom": "Reglament d'urbanització",
+  "pla": "RURB",
+  "tipus": "reglament",
+  "versio": "Text refós sense caràcter oficial (Portal jurídic, consultat el 3-12-2026)",
+  "vigent_des_de": null,
+  "normes_pdf": "static/andorra/reglament-urbanitzacio.pdf",
+  "desfasament_pagines": 0,
+  "fonts": [
+    {
+      "id": "PJ-2026-12-03",
+      "titol": "Reglament d'urbanització: text consolidat del Portal jurídic del Principat d'Andorra",
+      "tipus": "text consolidat",
+      "url": "https://drive.google.com/file/d/1mDdo3l-YK4vM-YRuLSL-XaPDNsrF4f8Q/view",
+      "extracte_local": {
+        "fitxer": "static/andorra/reglament-urbanitzacio.pdf",
+        "sha256": "b1a551559022265b8402d97595b447966dfdf8400caaa5fb778d41857b126910"
+      }
+    }
+  ],
+  "avis": "El text consolidat del Portal jurídic no té caràcter oficial: el que val és el publicat al BOPA.",
+  "dades": {
+    "articles": "articles.json"
+  },
+  "guions": {
+    "articles": "scripts/andorra/lleis.py"
+  }
+}

@@ -177,6 +177,13 @@ Els **plànols** no són aquí:
   `correcció d'errades`.
 
 ### E. Normes generals (LGOTU, reglaments)
+- Font: el text consolidat del Portal jurídic del Principat d'Andorra (PDF), que es converteix amb
+  `scripts/andorra/lleis.py <id> FITXER.pdf`. Quan surti una modificació, es baixa el text consolidat nou i es compara
+  (procediment C): els articles que canvien passen a l'historial.
+- **Numeració i vigència de les remissions.** Un POUP cita la versió de la norma vigent quan es va aprovar. El
+  Reglament de construcció carregat és el del 2026 (Decret 449/2026, del 4-11-2026), i els POUP carregats són
+  anteriors: les seves remissions al RC són a la numeració del reglament anterior i **no s'enllacen**
+  (`LLEIS` a `scripts/norma/genera.py`). Quan un POUP posterior citi el nou RC, s'hi activa l'enllaç.
 - Van a `norma/andorra/<llei>/`, amb la mateixa estructura: `document.json` i `articles.json`.
 - Les remissions dels POUP («article 71 de la LGOTU») s'enllacen amb aquests articles.
 - Quan canvia una llei general:
@@ -232,4 +239,4 @@ Si una parròquia regula alguna cosa que no hi és, s'hi afegeix aquí el nom no
 | La Massana | 222 articles (2a revisió, **aprovació provisional, no vigent**) | 30 (73/148 paràmetres en planer) | 236 (OCR) | cadastre | plànols 07 al Drive, pendents |
 | Andorra la Vella | — | — | — | cadastre | |
 | Escaldes-Engordany, Sant Julià de Lòria | — | — | — | — | |
-| Normes generals | — | | | | LGOTU, Reglament urbanístic, Reglament de construcció: pendents |
+| Normes generals | LGOTU (184), Reglament urbanístic (132), Reglament d'urbanització (43), Reglament de construcció 2026 (148) | | | | text consolidat del Portal jurídic (sense caràcter oficial) |
