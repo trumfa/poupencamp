@@ -1,0 +1,37 @@
+{
+  "parroquia": "Canillo",
+  "nom": "Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC)",
+  "pla": "POUPC",
+  "versio": "Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026",
+  "vigent_des_de": "2026-04-01",
+  "normes_pdf": "static/canillo/normes.pdf",
+  "desfasament_pagines": 5,
+  "fonts": [
+    {
+      "id": "M05",
+      "titol": "Modificació 5 del POUPC, text refós (normes urbanístiques i fitxes de les unitats d'actuació)",
+      "tipus": "text refós",
+      "bopa": {
+        "num": "33",
+        "data": "2026-04-01"
+      },
+      "url": null,
+      "extracte_local": {
+        "fitxer": "static/canillo/normes.pdf",
+        "sha256": "9d347eb14abdb8bd3b6f1212ddf525655525ce3c551d269a076a11043d28be28",
+        "pagines_bopa": "14-129"
+      }
+    }
+  ],
+  "dades": {
+    "articles": "articles.json",
+    "claus": "claus.json (escrit a mà a partir dels articles de zona)",
+    "fitxes": "fitxes.json",
+    "planols": "data/canillo/ (recintes.geojson, georef.json, perimetres-manuals.json, encaix.json); imatges a static/canillo/planols/"
+  },
+  "guions": {
+    "articles": "scripts/canillo/normes.py",
+    "fitxes": "scripts/canillo/fitxes.py",
+    "actius": "scripts/canillo/actius.py"
+  }
+}

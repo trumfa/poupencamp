@@ -10,7 +10,7 @@ data/canillo/georef.json (full → O.7 → món), per a cada etiqueta d'unitat:
   2. s'omple la zona tancada que conté l'etiqueta i se'n treu el contorn;
   3. es compara la superfície amb la de la fitxa.
 
-    python scripts/canillo/perimetres.py M05.pdf data/canillo/fitxes.json data/canillo/recintes.geojson [--prova NOM...]
+    python scripts/canillo/perimetres.py M05.pdf norma/canillo/fitxes.json data/canillo/recintes.geojson [--prova NOM...]
 
 Cal  pip install pymupdf opencv-python-headless numpy pyproj shapely
 """

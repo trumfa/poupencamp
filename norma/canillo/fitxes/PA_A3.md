@@ -1,0 +1,37 @@
+---
+parroquia: canillo
+id: "PA_A3"
+generat: scripts/norma/genera.py (no editar a mà)
+---
+
+# PA-A3
+
+*Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC) · Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026*
+
+- **Classificació (codi)**: PA
+- **Volum**: IIIa
+- **Pàgines**: 186
+- **Títol original**: PA- A3
+- **Classificació**: SUC
+- **Superfície (m²)**: 2496.87
+
+## Apartats
+
+- **ÀMBIT**: Està situat dins del nucli urbà consolidat de l’Aldosa, limita a nord amb el SUNC A8 i a sud amb una peça de sòl urbà consolidat amb clau 4. Inclou una parcel·la de vial i dues edificacions, cap catalogada. La superfície de l’àmbit és de 2.496,87 m².
+- **OBJECTIUS**: La delimitació del present polígon d’actuació es realitza per fer efectiva la cessió del vial executat.
+- **CONDICIONS DE GESTIÓ**: Les parcel·les de sòl urbà consolidat compreses en aquest polígon d’actuació són de gestió directa pendents de completar les obres d’urbanització necessàries per obtenir la condició de solar. D’acord amb el que determina l’art.104 de la Modificació del Reglament Urbanístic per completar la urbanització és necessària l’aprovació del projecte d’urbanització i projecte de reparcel·lació física o econòmica.
+- **FACTORS AMBIENTALS**: Per al correcte desenvolupament dels Polígons d’Actuació caldrà tenir en compte les consideracions ambientals paleses a la “Diagnosi Ambiental del Pla d’Ordenació i Urbanisme Parroquial” incorporada a la Revisió del POUPC on s’analitzen i descriuen els diferents factors ambientals presents a la parròquia (elements naturals, botànics, faunístics, ecològics, paisatgístics, etc.), les seves singularitats, els nivells de protecció i, les propostes o directrius generals d’ordenació i planificació urbanística amb els objectius cabdals de conservació de la diversitat biològica i de sostenibilitat ambiental.
+- **RISCOS**: En referència als Riscos Geològics i d’Allaus que puguin afectar al Polígon d’Actuació es delimiten en la sèrie de plànols d’informació I.9
+- **HIDROGRAFIA**: No es té coneixement de cap riu i/o torrent que afecti la unitat. Es verificarà el pas de rius o torrents en el procés de desenvolupament de la Unitat d’Actuació, i es sol·licitarà, si escau, l’assenyalament dels límits d’edificació en els marges dels rius i torrents. Restarà sotmesa al que estableixen els articles 8, 92, 93 i 94 del Reglament de Construcció.
+
+
+## Condicions
+
+- **Sistema viari**: El vial es troba totalment executat i urbanitzat. Resta pendent fer efectiva la cessió.
+- **Cessió**: Es realitzarà mitjançant cessió econòmica. La superfície de terreny afectada per l’ampliació de sistema viari mitjançant la definició de les alineacions serà de cessió obligatòria i gratuïta al Comú.
+- **Condicions d’ordenació i de l’edificació**: L'edificació en aquesta unitat d'actuació es regularà segons Zona residencial. S'identifica en els plànols d'ordenació amb la clau 5.1.
+- **Condicions d’ús**: Es regularà segons els usos definits en la clau corresponent en les Normes Urbanístiques de la present modificació.
+
+- **Claus**: 4, 5.1
+- **Zona**: Zona residencial
+- **Pla parcial**: No

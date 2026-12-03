@@ -1,0 +1,57 @@
+{
+  "parroquia": "Ordino",
+  "nom": "Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP)",
+  "pla": "POUPO",
+  "versio": "Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)",
+  "vigent_des_de": "2026-02",
+  "normes_pdf": "static/ordino/normes.pdf",
+  "desfasament_pagines": 0,
+  "fonts": [
+    {
+      "id": "POUP2025-I",
+      "titol": "Volum I. Normes urbanístiques (amb la 1a modificació)",
+      "tipus": "normes",
+      "bopa": {
+        "num": null,
+        "data": "2026-02"
+      },
+      "url": "https://drive.google.com/file/d/1sVFr2zffQmoudYkNmcLRpULlblOC-zgt/view",
+      "extracte_local": {
+        "fitxer": "static/ordino/normes.pdf",
+        "sha256": "3ad95cd61839b3061efc960fa376051e9919b0f59c951d9d537b08c054caefae"
+      }
+    },
+    {
+      "id": "POUP2025-II",
+      "titol": "Volum II. Normes urbanístiques. Fitxes de les unitats d'actuació",
+      "tipus": "fitxes",
+      "bopa": {
+        "num": null,
+        "data": "2025-10"
+      },
+      "url": "https://drive.google.com/drive/folders/18Lba7ZmO10rImCJUP-WSWRLNX0ed7Rcd"
+    },
+    {
+      "id": "M01",
+      "titol": "1a modificació del POUP (substitueix les fitxes de les UA 14a i 14c)",
+      "tipus": "modificació",
+      "bopa": {
+        "num": null,
+        "data": "2026-02"
+      },
+      "url": "https://drive.google.com/drive/folders/18Lba7ZmO10rImCJUP-WSWRLNX0ed7Rcd"
+    }
+  ],
+  "dades": {
+    "articles": "articles.json",
+    "claus": "claus.json (scripts/ordino/claus.py, articles 105–121)",
+    "fitxes": "fitxes.json",
+    "planols": "data/ordino/ (recintes.geojson, georef.json, georef-fitxes.json); imatges a static/ordino/planols/"
+  },
+  "guions": {
+    "articles": "scripts/ordino/normes.py",
+    "claus": "scripts/ordino/claus.py",
+    "fitxes": "scripts/ordino/fitxes.py",
+    "actius": "scripts/ordino/actius.py"
+  }
+}

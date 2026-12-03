@@ -7,7 +7,7 @@
   en imatge (el plànol vectorial original pesa uns 3 MB per pàgina).
 - static/ordino/planols/ID.webp: el plànol de qualificació retallat al voltant de la unitat, que hi
   surt ressaltada amb el seu límit més gruixut.
-Llegeix data/ordino/fitxes.json (pàgines, plànol i el PDF d'on surt cada fitxa).
+Llegeix norma/ordino/fitxes.json (pàgines, plànol i el PDF d'on surt cada fitxa).
 """
 import json, os, sys, io
 import pymupdf
@@ -31,7 +31,7 @@ def retall(p):
     c = pymupdf.Rect(r.x0 - m, r.y0 - m, r.x1 + m, r.y1 + m) & p.rect
     return c
 
-fitxes = json.load(open('data/ordino/fitxes.json'))
+fitxes = json.load(open('norma/ordino/fitxes.json'))
 for f in fitxes:
     d = docs['MOD'] if f['origen'].startswith('1a modificació') and MOD else docs['POUP']
     if f['planol']:

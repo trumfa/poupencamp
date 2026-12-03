@@ -3,7 +3,7 @@
 (volum II, «Normes urbanístiques. Fitxes unitats d'actuació», aprovació definitiva, octubre 2025),
 amb la 1a modificació (febrer 2026), que substitueix algunes fitxes.
 
-    python scripts/ordino/fitxes.py VOLII.pdf [MODIFICACIO.pdf ...] > data/ordino/fitxes.json
+    python scripts/ordino/fitxes.py VOLII.pdf [MODIFICACIO.pdf ...] > norma/ordino/fitxes.json
 
 Cada fitxa és una pàgina de text (girada 90°) i, darrere, el plànol de qualificació amb la unitat
 ressaltada. El text es llegeix per posició: dues columnes, i a cada una etiquetes a l'esquerra i
