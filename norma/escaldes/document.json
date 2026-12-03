@@ -1,0 +1,103 @@
+{
+  "parroquia": "Escaldes-Engordany",
+  "nom": "Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió",
+  "pla": "POUPEE",
+  "versio": "Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols",
+  "vigent_des_de": "2018-07-18",
+  "normes_pdf": "static/escaldes/normes.pdf",
+  "desfasament_pagines": 0,
+  "fonts": [
+    {
+      "id": "REV1",
+      "titol": "Primera revisió del POUPEE: normes urbanístiques (document 04)",
+      "tipus": "normes",
+      "bopa": {
+        "num": "44",
+        "data": "2018-07-18"
+      },
+      "url": "https://drive.google.com/file/d/1Pcasq6VSE2gu9j4KlPnVni5Ll6tlkf67/view",
+      "extracte_local": {
+        "fitxer": "static/escaldes/normes.pdf",
+        "sha256": "8c151d3974005020bb05dc8fc68afbfed133567105e1e8cff62f7924e9b0f294"
+      }
+    },
+    {
+      "id": "M01",
+      "titol": "I modificació: fitxa UA-SUble-11 Étang Salé",
+      "tipus": "modificació",
+      "bopa": {
+        "num": null,
+        "data": "2019-02-26"
+      }
+    },
+    {
+      "id": "M02",
+      "titol": "II modificació: fitxes modificades per resolucions de la CTU (UA-SUble-02, 10, 45, UA-SUC-01)",
+      "tipus": "modificació",
+      "bopa": {
+        "num": null,
+        "data": "2019-02-04"
+      }
+    },
+    {
+      "id": "M03",
+      "titol": "III modificació: fitxes, articles 18, 24, 119, 121, 127 i 175, plànols O4.a–c i O.10",
+      "tipus": "modificació",
+      "bopa": {
+        "num": null,
+        "data": "2019-08-19"
+      }
+    },
+    {
+      "id": "M04",
+      "titol": "IV modificació (acord provisional): article 172",
+      "tipus": "modificació en tràmit",
+      "bopa": {
+        "num": null,
+        "data": "2019-08-19"
+      }
+    },
+    {
+      "id": "M05",
+      "titol": "V modificació (acord provisional): PA-06, PA-14, UA-SUC-1.x, articles 19, 117, 118, 119, 127 i 174",
+      "tipus": "modificació en tràmit",
+      "bopa": {
+        "num": null,
+        "data": "2019-08-19"
+      }
+    },
+    {
+      "id": "M06",
+      "titol": "VI modificació (acord provisional): article 124",
+      "tipus": "modificació en tràmit"
+    },
+    {
+      "id": "M07",
+      "titol": "VII modificació: plànols O.5, O.12 i O.10 (alineacions de vialitat)",
+      "tipus": "modificació",
+      "bopa": {
+        "num": null,
+        "data": "2022-06-08"
+      }
+    },
+    {
+      "id": "M08",
+      "titol": "VIII modificació: articles 19, 25, 118, 121 i 129; catàleg (Pont de la CG2)",
+      "tipus": "modificació",
+      "bopa": {
+        "num": null,
+        "data": "2023-03-20"
+      }
+    }
+  ],
+  "dades": {
+    "articles": "articles.json (consolidat: scripts/escaldes/modificacions.py sobre articles-2018.json)",
+    "seguiment": "modificacions.md",
+    "fitxes": "pendent (documents 03A–03D i modificacions I, II, III, V)",
+    "planols": "pendent (plànols d'ordenació 1–12 i modificacions III i VII)"
+  },
+  "guions": {
+    "articles": "scripts/escaldes/normes.py",
+    "consolidacio": "scripts/escaldes/modificacions.py"
+  }
+}
