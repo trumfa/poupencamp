@@ -1,0 +1,52 @@
+{
+ "PAU_F": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-03"
+ },
+ "PAU_L": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-03"
+ },
+ "PAU_N": {
+  "v": "malament",
+  "nota": "Manca el sistema de conexions i reduir la parcel·la",
+  "data": "2026-12-03"
+ },
+ "SUBLE_03B": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-03"
+ },
+ "SUBLE_26b": {
+  "v": "malament",
+  "nota": "manca una petita zona",
+  "data": "2026-12-03"
+ },
+ "SUBLE_36c": {
+  "v": "malament",
+  "nota": "una dels terenys és més allargat",
+  "data": "2026-12-03"
+ },
+ "SUBLE_50D": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-03"
+ },
+ "SUBLE_58b": {
+  "v": "malament",
+  "nota": "cal unir dos terrenys i un cercle sobra",
+  "data": "2026-12-03"
+ },
+ "SUNC_02C": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-03"
+ },
+ "SUNC_02D": {
+  "v": "malament",
+  "nota": "",
+  "data": "2026-12-03"
+ }
+}
