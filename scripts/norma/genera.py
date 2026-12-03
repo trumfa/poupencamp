@@ -243,13 +243,17 @@ def valor_md(v, nivell=0):
     return str(v)
 
 
-ETIQ = {'codi': 'Codi', 'sup': 'Superfície (m²)', 'pct': '%', 'nom': 'Nom', 'cls': 'Classificació (codi)', 'classificacio': 'Classificació', 'classe_text': 'Classificació',
+ETIQ = {'quart': 'Quart', 'urbanitzacio': 'Urbanització', 'proximitat_bic_epa': 'Proximitat BIC/EPA', 'conveni': 'Conveni amb el Comú',
+        'consideracions_mediambientals': 'Consideracions mediambientals', 'desenvolupament': 'Desenvolupament',
+        'cessio_obligatoria': 'Percentatge de cessió obligatòria', 'sistemes_m2': 'Sistemes (m²)', 'zones_m2': 'Zones (m²)',
+        'total_sistemes_m2': 'Total sistemes (m²)', 'total_zones_m2': 'Total zones (m²)', 'text': 'Determinacions',
+        'pagina': 'Pàgina', 'font': 'Document', '_revisar': 'A revisar (lectura automàtica)', 'codi': 'Codi', 'sup': 'Superfície (m²)', 'pct': '%', 'nom': 'Nom', 'cls': 'Classificació (codi)', 'classificacio': 'Classificació', 'classe_text': 'Classificació',
         'superficie_m2': 'Superfície (m²)', 'claus': 'Claus', 'zona_text': 'Zona', 'pla_parcial': 'Pla parcial',
         'proteccio': 'Protecció', 'condicions': 'Condicions', 'apartats': 'Apartats', 'descripcio': 'Descripció',
         'objectius': 'Objectius', 'ambit_territorial': 'Àmbit territorial', 'parametres': 'Paràmetres', 'taula': 'Sistemes i zones',
         'totals': 'Totals', 'seccions': 'Altres determinacions', 'habitat': 'Habitatge', 'origen': 'Document d\'origen',
         'pagines': 'Pàgines', 'titol_original': 'Títol original', 'vol': 'Volum', 'codi': 'Codi', 'capcalera': 'Capçalera'}
-TREU = {'id', 'planol', 'bopa'}
+TREU = {'id', 'planol', 'bopa', 'quadra'}
 
 
 def fitxes(pq, doc, fx):

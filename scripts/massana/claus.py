@@ -100,6 +100,46 @@ for a in A:
             if (k in ks or k.split()[0] in ks) and not any(v['p'] == 'Usos' and v['a'] == f'Article {a["n"]}' for v in claus[k]['valors']):
                 claus[k]['valors'].append({'p': 'Usos', 'a': f'Article {a["n"]}', 'no': a['text'][:2500]})
 
+# versió planera automàtica, només per als paràmetres numèrics que segueixen un patró clar (la resta, a mà)
+NUM = r'(\d+(?:,\d+)?)'
+def planer(p, no):
+    t = no.replace('m2', 'm²')
+    m = None
+    if p == "Índex d'edificabilitat" and (m := re.search(NUM + r'\s*m²\s*sostre\s*/\s*m²\s*sòl', t)):
+        x = f"Es poden construir {m.group(1)} m² de sostre per cada m² de parcel·la neta"
+        if (mx := re.search(r'màxim de ([\d.]+)\s*m²\s*sostre', t)):
+            x += f", amb un màxim de {mx.group(1)} m² per parcel·la"
+        return x + '.'
+    if p == 'Alçades reguladores (nombre de plantes)' and (m := re.search(r'(pb\s*\+\s*\d)\s*\((\d)p\)', t, re.I)):
+        return f"Com a màxim {m.group(2)} plantes sobre rasant ({m.group(1).upper().replace(' ', '')}), si els plànols d'ordenació no diuen una altra cosa."
+    if p == 'Alçada màxima' and (m := re.search(r'serà de ' + NUM + r' metres', t)):
+        x = f"L'edifici pot fer com a màxim {m.group(1)} m d'alçada"
+        if (mc := re.search(r'per sobre dels ' + NUM + r' metres de la cota natural', t)):
+            x += f", i el carener no pot quedar a més de {mc.group(1)} m per sobre del terreny natural en cap punt"
+        return x + '.'
+    if p == 'Ocupació màxima de la parcel·la' and (m := re.search(r'(?:serà|és)(?: el| del| de)?\s*' + NUM + r'\s*%', t)):
+        return f"L'edifici pot ocupar com a màxim el {m.group(1)}% de la parcel·la."
+    if p == 'Ocupació màxima de la parcel·la' and (m := re.search(r'màxim, de ' + NUM + r'\s*m²', t)):
+        return f"L'edifici pot ocupar com a màxim {m.group(1)} m² de la parcel·la."
+    if p == 'Planta soterrani' and re.search(r'(100\s*%|tota la parcel)', t) and not re.search(r'màxima en planta soterrani', t):
+        return "El soterrani pot ocupar tota la parcel·la" + (" (amb 0,50 m de terra a sobre on hi ha d'haver jardí)." if '0,50' in t else '.')
+    if p == 'Separacions a veïns' and (m := re.search(r'(?:mínim,?|mínima[^.]{0,40}serà de)\s*' + NUM + r'\s*metres', t)):
+        return f"L'edifici s'ha de separar com a mínim {m.group(1)} m de les parcel·les veïnes."
+    if p == 'Front mínim de parcel·la' and (m := re.search(r'com a mínim de ' + NUM + r' metres', t)):
+        x = f"Les parcel·les noves han de tenir com a mínim {m.group(1)} m de façana al vial d'accés"
+        if (m2 := re.search(r'excepte l.unihabitatge[^.]*?serà de ' + NUM + r' metres', t)):
+            x += f" ({m2.group(1)} m per a unihabitatges i plurifamiliars de baixa densitat)"
+        return x + '.'
+    if p == 'Parcel·la mínima' and (m := re.search(r'superfície mínima[^.]{0,40}(?:és|ha de ser) de ' + NUM + r'\s*m²', t)):
+        return f"Les parcel·les noves han de fer com a mínim {m.group(1)} m²."
+    return None
+
+for c in claus.values():
+    for v in c['valors']:
+        x = planer(v['p'], v['no'])
+        if x:
+            v['pl'] = x
+
 # la versió planera feta a mà es conserva
 for k, c in claus.items():
     pl = {(v['p'], v['a']): v.get('pl') for v in (vell.get(k) or {}).get('valors', []) if v.get('pl')}

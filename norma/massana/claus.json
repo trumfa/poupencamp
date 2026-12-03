@@ -25,7 +25,8 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 100",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 3,0 m2 sostre / m2 sòl."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 3,0 m2 sostre / m2 sòl.",
+     "pl": "Es poden construir 3,0 m² de sostre per cada m² de parcel·la neta."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -35,12 +36,14 @@
     {
      "p": "Alçada màxima",
      "a": "Article 100",
-     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt, no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt, o el vial en el punt en què arrenquen, excepte les caixes d’ascensor (quedant exclosos el muntacàrregues i el muntacotxes) i elements generadors d’energies renovables que podran excedir fins a 1,50 metres l’alçada màxima, depenent de l’informe favorable del Departament de Govern competent."
+     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt, no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt, o el vial en el punt en què arrenquen, excepte les caixes d’ascensor (quedant exclosos el muntacàrregues i el muntacotxes) i elements generadors d’energies renovables que podran excedir fins a 1,50 metres l’alçada màxima, depenent de l’informe favorable del Departament de Govern competent.",
+     "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 100",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+2 (3p) o el que s’indiqui en els plànols d’ordenació."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+2 (3p) o el que s’indiqui en els plànols d’ordenació.",
+     "pl": "Com a màxim 3 plantes sobre rasant (PB+2), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
      "p": "Cobertes",
@@ -60,7 +63,8 @@
     {
      "p": "Planta soterrani",
      "a": "Article 100",
-     "no": "Soterranis. S’admet l’ocupació de tota la parcel·la en plantes soterrani."
+     "no": "Soterranis. S’admet l’ocupació de tota la parcel·la en plantes soterrani.",
+     "pl": "El soterrani pot ocupar tota la parcel·la."
     },
     {
      "p": "Aparcament",
@@ -78,7 +82,8 @@
     {
      "p": "Planta soterrani",
      "a": "Article 102",
-     "no": "Soterranis. Es poden construir plantes soterrani en el 100 % de la superfície de la parcel·la, sempre que existeixin 0,50 m de terra per sobre, en les zones que han d’anar enjardinades."
+     "no": "Soterranis. Es poden construir plantes soterrani en el 100 % de la superfície de la parcel·la, sempre que existeixin 0,50 m de terra per sobre, en les zones que han d’anar enjardinades.",
+     "pl": "El soterrani pot ocupar tota la parcel·la (amb 0,50 m de terra a sobre on hi ha d'haver jardí)."
     },
     {
      "p": "Espais lliures",
@@ -88,7 +93,8 @@
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 102",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+2 (3p) o el que s’indiqui en els plànols d’ordenació."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+2 (3p) o el que s’indiqui en els plànols d’ordenació.",
+     "pl": "Com a màxim 3 plantes sobre rasant (PB+2), si els plànols d'ordenació no diuen una altra cosa."
     }
    ]
   },
@@ -101,7 +107,8 @@
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 104",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+2 (3p) o el que s’indiqui en els plànols d’ordenació. Les façanes inserides, en part, en el terreny natural, i per tant parcialment aparents (en especial façanes nord) no han de complir aquesta regla. només pel que fa a composició i acabats exteriors i en cap cas pel que fa a volum i ocupacióque inclogui altres materials o tractaments (arrebossats i pintats, fusta, metalls nobles, ferro ...) i que suposin clarament un valor qualitatiu afegit substancial per al conjunt. En tot cas l’expressió arquitectònica ha de ser sòbria i elemental i s’ha d’allunyar de la retòrica o de la fàbula."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+2 (3p) o el que s’indiqui en els plànols d’ordenació. Les façanes inserides, en part, en el terreny natural, i per tant parcialment aparents (en especial façanes nord) no han de complir aquesta regla. només pel que fa a composició i acabats exteriors i en cap cas pel que fa a volum i ocupacióque inclogui altres materials o tractaments (arrebossats i pintats, fusta, metalls nobles, ferro ...) i que suposin clarament un valor qualitatiu afegit substancial per al conjunt. En tot cas l’expressió arquitectònica ha de ser sòbria i elemental i s’ha d’allunyar de la retòrica o de la fàbula.",
+     "pl": "Com a màxim 3 plantes sobre rasant (PB+2), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
      "p": "Usos",
@@ -119,7 +126,8 @@
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 108",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+4 (5p), o el que s’indiqui en els plànols d’ordenació."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+4 (5p), o el que s’indiqui en els plànols d’ordenació.",
+     "pl": "Com a màxim 5 plantes sobre rasant (PB+4), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
      "p": "Alçada de les plantes",
@@ -152,17 +160,20 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 110",
-     "no": "Edificabilitat. L’índex d’edificabilitat net és de 2,5 m² sostre/ m² sòl."
+     "no": "Edificabilitat. L’índex d’edificabilitat net és de 2,5 m² sostre/ m² sòl.",
+     "pl": "Es poden construir 2,5 m² de sostre per cada m² de parcel·la neta."
     },
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 110",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+4 (5p), o el que s’indiqui en els plànols d’ordenació."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+4 (5p), o el que s’indiqui en els plànols d’ordenació.",
+     "pl": "Com a màxim 5 plantes sobre rasant (PB+4), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
      "p": "Separacions a veïns",
      "a": "Article 110",
-     "no": "Separacions. L’edificació ha de separar-se, com a mínim, 3 metres dels límits de la parcel·la veïna."
+     "no": "Separacions. L’edificació ha de separar-se, com a mínim, 3 metres dels límits de la parcel·la veïna.",
+     "pl": "L'edifici s'ha de separar com a mínim 3 m de les parcel·les veïnes."
     },
     {
      "p": "Composició i acabats de façanes",
@@ -203,12 +214,14 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 115",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 2,5 m2 sostre / m2 sòl."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 2,5 m2 sostre / m2 sòl.",
+     "pl": "Es poden construir 2,5 m² de sostre per cada m² de parcel·la neta."
     },
     {
      "p": "Parcel·la mínima",
      "a": "Article 115",
-     "no": "Parcel·lació. La superfície mínima de la parcel·la de nova creació és de 300 m2. L’amplada de la façana al vial d’accés de la parcel·la de nova creació, ha de ser com a mínim de 15 metres. Les parcel·les existents abans de l’entrada en vigor del present Pla podran ser construïdes, encara que no compleixin la superfície i l’amplada mínima, en els següents supòsits: En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. En cas de parcel·lacions posteriors podran ser edificades sempre que hagin obtingut llicència de parcel·lació."
+     "no": "Parcel·lació. La superfície mínima de la parcel·la de nova creació és de 300 m2. L’amplada de la façana al vial d’accés de la parcel·la de nova creació, ha de ser com a mínim de 15 metres. Les parcel·les existents abans de l’entrada en vigor del present Pla podran ser construïdes, encara que no compleixin la superfície i l’amplada mínima, en els següents supòsits: En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. En cas de parcel·lacions posteriors podran ser edificades sempre que hagin obtingut llicència de parcel·lació.",
+     "pl": "Les parcel·les noves han de fer com a mínim 300 m²."
     },
     {
      "p": "Unitats d'edificació",
@@ -218,27 +231,32 @@
     {
      "p": "Separacions a veïns",
      "a": "Article 115",
-     "no": "Separacions. L’edificació ha de separar-se, com a mínim, 3 metres dels límits amb les parcel·les veïnes, però pot coincidir la seva façana amb l’alineació del vial al qual dóna front."
+     "no": "Separacions. L’edificació ha de separar-se, com a mínim, 3 metres dels límits amb les parcel·les veïnes, però pot coincidir la seva façana amb l’alineació del vial al qual dóna front.",
+     "pl": "L'edifici s'ha de separar com a mínim 3 m de les parcel·les veïnes."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
      "a": "Article 115",
-     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà el 50% de la seva superfície."
+     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà el 50% de la seva superfície.",
+     "pl": "L'edifici pot ocupar com a màxim el 50% de la parcel·la."
     },
     {
      "p": "Alçada màxima",
      "a": "Article 115",
-     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 13,85 metres. Si l’edificació es troba per sota d’un vial, l’alçada màxima es prendrà a partir del terreny natural o modificat. Per a determinar la rasant que ha de prendre’s com a referència per amidar l’alçada de l’edificació, s’utilitzaran les mateixes regles que en el sistema d’ordenació per alineacions de carrer, sempre que la façana es trobi alineada a vial. En qualsevol cas, quan l’alçada màxima és de 13,85 metres, l’alçada del carener de les cobertes en cada punt no pot situar-se per sobre de 16,25 metres de la cota natural del terreny en el mateix punt."
+     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 13,85 metres. Si l’edificació es troba per sota d’un vial, l’alçada màxima es prendrà a partir del terreny natural o modificat. Per a determinar la rasant que ha de prendre’s com a referència per amidar l’alçada de l’edificació, s’utilitzaran les mateixes regles que en el sistema d’ordenació per alineacions de carrer, sempre que la façana es trobi alineada a vial. En qualsevol cas, quan l’alçada màxima és de 13,85 metres, l’alçada del carener de les cobertes en cada punt no pot situar-se per sobre de 16,25 metres de la cota natural del terreny en el mateix punt.",
+     "pl": "L'edifici pot fer com a màxim 13,85 m d'alçada."
     },
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 115",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+3 (4p), o el que s’indiqui en els plànols d’ordenació."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+3 (4p), o el que s’indiqui en els plànols d’ordenació.",
+     "pl": "Com a màxim 4 plantes sobre rasant (PB+3), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
      "p": "Planta soterrani",
      "a": "Article 115",
-     "no": "Soterranis. Es poden construir plantes soterrani en el 100% de la superfície de la parcel·la. La part del soterrani que es trobi per sota de la projecció als efectes de l’enjardinament i no estigui pavimentada, haurà de tenir un gruix de 0,50 metres de terra."
+     "no": "Soterranis. Es poden construir plantes soterrani en el 100% de la superfície de la parcel·la. La part del soterrani que es trobi per sota de la projecció als efectes de l’enjardinament i no estigui pavimentada, haurà de tenir un gruix de 0,50 metres de terra.",
+     "pl": "El soterrani pot ocupar tota la parcel·la (amb 0,50 m de terra a sobre on hi ha d'haver jardí)."
     },
     {
      "p": "Espais lliures",
@@ -261,17 +279,20 @@
     {
      "p": "Parcel·la mínima",
      "a": "Article 118",
-     "no": "Parcel·lació. La superfície mínima de tota parcel·la de nova creació ha de ser de 450 m2. Les parcel·les existents abans de l’entrada en vigor del present Pla podran ser construïdes, encara que no compleixin la superfície mínima, en els següents supòsits: En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. En cas de parcel·lacions posteriors podran ser edificades sempre que hagin obtingut llicència de parcel·lació."
+     "no": "Parcel·lació. La superfície mínima de tota parcel·la de nova creació ha de ser de 450 m2. Les parcel·les existents abans de l’entrada en vigor del present Pla podran ser construïdes, encara que no compleixin la superfície mínima, en els següents supòsits: En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. En cas de parcel·lacions posteriors podran ser edificades sempre que hagin obtingut llicència de parcel·lació.",
+     "pl": "Les parcel·les noves han de fer com a mínim 450 m²."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
      "a": "Article 118",
-     "no": "Ocupació de la parcel·la. L’ocupació màxima en planta és del 50% de la parcel·la neta."
+     "no": "Ocupació de la parcel·la. L’ocupació màxima en planta és del 50% de la parcel·la neta.",
+     "pl": "L'edifici pot ocupar com a màxim el 50% de la parcel·la."
     },
     {
      "p": "Planta soterrani",
      "a": "Article 118",
-     "no": "Soterranis. Es poden construir plantes soterrani en el 100% de la superfície de la parcel.la."
+     "no": "Soterranis. Es poden construir plantes soterrani en el 100% de la superfície de la parcel.la.",
+     "pl": "El soterrani pot ocupar tota la parcel·la."
     },
     {
      "p": "Espais lliures",
@@ -281,7 +302,8 @@
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 118",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+3 (4p) o el que s’indiqui en els plànols d’ordenació."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+3 (4p) o el que s’indiqui en els plànols d’ordenació.",
+     "pl": "Com a màxim 4 plantes sobre rasant (PB+3), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
      "p": "Usos",
@@ -304,27 +326,32 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 121",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,8 m2 sostre / m2 sòl. Unihabitatge: La superfície mínima de la parcel·la de nova creació és de 400 m², amb una densitat màxima de 1 habitatge per parcel·la, la separació mínima de la parcel·la a veïns serà 3 metres. Les parcel·les existents amb anterioritat a l’entrada en vigor de la present revisió del POUP, podran ésser destinades a l’esmentat ús, encara que no disposin de la superfície i l’amplada mínima, en els supòsits següents: En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. En cas de parcel·lacions posteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació sempre que hagin obtingut llicència de parcel·lació. Plurifamiliar de baixa densitat: la parcel·la pot ser de 500 m² o de 750 m². o Si la superfície de la parcel·la és igual o superior a 500 m² i inferior a 750 m² es permet una densitat màxima de 2 habitatges, que es podran disposar adossats o en un mateix edifici. La separació mínima a veïns serà de 3 metres. o Si la superfície de la parcel·la és igual o superior a 750 m² es permet una densitat màxima de 2 habitatges, que es podran disposar aïllats, adossats o en un mateix edifici. La separació mínima de la parcel·la a veïns serà de 3 metres. o En cas d’habitatges adossats, cada unitat haurà de tenir una amplada mínima de 6,00 metres. Hoteler, residencial i aparcament: La superfície mínima de parcel·la per a aquest ús és de 750m2, la separació mínima de la parcel·la a veïns serà 6 metres."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,8 m2 sostre / m2 sòl. Unihabitatge: La superfície mínima de la parcel·la de nova creació és de 400 m², amb una densitat màxima de 1 habitatge per parcel·la, la separació mínima de la parcel·la a veïns serà 3 metres. Les parcel·les existents amb anterioritat a l’entrada en vigor de la present revisió del POUP, podran ésser destinades a l’esmentat ús, encara que no disposin de la superfície i l’amplada mínima, en els supòsits següents: En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. En cas de parcel·lacions posteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació sempre que hagin obtingut llicència de parcel·lació. Plurifamiliar de baixa densitat: la parcel·la pot ser de 500 m² o de 750 m². o Si la superfície de la parcel·la és igual o superior a 500 m² i inferior a 750 m² es permet una densitat màxima de 2 habitatges, que es podran disposar adossats o en un mateix edifici. La separació mínima a veïns serà de 3 metres. o Si la superfície de la parcel·la és igual o superior a 750 m² es permet una densitat màxima de 2 habitatges, que es podran disposar aïllats, adossats o en un mateix edifici. La separació mínima de la parcel·la a veïns serà de 3 metres. o En cas d’habitatges adossats, cada unitat haurà de tenir una amplada mínima de 6,00 metres. Hoteler, residencial i aparcament: La superfície mínima de parcel·la per a aquest ús és de 750m2, la separació mínima de la parcel·la a veïns serà 6 metres.",
+     "pl": "Es poden construir 0,8 m² de sostre per cada m² de parcel·la neta."
     },
     {
      "p": "Front mínim de parcel·la",
      "a": "Article 121",
-     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, ha de ser com a mínim de 30 metres per a tots els usos admesos a la zona excepte l’unihabitatge i el plurifamiliar de baixa densitat que serà de 15 metres. S’exceptuen els vials d’accés rodat privat de nova planta que abasteixen com a màxim a tres habitatges unifamiliars, en els quals l’amplada de la parcel·la és lliure."
+     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, ha de ser com a mínim de 30 metres per a tots els usos admesos a la zona excepte l’unihabitatge i el plurifamiliar de baixa densitat que serà de 15 metres. S’exceptuen els vials d’accés rodat privat de nova planta que abasteixen com a màxim a tres habitatges unifamiliars, en els quals l’amplada de la parcel·la és lliure.",
+     "pl": "Les parcel·les noves han de tenir com a mínim 30 m de façana al vial d'accés (15 m per a unihabitatges i plurifamiliars de baixa densitat)."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
      "a": "Article 121",
-     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació és del 33% de la seva superfície."
+     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació és del 33% de la seva superfície.",
+     "pl": "L'edifici pot ocupar com a màxim el 33% de la parcel·la."
     },
     {
      "p": "Alçada màxima",
      "a": "Article 121",
-     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 13,85 metres, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt, no pot situarse per sobre dels 15,85 metres de la cota natural del terreny en el mateix punt."
+     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 13,85 metres, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt, no pot situarse per sobre dels 15,85 metres de la cota natural del terreny en el mateix punt.",
+     "pl": "L'edifici pot fer com a màxim 13,85 m d'alçada, i el carener no pot quedar a més de 15,85 m per sobre del terreny natural en cap punt."
     },
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 121",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+3 (4p) o el que s’indiqui en els plànols d’ordenació."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+3 (4p) o el que s’indiqui en els plànols d’ordenació.",
+     "pl": "Com a màxim 4 plantes sobre rasant (PB+3), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
      "p": "Espais lliures",
@@ -357,17 +384,20 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 124",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,8 m2 sostre / m2 sòl."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,8 m2 sostre / m2 sòl.",
+     "pl": "Es poden construir 0,8 m² de sostre per cada m² de parcel·la neta."
     },
     {
      "p": "Alçada màxima",
      "a": "Article 124",
-     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt, no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt. Les caixes dels ascensors, per facilitar-ne l’accessibilitat als edificis, podran excedir fins a 1,50 metres l’alçada màxima, així com els elements generadors d’energies renovables. Unihabitatge: La superfície mínima de la parcel·la de nova creació és de 400 m², amb una densitat màxima de 1 habitatge per parcel·la, la separació mínima de la parcel·la a veïns serà 3 metres. Les parcel·les existents amb anterioritat a l’entrada en vigor de la present revisió del POUP, podran ésser destinades a l’esmentat ús, encara que no disposin de la superfície i l’amplada mínima, en els següents supòsits: En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. En cas de parcel·lacions posteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació sempre que hagin obtingut llicència de parcel·lació. Plurifamiliar de baixa densitat: o Si la superfície de la parcel·la és igual o superior a 500 m² i inferior a 750 m² es permet una densitat màxima de 2 habitatges, que es podran disposar adossats o en un mateix edifici. La separació mínima a veïns serà de 3 metres. o Si la superfície de la parcel·la és igual o superior a 750 m² es permet una densitat màxima de 2 habitatges, que es podran disposar aïllats, adossats o en un mateix edifici. La separació mínima de la parcel·la a veïns serà de 3 metres. o En cas d’habitatges adossats, cada unitat haurà de tenir una amplada mínima de 6,00 metres. En les parcel·les amb una superfície superior a 5.000 m², es permet la construcció d’un habitatge addicional als existent amb anterioritat a l’entrada en vigor d’aquesta normativa, sempre que l’edificabilitat global de la parcel·la no superi l’índex d’edificabilitat neta de 0,6 m²st/m²sòl. Hoteler, residencial i aparcament: La superfície mínima de parcel·la per a aquest ús és de 750m2, la separació mínima de la parcel·la a veïns serà de 6 metres."
+     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt, no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt. Les caixes dels ascensors, per facilitar-ne l’accessibilitat als edificis, podran excedir fins a 1,50 metres l’alçada màxima, així com els elements generadors d’energies renovables. Unihabitatge: La superfície mínima de la parcel·la de nova creació és de 400 m², amb una densitat màxima de 1 habitatge per parcel·la, la separació mínima de la parcel·la a veïns serà 3 metres. Les parcel·les existents amb anterioritat a l’entrada en vigor de la present revisió del POUP, podran ésser destinades a l’esmentat ús, encara que no disposin de la superfície i l’amplada mínima, en els següents supòsits: En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. En cas de parcel·lacions posteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació sempre que hagin obtingut llicència de parcel·lació. Plurifamiliar de baixa densitat: o Si la superfície de la parcel·la és igual o superior a 500 m² i inferior a 750 m² es permet una densitat màxima de 2 habitatges, que es podran disposar adossats o en un mateix edifici. La separació mínima a veïns serà de 3 metres. o Si la superfície de la parcel·la és igual o superior a 750 m² es permet una densitat màxima de 2 habitatges, que es podran disposar aïllats, adossats o en un mateix edifici. La separació mínima de la parcel·la a veïns serà de 3 metres. o En cas d’habitatges adossats, cada unitat haurà de tenir una amplada mínima de 6,00 metres. En les parcel·les amb una superfície superior a 5.000 m², es permet la construcció d’un habitatge addicional als existent amb anterioritat a l’entrada en vigor d’aquesta normativa, sempre que l’edificabilitat global de la parcel·la no superi l’índex d’edificabilitat neta de 0,6 m²st/m²sòl. Hoteler, residencial i aparcament: La superfície mínima de parcel·la per a aquest ús és de 750m2, la separació mínima de la parcel·la a veïns serà de 6 metres.",
+     "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
      "p": "Front mínim de parcel·la",
      "a": "Article 124",
-     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 30 metres per a tots els usos admesos a la zona excepte l’unihabitatge i el plurifamiliar de baixa densitat que serà de 15 metres."
+     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 30 metres per a tots els usos admesos a la zona excepte l’unihabitatge i el plurifamiliar de baixa densitat que serà de 15 metres.",
+     "pl": "Les parcel·les noves han de tenir com a mínim 30 m de façana al vial d'accés (15 m per a unihabitatges i plurifamiliars de baixa densitat)."
     },
     {
      "p": "Espais lliures",
@@ -377,7 +407,8 @@
     {
      "p": "Ocupació màxima de la parcel·la",
      "a": "Article 124",
-     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà el 33% de la seva superfície."
+     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà el 33% de la seva superfície.",
+     "pl": "L'edifici pot ocupar com a màxim el 33% de la parcel·la."
     },
     {
      "p": "Composició i acabats de façanes",
@@ -400,7 +431,8 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 126",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,8 m2 sostre / m2 sòl. Unihabitatge: La superfície mínima de la parcel·la de nova creació és de 1.500 m², amb una densitat màxima de 1 habitatge per parcel·la, la separació mínima de la parcel·la a veïns serà 3 metres. Les parcel·les existents abans de l’entrada en vigor del present Pla podran ser destinades a l’esmentat ús, encara que no compleixin la superfície i l’amplada mínima, en els següents supòsits: En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. En cas de parcel·lacions posteriors podran ser edificades sempre que hagin obtingut llicència de parcel·lació. Hoteler, residencial i aparcament: La superfície mínima de parcel·la de nova creació és de"
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,8 m2 sostre / m2 sòl. Unihabitatge: La superfície mínima de la parcel·la de nova creació és de 1.500 m², amb una densitat màxima de 1 habitatge per parcel·la, la separació mínima de la parcel·la a veïns serà 3 metres. Les parcel·les existents abans de l’entrada en vigor del present Pla podran ser destinades a l’esmentat ús, encara que no compleixin la superfície i l’amplada mínima, en els següents supòsits: En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. En cas de parcel·lacions posteriors podran ser edificades sempre que hagin obtingut llicència de parcel·lació. Hoteler, residencial i aparcament: La superfície mínima de parcel·la de nova creació és de",
+     "pl": "Es poden construir 0,8 m² de sostre per cada m² de parcel·la neta."
     },
     {
      "p": "Usos",
@@ -418,7 +450,8 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 128",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,8 m2 sostre / m2 sòl. Unihabitatge: La superfície mínima de la parcel·la de nova creació és de 750 m², amb una densitat màxima de 1 habitatge per parcel·la, la separació mínima de la parcel·la a veïns serà 3 metres. Les parcel·les existents abans de l’entrada en vigor del present Pla podran ser destinades a l’esmentat ús, encara que no compleixin la superfície i l’amplada mínima, en els següents supòsits: En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. En cas de parcel·lacions posteriors podran ser edificades sempre que hagin obtingut llicència de parcel·lació. Hoteler, residencial i aparcament: La superfície mínima de parcel·la de nova creació és de 750m2, la separació mínima de la parcel·la a veïns serà 6 metres."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,8 m2 sostre / m2 sòl. Unihabitatge: La superfície mínima de la parcel·la de nova creació és de 750 m², amb una densitat màxima de 1 habitatge per parcel·la, la separació mínima de la parcel·la a veïns serà 3 metres. Les parcel·les existents abans de l’entrada en vigor del present Pla podran ser destinades a l’esmentat ús, encara que no compleixin la superfície i l’amplada mínima, en els següents supòsits: En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. En cas de parcel·lacions posteriors podran ser edificades sempre que hagin obtingut llicència de parcel·lació. Hoteler, residencial i aparcament: La superfície mínima de parcel·la de nova creació és de 750m2, la separació mínima de la parcel·la a veïns serà 6 metres.",
+     "pl": "Es poden construir 0,8 m² de sostre per cada m² de parcel·la neta."
     },
     {
      "p": "Usos",
@@ -436,12 +469,14 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 130",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,8 m2 sostre / m2 sòl."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,8 m2 sostre / m2 sòl.",
+     "pl": "Es poden construir 0,8 m² de sostre per cada m² de parcel·la neta."
     },
     {
      "p": "Parcel·la mínima",
      "a": "Article 130",
-     "no": "Parcel·lació. La superfície mínima de la parcel·la de nova creació és de 1500 m2."
+     "no": "Parcel·lació. La superfície mínima de la parcel·la de nova creació és de 1500 m2.",
+     "pl": "Les parcel·les noves han de fer com a mínim 1500 m²."
     },
     {
      "p": "Usos",
@@ -464,27 +499,32 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 133",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,8 m²sostre/m²sòl, amb un màxim de 640m²sostre per parcel·la."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,8 m²sostre/m²sòl, amb un màxim de 640m²sostre per parcel·la.",
+     "pl": "Es poden construir 0,8 m² de sostre per cada m² de parcel·la neta, amb un màxim de 640 m² per parcel·la."
     },
     {
      "p": "Alçada màxima",
      "a": "Article 133",
-     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt."
+     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt.",
+     "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 133",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+2 (3p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 800 m², amb una densitat màxima d’1 habitatge per parcel·la."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+2 (3p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 800 m², amb una densitat màxima d’1 habitatge per parcel·la.",
+     "pl": "Com a màxim 3 plantes sobre rasant (PB+2), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
      "p": "Separacions a veïns",
      "a": "Article 133",
-     "no": "Separacions a llindes. La separació mínima de l’edificació a veïns serà de 4 metres."
+     "no": "Separacions a llindes. La separació mínima de l’edificació a veïns serà de 4 metres.",
+     "pl": "L'edifici s'ha de separar com a mínim 4 m de les parcel·les veïnes."
     },
     {
      "p": "Front mínim de parcel·la",
      "a": "Article 133",
-     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 15 metres per a tots els usos admesos a la zona."
+     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 15 metres per a tots els usos admesos a la zona.",
+     "pl": "Les parcel·les noves han de tenir com a mínim 15 m de façana al vial d'accés."
     },
     {
      "p": "Espais lliures",
@@ -494,7 +534,8 @@
     {
      "p": "Ocupació màxima de la parcel·la",
      "a": "Article 133",
-     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà, com a màxim, de 240 m²."
+     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà, com a màxim, de 240 m².",
+     "pl": "L'edifici pot ocupar com a màxim 240 m² de la parcel·la."
     },
     {
      "p": "Planta soterrani",
@@ -527,27 +568,32 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 136",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,75 m²sostre/m²sòl, amb un màxim de 750m²sostre per parcel·la."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,75 m²sostre/m²sòl, amb un màxim de 750m²sostre per parcel·la.",
+     "pl": "Es poden construir 0,75 m² de sostre per cada m² de parcel·la neta, amb un màxim de 750 m² per parcel·la."
     },
     {
      "p": "Alçada màxima",
      "a": "Article 136",
-     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt."
+     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt.",
+     "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 136",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+2 (3p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 1.000 m², amb una densitat màxima d’1 habitatge per parcel·la."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+2 (3p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 1.000 m², amb una densitat màxima d’1 habitatge per parcel·la.",
+     "pl": "Com a màxim 3 plantes sobre rasant (PB+2), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
      "p": "Separacions a veïns",
      "a": "Article 136",
-     "no": "Separacions a llindes. La separació mínima de l’edificació a veïns serà de 4 metres."
+     "no": "Separacions a llindes. La separació mínima de l’edificació a veïns serà de 4 metres.",
+     "pl": "L'edifici s'ha de separar com a mínim 4 m de les parcel·les veïnes."
     },
     {
      "p": "Front mínim de parcel·la",
      "a": "Article 136",
-     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 15 metres per a tots els usos admesos a la zona."
+     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 15 metres per a tots els usos admesos a la zona.",
+     "pl": "Les parcel·les noves han de tenir com a mínim 15 m de façana al vial d'accés."
     },
     {
      "p": "Espais lliures",
@@ -557,7 +603,8 @@
     {
      "p": "Ocupació màxima de la parcel·la",
      "a": "Article 136",
-     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà, com a màxim, de 250 m²."
+     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà, com a màxim, de 250 m².",
+     "pl": "L'edifici pot ocupar com a màxim 250 m² de la parcel·la."
     },
     {
      "p": "Planta soterrani",
@@ -590,27 +637,32 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 139",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,50 m²sostre/m²sòl, amb un màxim de 750m²sostre per parcel·la."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,50 m²sostre/m²sòl, amb un màxim de 750m²sostre per parcel·la.",
+     "pl": "Es poden construir 0,50 m² de sostre per cada m² de parcel·la neta, amb un màxim de 750 m² per parcel·la."
     },
     {
      "p": "Alçada màxima",
      "a": "Article 139",
-     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt."
+     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt.",
+     "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 139",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+1 (2p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 1.500 m², amb una densitat màxima d’1 habitatge per parcel·la."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+1 (2p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 1.500 m², amb una densitat màxima d’1 habitatge per parcel·la.",
+     "pl": "Com a màxim 2 plantes sobre rasant (PB+1), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
      "p": "Separacions a veïns",
      "a": "Article 139",
-     "no": "Separacions a llindes. La separació mínima de l’edificació a veïns serà de 4 metres."
+     "no": "Separacions a llindes. La separació mínima de l’edificació a veïns serà de 4 metres.",
+     "pl": "L'edifici s'ha de separar com a mínim 4 m de les parcel·les veïnes."
     },
     {
      "p": "Front mínim de parcel·la",
      "a": "Article 139",
-     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 15 metres per a tots els usos admesos a la zona."
+     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 15 metres per a tots els usos admesos a la zona.",
+     "pl": "Les parcel·les noves han de tenir com a mínim 15 m de façana al vial d'accés."
     },
     {
      "p": "Espais lliures",
@@ -620,7 +672,8 @@
     {
      "p": "Ocupació màxima de la parcel·la",
      "a": "Article 139",
-     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà, com a màxim, de 375 m²."
+     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà, com a màxim, de 375 m².",
+     "pl": "L'edifici pot ocupar com a màxim 375 m² de la parcel·la."
     },
     {
      "p": "Planta soterrani",
@@ -653,27 +706,32 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 142",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,34 m²sostre/m²sòl, amb un màxim de 750m²sostre per parcel·la."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,34 m²sostre/m²sòl, amb un màxim de 750m²sostre per parcel·la.",
+     "pl": "Es poden construir 0,34 m² de sostre per cada m² de parcel·la neta, amb un màxim de 750 m² per parcel·la."
     },
     {
      "p": "Alçada màxima",
      "a": "Article 142",
-     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt."
+     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt.",
+     "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 142",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+1 (2p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 2.200 m², amb una densitat màxima d’1 habitatge per parcel·la."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+1 (2p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 2.200 m², amb una densitat màxima d’1 habitatge per parcel·la.",
+     "pl": "Com a màxim 2 plantes sobre rasant (PB+1), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
      "p": "Separacions a veïns",
      "a": "Article 142",
-     "no": "Separacions a llindes. La separació mínima de l’edificació a veïns serà de 4 metres."
+     "no": "Separacions a llindes. La separació mínima de l’edificació a veïns serà de 4 metres.",
+     "pl": "L'edifici s'ha de separar com a mínim 4 m de les parcel·les veïnes."
     },
     {
      "p": "Front mínim de parcel·la",
      "a": "Article 142",
-     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 15 metres per a tots els usos admesos a la zona."
+     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 15 metres per a tots els usos admesos a la zona.",
+     "pl": "Les parcel·les noves han de tenir com a mínim 15 m de façana al vial d'accés."
     },
     {
      "p": "Espais lliures",
@@ -683,7 +741,8 @@
     {
      "p": "Ocupació màxima de la parcel·la",
      "a": "Article 142",
-     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà, com a màxim, de 440 m²."
+     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà, com a màxim, de 440 m².",
+     "pl": "L'edifici pot ocupar com a màxim 440 m² de la parcel·la."
     },
     {
      "p": "Planta soterrani",
@@ -716,27 +775,32 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 145",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,25 m²sostre/m²sòl, amb un màxim de 750m²sostre per parcel·la."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,25 m²sostre/m²sòl, amb un màxim de 750m²sostre per parcel·la.",
+     "pl": "Es poden construir 0,25 m² de sostre per cada m² de parcel·la neta, amb un màxim de 750 m² per parcel·la."
     },
     {
      "p": "Alçada màxima",
      "a": "Article 145",
-     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt."
+     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt.",
+     "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
      "p": "Alçades reguladores (nombre de plantes)",
      "a": "Article 145",
-     "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+1 (2p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 3.000 m², amb una densitat màxima d’1 habitatge per parcel·la."
+     "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+1 (2p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 3.000 m², amb una densitat màxima d’1 habitatge per parcel·la.",
+     "pl": "Com a màxim 2 plantes sobre rasant (PB+1), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
      "p": "Separacions a veïns",
      "a": "Article 145",
-     "no": "Separacions a llindes. La separació mínima de l’edificació a veïns serà de 4 metres."
+     "no": "Separacions a llindes. La separació mínima de l’edificació a veïns serà de 4 metres.",
+     "pl": "L'edifici s'ha de separar com a mínim 4 m de les parcel·les veïnes."
     },
     {
      "p": "Front mínim de parcel·la",
      "a": "Article 145",
-     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 15 metres per a tots els usos admesos a la zona."
+     "no": "Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 15 metres per a tots els usos admesos a la zona.",
+     "pl": "Les parcel·les noves han de tenir com a mínim 15 m de façana al vial d'accés."
     },
     {
      "p": "Espais lliures",
@@ -746,7 +810,8 @@
     {
      "p": "Ocupació màxima de la parcel·la",
      "a": "Article 145",
-     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà, com a màxim, de 450 m²."
+     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà, com a màxim, de 450 m².",
+     "pl": "L'edifici pot ocupar com a màxim 450 m² de la parcel·la."
     },
     {
      "p": "Planta soterrani",
@@ -792,22 +857,26 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 149",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,80 m2 sostre / m2 sòl."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 0,80 m2 sostre / m2 sòl.",
+     "pl": "Es poden construir 0,80 m² de sostre per cada m² de parcel·la neta."
     },
     {
      "p": "Parcel·la mínima",
      "a": "Article 149",
-     "no": "Parcel·lació. La superfície mínima de la parcel·la és de 500 m2."
+     "no": "Parcel·lació. La superfície mínima de la parcel·la és de 500 m2.",
+     "pl": "Les parcel·les noves han de fer com a mínim 500 m²."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
      "a": "Article 149",
-     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà el 70% de la seva superfície. En planta soterrani es pot ocupar la totalitat de la parcel·la."
+     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà el 70% de la seva superfície. En planta soterrani es pot ocupar la totalitat de la parcel·la.",
+     "pl": "L'edifici pot ocupar com a màxim el 70% de la parcel·la."
     },
     {
      "p": "Alçada màxima",
      "a": "Article 149",
-     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 16,00 metres al carener. En qualsevol cas, l’alçada del carener de les cobertes en cada punt, no pot situar-se per sobre de 18,00 metres de la cota natural del terreny en el mateix punt."
+     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 16,00 metres al carener. En qualsevol cas, l’alçada del carener de les cobertes en cada punt, no pot situar-se per sobre de 18,00 metres de la cota natural del terreny en el mateix punt.",
+     "pl": "L'edifici pot fer com a màxim 16,00 m d'alçada."
     },
     {
      "p": "Espais lliures",
@@ -835,22 +904,26 @@
     {
      "p": "Índex d'edificabilitat",
      "a": "Article 151",
-     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 1,5 m2 sostre / m2 sòl."
+     "no": "Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és de 1,5 m2 sostre / m2 sòl.",
+     "pl": "Es poden construir 1,5 m² de sostre per cada m² de parcel·la neta."
     },
     {
      "p": "Parcel·la mínima",
      "a": "Article 151",
-     "no": "Parcel·lació. La superfície mínima de la parcel·la és de 500 m2."
+     "no": "Parcel·lació. La superfície mínima de la parcel·la és de 500 m2.",
+     "pl": "Les parcel·les noves han de fer com a mínim 500 m²."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
      "a": "Article 151",
-     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà el 70% de la seva superfície. En planta soterrani es pot ocupar la totalitat de la parcel·la."
+     "no": "Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà el 70% de la seva superfície. En planta soterrani es pot ocupar la totalitat de la parcel·la.",
+     "pl": "L'edifici pot ocupar com a màxim el 70% de la parcel·la."
     },
     {
      "p": "Alçada màxima",
      "a": "Article 151",
-     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 16,00 metres al carener. En qualsevol cas, l’alçada del carener de les cobertes en cada punt, no pot situar-se per sobre de 18,00 metres de la cota natural del terreny en el mateix punt."
+     "no": "Alçada màxima. L’alçada màxima de l’edificació serà de 16,00 metres al carener. En qualsevol cas, l’alçada del carener de les cobertes en cada punt, no pot situar-se per sobre de 18,00 metres de la cota natural del terreny en el mateix punt.",
+     "pl": "L'edifici pot fer com a màxim 16,00 m d'alçada."
     },
     {
      "p": "Espais lliures",
