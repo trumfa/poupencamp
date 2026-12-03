@@ -9,7 +9,7 @@
 // [id a la web, nom, què hi ha: 'poup' | 'cadastre' | null]
 export const PARRS = [
   ['canillo', 'Canillo', 'poup'], ['encamp', 'Encamp', 'poup'], ['ordino', 'Ordino', 'poup'],
-  ['massana', 'La Massana', 'tramit'], ['andorra-la-vella', 'Andorra la Vella', 'cadastre'],
+  ['massana', 'La Massana', 'tramit'], ['andorra-la-vella', 'Andorra la Vella', 'poup'],
   ['escaldes', 'Escaldes-Engordany', null], ['sant-julia', 'Sant Julià de Lòria', null],
 ];
 const ESTAT = { poup: 'POUP i cadastre', tramit: 'POUP en tràmit i cadastre', cadastre: 'Cadastre', null: 'Properament' };

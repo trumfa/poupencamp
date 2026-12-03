@@ -237,6 +237,6 @@ Si una parròquia regula alguna cosa que no hi és, s'hi afegeix aquí el nom no
 | Ordino | 275 articles (POUP 2025 + M01) | 17 | 171 | sí | |
 | Encamp | al full de càlcul (vegeu el README de l'arrel) | sí | 397 | sí | cal passar-la aquí; el PDF és escanejat: buscar text llegible |
 | La Massana | 222 articles (2a revisió, **aprovació provisional, no vigent**) | 30 (73/148 paràmetres en planer) | 236 (OCR) | cadastre | web a urbacad.ad/massana (scripts/massana/build.mjs) amb avís de document en tràmit; perímetres pendents (plànols 07) |
-| Andorra la Vella | — | — | — | cadastre | |
+| Andorra la Vella | 192 articles (vol. 3a) + ordinacions 4a (30) i 4b (12); **vigència per confirmar** | 12 | 67 | cadastre | web a urbacad.ad/andorra-la-vella; perímetres pendents (vol. 2b) |
 | Escaldes-Engordany, Sant Julià de Lòria | — | — | — | — | |
 | Normes generals | LGOTU (184), Reglament urbanístic (132), Reglament d'urbanització (43), Reglament de construcció 2026 (148) | | | | text consolidat del Portal jurídic (sense caràcter oficial) |

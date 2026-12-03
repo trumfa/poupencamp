@@ -1,0 +1,75 @@
+{
+  "parroquia": "Andorra la Vella",
+  "nom": "Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP)",
+  "pla": "POUPAV",
+  "versio": "Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)",
+  "estat": "vigència pendent de confirmar",
+  "estat_nota": "Els documents són de setembre del 2026 (normes) i juliol del 2026 (fitxes); no indiquen la data d'aprovació definitiva ni el BOPA. Cal confirmar si és el text vigent.",
+  "vigent_des_de": null,
+  "normes_pdf": "static/andorra-la-vella/normes.pdf",
+  "desfasament_pagines": 9,
+  "fonts": [
+    {
+      "id": "V3a",
+      "titol": "Volum 3a. Normes urbanístiques",
+      "tipus": "normes",
+      "bopa": {
+        "num": null,
+        "data": "2026-09"
+      },
+      "url": "https://drive.google.com/file/d/1t_XNzbSvBjq9yzoMrwDcpQtBM9I-5ip3/view",
+      "extracte_local": {
+        "fitxer": "static/andorra-la-vella/normes.pdf",
+        "sha256": "c9de499703e61498e4609865d8ceac58d91ed5045f6828898e5868710bd5c48b"
+      }
+    },
+    {
+      "id": "V3b",
+      "titol": "Volum 3b. Fitxes normatives de les unitats d'actuació",
+      "tipus": "fitxes",
+      "bopa": {
+        "num": null,
+        "data": "2026-07"
+      },
+      "url": "https://drive.google.com/file/d/1SyzUvHphsm44Qs9xbOTqaEhwMZc44Kck/view"
+    },
+    {
+      "id": "V4a",
+      "titol": "Volum 4a. Ordinacions reguladores",
+      "tipus": "ordinacions",
+      "url": "https://drive.google.com/file/d/1snZcHZzEkUWqry8ZS_xXEJQtd8SDR3K4/view"
+    },
+    {
+      "id": "V4b",
+      "titol": "Volum 4b. Ordinacions de rehabilitació",
+      "tipus": "ordinacions",
+      "url": "https://drive.google.com/file/d/14uf0Y_bEKKC2nX2Wr_Woiji1Yb4s2V4S/view"
+    },
+    {
+      "id": "V2b",
+      "titol": "Volum 2b. Plànols normatius",
+      "tipus": "plànols",
+      "url": "https://drive.google.com/file/d/1zcucuQ25lORlcj1_c-otPGU_zqYtcwCN/view"
+    },
+    {
+      "id": "V5",
+      "titol": "Volum 5. Catàleg comunal",
+      "tipus": "catàleg",
+      "url": "https://drive.google.com/file/d/1RVnvQTpe9XH41kvXNJeF_6n-9gb9fP1l/view"
+    }
+  ],
+  "altres_documents": "Memòries (1a, 1b), plànols d'informació (2a), document ambiental (6), guia del paisatge (7) i estudi de mobilitat (8): al Drive, carpeta https://drive.google.com/drive/folders/1IzT_ll68y5aplXfT0iX-k6G2prBbmqGb. No són normatius.",
+  "dades": {
+    "articles": "articles.json (volum 3a)",
+    "claus": "claus.json (scripts/andorra-la-vella/claus.py)",
+    "fitxes": "fitxes.json (volum 3b)",
+    "ordinacions": "ordinacions-reguladores/ i ordinacions-rehabilitacio/",
+    "planols": "pendent (volum 2b)"
+  },
+  "guions": {
+    "articles": "scripts/andorra-la-vella/normes.py",
+    "claus": "scripts/andorra-la-vella/claus.py",
+    "fitxes": "scripts/andorra-la-vella/fitxes.py",
+    "ordinacions": "scripts/andorra/lleis.py <id> PDF norma/andorra-la-vella/<id>"
+  }
+}

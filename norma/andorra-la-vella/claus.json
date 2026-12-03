@@ -1,0 +1,537 @@
+{
+ "_nota": "Claus de zona del POUP d'Andorra la Vella, generades per scripts/andorra-la-vella/claus.py a partir dels articles de la regulació de les zones. «no» és el text literal de l'article; «pl», la versió planera (feta a mà).",
+ "claus": {
+  "Z1": {
+   "n": "Zona de casc antic",
+   "t": "zona",
+   "a": "Article 112",
+   "f": "Alçada màxima: és l’alçada màxima a la que es pot situa el carener de l’edifici. Alçada reguladora: és l’alçada màxima a la que es pot situa la barbacana en ràfecs horitzontals, o del ràfec lateral, en el cas de carener perpendicular a la façana. Balcó: és un cos volat obert en el qual cap dels costats que sobresurten de la línia de façana disposa de tancament. Envolupant: Superfície exterior dels edificis en al qual s’inclouen tots els elements de les façanes i llosats. Façana esgrafiat: façana a la que s’ha aplicat una o vàries capes d’estuc (generalment a base d’una pasta feta amb calç i pols de marbre blanc) de diferent color. Sobre el parament acabat es traça amb un grafit dibuixos i fe",
+   "valors": [
+    {
+     "p": "Sistema d'ordenació",
+     "a": "Article 89",
+     "no": "El tipus d’ordenació és per alineació de carrer i entre mitgeres, tant si el vial és rodat com si és cívic, com a continuació de les façanes dels edificis veïns, amb independència que la línia d’edificació no sigui contínua. S’admet també la tipologia d’edificació aïllada en l’àmbit específic de Santa Coloma.",
+     "t_article": "Tipus d’ordenació"
+    },
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 90",
+     "no": "Per a noves parcel·lacions s’estableix una dimensió de façana mínima de 5 metres. S’admetrà en tot cas l’amplada de les parcel·les que siguin conseqüència de divisions i/o propietats anteriors a l’acord d’exposició pública del POUP que es revisa.",
+     "t_article": "Condicions de parcel·lació"
+    },
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 91",
+     "no": "1. Les edificacions s’alinearan al carrer segons l’alineació que tenen actualment, llevat dels casos en què, expressament se’n grafia una de nova als plànols normatius.\n2. L’alineació és l’existent, no podent-se recular, excepte en casos imprescindibles en què l’amplada del pas obligui a enretirar-se per a garantir la mobilitat per motius de seguretat i prevenció, o a enderrocar quelcom per a magnificar un element catalogat que estigui en segon terme, o per servituds legals respecte als veïns. Tampoc s’admeten les reculades en les plantes pis ni, per tant, a l’última.\n3. Les parets mitgeres al descobert hauran d’acabar-se amb materials de façana amb un mínim d’arrebossat i pintat, quedant prohibits els acabats en envà pluvial vist i en formigó vist.\n4. Les façanes contigües a un límit de canvi de qualificació amb diferent tipologia edificatoria, podran disposar d’obertures sempre i quant es retirin com a mínim 1 metre respecte el límit de parcel·la.\n5. La profunditat edificable serà la determinada pels plànols normatius del present POUP. El límit de la profunditat edificable haurà de tenir en compte la forma de les parcel·les i patis interiors existents. Es permetrà l’ocupació del 100% de la parcel·la neta, sempre i quan estigui justificada aquesta determinació previ informe favorable del Comú d’Andorra la Vella i sens perjudici de la Normativa Sectorial d’habitabilitat i de seguretat i del Dret Civil aplicable.\n6. S’admeten els cossos volats.",
+     "t_article": "Alineació de carrer i ocupació de parcel·la"
+    },
+    {
+     "p": "Alçada màxima",
+     "a": "Article 92",
+     "no": "1. L’alçada reguladora màxima fins a carener serà de 12,50 metres fixada des del nivell més baix de la façana, llevat dels casos que es reguli de manera diferent a les àrees de tractament específic.\n2. En el cas d’edificis de nova planta, l’alçada lliure mínima de la planta baixa serà de 2,80 metres i en planta pis de 2,50.\n3. Quan la parcel·la o solar doni a més d’un carrer, l’alçada reguladora es mesurarà en cadascun d’ells.",
+     "t_article": "Alçada reguladora"
+    },
+    {
+     "p": "Densitat d'habitatges",
+     "a": "Article 93",
+     "no": "Es limita el nombre d’habitatges per parcel·la al que resulti d’aplicar el mòdul de 90m² de sostre edificable per habitatge.",
+     "t_article": "Nombre màxim d’habitatges"
+    },
+    {
+     "p": "Adaptació a l‘entorn existent",
+     "a": "Article 94",
+     "no": "1. En vistes a la conservació del casc antic, tot projecte de nova construcció, de reforma o d’ampliació s’adaptarà a l’entorn existent. S’exigirà, en conseqüència, que les alçades i formes dels ràfecs, balcons, finestres, miradors i d’altres elements segueixin les normes de composició de l’entorn, amb prohibició d’emprar materials que no harmonitzin amb el caràcter peculiar de la zona. Amb aquesta finalitat, caldrà tenir en consideració els criteris i directrius de la Guia del paisatge urbà d’Andorra la Vella que incorpora aquest POUP.\n2. En cas d’elements o entorns catalogats, s’estarà també a les determinacions del Catàleg Comunal o instrument de regulació patrimonial que correspongui.\n3. En cas d’edificis afectats per mesures de protecció regulades per la Llei de Patrimoni Cultural d’Andorra es requerirà al ministeri competent un informe preceptiu previ a l’atorgament de l’autorització\n4. S’intervindrà en el tractament de les parets mitgeres que puguin quedar vistes, de la següent manera:\na) En les parcel·les que limitin amb una paret mitgera construïda, i fins a la seva alçada reguladora màxima, la nova edificació que es construeixi s’adossarà a aquella seguint la seva geometria tot respectant les distàncies normatives als altres límits del solar\nb) Les parets de nova construcció que no limiten amb mitgeres construïdes i que poden quedar al descobert, seran tractades com a façanes amb un acabat mínim d’arrebossat i pintat. No es permet acabat amb envà pluvial o formigó vist.\n5. La creació de nova vialitat en zona de casc antic serà aprovada pel Comú d’Andorra la Vella i serà regulada mitjançant el corresponent pla especial que el justifiqui. La nova vialitat per accés rodat de vehicles tindrà una amplada mínima de 5 metres, sinó l’ús serà per a vianants.",
+     "t_article": "Adaptació a l‘entorn existent"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Article 95",
+     "no": "1. La coberta de l’edifici serà inclinada i exclusivament de llosa i amb ràfecs de fusta que poden sobresortir dels plans de façana un màxim de 0,40 metres. incloent-hi la canal de recollida d’aigua, amb vessants mínim del 30% de pendent, sempre cap als exteriors (façanes). S’evitaran les cobertes a diverses vessants sempre que sigui possible. El carener serà sensiblement paral·lel a les façanes.\n2. Per sobre la coberta només s’admetran les xemeneies i no podrà haver-hi, en cap cas, superfícies cobertes planes. Les caixes d’escala i ascensors no han de superar l’altura del cap de casa. Qualsevol instal·lació o servei major, ha de quedar limitada pels paràmetres geomètrics del mateix. Queden expressament prohibits els aparells d’aire condicionat visibles des de l’exterior.\n3. Es permetrà la instal·lació de sistemes de generació d’energia d’origen fotovoltaic a les cobertes, sempre que es col·loquin seguint els plans de coberta existents o, en cas de noves instal·lacions, seguint les condicions volumètriques definides en aquest mateix article. El model de placa en aquesta zona haurà de ser amb acabat imitació pissarra.",
+     "t_article": "Cobertes i pendents"
+    },
+    {
+     "p": "Condicions ambientals de l’edificació",
+     "a": "Article 96",
+     "no": "1. És prioritària, en els edificis existents amb tipologia de casc antic, la conservació de les façanes en el seu estat inicial, i procedint al manteniment i restauració, si és el cas, amb criteris de rehabilitació, executant les de nova construcció amb materials i acabats coherents amb els anteriors.\n2. Les façanes de nova construcció, de reforma o d’ampliació, mantindran els ritmes de buit i ple de les façanes de l’entorn més proper. A l’hora de procedir a la redacció del projecte i als efectes de comprovar-ne l’adequació amb l’entorn tant respecte a la composició de la façana com de la utilització de materials i d’elements que la defineixen serà obligatòria la realització d’un aixecament de totes les façanes d’ambdós costats del carrer.",
+     "t_article": "Condicions ambientals de l’edificació"
+    },
+    {
+     "p": "Composició i acabats de façanes",
+     "a": "Article 97",
+     "no": "1. Totes les façanes hauran de ser tractades amb pedra o arrebossat i estucat o esgrafiat en la seva totalitat. Es podrà combinar tractament amb pedra i fusta.\n2. En els edificis existents, si són d’interès, és obligatòria la conservació de les façanes, que generalment són de pedra, amb arrebossats i esgrafiats, finestrals exteriors, de composició preferentment antropomòrfiques, de fusta o ferro i porticons de fusta o persianes exemptes, de llistons de fusta i corda.\n3. Es permetrà sotmetre a l’aprovació del Comú d’Andorra la Vella altres solucions previ informe favorable del Departament corresponent i prèvia justificació.",
+     "t_article": "Tractament de façanes"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 98",
+     "no": "S'admetran els següents usos, amb prohibició de tots els restants: Ús Principal: Habitatge Usos Compatibles: Residencial Hoteler Oficines Sanitari Sòcio-sanitari Social Educatiu Cultural Religiós Restauració Recreatiu Usos Complementaris: Comerç petit i mitjà en planta baixa i planta pis (aquest ús no es permet a partir de la segona planta). Aparcament",
+     "t_article": "Condicions d’ús"
+    },
+    {
+     "p": "Normes particulars de les àrees de tractament específic del nucli antic d’Andorra",
+     "a": "Article 99",
+     "no": "Les àrees del barri antic, de l’entorn del carrer del Puial, i del Cap del Carrer, identificades al Catàleg de patrimoni d’aquest POUP, són objecte de regulació específica sobre la construcció, rehabilitació i ampliació dels edificis d’aquestes zones en base al seu nivell de protecció.",
+     "t_article": "Normes particulars de les àrees de tractament específic del nucli antic d’Andorra"
+    },
+    {
+     "p": "Nivells de protecció de les àrees de tractament específic",
+     "a": "Article 100",
+     "no": "1. Nivells de protecció per a la rehabilitació de les àrees el barri antic, de l’entorn del carrer del Puial, i del Cap del Carrer: Nivell 1: es tracta dels edificis declarats béns d’interès nacional o béns inventariats per la Llei 15/2014, del 24 de juliol, de modificació de la Llei 9/2003, del 12 de juny, del patrimoni cultural d’Andorra. Nivell 2: es tracta d’edificis que per ser exemples d’una tipologia, tècnica constructiva o composició arquitectònica conformen elements rellevants del teixit urbà que donen valor al casc antic d’Andorra la Vella. Formen part del Catàleg comunal i caldrà tractar-los amb el màxim interès. Nivell 3: es tracta d’edificis que conserven parcialment un interès patrimonial però que no es consideren prou rellevants per prioritzar la conservació integral de l’envolupant. Nivell 4: es tracta d’equipaments socials, culturals, etc. que per la seva funció específica responen a unes tipologies allunyades de l’habitatge i residencial dominant en la zona. Molts d’ells allotgen béns del patrimoni cultural d’Andorra (com ara la biblioteca nacional) o funcions de representació pública (com la casa comuna o el Consell General). Nivell 5: es tracta d’edificis sense valors tipològics, constructius o compositius remarcables.\n2. Tots els edificis que no hagin estat incorporats al Catàleg comunal amb algun nivell de protecció tindran el nivell 5 i seran regulats en base a aquest nivell.\n3. Totes les finques seran susceptibles de ser catalogades amb nivell de protecció 4 sempre que un projecte d’interès públic ho justifiqui.",
+     "t_article": "Nivells de protecció de les àrees de tractament específic"
+    },
+    {
+     "p": "Tipus d’intervenció segons el nivell de protecció",
+     "a": "Article 101",
+     "no": "Nivell 1: Les intervencions en aquests edificis seguiran els criteris marcats per la Llei 15/2004 del 24 de juliol, de modificació de la Llei 9/2003, del 12 de juny, del Patrimoni Cultural d’Andorra. Nivell 2: Es conservarà l’envolupant actual. En els casos que es permeti noves obertures també es seguirà l’estructura de l’alçat existent i les pautes de l’estil al que pertany l’edifici. Nivell 3: Es conservarà les façanes actuals. Es podrà fer habitable o augmentar un pis (amb les alçades interiors mínimes establertes per la normativa d’habitabilitat) seguint els criteris de l’arquitectura de referència si la fitxa ho permet. Nivell 4: Donada la funció d’equipament d’aquests edificis les intervencions podran respondre a projectes específics sota el requeriment principal d’una bona inserció en el casc antic (materials, acabats, colors, etc.). En aquests casos serà necessari acompanyar el projecte de l’actuació d’un estudi d’impacte de la intervenció en el carrer on s’inscriurà. Nivell 5: En el cas d’ampliació o substitució d’edificis sense afiliació concreta es cercarà façanes simètriques d’eixos verticals amb domini del ple sobre el buit i obertures rectangulars.",
+     "t_article": "Tipus d’intervenció segons el nivell de protecció"
+    },
+    {
+     "p": "Alçades",
+     "a": "Article 102",
+     "no": "1. Les plantes i alçades reguladores màximes permeses de les façanes són:\n- 4 plantes: 3 plantes fins a ràfec i sotacoberta (9 m + 3 m)\n- 5 plantes: 4 plantes fins a ràfec i sotacoberta (11,50 m + 3 m)\n- 6 plantes: 5 plantes fins a ràfec i sotacoberta (15 m + 3 m)\n- 7 plantes: 6 plantes fins a ràfec i sotacoberta (17,50 m + 3 m)\n2. L’alçada es mesurarà a meitat de la façana i fins al ràfec en el cas de ràfecs horitzontals (ESQUEMA 1) i, en la part baixa del mateix en cas de llosats perpendiculars a la façana (ESQUEMA 2).",
+     "t_article": "Alçades"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Article 103",
+     "no": "1. Els projectes definiran perfectament la solució geomètrica del llosat així com tots els elements (finestres de llosat, ganxos, xemeneies, elements de ventilació i d’aireació domèstica, canals, baixants, etc.) constructius que inclourà. Es cercarà la inclusió del mínim nombre possible d’elements constructius en el llosat i la seva organització de forma endreçada. S’alliberarà al màxim la vessant del llosat que dona al carrer d’elements constructius. En el cas d’edificis del nivell de protecció 1 i 2 es cercarà restituir el llosat amb llosa vella.\n2. Els llosats seran a dos aiguavessos i s’acabaran en un ràfec horitzontal de fusta sobre les façanes públiques que volarà un màxim de 40 cm. També podran disposar el carener perpendicular a la façana principal o amb un sol aiguavés si la fitxa corresponent ho permet.\n3. Els llosats estaran acabats amb pissarra amb una inclinació mínima del 30% i màxima del 40%. No podran incloure llucanes ni cobertes planes però sí finestres de llosat. Aquestes no podran ocupar més d’un terç del llosat i estaran separades com a mínim 60 cm del veí. Per sobre del pla del llosat només es permet els elements de ventilació i d’aireació domèstica.\n4. Les canals i les baixants seran de coure. Els baixants es situaran als extrems de les façanes.\n5. Els ràfecs seran de fusta (solucionats amb caps de bigues i tissella seguint els models existents) i tindran com a màxim 10 cm de gruix.",
+     "t_article": "Llosat"
+    },
+    {
+     "p": "Composició i acabats de façanes",
+     "a": "Article 104",
+     "no": "No es permeten noves instal·lacions d’antenes, ni connexions o filats elèctrics o de comunicacions. Les instal·lacions i/o serveis públics que vagin actualment per les façanes, en cas de no poder treure’s i soterrar, hauran de conduir-se ordenadament al llarg d’una cornisa, sòcol o perfil contenidor, generalment metàl·lic que formi part de la façana, preveient la seva incorporació futura a les xarxes soterrades. Els projectes definiran perfectament la solució de cornisa, sòcol o perfil contenidor de les instal·lacions. Regulació particular de les àrees de tractament específic: Acabats nivell 1: Els acabats d’aquests immobles seguiran les indicacions recollides en el decret de declaració de bé d’interès cultural o bé inventariat del patrimoni cultural. Acabats nivell 2: En general es parlarà de murs de pedra vista, d’estucats o esgrafiats de calç i fusteria i ràfec de fusta. Es mantindrà el revestiment existent, només es podrà repicar la façana quan estigui revestida amb un acabat modern i no hi hagi referències gràfiques de revestiments antics. El mateix criteri s’aplicarà a la pintura dels arrebossats dels elements decoratius, colors i tons. Acabats nivell 3: En general es parlarà de murs de pedra vista, d’estucats o esgrafiats de calç i fusteria i ràfec de fusta. Quan es permeti l’ampliació, tant els acabats de les façanes com la fusteria i el ràfec de la coberta seran els mateixos que la part original. Pel que fa al revestiment es seguirà els criteris del nivell de protecció 2. Acabats nivell 4: Donat la funció d’equipament d’aquests edificis els acabats respondran a projectes específics sota el requeriment principal d’una bona inserció en el casc antic (materials, acabats, colors, etc.). En aquests casos serà necessari acompanyar el projecte de l’actuació d’un estudi d’impacte de la intervenció en la trama urbana i en els alçats urbans existents. Acabats nivell 5: En el cas d’ampliació o substitució d’edificis sense afiliació concreta, els acabats seran estucats o esgrafiats (preferentment de calç o bastard però sempre amb una granulometria que combini sorres gruixudes (1,5 a 2,0 mm) i sorres mitges (0,5 a 1,0 mm) i fusteries de fusta o d’alumini amb colors de la gama del marró fosc mate. La part baixa podrà ser també aplacada de granit buixardat, escatat o partit. Els ràfecs seran continus, horitzontals i de fusta. A la zona del Barri antic es permet la possibilitat d’aplacat de pedra del país a tota la façana. Colors: En general els colors o combinació de colors dels estucats o esgrafiats seguiran els existents de l’època de referència. El projecte haurà de concretar els colors i disseny de la façana per tal de ser validada pel Comú.",
+     "t_article": "Acabats de façanes"
+    },
+    {
+     "p": "Cossos i elements volats",
+     "a": "Article 105",
+     "no": "1. Els projectes definiran perfectament la situació, forma, dimensió, materials i colors dels cossos volats i dels elements sortints permanents i no permanents. Es cercarà la inclusió del mínim nombre possible d’elements sortints permanents i no permanents i la seva organització de forma endreçada.\n- Només s’admeten cossos volats (elements constructius habitables o ocupables, tancats o oberts, que sobresurten de la línia de la façana) quan la fitxa corresponent ho permeti i sempre deixant una alçada lliure mínima del vol sobre la rasant de la vorera de 3,50 m. No admeten els cossos volats semitancats.\n2. Es consideren tres tipus de cossos volats: el balcó, la tribuna i el volum volat. El balcó és un cos volat obert en el qual cap dels costats que sobresurten de la línia de façana disposa de tancament. La tribuna és un cos volat on tots els costats que sobresurten de la línia de façana disposa de tancament i que ocupa una part reduïda de la llargada de la façana. La suma de la llargada de totes les tribunes (sigui una o la suma de vàries) no pot ser major que la meitat de la llargada de la façana de l’edifici. El volum volat és un cos volat on tots els costats que sobresurten de la línia de façana disposa de tancament i ocupa més de la meitat de la llargada de la façana de l’edifici. Aquest tipus de cos volat no s’admet. Les tribunes són admeses en el perímetre de les tres zones del centre històric, allà on passa un vial ample (avinguda del Príncep Benlloch, avinguda Meritxell, Carrer Doctor Vilanova, Carrer Mossèn Cinto Verdaguer). Els balcons seran admesos en la trama interior quan dona a places, placetes i eixamplaments dels carrers així com allà on s’admetin les tribunes. A la resta de carres no s’admeten cap tipus de cos volat. Així mateix, els cossos volats només són admesos en carrers d’amplada superior a 4,00 m. Per carrers d’amplada entre 4,00 m i 6,00 m la volada serà de 40 cm com a màxim. Entre 6,00 m i 10,00 m es podrà volar fins a 0,60 m i a partir de 10,00 m un màxim de 1,00 m. Es deixarà sempre una alçada lliure mínima del vol sobre la rasant de la vorera de 3,50 m. Els balcons seran amb soler de fusta, fusta i pedra en els edificis d’arquitectura vernacular del nivell de protecció 2. Per la resta podran ser també de llosa de formigó de 15 cm de gruix com a màxim amb el nas esglaonat i es situaran sempre com a mínim a 60 cm del veí. Les baranes seran de brèndoles o barrots de ferro verticals seguint els exemples existents. Tindran una alçada mínima 0,95 cm, no podran ser escalables, i no podrà haver entre les brèndoles una separació més gran de 12 cm. Estaran pintades de negre forja acabat mate. No es permeten elements sortints (elements constructius que sobresurten de la línia de façana i que no són habitables ni ocupables) en planta baixa si no estan, com a mínim, a una alçada mínima de 3,50 m. Els elements sortints no permanents, com els tendals, persianes, rètols, etc. tindran que ser també inclosos en el projecte administratiu.",
+     "t_article": "Cossos volats i elements sortints permanents i no permanents"
+    },
+    {
+     "p": "Reculades i andrones",
+     "a": "Article 106",
+     "no": "No s’admeten les reculades ni les andrones.",
+     "t_article": "Reculades i andrones"
+    },
+    {
+     "p": "Tractament de mitgeres",
+     "a": "Article 107",
+     "no": "1. Les mitgeres són els murs laterals de les edificacions, des dels fonaments fins la coberta, que limita entre dues finques o edificacions.\n2. Quan a conseqüència de diferents alçades, reculades, profunditats edificables, puguin sortir mitgeres veïnes al descobert, s’hauran d’acabar amb els mateixos materials de la façana. En el cas que l’existent fos amb pedra vista es completarà amb el mateix material.\n3. Les parets de nova construcció que no limiten amb mitgeres construïdes i que poden quedar al descobert, seran tractades com a façanes amb els mateixos acabats que aquelles.",
+     "t_article": "Tractament de mitgeres"
+    },
+    {
+     "p": "Espais lliures",
+     "a": "Article 108",
+     "no": "En el cas de que hi hagi solars o parts de solars no edificats que donin a espai públic perquè no s’han construït o perquè s’ha enderrocat l’edificació existent es tindran que tancar. La tanca es situarà a límit d’edificació i tindrà 2 metres d’alçada. Es podrà acabar amb aplacat de pedra del país o arrebossat esquerdejat i pintat de color gris o marró fosc. En el cas que estigui entre edificis estucats o esgrafiats podrà seguir els acabats i colors de les finques veïnes. La porta d’accés serà de fusta o metàl·lica de color gris o marró fosc o negre.",
+     "t_article": "Solar o parts de solars no edificats que donin a espai públic"
+    },
+    {
+     "p": "Xemeneies de fums, ventilacions i climatització",
+     "a": "Article 109",
+     "no": "1. Els projectes definiran perfectament la situació de les xemeneies de fums, ventilacions i climatització (en el cas que siguin permesos). Es cercarà la inclusió del mínim nombre possible de xemeneies de fums, ventilacions i climatització en la vessant del llosat que dona al carrer. Es cercarà una organització endreçada de dits elements.\n2. Pel nivell de protecció 1 les xemeneies de fums, ventilacions i climatització (en el cas que siguin permesos) tindran els acabats que indiqui el ministeri encarregat de la Cultura.\n3. Per la resta de nivells de protecció les xemeneies de fums, ventilacions i climatització (en el cas que siguin permesos) tindran els acabats com la resta de la façana principal. Es permetrà també acabats amb revestiment de pissarra o xapa metàl·lica de color negre.\n4. No s’admeten els elements d’extracció de fums i gasos i de ventilació domèstics en les façanes a la via pública (inclòs mitgeres visibles des del carrer), ni en les obertures de façana. No podrà haver-hi tampoc, en cap cas elements de climatització en les façanes, inclosos els desguassos de condensació. En cas que se situïn aparells de climatització en balcons, aquests no podran ser visibles des de l’exterior i hauran de ser tapats o dissimulats amb elements pintats de color fosc amb obertures que permetin la ventilació però sense permetre la visió des de la via pública.",
+     "t_article": "Xemeneies de fums, ventilacions i climatització"
+    },
+    {
+     "p": "Antenes",
+     "a": "Article 110",
+     "no": "1. Les antenes només podran ser col·lectives.\n2. Queda prohibida la instal·lació d’antenes en qualsevol tipus en balcons, terrasses i façanes públiques (inclòs mitgeres visibles des del carrer) que no sigui el llosat.\n3. Els projectes definiran perfectament la situació de les antenes. Es cercarà situar-la en la vessant del llosat que no dona al carrer. Es cercarà una organització endreçada amb la resta d’elements constructius.",
+     "t_article": "Antenes"
+    },
+    {
+     "p": "Elements d’eficiència energètica",
+     "a": "Article 111",
+     "no": "1. La instal·lació en els edificis d’elements de captació d’energia renovables, en especial la solar, es podrà fer només en la vessant del llosat no visible des de l’espai públic i dins de l’envolupant màxima permesa.\n2. Els projectes definiran perfectament la situació dels elements de captació d’energia. Es cercarà una organització endreçada de dits elements.",
+     "t_article": "Elements d’eficiència energètica"
+    }
+   ]
+  },
+  "Z2": {
+   "n": "Zona de densificació urbana",
+   "t": "zona",
+   "a": "Article 113",
+   "f": "Comprèn la zona producte de l’expansió urbana i que es caracteritza per l’edificació entre mitgeres organitzada a l’entorn d’una illa, ocupant-la total o parcialment.",
+   "valors": [
+    {
+     "p": "Sistema d'ordenació",
+     "a": "Article 114",
+     "no": "El tipus d’ordenació és per alineació de carrer.",
+     "t_article": "Tipus d’ordenació"
+    },
+    {
+     "p": "Front mínim de parcel·la",
+     "a": "Article 115",
+     "no": "1. L’amplada mínima de la parcel·la es fixa en 6 metres.\n2. No obstant, seran edificables les parcel·les d’amplada inferior existents amb anterioritat a l’acord d’exposició pública del POUP que es revisa, sempre i quan l’edificació resultant compleixi els requisits d’habitabilitat.",
+     "t_article": "Façana mínima"
+    },
+    {
+     "p": "Profunditat edificable",
+     "a": "Article 116",
+     "no": "1. Les edificacions s’alinearan al carrer a què donin façana en tota la seva amplada, excepte en els casos en què especialment es grafia en els plànols normatius la seva reculada. Aquesta alineació serveix de línia de referència per la determinació de la fondària màxima edificable i de l’alineació posterior de l’edificació.\n2. Es podran admetre alineacions reculades sempre que el projecte justifiqui la seva idoneïtat i integració en l’entorn i el Comú, havent analitzat la seva conveniència, així ho autoritzi.\n3. Les façanes contigües a un límit de canvi de qualificació amb diferent tipologia edificatoria, podran disposar d’obertures sempre i quant es retirin com a mínim 1 metre respecte el límit de parcel·la.\n4. S’admeten els cossos volats en la façana que dona a carrer i a l’interior d’illa.",
+     "t_article": "Alineació i fondària edificable"
+    },
+    {
+     "p": "Alçada màxima",
+     "a": "Article 117",
+     "no": "1. El nombre de plantes queda fixat als plànols normatius. En cas de no marcar-se cap alçada als plànols es considerarà una alçada màxima de 7 plantes.\n2. L’alçada reguladora de les edificacions es fixa en relació amb el nombre de plantes amb la correspondència següent: Nombre de plantes Alçada reguladora 7,00 metres + 3,90 metres (cap de casa) 10,15 metres + 3,90 metres (cap de casa) 13,30 metres + 3,90 metres (cap de casa) 16,45 metres + 3,90 metres (cap de casa) 19,60 metres + 3,90 metres (cap de casa) 22,75 metres + 3,90 metres (cap de casa)\n3. La planta cap de casa té la consideració d’una planta més per sobre de l’alçada reguladora i anirà enretirada del pla principal de la façana que configura l’edificació.\n4. L’alçada de cada planta conté el forjat superior.\n5. S’entenen per plantes soterrànies aquelles que no tenen possibilitat d’obertures a l’exterior i tindran les condicions següents:\na) Podran ocupar el 100% de la parcel·la i no computarà com a superfície edificada.\nb) No tindran obertures cap a l’exterior excepte obertures de ventilació situats a un mínim d’1,60 metres per sobre del nivell acabat del paviment.\n6. Quan l’edificabilitat màxima permesa en un edifici no s’esgoti amb el nombre de plantes màxim, es permetrà la formació d’altells per a la creació d’habitatges dúplex. La superfície ocupada per l’escala no podrà computar com a superfície de cap sala o habitació. La superfície de l’altell computarà amb les mateixes condicions que la resta de l’habitatge d’igual manera que se l’exigiran les mateixes condicions d’habitabilitat. Aquest nivell no tindrà la consideració d’una planta més. El seu accés serà exclusivament per escala interior de l’habitatge i mai tindrà accés des de l’escala o replà comunitari.\n7. L’alçada reguladora es prendrà sempre en el pla de façana, des del punt mig de la parcel·la, o en fraccions de la mateixa que impliquin un desnivell superior a 2,40 metres.\n8. L’altura reguladora màxima per edificacions amb façana a vials amb amplada inferior a 8 metres serà la corresponent a 5 plantes, és a dir, 13,30+3,90 metres.\n9. Quan una urbanització existent hagi estat construïda amb anterioritat a l’entrada en vigor d’aquest POUP i amb paràmetres reguladors més restrictius que els previstos per aquest, el Comú valorarà la possibilitat d’adoptar aquests paràmetres sempre que es justifiqui la integració volumètrica i paisatgística amb l’entorn.\n10. La superfície màxima edificable es calcularà segons l’índex d’edificabilitat, que correspondrà amb el nombre de plantes màxim permès, multiplicat per la superfície de la parcel·la neta. Aquest índex mai serà superior a 7.",
+     "t_article": "Alçada reguladora, nombre de plantes"
+    },
+    {
+     "p": "Densitat d'habitatges",
+     "a": "Article 118",
+     "no": "L’adaptació a l’entorn existent ve determinat pels paràmetres següents:\n1. En vistes a mantenir el caràcter i la imatge d’aquest teixit urbà, tot projecte de nova construcció, de reforma o d’ampliació tindrà en compte l’entorn on se situa i incorporarà els criteris i directrius que s’estableixen en la Guia del paisatge urbà d’Andorra la Vella que forma part de la documentació d’aquest POUP.\n2. El projecte haurà de preveure el tractament de les parets mitgeres que puguin quedar vistes, donant compliment al que determinen les Ordinacions reguladores d’aquest POUP.\n3. Les parets de la nova construcció que no limiten amb mitgeres construïdes i que poden quedar al descobert seran tractades com a façanes principals i aplicarà les mateixes condicions establertes per a les mitgeres que es determinen en les Ordinacions reguladores d’aquest POUP.\n4. El paràmetre de densitat d’habitatges establert a les fitxes normatives són d’aplicació obligada. Així, les edificacions no sobrepassaran per parcel·la un número màxim d’habitatges equivalent a 1 habitatge per cada 90 m² de superfície edificada computable.",
+     "t_article": "Adaptació a l’entorn existent i densitat d’habitatges"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 119",
+     "no": "S'admetran els següents usos, amb prohibició de tots els restants: Ús Principal: En plantes pis: habitatge En planta baixa: comerç i activitat econòmica compatible amb l’habitatge. Usos Compatibles: Habitatge en planta baixa sempre i quan es garanteixi un % majoritari de la planta baixa destinat a activitat econòmica. Residencial Hoteler Oficines Industrial, sempre i quan sigui compatible amb l’ús residencial Magatzems que no impliquin circulació de vehicles de gran tonatge Tallers de reparació de vehicles sempre i que prevegin espai suficient per a l’estacionament de al menys 10 vehicles en espera dins de la seva propietat Sanitari Sòcio-sanitari Social Educatiu Cultural Religiós Restauració Recreatiu Esportiu Aparcament Usos Complementaris: Comerç petit i mitjà en planta baixa i planta pis (aquest ús no es permet a partir de la segona planta). Comerç gran condicionat a l’aprovació d’una ordinació o pla de regulació específica. Aparcament",
+     "t_article": "Condicions d’ús"
+    },
+    {
+     "p": "Normativa específica de Zona de Densificació urbana (Z-2) en el casc antic d’Andorra",
+     "a": "Article 120",
+     "no": "Les àrees de Densificació Urbana, delimitades en l’àmbit de protecció del barri antic, de l’entorn del carrer del Puial, i del Cap del Carrer, identificades al Catàleg de patrimoni d’aquest POUP, són objecte d’una normativa que regula més específicament la construcció, rehabilitació i ampliació dels edificis d’aquestes zones. Aquesta normativa correspon als articles del Secció\n1. Art.99 a Secció 1.Art.112 d’aquestes normes.",
+     "t_article": "Normativa específica de Zona de Densificació urbana (Z-2) en el casc antic d’Andorra"
+    }
+   ]
+  },
+  "Z3": {
+   "n": "Zona d’edificació aïllada semi intensiva",
+   "t": "zona",
+   "a": "Article 121",
+   "f": "1. Comprèn les àrees de sòl urbà en un entorn amb edificacions aïllades unifamiliars i/o plurifamiliars on l’element configurador és l’espai enjardinat entre les edificacions.",
+   "valors": [
+    {
+     "p": "Sistema d'ordenació",
+     "a": "Article 122",
+     "no": "El tipus d’ordenació és per edificació aïllada segons parcel·lació.",
+     "t_article": "Tipus d’ordenació"
+    },
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 123",
+     "no": "Condicions mínimes de la parcel·la:\n1. L’amplada mínima al front de vial de les parcel·les serà de 6 metres.\n2. A l’interior de la parcel·la s’ha de poder inscriure un cercle de 14 metres de diàmetre.\n3. La superfície mínima de parcel·la es fixa en 400 m² per a la tipologia unifamiliar i 2.000 m² en la tipologia plurifamiliar en les subzones Z-3.1 i Z-3.2 , i en 2.000m² per a la zona Z-3.3.\n4. S’admet la parcel·lació existent amb anterioritat a l’acord d’exposició pública d’aquest POUP per sota de la superfície i l’amplada mínima fixada. En aquest cas l’edificabilitat neta de la parcel·la serà la resultant d’aplicar l’índex d’edificabilitat a la superfície neta de la parcel·la. En cap cas, es podrà alterar el paràmetre de separacions mínimes als límits de parcel·la.\n5. Es podran mancomunar dues parcel·les unifamiliars de 400 m² de superfície mínima o de 300 m² de superfície mínima existents abans de l’acord d’exposició pública d’aquest POUP, per construir un únic edifici de dos habitatges. El mateix serà d’aplicació a una parcel·la preexistent de superfície entre 600 i 800 m² o a qualsevol parcel·la de més de 800 m². S’hauran de respectar la resta de paràmetres reguladors.",
+     "t_article": "Característiques de la parcel·la"
+    },
+    {
+     "p": "Índex d'edificabilitat",
+     "a": "Article 124",
+     "no": "La superfície màxima edificable de cada parcel·la es calcularà en base als següents índex d’edificabilitat màxima establerts per a cada subzona:\n- 0,8 m²st/m²sl per a la subzona d’edificació aïllada semi intensiva (Z-3.1)\n- 0,65 m²st/m²sl per a la subzona d’edificació aïllada semi intensiva de mitja densitat (Z-3.2)\n- 0,3 m²st/m²sl per a la subzona d’edificació aïllada semi intensiva unifamiliar de baixa densitat (Z-3.3).",
+     "t_article": "Edificabilitat màxima"
+    },
+    {
+     "p": "Densitat d'habitatges",
+     "a": "Article 125",
+     "no": "1. L’ocupació màxima de l’edificació sobre la parcel·la serà del 33% en el cas de les subclaus Z-3.1 i Z-3.2, i del 20% per a la subclau Z-3.3. L’espai no ocupat per l’edificació en tots tres casos s’haurà de destinar a espais verds privats.\n2. Les separacions mínimes del punt més sortint de l’edificació fins als límits de parcel·la seran les següents:\n- Per a les subzones Z-3.1 i Z-3.2 de tipologia unifamiliar: 3 metres fins al carrer, espais públics, 3 metres fins a les parcel·les veïnes i de 5 metres a sistemes hidrològics. La separació mínima entre dues edificacions unifamiliars serà de 6 metres.\n- Per a les subzones Z-3.1 i Z-3.2 de tipologia plurifamiliar: 6 metres fins al carrer, espais públics o sistemes hidrològics i de 6 metres fins a les parcel·les veïnes. La separació mínima entre dues edificacions plurifamiliars serà de 9 metres. Si un únic edifici plurifamiliar té diferents volums, la separació entre façanes d’aquests volums també serà de 9 metres.\n- Per a les subzones Z-3.3: 6 metres fins al carrer, espais públics o sistemes hidrològics i de 6 metres fins a les parcel·les veïnes. La separació mínima entre dues edificacions unifamiliars serà de 12 metres.\n3. El nombre màxim d’habitatges per parcel·la es determina de la següent manera:\n- Per a les subzones Z-3.1 i Z-3.2 de tipologia unifamiliar: 1 habitatge per parcel·la.\n- Per a les subzones Z-3.1 i Z-3.2 de tipologia plurifamiliar: 1 habitatge cada 200 m² de parcel·la. En l’àmbit de la Margineda, en l’àrea delimitada per la carretera de la Margineda i els carres de l’Aen, Castanyers i Tossalet i Vinyals, es podrà incrementar la densitat d’habitatges fins al màxim resultant d’aplicar 1 habitatge cada 90 m² de superfície edificada computable.\n- Per a les subzones Z-3.3: 1 habitatge per parcel·la.\n4. S’admeten els cossos volats.",
+     "t_article": "Condicions de l’edificació i nombre màxim d’habitatges"
+    },
+    {
+     "p": "Alçada màxima",
+     "a": "Article 126",
+     "no": "1. L’alçada reguladora màxima serà de 7 metres presos des del punt d’aplicació de l’alçada reguladora, a la qual se l’haurà d’afegir 3,90 metres pel cap de casa. Aquesta alçada no pot ser superada en cap punt de l’edificació.\n2. S’entén per plantes soterrànies aquelles que no tenen obertures a l’exterior i tindran les condicions següents:\na) L’ocupació màxima dels subsol serà del 50% de la parcel·la per a les subclaus Z-3.1 i Z-3.2, i del 25% en el cas la subclau Z3.3. En tots els casos les plantes soterrànies no comptarà com a edificabilitat.\nb) Hauran de quedar per sota del nivell natural del terreny o vial d’accés més baix, sent la seva coberta plana i enjardinada en la part que sobresurti de la projecció de l’edificació. En els casos en què la modificació del terreny doni lloc a la creació de terrasses, les plantes semisoterrànies que donin front a un d’aquests murs, quin ús sigui propi d’una planta soterrània i que no tingui obertures a menys d’1,60 metres d’alçada, tindran la consideració de planta soterrània i no computable.\nc) No tindran obertures cap a l’exterior excepte patis de ventilació situats a un mínim d’1,60 metres per sobre del nivell acabat del paviment.",
+     "t_article": "Alçada reguladora i subsol"
+    },
+    {
+     "p": "Espais lliures",
+     "a": "Article 127",
+     "no": "L’adaptació a l’entorn existent ve determinat pels paràmetres següents:\n1. En vistes a mantenir el caràcter i la imatge d’aquest teixit urbà, tot projecte de nova construcció, de reforma o d’ampliació tindrà en compte l’entorn on se situa. Pel tractament de les façanes, es prohibeix el color blanc, vermell, groc, blau i aquells tons que siguin llampants. Es recomana tenir en consideració la carta de colors que s’inclou la Guia del paisatge d’Andorra la Vella d’aquests POUP.\n2. Es permet que la pavimentació pugui arribar a ocupar fins un màxim del 50% sobre la parcel·la, inclosa l’edificació, tot i mantenint l’altre 50% d’espai verd lliure d’ocupació. Es considera espai ocupat, als efectes d’aquest article, l’ocupació de piscines, pistes esportives, rampes exteriors i qualsevol element que impedeix la plantació de vegetació. Tota la recollida d’aigües pluvials de la parcel·la, que no siguin aprofitades per usos posteriors, hauran de ser conduïdes a la zona enjardinada per al seu drenatge natural. Es prohibeixen els embrancaments d’aigües pluvials a la xarxa de recollida d’aigües. S’hauran de respectar, en tot cas, la vegetació i/o elements d’arquitectura popular (pous, arcades,...). A aquests efectes, s’haurà d’aprovar una documentació topogràfica i fotogràfica amb la sol·licitud de la llicència.\n3. Es podran realitzar murs de contenció de terres per tal de situar la plataforma on se situï l’edificació, i alhora determinar la rasant del terreny respecte a la qual es regula l’alçada de l’edificació. Els murs construïts amb aquesta finalitat s’han de regir pels criteris següents:\na) L’altura dels murs serà comptada des de la intersecció amb el terreny natural, amb el terreny modificat on se situïn o des del vial d’accés.\nb) Les plataformes d’anivellament formades per murs terrassats o esglaonats no podran depassar un talús ideal de pendent 100%.\nc) L’alçada màxima dels murs emprats en la modificació del terreny serà de 3,00 metres respecte de la cota del nivell del terreny en que se situïn. En cas de realitzar-se un únic mur des del vial, aquest podrà ser de 5 metres.\nd) Les plataformes de nivell tocant als límits de parcel·la no podran situar-se a més de 2,20 metres per damunt o per sota de la cota natural del terreny del límit de parcel·la, a excepció del límit amb el vial.\ne) Tots els murs de contenció s’han de revestir en la seva totalitat de pedra o solucions vegetals.\nf) Es permet la instal·lació d’elements que captin energies renovables.\ng) Les edificacions que es construeixin sobre les plataformes d’anivellament hauran de situarse a una distància mínima de 3,00 metres de la coronació del mur.\nh) Els projectes constructius s’hauran d’acompanyar de plànols de seccions topogràfica longitudinal i transversal a escala mínima de 1:200, amb indicació de la rasant natural del terreny, la rasant del terreny modificat i situació relativa de l’edificació proposada, així com l’alçat de les tanques.",
+     "t_article": "Adaptació a l’entorn existent i espai lliure no edificat"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 128",
+     "no": "Condicions d’ús subzona d’edificació aïllada semi intensiva (Z-3.1): S'admetran els següents, amb prohibició de tots els restants: Ús Principal: Habitatge unifamiliar o plurifamiliar Usos compatibles amb l’ús principal unifamiliar: Residencial Social Cultural Restauració Sanitaris Aparcament Usos compatibles amb l’ús principal plurifamiliar: Residencial Hoteler Oficines Sanitari Sòcio-sanitari Social Educatiu Cultural Religiós Restauració Recreatiu Esportiu Comerç petit Aparcament Condicions d’ús subzona d’edificació aïllada semi intensiva unifamiliar de baixa densitat (Z-\n3. 3): S'admetran els següents, amb prohibició de tots els restants: Ús Principal: Habitatge unifamiliar (No s’admet el plurifamiliar) Usos Compatibles: Aparcament",
+     "t_article": "Condicions d’ús"
+    }
+   ]
+  },
+  "Z3m": {
+   "n": "Zona d’edificació aïllada semi intensiva la Margineda",
+   "t": "zona",
+   "a": null,
+   "f": null,
+   "valors": [
+    {
+     "p": "Condicions especials",
+     "a": "Article 129",
+     "no": "1. En atenció a l’especificitat de l’àmbit de la Margineda s’estableix la subzona d’edificació aïllada semi intensiva la Margineda (clau Z-3m). Aquesta subzona comprèn aquelles àrees de sòl urbà i urbanitzable que correspondrien al tipus d’ordenació aïllada semi intensiva, limitades a les característiques específiques de la zona sensible de l’entorn del jaciment arqueològic de la roureda de la Margineda i del pont de la Margineda. En vistes a mantenir el caràcter i la imatge d’aquest teixit urbà, tot projecte de nova construcció, de reforma o d’ampliació tindrà en compte l’entorn on se situa i incorporarà els criteris i directrius que s’estableixen en la Guia del paisatge urbà d’Andorra la Vella que forma part de la documentació d’aquest POUP Aquests sòls qualificats com a clau Z-3m, es troben grafiats en els plànols normatius. Aquesta clau urbanística està formada per les subclaus Z-3m.1 i Z-3m.2.\n2. Alçada reguladora i nombre de plantes:\na) Es defineix una subclau Z-3m.1 on l’alçada reguladora màxima respecte a la cota de referència de planta baixa serà de 7,75 metres, equivalent a PB més un cap de casa de 3,90 metres.\nb) Es defineix una subclau Z-3m.2 on l’alçada reguladora màxima respecte a la cota de referència de planta baixa serà de 10,90 metres, equivalent a PB+2PP incloent el cap de casa de 3,90 metres.\n3. El tipus d’ordenació serà d’edificació aïllada unifamiliar.\n4. Les condicions particulars de parcel·lació i edificació per la clau Z-3m són:\na) L’ocupació màxima de l’edificació sobre la parcel·la serà del 33% destinant-se la resta a espai lliure.\nb) L’espai lliure interior de la parcel·la haurà de tenir una superfície mínima del 33% destinat a jardí privat i les espècies vegetals d’arbrat i arbustives hauran de ser obligatòriament d’espècies autòctones de l’indret.\nc) Les separacions mínimes de l’edificació a les parcel·les veïnes i espais públics serà de 3 metres. La separació mínima entre dues edificacions unifamiliars serà de 6 metres.\nd) S’admeten els cossos volats i elements sortints fins a 1,00 metre i no podran ocupar en vol l’espai de separació mínima de la parcel·la, a excepció dels ràfecs amb un vol màxim de 0,50 metres.\n5. Condicions particulars d’implantació i adaptació topogràfica per la clau Z-3m són:\na) En els casos en què sigui imprescindible l’anivellament del sòl amb terrasses, aquestes es disposaran en direcció a les corbes del terreny de forma integrada en el paisatge, tot i limitant els desmunts i terraplens.\nb) Les plataformes d’anivellament tocant a les llindes o límits de parcel·la als límits de parcel·la no podran situar-se a més d’1,50 metres per damunt o a més de 2,20 metres per sota de la cota natural de la llinda tal com es representa a la figura 1.\nc) Les parcel·les que presentin desnivells a les llindes respecte a carrers o espais públics existents de més d’1,5 metres per damunt o de més de 2,20 metres per sota, amb un màxim de 3,00 metres, hauran d’anivellar el sòl de la parcel·la a fi de que no se supe",
+     "t_article": "Zona d’edificació aïllada semi intensiva la Margineda  (clau Z-3m)"
+    }
+   ],
+   "dins": "Z3"
+  },
+  "Z4": {
+   "n": "Zona d’edificació aïllada intensiva",
+   "t": "zona",
+   "a": "Article 130",
+   "f": "1. Comprèn les àrees de sòl urbà en un entorn amb edificacions aïllades amb parcel·la gran, on es permet l’agrupació d’habitatges en forma de bloc.",
+   "valors": [
+    {
+     "p": "Sistema d'ordenació",
+     "a": "Article 131",
+     "no": "El tipus d’ordenació és per edificació aïllada segons parcel·lació.",
+     "t_article": "Tipus d’ordenació"
+    },
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 132",
+     "no": "1. La parcel·la mínima es fixa en 400 metres quadrats\n2. L’amplada mínima de la parcel·la que doni front a vial serà de 20 metres.\n3. S’admet la parcel·lació existent amb anterioritat a l’acord d’exposició pública d’aquest POUP per sota de la superfície i l’amplada mínima fixada. En aquest cas l’edificabilitat neta de la parcel·la serà proporcional a la seva cabuda en relació a la prevista per la parcel·la mínima. En cap cas es podrà alterar el paràmetre de separacions mínimes als límits de parcel·la.",
+     "t_article": "Condicions de parcel·lació"
+    },
+    {
+     "p": "Índex d'edificabilitat",
+     "a": "Article 133",
+     "no": "1. En els sòls qualificats de Z-4 i Z-4HS inclosos en unitats d’actuació en sòl urbà no consolidat o sòl urbanitzable, la superfície màxima edificable de cada parcel·la serà la que li atorgui el projecte de reparcel·lació del pla parcial i mai serà superior a la resultant d’aplicar un índex d’edificabilitat neta bàsica de 2,2 m²sostre/m²sòl.\n2. En les unitats ubicades al fons de vall, quan així ho indiqui la fitxa normativa de la unitat d’actuació, s’atorga la possibilitat d’incorporar un sostre addicional del 10% que s’haurà de destinar a ús d’habitatge social. En aquests casos, l’índex d’edificabilitat màxima atorgat a cada parcel·la mai serà superior al resultant d’aplicar un índex de 2,42 m²sostre/m²sòl.\n3. Els sòls qualificats de Z-4 en sòl urbà consolidat o en plans parcials o especials que s’hagin aprovat inicialment amb anterioritat a l’acord d’exposició publica d’aquest POUP, mantindran l’edificabilitat màxima atorgada pel POUP anterior o pel Pla parcial aprovat.",
+     "t_article": "Edificabilitat màxima"
+    },
+    {
+     "p": "Condicions de l’edificació",
+     "a": "Article 134",
+     "no": "1. L’ocupació màxima de l’edificació sobre la parcel·la serà del 50% i la resta s’haurà de destinar a espais verds o a instal·lacions d’esbarjo.\n2. Les separacions mínimes dels punts més sortints de l’edificació fins als límits de parcel·la neta serà de 3 metres fins al carrer, espais públics i resta de límits a parcel·les veïnes i de 5 metres a o sistema hidrològic. La separació entre edificacions d’una mateixa parcel·la serà la meitat de l’alçada de l’edificació més alta, sense comptar el cap de casa, però mai inferior a 6 metres.\n3. S’admeten els cossos volats.",
+     "t_article": "Condicions de l’edificació"
+    },
+    {
+     "p": "Alçada màxima",
+     "a": "Article 135",
+     "no": "1. El nombre màxim de plantes es determina en els corresponents plànols normatius i a les fitxes de les unitats d’actuació.\n2. En cas de no especificar-se es considerarà una ARM corresponent a 5 plantes.\n3. L’alçada màxima reguladora es determina segons el nombre màxim de plantes assignades, amb un màxim de 5 plantes. S’aplicaran les mateixes alçades reguladores que s’estableixen a l’Art.117 d’aquestes normes fins a màxim de 4 plantes més una última planta enretirada del pla de façana.\n4. L’alçada màxima reguladora es prendrà sempre en el pla de façana, des del punt mig de la parcel·la, o en fraccions de la mateixa que impliqui un desnivell superiors a 2,40 metres.\n5. S’entén per plantes soterrànies aquelles que no tenen obertures a l’exterior i tindran les següents condicions:\na) La ocupació màxima de la plana soterrani serà del 70% de la parcel·la i no comptarà com a edificabilitat. Excepcionalment i de manera justificada per les dimensions i geometria de la parcel·la, l’ocupació de la planta soterrani es podrà incrementar fins al 100% de la parcel·la.\nb) Hauran de quedar per sota del nivell natural del terreny o vial d’accés més baix, sent la seva coberta plana i enjardinada en la part que no sigui la projecció de l’edificació.\nc) No tindran obertures cap a l’exterior excepte obertures de ventilació situats a un mínim d’1,60 metres per sobre del nivell acabat del paviment.\nd) Es destinaran a usos propis de plantes soterrànies tals com aparcament, trasters, locals tècnics, celler o bugaderia.",
+     "t_article": "Alçada reguladora i nombre de plantes"
+    },
+    {
+     "p": "Densitat d'habitatges",
+     "a": "Article 136",
+     "no": "1. En vistes a mantenir el caràcter i la imatge d’aquest teixit urbà, tot projecte de nova construcció, de reforma o d’ampliació tindrà en compte l’entorn on se situa i incorporarà els criteris i directrius que s’estableixen en la Guia del paisatge urbà d’Andorra la Vella que forma part de la documentació d’aquest POUP.\n2. Es podrà adaptar el terreny i realitzar murs de contenció de terres per tal de situar la plataforma on es situï l’edificació, sempre i que es compleixin les condicions establertes a l’Secció 3.Art.126 d’aquestes normes.\n3. El paràmetre de nombre màxim d’habitatges establert a les fitxes normatives són d’aplicació obligada. Així, les edificacions no sobrepassaran per parcel·la un número màxim d’habitatges equivalent a 1 habitatge per cada 90 m² de superfície edificada computable o de 80 m² en cas d’habitatge social.",
+     "t_article": "Adaptació a l’entorn existent i nombre màxim d’habitatges"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 137",
+     "no": "S'admetran els següents usos, amb prohibició de tots els restants: Ús principal: En les plantes pis: habitatge plurifamiliar (no s’admet l’unihabitatge) En planta baixa: comerç i activitat econòmica compatible amb l’habitatge. Usos compatibles: Habitatge en planta baixa sempre i quan es garanteixi un % majoritari de la planta baixa destinat a activitat econòmica. Residencial Hoteler Comerç petit i mitjà en planta baixa i planta pis (aquest ús no es permet a partir de la segona planta). Comerç gran condicionat a l’aprovació prèvia d’una ordinació o pla de regulació específica. Oficines Magatzems que no impliquin circulació de vehicles de gran tonatge Sanitari Sòcio-sanitari Social Educatiu Cultural Religiós Restauració Recreatiu Esportiu Aparcament Usos Complementaris: Comerç petit i mitjà en planta baixa i planta pis (aquest ús no es permet a partir de la segona planta). Comerç gran condicionat a l’aprovació d’una ordinació o pla de regulació específica.",
+     "t_article": "Condicions d’ús"
+    }
+   ]
+  },
+  "Z4m": {
+   "n": "Zona d’edificació aïllada intensiva la Margineda",
+   "t": "zona",
+   "a": null,
+   "f": null,
+   "valors": [
+    {
+     "p": "Condicions especials",
+     "a": "Article 138",
+     "no": "1. En atenció a l’especificitat de la zona s’estableix la subzona d’edificació aïllada intensiva la Margineda (clau Z-4m). Aquesta subzona comprèn aquelles àrees de sòl urbà i urbanitzable que correspondrien al tipus d’ordenació aïllada intensiva, limitades a les característiques específiques de la zona sensible de l’entorn del jaciment arqueològic de la roureda de la Margineda i del pont de la Margineda. Aquests sòls qualificats com a clau Z-4m, es troben grafiats en els corresponents plànols normatius.\n2. Les condicions particulars de parcel·lació i edificació per la clau Z-4m són:\na) L’ocupació màxima de l’edificació sobre la parcel·la serà del 50% destinant la resta a espais verds o a instal·lacions d’esbarjo.\nb) L’espai lliure interior de la parcel·la haurà de tenir una superfície mínima del 25% destinat a espais verds i les espècies vegetals d’arbrat i arbustives hauran de ser obligatòriament d’espècies autòctones de l’indret.\nc) S’admeten els cossos volats i elements sortints fins a 1,00 metre i no podran ocupar en vol l’espai de separació mínima de la parcel·la, a excepció dels ràfecs amb un vol màxim de 0,50 metres.\nd) El número de plantes serà el determinat en el plànol normatiu, i l'equivalent a l’altura reguladora determinada en Secció 2.Art.117d’aquestes normés incloent el cap de casa, a excepció de la unitat PP-SUR-04 on l’altura màxima no podrà superar la cota +983 metres de l’assentament de la zona arqueològica.\n3. Condicions particulars d’implantació i adaptació topogràfica per la clau Z-4m són:\na) En els casos en què sigui imprescindible l’anivellament del sòl amb terrasses, aquestes es disposaran en direcció a les corbes del terreny de forma integrada en el paisatge, tot i limitant els desmunts i terraplens.\nb) Les plataformes d’anivellament tocant a les llindes o límits de parcel·la als límits de parcel·la no podran situar-se a més d’1,50 metres per damunt o a més de 2,20 metres per sota de la cota natural de la llinda tal com es representa a la figura 1 de l’article Secció 3.Art.129.\nc) Les parcel·les que presentin desnivells a les llindes respecte a carrers o espais públics existents de més d’1,5 metres per damunt o de més de 2,20 metres per sota, amb un màxim de 3,00 metres, hauran d’anivellar el sòl de la parcel·la a fi de que no se superi aquesta diferència, a excepció que la pendent resultant de la línia teòrica de pendent homogènia sigui superior al 100%, tal com es representa a la figura 2 de l’article Secció\n3. Art.129.\nd) Les parcel·les que presentin desnivells a les llindes superiors a les expressades en els apartats anteriors, podran valorar la oportunitat de minimitzar dits desnivells seguint les regles anteriors. Les plataformes d’anivellament tant a les llindes com a l’interior de la parcel·la (excepte els soterranis) hauran de disposar-se de tal manera que no depassin uns talussos ideals de pendent del 100%, tal com es representa a la figura 3 de l’article Secció 3.Art.129.\ne) Els murs d’anivellament de terres ",
+     "t_article": "Zona d’edificació aïllada intensiva la Margineda  (clau Z-4m)"
+    }
+   ],
+   "dins": "Z4"
+  },
+  "Z5": {
+   "n": "Zona de cases en filera",
+   "t": "zona",
+   "a": "Article 139",
+   "f": "Comprèn les àrees de sòl urbà on es permet el conjunt d’unihabitatges sense solució de continuïtat, qualificades així pel POUP anterior. Aquest POUP no qualifica nous sòls amb aquesta clau.",
+   "valors": [
+    {
+     "p": "Sistema d'ordenació",
+     "a": "Article 140",
+     "no": "El tipus d’ordenació és per edificació aïllada segons parcel·lació.",
+     "t_article": "Tipus d’ordenació"
+    },
+    {
+     "p": "Paràmetres d’ordenació",
+     "a": "Article 141",
+     "no": "Els paràmetres d’ordenació bàsics d’aquesta zona són els següents:\n1. Conjunt de Parcel·les: És el sumatori de les parcel·les, amb un mínim de 3 i un màxim de 6, que concreten l’espai on es formalitza el conjunt edificatori.\n2. Parcel·la: És la unitat mínima de sòl del conjunt de parcel·les.\n3. Casa en filera entre mitgeres: És l’edificació construïda en una parcel·la que ocupa la seva amplada de manera que en els seus límits laterals es formen plans de mitgera comuna amb les edificacions veïnes.\n4. Cap de filera: És l’edificació construïda en una parcel·la que no ocupa tota la seva amplada de manera que un dels seus límits laterals forma pla de mitgera comuna amb l’edificació veïna i els altres tres constitueixen façanes.\n5. Conjunt edificatori: És l’agrupació de les cases en filera entre mitgeres i dels cap de filera.",
+     "t_article": "Paràmetres d’ordenació"
+    },
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 142",
+     "no": "Del conjunt de parcel·les:\n1. Superfície mínima: 800 m² corresponents a 3 parcel·les\n1. 000 m² corresponents a 4 parcel·les\n1. 200 m² corresponents a 5 parcel·les\n1. 400 m² corresponents a 6 parcel·les De la parcel·la:\n1. Façana mínima: 7m. per les parcel·les amb casa de filera entre mitgeres 13m. per les parcel·les amb cap de filera.\n2. Parcel·la mínima: 170 m²",
+     "t_article": "Condicions de parcel·lació"
+    },
+    {
+     "p": "Índex d'edificabilitat",
+     "a": "Article 143",
+     "no": "Per calcular la superfície edificable en una parcel·la s’aplicarà un índex d’edificabilitat màxim de 0,8. És a dir, que la superfície màxima que es podrà edificar en una parcel·la no sobrepassarà 0,8 vegades la superfície de la parcel·la neta.",
+     "t_article": "Edificabilitat màxima"
+    },
+    {
+     "p": "Condicions de l’edificació",
+     "a": "Article 144",
+     "no": "Del conjunt edificatori:\n1. L’ocupació màxima en el conjunt edificatori serà el 50% de la superfície del conjunt de parcel·les, i la resta s’hauran de destinar a espais verds lliure d’edificació.\n2. La fondària màxima del conjunt edificatori estarà comprès entre 15 i 22 metres presa des de 5 metres del conjunt de parcel·la de carrer.\n3. Les distàncies del conjunt edificatori als límits del conjunt de parcel·la seran d’obligatòriament 5 metres fins al carrer o espais públics, 3 metres a camins per a vianants i de mínim 6 metres fins a les parcel·les veïnes.\n4. El conjunt edificatori haurà de ser objecte d’un projecte unitari a desenvolupar en una única fase d’execució.\n5. Estaran prohibides totes les edificacions auxiliars al conjunt edificatori excepte els casos regulats per les ordenacions reguladores relatives a l’aparcament en edificacions aïllades.\n6. L’ocupació del soterrani podrà ser del 100 % de la parcel.la.\n7. S’admeten els cossos volats.",
+     "t_article": "Condicions de l’edificació"
+    },
+    {
+     "p": "Alçada màxima",
+     "a": "Article 145",
+     "no": "1. L’alçada reguladora màxima serà de 7 metres presos des de la cota de referència de la planta baixa, a la que se li haurà d’afegir 3,90 metres pel cap de casa\n2. Tot el conjunt edificatori haurà de tenir el mateix nombre de plantes i la mateixa alçada reguladora.\n3. La solera de la planta baixa no podrà estar situada a més de tres (3) metres del nivell natural del terreny o d’un vial d’accés.\n4. S’entén per plantes soterrànies aquelles que no tenen obertures a l’exterior i tindran les següents condicions:\na) Podran ocupar la totalitat de la parcel·la i no comptarà com a edificabilitat.\nb) Hauran de quedar per sota del nivell natural del terreny o vial d’accés més baix, sent la seva coberta plana i enjardinada en la part que sigui la projecció de l’edificació.\nc) No tindran obertures cap a l’exterior excepte obertures de ventilació situats a un mínim d’1,60 metres per sobre del nivell acabat del paviment.\nd) Es destinaran a usos propis de plantes soterrànies tals com aparcament, trasters, locals tècnics, celler o bugaderia.",
+     "t_article": "Alçada reguladora i nombre de plantes"
+    },
+    {
+     "p": "Densitat d'habitatges",
+     "a": "Article 146",
+     "no": "1. En vistes a mantenir el caràcter i la imatge d’aquest teixit urbà, tot projecte de nova construcció, de reforma o d’ampliació tindrà en compte l’entorn on se situa.\n2. S’admeten la construcció de murs de contenció amb les mateixes condicions expressades en l’article Secció 3.Art.126 de les presents Normes Urbanístiques.\n3. El nombre màxim d’habitatges serà el que resulti d’aplicar al sòl edificable el rati de 75 habitatges per hectàrea.",
+     "t_article": "Adaptació a l’entorn existent i densitat d’habitatges"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 147",
+     "no": "S'admetran els següents usos, amb prohibició de tots els restants: Ús principal: Habitatge Usos Compatible: Aparcament",
+     "t_article": "Condicions d’ús"
+    }
+   ]
+  },
+  "Z6": {
+   "n": "Zona d’edificació per definició volumètrica",
+   "t": "zona",
+   "a": "Article 148",
+   "f": "1. Aquesta zona comprèn aquelles àrees de sòl urbà i urbanitzable que correspondrien a construccions a realitzar a partir de la composició, ordenació i condicions volumètriques específiques. Aquest tipus d’edificació s’ordena mitjançant les condicions generals determinades en aquesta secció, així com les determinades en els plànols normatius i les fitxes normatives la unitat d’actuació que correspongui. Els plans parcials o especials hauran de concretar les condicions paramètriques de l’edificació sota les directrius que determina el POUP.",
+   "valors": [
+    {
+     "p": "Sistema d'ordenació",
+     "a": "Article 149",
+     "no": "El tipus d’ordenació és per definició volumètrica. En els plànols normatius d’ordenació detallada del sòl s’indiquen les alienacions a carrer obligatòries i perímetres màxims de l’edificació.",
+     "t_article": "Tipus d’ordenació"
+    },
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 150",
+     "no": "1. La parcel·la mínima es fixa en 400 metres quadrats\n2. L’amplada mínima de la parcel·la que doni front a vial serà de 12 metres.\n3. S’admet la parcel·lació existent amb anterioritat a l’acord d’exposició pública d’aquest POUP per sota de la superfície i l’amplada mínima fixada. En aquest cas l’edificabilitat neta de la parcel·la serà proporcional a la seva cabuda en relació a la prevista per la parcel·la mínima. En cap cas es podrà alterar el paràmetre de separacions mínimes als límits de parcel·la.",
+     "t_article": "Condicions de parcel·lació"
+    },
+    {
+     "p": "Índex d'edificabilitat",
+     "a": "Article 151",
+     "no": "1. L’edificabilitat màxima de cada parcel·la o unitat de projecte serà la que resulti de l’aplicació de les condicions d’edificació que s’estableixen per a aquesta zona o dels paràmetres específics indicats en els plànols de les fitxes normatives de la corresponent unitat d’actuació.\n2. En cas de sòl urbà consolidat amb qualificació Z-6 i no inclòs en cap polígon d’actuació, el sostre màxim edificable serà el resultant dels paràmetres indicats en els plànols normatius o per defecte, el de multiplicar la superfície neta de la parcel·la per 7.",
+     "t_article": "Edificabilitat màxima"
+    },
+    {
+     "p": "Condicions de l’edificació",
+     "a": "Article 152",
+     "no": "1. L’ordenació de la forma de l’edificació que es realitzi per plans parcials o especials serà a través de la concreció dels següents paràmetres:\na) Alineació de l’edificació.\nb) Cotes de referència de la planta baixa.\nc) Alçada màxima i nombre màxim de plantes.\nd) Perímetre regulador.\ne) Perfil regulador.\n2. La distribució de l’edificabilitat màxima es fixarà mitjançant els paràmetres determinats al planejament derivat i/o el regulat específicament en els plànols normatius, amb l’objectiu de distribuir la mateixa entre les parcel·les en quant a forma, mida i ocupació màxima de parcel·la i la longitud mínima de façana.\n3. L’ordenació de la forma de l’edificació podrà adoptar una de les modalitats següents:\na) Configuració obligatòria: amb paràmetres específics d’alineacions obligatòries d’edificació, alçada màxima i nombre obligatori de plantes.\nb) Configuració màxima o flexible: amb paràmetres específics el perímetre regulador i el perfil regulador.\n4. L’ocupació de l’edificació sobre la parcel·la vindrà condicionada per l’assenyalat en els plànols de les fitxes normatives de els unitats d’actuació o, per defecte, la que es determina a continuació:\n- En cas de sòl urbà consolidat amb qualificació Z-6 i no inclòs en cap polígon d’actuació es manté la possible ocupació de la totalitat de la parcel·la.\n- Per a la subzona d’edificació per definició volumètrica intensiva (clau Z-6.1) l’ocupació màxima de l’edificació en planta baixa serà del 70% de la parcel·la, i en les plantes pis del 55%.\n- Per a la subzona d’edificació per definició volumètrica semi intensiva (clau Z-6.2) l’ocupació màxima de l’edificació en planta baixa serà del 60% de la parcel·la, i en les plantes pis del 50%.\n5. La part de la parcel·la no ocupada per l’edificació es qualificarà com zona de verd privat (Z-\n9. 2) en una superfície no inferior a les 2/3 parts de l’espai no ocupat.\n6. En tots els casos l’edificació sempre es separarà un mínim de 5 metres respecte a sòls qualificats de sistema hidrològic.\n7. S’admeten els cossos volats.\n8. En cas de sòl urbà consolidat amb qualificació Z-6 s’haurà de presentar un projecte justificatiu de la volumetria i edificabilitat permeses, el qual haurà de ser aprovat pel Comú.\n8. Les façanes contigües a un límit de canvi de qualificació amb diferent tipologia edificatoria, podran disposar d’obertures sempre i quant es retirin com a mínim 1 metre respecte el límit de parcel·la.",
+     "t_article": "Condicions de l’edificació"
+    },
+    {
+     "p": "Alçada màxima",
+     "a": "Article 153",
+     "no": "1. El Pla parcial o especial ha de completar les determinacions o previsions d’aquest POUP establint, en tot cas, les cotes de referència dels plans d’anivellació respecte dels quals es prendrà l’alçada reguladora.\n2. Les cotes de referència fixades al Pla parcial o especial hauran de ser respectades. No obstant això, aquesta cota podrà modificar-se sense depassar els 0,60 metres quan l’execució del projecte exigeixi una adaptació o reajustament, dins d’aquests límits, o quan una millor concepció tècnica o urbanística aconselli aquesta variació. La variació requerirà l’elaboració d’un estudi de detall, amb els documents precisos per justificar el canvi de cota.\n3. El nombre màxim de plantes es determina als corresponents plànols normatius de les fitxes de les unitats d’actuació. En cas de no indicar-se el nombre màxim de plantes s’entendrà que serà 7 plantes.\n4. En cas de projectes de construcció d’edificis amb alçada equivalent superior a 8 plantes, es requerirà un informe previ de l’Àrea d’Urbanisme per valorar la seva adequació a l’entorn, el qual haurà de ser validat per la Junta de Govern i serà preceptiu i vinculant per poder autoritzar el projecte.\n5. L’alçada reguladora de les edificacions es fixa en relació amb el nombre de plantes amb la correspondència següent: Nombre de plantes Alçada reguladora 3,85 metres + 3,90 metres (cap de casa) 7,00 metres + 3,90 metres (cap de casa) 10,15 metres + 3,90 metres (cap de casa) 13,30 metres + 3,90 metres (cap de casa) 16,45 metres + 3,90 metres (cap de casa) 19,60 metres + 3,90 metres (cap de casa) 22,75 metres + 3,90 metres (cap de casa) 25,90 metres + 3,90 metres (cap de casa) 29,05 metres + 3,90 metres (cap de casa) 32,20 metres + 3,90 metres (cap de casa) 35,35 metres + 3,90 metres (cap de casa) 38,50 metres + 3,90 metres (cap de casa) 41,65 metres + 3,90 metres (cap de casa) 44,80 metres + 3,90 metres (cap de casa)\n6. La planta cap de casa té la consideració d’una planta més per sobre de l’alçada reguladora i anirà enretirada del pla principal de la façana que configura l’edificació, excepte en edificacions d’una sola planta que mantindrà els 3,85 de l’alçada reguladora.\n7. L’alçada de cada planta conté el forjat superior.\n8. L’alçada reguladora es prendrà sempre respecte a la cota de referència al pla de façana.\n9. S’entén per plantes soterrànies aquelles que no tenen obertures a l’exterior i tindran les següents condicions:\ne) La ocupació màxima de la plana soterrani serà del 70% de la parcel·la i no comptarà com a edificabilitat. Excepcionalment i de manera justificada per les dimensions i geometria de la parcel·la, l’ocupació de la planta soterrani es podrà incrementar fins al 100% de la parcel·la.\nf) Hauran de quedar per sota del nivell natural del terreny o vial d’accés més baix, sent la seva coberta plana i enjardinada en la part que no sigui la projecció de l’edificació.\ng) No tindran obertures cap a l’exterior excepte obertures de ventilació situats a un mínim d’1,60 metres per sobre ",
+     "t_article": "Alçada reguladora i nombre de plantes"
+    },
+    {
+     "p": "Densitat d'habitatges",
+     "a": "Article 154",
+     "no": "1. En vistes a mantenir el caràcter i la imatge d’aquest teixit urbà, tot projecte de nova construcció, de reforma o d’ampliació tindrà en compte l’entorn on es situa.\n2. En cap cas la parcel·la podrà tenir murs de contenció de terres superiors als 4,50 metres d’altura.\n3. El paràmetre de nombre màxim d’habitatges establert a les fitxes normatives són d’aplicació obligada. Així, les edificacions no sobrepassaran per parcel·la un número màxim d’habitatges equivalent a 1 habitatge per cada 90 m² de superfície edificada computable o de 80 m² en cas d’habitatge social.",
+     "t_article": "Adaptació a l’entorn existent i nombre màxim d’habitatges"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 155",
+     "no": "S'admetran els següents usos, amb prohibició de tots els restants: Ús principal: En les plantes pis: habitatge plurifamiliar. En planta baixa: comerç i activitat econòmica compatible amb l’habitatge allà on sigui obligatòria l’alineació a vial. Terciari tecnològic a l’entorn de la Margineda, entre la reserva del túnel viari i la CG-1. Usos compatibles: Habitatge en planta baixa si no dona front a una avinguda urbana o al passeig del riu. En aquests casos només serà compatible si es garanteix un % majoritari de la planta baixa destinat a activitat econòmica. Residencial Hoteler Comerç petit i mitjà en planta baixa i planta pis (aquest ús no es permet a partir de la segona planta). Comerç gran condicionat a l’aprovació prèvia d’una ordinació o pla de regulació específica. Oficines Industrial empre i quan sigui compatible amb l’ús residencial Magatzems que no impliquin circulació de vehicles de gran tonatge Tallers de reparació de vehicles sempre i que prevegin espai suficient per a l’estacionament de al menys 10 vehicles en espera dins de la seva propietat Sanitari Sociosanitari Social Educatiu Cultural Religiós Restauració Recreatiu Esportiu Usos complementaris: Comerç petit i mitjà en planta baixa i planta pis (aquest ús no es permet a partir de la segona planta). Comerç gran condicionat a l’aprovació d’una ordinació o pla de regulació específica. Aparcament",
+     "t_article": "Condicions d’ús"
+    }
+   ]
+  },
+  "Z6m": {
+   "n": "Zona d’edificació per definició volumètrica la Margineda",
+   "t": "zona",
+   "a": null,
+   "f": null,
+   "valors": [
+    {
+     "p": "Condicions especials",
+     "a": "Article 156",
+     "no": "1. En atenció a l’especificitat de la zona s’estableix la subzona d’edificació per definició volumètrica la Margineda (clau Z-6m). Aquesta subzona comprèn aquelles àrees de sòl urbà i urbanitzable que correspondrien al tipus d’ordenació per definició volumètrica, limitades a les característiques específiques de la zona sensible de l’entorn del jaciment arqueològic de la roureda de la Margineda i del pont de la Margineda. Aquests sòls qualificats com a clau Z-6m, es troben grafiats en els corresponents plànols normatius. En vistes a mantenir el caràcter i la imatge d’aquest teixit urbà, tot projecte de nova construcció, de reforma o d’ampliació tindrà en compte l’entorn on se situa i incorporarà els criteris i directrius que s’estableixen en la Guia del paisatge urbà d’Andorra la Vella que forma part de la documentació d’aquest POUP\n2. Les condicions d’ordenació generals per la clau Z-6m seran les mateixes que les establertes per la clau Z-6.\n3. Les condicions particulars de parcel·lació i edificació per la clau Z-6m són:\na) L’ocupació màxima de les edificacions en aquests tipus de sòls serà del 60%, excepte en la unitat PP-SUR-04 on podrà ser del 100%. El percentatge de sòl no ocupat per l’edificació pot ser suplert per vialitat i espais verds.\nb) El planejament derivat de desenvolupament prioritzarà la col·locació de l’edificació, en les unitats PP-SUR-03 i PP-SUR-04, al llarg de l’alineació de la carretera general CG-1 i els usos destinats a activitats comercials, industrials, logístics que generin moviment de vehicles i persones seran situades en les seves plantes baixes de les edificacions resultants. El Pla parcial o especial ha de justificar la implantació de l’ordenació de manera que les edificacions quedin integrades al paisatge i al pendent natural del lloc, tot i limitant els desmunts i terraplens al mínim necessari.\nc) Serà obligatori per aquesta clau urbanística que els plans derivats contemplin l’agrupació dels volums de nova construcció per tal d’evitar la dispersió en el paisatge, a excepció de quan no sigui possible una integració deguda al pendent natural del terreny. En les unitats PP-SUR-03 i PP-SUR-04 no es permetrà un continu d’edificació superior a 55 metres per tal d’evitar l’efecte barrera, sempre i quan l’ordenació resultant no contempli passos o separacions entre edificacions.\nd) La separació mínima entre dues edificacions serà la meitat de l’alçada reguladora de l’edificació més alta (1/2 ARM), sense comptar el cap de casa, però mai inferior a 6 metres.\ne) L’alçada màxima reguladora no podrà superar la cota del terreny +983 metres de l’assentament del jaciment arqueològic. S’exceptua aquesta limitació en la unitat PP-NC01, on l’alçada màxima serà 10,40 metres, equivalent a PB+2PP incloent el cap de casa de 3,90 metres.\nf) El gàlib màxim no podrà ser depassat per xemeneies, ni cap element tècnic ni constructiu. Serà obligatori que tots els projectes d’edificació integrin aquestes instal·lacions i elements de forma que no",
+     "t_article": "Zona d’edificació per definició volumètrica la Margineda  (clau Z-6m)"
+    }
+   ],
+   "dins": "Z6"
+  },
+  "Z7": {
+   "n": "Zona industrial i logística",
+   "t": "zona",
+   "a": "Article 157",
+   "f": "1. Comprèn les àrees urbanes destinades exclusivament a edificacions i instal·lacions industrials i logístiques i/o d’activitats tecnològiques relacionades amb la investigació i el desenvolupament (I+D).",
+   "valors": [
+    {
+     "p": "Sistema d'ordenació",
+     "a": "Article 158",
+     "no": "El tipus d’ordenació pot ser:\n1. Subzona Industrial i Logística amb edificació aïllada (Z-7.1), subzona Industrial i Logística amb edificació en filera (Z-7.2), subzona industria paisatge (Z-7.4) per edificació aïllada per parcel·lació.\n2. Subzona Industrial i Logística amb edificació amb alineació de carrer (Z-7.3) per alineació de carrer.",
+     "t_article": "Tipus d’ordenació"
+    },
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 159",
+     "no": "1. S’estableix una parcel·la mínima de 500 metres quadrats, a excepció de la subzona d’indústria paisatge en que s’estableix una parcel·la mínima de 1.000 metres quadrats.\n2. L’amplada mínima de la parcel·la que doni front a vial serà de 10 metres.\n3. S’admet la parcel·lació existent amb anterioritat a l’acord d’exposició pública d’aquest POUP per sota de la superfície i l’amplada mínima fixada. En aquest cas l’edificabilitat neta de la parcel·la serà proporcional a la seva cabuda en relació a la prevista per la parcel·la mínima. En cap cas es podrà alterar el paràmetre de separacions mínimes als límits de parcel·la.",
+     "t_article": "Condicions de parcel·lació"
+    },
+    {
+     "p": "Índex d'edificabilitat",
+     "a": "Article 160",
+     "no": "L’edificabilitat màxima de cada parcel·la o unitat de projecte serà la que resulti de l’aplicació dels paràmetres específics indicats en els plànols de les fitxes normatives de les unitat d’actuació o, per defecte, la que es determina a continuació:\n- Per a les subzona Industrial i Logística amb edificació aïllada (Z-7.1), subzona Industrial i Logística amb edificació en filera (Z-7.2), i subzona Industrial i Logística amb edificació amb alineació de carrer (Z-7.3), l’edificabilitat màxima atribuïble a cada parcel·la serà la que resulti d’aplicar un índex d’edificabilitat neta de 3 m² de sostre/m² sòl.\n- Per a les subzona Industrial i Logística amb edificació aïllada (Z-7.4), l’edificabilitat màxima atribuïble a cada parcel·la serà la que resulti d’aplicar un índex d’edificabilitat neta de 1 m² de sostre/m² sòl.",
+     "t_article": "Edificabilitat màxima"
+    },
+    {
+     "p": "Condicions de l’edificació",
+     "a": "Article 161",
+     "no": "1. Subzona Industrial i Logística amb edificació aïllada (Z-7.1):\na) L’ocupació màxima de l’edificació sobre la parcel·la serà del 60% i la resta s’hauran de destinar a zones d’emmagatzematge exterior, accessos i maniobres. Aquests espais no podran ser ocupats per edificacions permanents.\nb) La separació mínima de les edificacions serà de 6 metres a vial i espais públics, 4 metres a les construccions veïnes i de 3 metres als límits de parcel·la.\n2. Subzona Industrial i Logística amb edificació en filera (Z-7.2):\na) L’ocupació màxima de l’edificació sobre la parcel·la serà del 60% i la resta s’hauran de destinar a zones d’emmagatzematge exterior, accessos i maniobres. Aquests espais no podran ser ocupats per edificacions permanents.\nb) La separació mínima de les edificacions serà de 6 metres a vial i zones verdes, 4 metres a les construccions que no formin part de l’agrupació en filera, i entre mitgeres a les construccions que formin part de la mateixa agrupació en filera.\n3. Subzona Industrial i Logística amb edificació amb alineació de carrer (Z-7.3):\na) L’ocupació màxima de l’edificació sobre la parcel·la serà del 100% de la parcel·la.\n4. Subzona d’indústria paisatge (Z-7.4):\na) L’ocupació màxima de l’edificació sobre la parcel·la serà del 60%. L’espai lliure de parcel·la s’haurà de mantenir enjardinat i endreçat. Les zones d’emmagatzematge a l’exterior hauran d’incorporar mesures de mitigació de l’impacte paisatgístic.\nb) La separació mínima de les edificacions serà de 6 metres a vial i zones verdes, 4 metres a les construccions que no formin part de l’agrupació en filera, i entre mitgeres a les construccions que formin part de la mateixa agrupació en filera.\n5. En totes les subzones la separació mínima de les edificacions a un sistema hidrològic serà de 5 metres.\n6. En totes tres subzones els elements tècnics de les instal·lacions com xemeneies, conduccions i altres elements o instal·lacions que pel procés industrial signifiqui depassar els límits d’edificació, quedaran subjectes a autorització especial.",
+     "t_article": "Condicions de l’edificació"
+    },
+    {
+     "p": "Alçada màxima",
+     "a": "Article 162",
+     "no": "1. L’alçada reguladora màxima serà de 15,75 metres, a la qual s’hauran d’afegir 3 metres per la planta sotacoberta per a les sublclaus Z-7.1, Z-7.2 i Z-7.3. Per a la subzona d’indústria paisatge (clau Z-7.4) l’alçada màxima reguladora serà de 10,15 metres, a la qual s’hauran d’afegir 3 metres per la planta sotacoberta.\n2. Respecte les plantes soterrànies es complirà allò que determini en l’Secció 4.Art.135.4 de les presents Normes Urbanístiques.",
+     "t_article": "Alçada reguladora i nombre de plantes"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 163",
+     "no": "S'admetran els següents usos, amb prohibició de tots els restants: Ús Principal: Industrial Magatzem Oficines Usos Compatibles: Restauració Estacions de servei Tallers de Reparació de Vehicles Recreatiu Esportiu Aparcament Producció d’energia Comercial. L’ús classificat com a comerç gran i la implantació de l’ús comercial en un edifici sencer, queden condicionats a l’aprovació prèvia d’una ordinació o pla de regulació específica. Es permet la construcció d’un únic habitatge per parcel·la destinat al personal de guarda i vigilància, quan es tracti d’una indústria mitjana.",
+     "t_article": "Condicions d’ús"
+    }
+   ]
+  },
+  "Z9": {
+   "n": "Zona de verd privat",
+   "t": "zona",
+   "a": "Article 164",
+   "f": "1. Es qualifica la zona de verd privat al sòl urbà associat o situat al voltant d’una o diverses edificacions amb entorns enjardinats i d’ús privatiu.",
+   "valors": [
+    {
+     "p": "Condicions específiques",
+     "a": "Article 165",
+     "no": "1. Del verd privat protegit (Z-9.1)\na) Són les incloses en el Catàleg Comunal pel seu interès, com a preexistències que qualifiquen l’entorn que es protegeix.\nb) Només s’admeten les construccions lleugeres pròpies d’una zona enjardinada com pèrgoles que no suposin superfície construïda i elements ornamentals com fonts, llacs, terrasses, escales, etc..., sempre i quan es mantingui i es posi en valor l’estructura física actual i no s’afectin els elements que el prefiguren. Tot altre tipus de construcció i/o d’obres està prohibida, especialment piscines, hivernacles i d’altres construccions no lleugeres.\nc) Està prohibit l’ús d’aparcament en soterrani.\nd) Està prohibida la tala de totes les espècies arbòries preexistents excepte per la mort o malaltia de les mateixes. En aquest supòsit, hauran de ser substituïdes obligatòriament per exemplars de la mateixa espècie.\ne) S’hauran de mantenir les tanques actuals, en cas de que siguin d’interès. Només es permetran les obres de manteniment i conservació.\nf) La realització de qualsevol de les actuacions permeses exigirà la formulació i presentació al Comú per la seva aprovació d’un projecte tècnic comprensiu de les mateixes.\n2. Del verd privat de nova creació (Z-9.2)\na) Només s’admeten les construccions lleugeres pròpies d’una zona enjardinada com pèrgoles que no suposin superfície construïda i elements ornamentals com fonts, llacs, terrasses, escales....S’admet la construcció de piscines no cobertes. Tot tipus de construccions auxiliars estan prohibides, inclosos els vestuaris de les piscines.\nb) El soterrani es podrà ocupar el 100% de la superfície qualificada de Z-9 susceptible de ser ocupada en base a la clau principal de la parcel·la, , sempre que s’asseguri l’enjardinament de la coberta del mateix, que haurà d’estar dimensionat per suportar una sobrecàrrega d’un gruix de 1,5m de terra. Les rampes d’accés, que mai no podran estar cobertes, podran situar-se dins de la zona o bé formar part de l’edificació contigua qualificada amb una altre clau urbanística. Els accessos de persones a l’aparcament soterrani serà sempre a través de l’edificació.\nc) El nombre d’arbres plantats serà com a mínim 1 exemplar cada 35 m² de superfície de verd privat. Aquests arbres hauran de ser d’espècies autòctones.\nd) Les tanques hauran de donar compliment a les determinacions que s’estableixen en les Ordinacions reguladores d’aquest POUP.\ne) El projecte d’aquesta zona de verd privat que haurà de ser aprovat pel Comú haurà de ser tramitat i executat de forma conjunta amb el projecte edificatori associat.\n3. Del verd privat forestal (Z-9.3)\na) Els terrenys no podran ser destinats a usos, aprofitaments o utilitzacions que impliquin la seva transformació. No es permetran altres usos que els adscrits a la protecció i conservació, així com els de conservació de la flora, la fauna i altres valors.\nb) S’impedeix les construccions (sobrerrasant i sotarrasant), l’apertura de vies forestals, tala d’arbrat, crema de vegetació i altres ",
+     "t_article": "Condicions específiques"
+    },
+    {
+     "p": "Adaptació a l’entorn existent",
+     "a": "Article 166",
+     "no": "a) En vistes a mantenir el caràcter i la imatge d’aquest teixit, tot projecte de nova construcció, reforma o d’ampliació, admesa en aquesta clau urbanística (Z-9.1 i Z-9.2) tindrà en compte obligatòriament l’entorn on se situa.",
+     "t_article": "Adaptació a l’entorn existent"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 167",
+     "no": "a) S'admetran els següents usos, amb prohibició de tots els restants:\nb) Ús Principal: Complementari al d’Habitatge i Residencial (Z-9-1 i Z-9.2) Forestal (Z-9.3)",
+     "t_article": "Condicions d’ús"
+    }
+   ]
+  },
+  "Z9.1m": {
+   "n": "Zona de verd privat la Margineda",
+   "t": "zona",
+   "a": null,
+   "f": null,
+   "valors": [
+    {
+     "p": "Condicions especials",
+     "a": "Article 168",
+     "no": "1. Amb caràcter general aquests sòls són inconstruïbles llevat de les eventuals edificacions que de forma excepcional es puguin bastir amb els únics objectius de respondre al descobriment i a la posada en valor de la zona arqueològica.\n2. El desenvolupament urbanístic d’aquests sòls serà mitjançant planejament derivat, a través de la figura urbanística que desenvolupi la unitat d’actuació PP-SUR-03 “La Margineda” o bé mitjançant pla especial urbanístic específic d’iniciativa pública o privada. En tots els casos, requerirà de l’informe favorable del ministeri responsable del patrimoni cultural d’Andorra.\n3. A falta d’una ordenació específica d’aquests sòls, es permeten les obres que comportin l’adequació paisatgística relacionades amb la conservació i la valoració del jaciment arqueològic, la col·locació de mobiliari urbà i tanques integrades en el conjunt protegit o de caràcter natural i rural, la plantació i replantació d’espècies vegetals autòctones, les obres de manteniment i restauració de murs i camins existents i la realització de xarxes de serveis soterrades.\n4. Es prohibeixen les següents obres i intervencions:\na) Moviments de terres en sòl i subsol excepte si estan autoritzades expressament pel ministeri responsable del patrimoni cultural d’Andorra.\nb) Emmagatzematge temporal o permanent de materials no relacionats amb la recerca arqueològica o de conservació del jaciment.\nc) Implantació de xarxes de servei excepte si són soterrades.\nd) Les construccions prefabricades i provisionals, excepte les temporals relacionades amb la recerca arqueològica del jaciment i la seva conservació.\n5. La realització de qualsevol de les actuacions permeses exigirà la formulació i presentació al Comú per la seva aprovació d’un projecte tècnic comprensiu de les mateixes. La seva aprovació definitiva requerirà de l’informe favorable del ministeri responsable del patrimoni cultural d’Andorra.\n6. Es permet l’ús públic i privat, exclusivament de caire cultural, estant prohibits els altres usos inclòs el d’aparcament en soterrani.\n7. La unitat d’actuació de desenvolupament urbanístic pot localitzar una part dels seus sòls de cessió obligatòria i gratuïta dins d’aquesta clau urbanística, qualificant-los de parcs i jardins urbans (clau P2), i el Comú haurà de preservar en els mateixos termes abans descrits els terrenys.",
+     "t_article": "Zona de verd privat la Margineda (clau Z-9.1m)"
+    }
+   ],
+   "dins": "Z9"
+  }
+ }
+}

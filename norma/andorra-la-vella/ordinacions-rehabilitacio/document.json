@@ -1,0 +1,28 @@
+{
+  "parroquia": "Andorra la Vella",
+  "nom": "Ordinacions de rehabilitació del POUP d'Andorra la Vella",
+  "pla": "POUPAV",
+  "tipus": "ordinacions",
+  "versio": "Volum 4b (setembre del 2026)",
+  "estat": "vigència pendent de confirmar",
+  "normes_pdf": "static/andorra-la-vella/ordinacions-rehabilitacio.pdf",
+  "desfasament_pagines": 0,
+  "fonts": [
+    {
+      "id": "V4b",
+      "titol": "Ordinacions de rehabilitació del POUP d'Andorra la Vella",
+      "tipus": "ordinacions",
+      "url": "https://drive.google.com/file/d/14uf0Y_bEKKC2nX2Wr_Woiji1Yb4s2V4S/view",
+      "extracte_local": {
+        "fitxer": "static/andorra-la-vella/ordinacions-rehabilitacio.pdf",
+        "sha256": "c084b1f6aa3bb676e1b1593314ca477bb7a76e807fb6180883add246268d3541"
+      }
+    }
+  ],
+  "dades": {
+    "articles": "articles.json"
+  },
+  "guions": {
+    "articles": "scripts/andorra/lleis.py"
+  }
+}
