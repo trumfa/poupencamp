@@ -243,13 +243,20 @@ def valor_md(v, nivell=0):
     return str(v)
 
 
-ETIQ = {'codi': 'Codi', 'sup': 'Superfície (m²)', 'pct': '%', 'nom': 'Nom', 'cls': 'Classificació (codi)', 'classificacio': 'Classificació', 'classe_text': 'Classificació',
+ETIQ = {'index_edificabilitat_net': 'Índex d\'edificabilitat net', 'sostre_maxim_residencial': 'Sostre màxim residencial (m²)',
+        'sostre_maxim_activitat': "Sostre màxim d'activitat (m²)", 'idoneitat_territorial': 'Idoneïtat territorial',
+        'riscos_geologics': 'Afectació per riscos geològics', 'riscos_allaus': "Afectació per risc d'allaus", 'zonificacions': 'Zonificació',
+        'nom_ocr': 'Codi tal com s\'ha llegit', 'quart_ocr': 'Quart tal com s\'ha llegit', 'nota': 'Nota', 'quart': 'Quart', 'urbanitzacio': 'Urbanització', 'proximitat_bic_epa': 'Proximitat BIC/EPA', 'conveni': 'Conveni amb el Comú',
+        'consideracions_mediambientals': 'Consideracions mediambientals', 'desenvolupament': 'Desenvolupament',
+        'cessio_obligatoria': 'Percentatge de cessió obligatòria', 'sistemes_m2': 'Sistemes (m²)', 'zones_m2': 'Zones (m²)',
+        'total_sistemes_m2': 'Total sistemes (m²)', 'total_zones_m2': 'Total zones (m²)', 'text': 'Determinacions',
+        'pagina': 'Pàgina', 'font': 'Document', '_revisar': 'A revisar (lectura automàtica)', 'codi': 'Codi', 'sup': 'Superfície (m²)', 'pct': '%', 'nom': 'Nom', 'cls': 'Classificació (codi)', 'classificacio': 'Classificació', 'classe_text': 'Classificació',
         'superficie_m2': 'Superfície (m²)', 'claus': 'Claus', 'zona_text': 'Zona', 'pla_parcial': 'Pla parcial',
         'proteccio': 'Protecció', 'condicions': 'Condicions', 'apartats': 'Apartats', 'descripcio': 'Descripció',
         'objectius': 'Objectius', 'ambit_territorial': 'Àmbit territorial', 'parametres': 'Paràmetres', 'taula': 'Sistemes i zones',
         'totals': 'Totals', 'seccions': 'Altres determinacions', 'habitat': 'Habitatge', 'origen': 'Document d\'origen',
         'pagines': 'Pàgines', 'titol_original': 'Títol original', 'vol': 'Volum', 'codi': 'Codi', 'capcalera': 'Capçalera'}
-TREU = {'id', 'planol', 'bopa'}
+TREU = {'id', 'planol', 'bopa', 'quadra'}
 
 
 def fitxes(pq, doc, fx):
@@ -261,6 +268,11 @@ def fitxes(pq, doc, fx):
                f'# {f.get("nom") or id_}\n', f'*{doc["nom"]} · {doc["versio"]}*\n']
         for k, v in f.items():
             if k in TREU or k == 'nom':
+                continue
+            if k == 'text' and isinstance(v, dict):      # la segona pàgina de la fitxa: apartats de text
+                for sec, txt in v.items():
+                    if txt:
+                        cos.append(f'\n## {sec}\n\n{txt}\n')
                 continue
             t = valor_md(v)
             if not t:
