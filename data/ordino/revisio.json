@@ -1,4 +1,9 @@
 {
+ "PAU_A": {
+  "v": "correcte",
+  "nota": "",
+  "data": "2026-12-03"
+ },
  "PAU_F": {
   "v": "correcte",
   "nota": "",
@@ -37,6 +42,11 @@
  "SUBLE_58b": {
   "v": "malament",
   "nota": "cal unir dos terrenys i un cercle sobra",
+  "data": "2026-12-03"
+ },
+ "SUBLE_77": {
+  "v": "correcte",
+  "nota": "",
   "data": "2026-12-03"
  },
  "SUNC_02C": {
