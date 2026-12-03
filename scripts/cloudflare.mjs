@@ -11,6 +11,7 @@ import { join } from 'node:path';
 import { PARROQUIES, generaParroquia } from './parroquies.mjs';
 import { generaCanillo } from './canillo/build.mjs';
 import { generaOrdino } from './ordino/build.mjs';
+import { generaMapaGeneral, MAPA_GENERAL_CSS, MAPA_GENERAL_HTML, MAPA_GENERAL_JS } from './mapa-general.mjs';
 
 const ARREL = new URL('..', import.meta.url).pathname;
 const PUB = join(ARREL, 'public'), DIST = join(ARREL, 'dist'), ENC = join(DIST, 'encamp');
@@ -94,6 +95,9 @@ const ord = await generaOrdino({ ARREL, DIST, SITE, plantilla, encampData: dades
 fets.Ordino = ord;
 console.log(`  Ordino: ${ord.unitats} unitats d'actuació, ${ord.dibuixades} amb perímetre`);
 const cad = n => fets[n] ? [`/${fets[n].id}/`, `Cadastre · ${fets[n].parcelles.toLocaleString('ca')} parcel·les`] : [];
+// 3e. el plànol general de la portada: totes les UA de les parròquies amb el POUP (scripts/mapa-general.mjs)
+const mg = await generaMapaGeneral(DIST, [['encamp', 'Encamp'], ['canillo', 'Canillo'], ['ordino', 'Ordino']]);
+console.log(`  Plànol general: ${mg.unitats} unitats (${mg.kb} KB)`);
 const PARR = [
   ['Canillo', '/canillo/', `POUPC (text refós 2026) · ${can.unitats} unitats d'actuació`], ['Encamp', '/encamp/', `POUPE 2019 · ${nUA} unitats d'actuació`], ['Ordino', '/ordino/', `POUP 2025 · ${ord.unitats} unitats d'actuació`],
   ['La Massana', ...cad('La Massana')], ['Andorra la Vella', ...cad('Andorra la Vella')],
@@ -153,6 +157,7 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-
 .parr a span{color:var(--ink-2)}
 .parr a:hover{background:var(--blau-s)}
 .parr div{opacity:.72}
+${MAPA_GENERAL_CSS}
 footer{margin:56px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3)}
 footer p{margin:0 0 6px;max-width:80ch}
 footer .autor{margin-top:18px;line-height:0}
@@ -173,6 +178,7 @@ ${PARR.map(([nom, url, txt]) => url
   ? `<li><a href="${url}"><b>${nom}</b><span>${txt}</span></a></li>`
   : `<li><div><b>${nom}</b><span>Properament</span></div></li>`).join('\n')}
 </ul>
+${MAPA_GENERAL_HTML(mg.unitats)}
 </main>
 <footer>
   <p><strong>Web independent, feta a títol particular. No és una web oficial ni té cap valor administratiu: no substitueix
@@ -183,6 +189,7 @@ ${PARR.map(([nom, url, txt]) => url
     font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" letter-spacing="-1" fill="#1a1405">JB</text></svg></p>
 </footer>
 </div>
+<script>${MAPA_GENERAL_JS}</script>
 </body>
 </html>
 `);
@@ -208,12 +215,25 @@ const ADMIN = [
   ['canillo/editor.html', 'canillo', 'Canillo · editor de perímetres', 'Redibuixar a mà el perímetre de les UA que surten malament (vèrtexs, peces noves), amb el plànol de la fitxa al costat.'],
   ['canillo/encaix.html', 'canillo', 'Canillo · encaix sobre l\'ortofoto', 'Arrossegar unes quantes UA fins que quadrin amb l\'ortofoto: la desviació mesurada corregeix les UA i el cadastre.'],
 ];
+const NOM_PARR = { encamp: 'Encamp', canillo: 'Canillo', ordino: 'Ordino' };
 await mkdir(join(DIST, 'admin'), { recursive: true });
 for (const [orig, par] of ADMIN) {
   let html = await readFile(join(DIST, orig), 'utf8');
   // els enllaços relatius (plànols, fitxes, ua/…) continuen apuntant a la parròquia
   if (!/<base\s/i.test(html)) html = html.replace(/<head>/i, `<head>\n<base href="/${par}/">`);
   html = html.replace(/<meta name="robots"[^>]*>/gi, '').replace(/<head>/i, '<head>\n<meta name="robots" content="noindex,nofollow">');
+  // barra de navegació: tornar a la web, a l'índex d'administració i a les altres eines de la parròquia.
+  // És una franja de 34 px al capdamunt; les eines que ocupen tota l'alçada la descompten.
+  const aqui = orig.replace(/\.html$/, '');
+  const germanes = ADMIN.filter(e => e[1] === par).map(([o, , t]) => { const u = o.replace(/\.html$/, '');
+    return `<a href="/admin/${u}"${u === aqui ? ' aria-current="page"' : ''}>${t.split(' · ')[1]}</a>`; }).join('');
+  const nav = `<nav class="adm-nav" aria-label="Administració"><a href="/">← Urbacad</a><a href="/admin/">Administració</a>`
+    + `<a href="/${par}/">${NOM_PARR[par]} (web)</a><span></span>${germanes}</nav>`;
+  const css = `<style>.adm-nav{height:34px;box-sizing:border-box;display:flex;align-items:center;gap:4px;padding:0 10px;overflow-x:auto;white-space:nowrap;
+background:#0D1B33;color:#fff;font:500 13px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;position:relative;z-index:1000}
+.adm-nav a{color:#C9D6E8;text-decoration:none;padding:6px 9px;border-radius:7px}.adm-nav a:hover{background:#22324F;color:#fff}
+.adm-nav a[aria-current]{background:#2E4A75;color:#fff}.adm-nav span{flex:0 0 1px;height:18px;background:#3A4A66;margin:0 6px}</style>`;
+  html = html.replace(/calc\(100vh - /g, 'calc(100vh - 34px - ').replace(/<\/head>/i, css + '\n</head>').replace(/<body([^>]*)>/i, `<body$1>\n${nav}`);
   await mkdir(join(DIST, 'admin', par), { recursive: true });
   await writeFile(join(DIST, 'admin', par, orig.split('/').pop()), html);
   await rm(join(DIST, orig));
@@ -226,10 +246,15 @@ await writeFile(join(DIST, 'admin', 'index.html'), `<!doctype html><html lang="c
 body{margin:0;background:var(--fons);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
 main{max-width:720px;margin:0 auto;padding:48px 16px}a{color:var(--link)}
 ul{list-style:none;padding:0;display:grid;gap:12px}li{background:var(--card);border:1px solid var(--vora);border-radius:10px;padding:16px}
-li a{font-weight:600;text-decoration:none}li p{margin:4px 0 0;color:var(--suau);font-size:14px}</style></head>
-<body><main><h1>Administració</h1><p style="color:var(--suau)">Eines internes d'Urbacad. Accés restringit.</p>
-<ul>${ADMIN.map(([orig, par, t, d]) => `<li><a href="/admin/${orig.replace(/\.html$/, '')}">${t}</a><p>${d}</p></li>`).join('')}</ul>
-<p><a href="/">← Urbacad</a></p></main></body></html>
+li a{font-weight:600;text-decoration:none}li p{margin:4px 0 0;color:var(--suau);font-size:14px}
+h2{font-size:19px;margin:28px 0 10px;display:flex;align-items:baseline;gap:12px}h2 .web{font-size:14px;font-weight:500}main{padding-top:24px}
+.adm-nav{height:34px;display:flex;align-items:center;gap:4px;padding:0 10px;overflow-x:auto;white-space:nowrap;background:#0D1B33;font:500 13px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.adm-nav a{color:#C9D6E8;text-decoration:none;padding:6px 9px;border-radius:7px}.adm-nav a:hover{background:#22324F;color:#fff}
+.adm-nav a[aria-current]{background:#2E4A75;color:#fff}.adm-nav span{flex:0 0 1px;height:18px;background:#3A4A66;margin:0 6px}</style></head>
+<body><nav class="adm-nav" aria-label="Administració"><a href="/">← Urbacad</a><a href="/admin/" aria-current="page">Administració</a><span></span>${Object.entries(NOM_PARR).map(([p, n]) => `<a href="/${p}/">${n}</a>`).join('')}</nav><main><h1>Administració</h1><p style="color:var(--suau)">Eines internes d'Urbacad. Accés restringit.</p>
+${Object.entries(NOM_PARR).map(([par, nom]) => `<h2>${nom} <a class="web" href="/${par}/">web pública →</a></h2>
+<ul>${ADMIN.filter(e => e[1] === par).map(([orig, , t, d]) => `<li><a href="/admin/${orig.replace(/\.html$/, '')}">${t.split(' · ')[1].replace(/^./, c => c.toUpperCase())}</a><p>${d}</p></li>`).join('')}</ul>`).join('\n')}
+</main></body></html>
 `);
 
 // 4. cercadors: el sitemap de l'arrel apunta al de cada parròquia
