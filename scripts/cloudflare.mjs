@@ -11,7 +11,7 @@ import { join } from 'node:path';
 import { PARROQUIES, generaParroquia } from './parroquies.mjs';
 import { generaCanillo } from './canillo/build.mjs';
 import { generaOrdino } from './ordino/build.mjs';
-import { PARRS, TONS as TONS_LLISTA, navGlobal, NAV_CSS, mapaAndorra, MAPA_CSS, MAPA_JS, CONTACTE_HTML, CONTACTE_CSS, CONTACTE_JS } from './portada.mjs';
+import { PARRS, TONS as TONS_LLISTA, navGlobal, NAV_CSS, BAR_CSS, mapaAndorra, MAPA_CSS, MAPA_JS, CONTACTE_HTML, CONTACTE_CSS, CONTACTE_JS } from './portada.mjs';
 
 const ARREL = new URL('..', import.meta.url).pathname;
 const PUB = join(ARREL, 'public'), DIST = join(ARREL, 'dist'), ENC = join(DIST, 'encamp');
@@ -152,16 +152,15 @@ body{background:var(--ground);color:var(--ink);font:16px/1.55 Inter,-apple-syste
 .wrap{max-width:1240px}
 .barra{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--ground) 88%,transparent);backdrop-filter:blur(10px);
   -webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.barra .gn{min-height:60px}
-.gn-marca{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font-weight:700;font-size:17px;letter-spacing:-.01em}
-.gn-logo{height:28px;width:auto;color:var(--blau)}
-.heroi{display:grid;grid-template-columns:minmax(280px,360px) 1fr;gap:20px 44px;align-items:start;padding:34px 0 10px;
-  grid-template-areas:"t m" "l m"}
-.heroi-t{grid-area:t}.heroi .and{grid-area:m}.heroi .parr{grid-area:l}
+.heroi{display:grid;grid-template-columns:minmax(260px,330px) 1fr;gap:20px 44px;align-items:center;padding:28px 0 10px;
+  grid-template-areas:"t m"}
+.heroi-t{grid-area:t}.heroi .and{grid-area:m}
+.lleg{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:8px;font-size:14px;color:var(--ink-2)}
+.lleg i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:10px;vertical-align:-2px}
 .logo{margin:0 0 16px;line-height:0}
 .logo svg{width:min(330px,100%);height:auto}
-@media (max-width:860px){.heroi{grid-template-columns:1fr;grid-template-areas:"t" "m" "l";padding-top:22px}}
-@media (max-width:720px){.gn-marca span{display:none}.gn{gap:6px}.gn-l>a,.gn-dd>button{padding:9px 9px}}
+@media (max-width:860px){.heroi{grid-template-columns:1fr;grid-template-areas:"t" "m";padding-top:22px}
+  .lleg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px}}
 .pagina{padding:40px 0 10px;max-width:760px}
 .pagina h1{font-size:34px;letter-spacing:-.02em;margin-bottom:10px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -184,6 +183,7 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-
 .parr a:hover{background:var(--blau-s)}
 .parr div{opacity:.72}
 ${NAV_CSS}
+${BAR_CSS}
 ${MAPA_CSS}
 ${CONTACTE_CSS}
 footer{margin:56px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3)}
@@ -199,14 +199,14 @@ footer .autor{margin-top:18px;line-height:0}
   <div class="heroi-t">
     <h1 class="logo">${logo}<span class="vh">Urbacad · Andorra: urbanisme i cadastre</span></h1>
     <p class="intro">El pla urbanístic de cada parròquia (el POUP) i el cadastre, junts i en llenguatge planer.
-    Clica on vulguis del plànol per anar-hi.</p>
+    Clica una parròquia per veure-la sencera, o el nom d'un poble per anar-hi directament.</p>
+    <ul class="lleg">
+      <li><i style="background:${TONS_LLISTA.encamp}"></i>POUP i cadastre</li>
+      <li><i style="background:${TONS_LLISTA.massana}"></i>Cadastre</li>
+      <li><i style="background:${TONS_LLISTA['sant-julia']}"></i>Properament</li>
+    </ul>
   </div>
   <div class="and">${svgAndorra}<div class="and-tip"></div></div>
-  <ul class="parr">
-${PARR.map(([nom, url, txt]) => { const p = PARRS.find(q => q[1] === nom), c = p ? TONS_LLISTA[p[0]] : '#ccc'; return url
-  ? `<li><a href="${url}"><b><i style="background:${c}"></i>${nom}</b><span>${txt}</span></a></li>`
-  : `<li><div><b><i style="background:${c}"></i>${nom}</b><span>Properament</span></div></li>`; }).join('\n')}
-  </ul>
 </main>
 ${PEU}
 </div>
@@ -299,32 +299,50 @@ ${Object.entries(NOM_PARR).map(([par, nom]) => `<h2>${nom} <a class="web" href="
 </main></body></html>
 `);
 
-// 3g. el menú global a les pàgines de cada parròquia: a l'ordinador, a la dreta de la capçalera
-//     (Inici · Parròquies · Contacte), perquè sigui una sola web; al mòbil, dins el menú de l'hamburguesa
+// 3g. una sola web: a les pàgines de cada parròquia, la capçalera és la mateixa barra que a la portada
+//     (logo → portada, Inici · Parròquies · Contacte) i el que hi havia al menú de l'hamburguesa (les
+//     seccions de la parròquia) passa a una barra de pestanyes dins la pàgina. El cercador d'unitats del
+//     menú es treu: ja hi és a la pàgina.
 {
-  const css = `<style>${NAV_CSS}
-.topline .gn{margin-left:auto}.topline .gn-l{display:none}
-@media (min-width:900px){.topline .gn-l{display:flex}}
-.topline .gn-l>a,.topline .gn-dd>button{font-size:14px;padding:8px 11px}
-.gn-mob{display:block;margin-top:6px}
+  const css = `<style>${NAV_CSS}${BAR_CSS}
+:root{--gn-paper:var(--paper);--gn-line:var(--line);--gn-ink:var(--ink);--gn-ink3:var(--ink-3);--gn-hover:var(--surface);--gn-blau:var(--accent)}
+header.top .topline{gap:10px}header.top .ubar-nom,header.top .chips{display:none!important}
+@media print{.pqnav{display:none!important}}
 @view-transition{navigation:auto}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.32s}</style>`;
+  const marcaPq = `<a class="gn-marca" href="/">${simbol.replace('class="logo-u"', 'class="gn-logo"')}<span>Urbacad</span></a>`;
+  // la pestanya activa segons l'adreça (la web de la parròquia canvia de vista sense recarregar)
+  const jsPq = `<script>(function(){const n=document.getElementById('pqnav');if(!n)return;
+function marca(){const p=location.pathname.replace(/^\\/[^/]+\\//,'');for(const a of n.querySelectorAll('a')){const v=a.dataset.v;
+const on=v==='inici'?p===''||p==='index.html':p.startsWith(v);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}}
+for(const f of ['pushState','replaceState']){const o=history[f];history[f]=function(){const r=o.apply(this,arguments);marca();return r;};}
+addEventListener('popstate',marca);marca();})();</script>`;
   let n = 0;
-  async function posaMenu(dir, pq) {
+  async function posaMenu(dir, pq, nom) {
     for (const e of await readdir(dir, { withFileTypes: true })) {
       const p = join(dir, e.name);
-      if (e.isDirectory()) { if (!/^(fitxes|planols|capes|figures|colors|annex04|static)$/.test(e.name)) await posaMenu(p, pq); continue; }
+      if (e.isDirectory()) { if (!/^(fitxes|planols|capes|figures|colors|annex04|static)$/.test(e.name)) await posaMenu(p, pq, nom); continue; }
       if (!e.name.endsWith('.html')) continue;
       const h = await readFile(p, 'utf8');
-      if (!h.includes('<span class="chips" id="ubar-claus"></span>') || h.includes('class="gn"')) continue;
-      const m = h.replace('<span class="chips" id="ubar-claus"></span>', `<span class="chips" id="ubar-claus"></span>\n    ${navGlobal(pq)}`)
-        .replace(/(<a class="gran" href="\/">Totes les parròquies<span>[^<]*<\/span><\/a>)/, '$1\n    <a class="gran gn-mob" href="/contacte/">Contacte<span>Dubtes, errors i suggeriments</span></a>')
-        .replace('</head>', css + '\n</head>');
+      if (!h.includes('<header class="top">') || h.includes('class="gn"')) continue;
+      // les seccions de la parròquia, del menú vell
+      const menu = (h.match(/<div class="menuwrap" id="menuwrap" hidden>[\s\S]*?<main id="app"/) || [''])[0];
+      const pestanyes = [...menu.matchAll(/<a class="gran" href="([^"]+)">([^<]+)<span>/g)]
+        .filter(([, href]) => href !== '/' && !href.startsWith('/contacte'))
+        .map(([, href, t]) => { const v = href === './' ? 'inici' : href.replace(/\.html$/, '');
+          return `<a href="${href}" data-v="${v}">${href === './' ? 'Plànol i cercador' : t.trim()}</a>`; }).join('');
+      const m = h
+        .replace(/<header class="top">[\s\S]*?<\/header>/, `<header class="top"><div class="wrap topline">${navGlobal(pq, { marca: marcaPq })}
+    <b class="ubar-nom" id="ubar-nom" hidden></b><span class="chips" id="ubar-claus"></span></div></header>`)
+        .replace(/<div class="menuwrap" id="menuwrap" hidden>[\s\S]*?(<main id="app")/,
+          `<nav class="pqnav" id="pqnav" aria-label="${nom}"><div class="wrap"><span class="pqnav-n">${nom}</span>${pestanyes}</div></nav>\n\n$1`)
+        .replace('</head>', css + '\n</head>')
+        .replace('</body>', jsPq + '\n</body>');
       await writeFile(p, m); n++;
     }
   }
-  for (const [pq] of PARRS) { try { await stat(join(DIST, pq)); } catch { continue; } await posaMenu(join(DIST, pq), pq); }
-  console.log(`  Menú global a ${n} pàgines de les parròquies`);
+  for (const [pq, nom] of PARRS) { try { await stat(join(DIST, pq)); } catch { continue; } await posaMenu(join(DIST, pq), pq, nom); }
+  console.log(`  Capçalera comuna a ${n} pàgines de les parròquies`);
 }
 
 // 4. cercadors: el sitemap de l'arrel apunta al de cada parròquia

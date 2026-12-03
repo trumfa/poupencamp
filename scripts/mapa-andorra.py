@@ -40,9 +40,11 @@ assert len(poligons) == 7, f'{len(poligons)} polígons en lloc de 7'
 
 def r(v): return round(v)
 parroquies = []
+POL = {}
 for cap, (id_, nom) in PARR.items():
     pt = next(g for n, g in pobl if n == cap)
     pol = next(p for p in poligons if p.contains(pt))
+    POL[nom] = pol
     s = pol.simplify(25)
     et = polylabel(s.buffer(-300) if s.buffer(-300).area > 0 else s, tolerance=50)
     if et.geom_type != 'Point': et = s.representative_point()
@@ -50,12 +52,42 @@ for cap, (id_, nom) in PARR.items():
         'anells': [[[r(x - O[0]), r(y - O[1])] for x, y in s.exterior.coords]] + [[[r(x - O[0]), r(y - O[1])] for x, y in i.coords] for i in s.interiors],
         'etiqueta': [r(et.x - O[0]), r(et.y - O[1])]})
 
-vistes = set()
+# els nuclis: la llista del Departament d'Estadística (la de la Viquipèdia, «Llista de poblacions d'Andorra»),
+# amb les coordenades del nomenclàtor del Govern (IDE/Geografical_names, llocs poblats); si no hi són, de la
+# capa de poblacions o del geocodificador del nomenclàtor. [parròquia, nom a mostrar, nom a buscar]
+NUCLIS = {
+  'Canillo': ["l'Aldosa de Canillo", 'Canillo', 'el Forn', 'Incles', 'Meritxell', 'els Plans', 'Prats', 'Ransol', 'Soldeu', 'el Tarter', 'el Vilar'],
+  'Encamp': ['les Bons', 'Encamp', 'el Pas de la Casa', 'el Tremat', 'Vila'],
+  'Ordino': ['Ansalonga', 'Arans', 'la Cortinada', 'Llorts', 'Ordino', 'Segudet', 'el Serrat', 'Sornàs'],
+  'La Massana': ["l'Aldosa de la Massana", 'Anyós', 'Arinsal', 'Erts', 'Escàs', 'la Massana', 'Pal', 'el Puiol del Piu', 'Sispony', 'Xixerella'],
+  'Andorra la Vella': ['Andorra la Vella', 'la Margineda', 'Santa Coloma'],
+  'Sant Julià de Lòria': ['Aixirivall', 'Aixovall', 'Auvinyà', 'Bixessarri', 'Certers', 'Fontaneda', 'Juberri', 'Llumeneres', 'Nagol', 'Sant Julià de Lòria'],
+  'Escaldes-Engordany': ['Engolasters', 'Engordany', 'Entremesaigües', 'les Escaldes', 'Ràmio', "els Vilars d'Engordany"],
+}
+CAPS = {'Canillo', 'Encamp', 'Ordino', 'la Massana', 'Andorra la Vella', 'Sant Julià de Lòria', 'les Escaldes'}
+ALIES = {'les Escaldes': 'Escaldes', "els Vilars d'Engordany": 'Sant Romà dels Vilars'}   # els Vilars: l'església de Sant Romà
+gn = {}
+for f in consulta('Geografical_names', 0, where="TYPE IN ('populatedPlace','building')", outFields='NAME1_SPELLING_TEXT,TYPE'):
+    n = f['properties']['NAME1_SPELLING_TEXT']
+    if f['properties']['TYPE'] == 'populatedPlace' or n not in gn: gn.setdefault(n, []).append(shape(f['geometry']))
+capa = {}
+for n, g in pobl: capa.setdefault(n.lower(), []).append(g)
+def geocodifica(n):
+    q = urllib.parse.urlencode({'SingleLine': n, 'outSR': 3857, 'maxLocations': 1, 'f': 'json'})
+    with urllib.request.urlopen(f'{IDE}nomenclator2025v2/GeocodeServer/findAddressCandidates?{q}', timeout=60) as r:
+        c = json.load(r)['candidates']
+    return [Point(c[0]['location']['x'], c[0]['location']['y'])] if c and c[0]['score'] >= 95 else []
 poblacions = []
-for n, g in pobl:
-    if not any(p.buffer(150).contains(g) for p in poligons): continue   # l'Hospitalet: és a França
-    if n in vistes: continue   # l'Aldosa hi surt dues vegades (la Massana i Canillo): es queden totes dues si són lluny
-    poblacions.append({'nom': nom if (nom := PARR.get(n, (None, None))[1]) else n[0].upper() + n[1:], 'x': r(g.x - O[0]), 'y': r(g.y - O[1]), 'cap': n in PARR})
+for nomPq, noms in NUCLIS.items():
+    pol = POL[nomPq].buffer(150)
+    for n in noms:
+        cerca = ALIES.get(n, n)
+        cands = gn.get(cerca, []) or capa.get(cerca.lower(), []) or capa.get(n.lower(), []) or geocodifica(cerca)
+        # si n'hi ha més d'un (els Plans: Canillo i Sant Julià), el que cau dins la parròquia
+        dins = [g for g in cands if pol.contains(g)]
+        assert dins, f'sense coordenades dins {nomPq}: {n}'
+        g = dins[0]
+        poblacions.append({'nom': n[0].upper() + n[1:], 'x': r(g.x - O[0]), 'y': r(g.y - O[1]), 'cap': n in CAPS, 'pq': nomPq})
 os.makedirs('data/andorra', exist_ok=True)
 json.dump({'o': O, 'parroquies': parroquies, 'poblacions': poblacions}, open('data/andorra/mapa.json', 'w'), ensure_ascii=False)
 print(f"{len(parroquies)} parròquies, {len(poblacions)} nuclis · {os.path.getsize('data/andorra/mapa.json') // 1024} KB")

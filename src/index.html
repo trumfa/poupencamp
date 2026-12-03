@@ -363,9 +363,13 @@ body.plangran .planbox{position:fixed;left:0;right:0;bottom:0;top:var(--capH,58p
 .llegenda i{width:10px;height:10px;border-radius:50%;display:inline-block;border:0}
 .hero .plan .ajuda{margin-top:6px;font-size:13px;color:var(--ink-3)}
 
-.back{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--ink-2);
-  text-decoration:none;padding:22px 0 0}
-.back:hover{color:var(--accent)}
+.uatop{padding:14px 0 8px;position:sticky;top:60px;z-index:20;pointer-events:none}
+.uatop .back{pointer-events:auto;box-shadow:0 6px 18px -10px rgba(13,27,51,.35);backdrop-filter:blur(6px)}
+.back{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--accent);
+  text-decoration:none;padding:9px 16px 9px 12px;border-radius:999px;background:var(--accent-soft);
+  border:1px solid color-mix(in srgb,var(--accent) 30%,transparent)}
+.back .fl{font-size:18px;line-height:1;transition:transform .15s}
+.back:hover{background:var(--accent);color:#fff}.back:hover .fl{transform:translateX(-3px)}
 .uahead{padding:0 0 4px}
 /* les dades de la unitat: el que es busca primer, com a xifres, i al costat el plànol */
 .facts{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:stretch;margin:0 0 22px;
@@ -1258,7 +1262,7 @@ function arrencaPla(){
   }
   const tot = () => encaixa(M.bb);
   // al mòbil (pantalla estreta i alta) el nucli encaixat queda petit: s'hi acosta una mica més
-  // ?c=lon,lat&z=zoom (des del plànol d'Andorra de la portada d'urbacad.ad): s'obre centrat en aquell punt,
+  // ?c=lon,lat&z=zoom o ?vista=tot (des del plànol d'Andorra de la portada d'urbacad.ad): s'obre centrat en aquell punt,
   // a l'escala d'aquell nivell de zoom; després els paràmetres es treuen de l'adreça
   let anarA = null;
   try {
@@ -1267,9 +1271,14 @@ function arrencaPla(){
       anarA = [MERCATOR * c[0] / 180 - M.o[0], 6378137 * Math.log(Math.tan(Math.PI / 4 + c[1] * Math.PI / 360)) - M.o[1], 256 * 2 ** z / (2 * MERCATOR)];
       q.delete('c'); q.delete('z');
       history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
+    } else if (q.get('vista') === 'tot'){
+      // ?vista=tot (s'ha clicat una parròquia, no un poble): tota la parròquia, com el botó «Tot»
+      anarA = 'tot'; q.delete('vista');
+      history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
     }
   } catch (err) {}
   const inici = () => {
+    if (anarA === 'tot'){ anarA = null; tot(); return; }
     if (anarA){ [cx, cy, escala] = anarA; anarA = null; return; }
     encaixa(M.nucli); if (w < 640) escala *= 1.8;
   };
@@ -1909,7 +1918,7 @@ function vistaUA(id, mantenirScroll){
   app.innerHTML = `
     <div class="uahead">
       <div class="uatop">
-        <a class="back" href="./">← Totes les unitats</a>
+        <a class="back" href="./"><span class="fl" aria-hidden="true">←</span>Totes les unitats</a>
       </div>
       <h1 class="uanom">${esc(u.n)}</h1>
       ${(u.parts || []).length > 1 ? `<div class="parts">

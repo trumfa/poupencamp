@@ -27,6 +27,23 @@ export function navGlobal(actual, { marca = '' } = {}) {
 <div class="gn-m">${pq}</div></div>
 <a href="/contacte/"${actual === 'contacte' ? ' aria-current="page"' : ''}>Contacte</a></div></nav>`;
 }
+// la barra de dalt (la mateixa a tota la web) i la barra de pestanyes de cada parròquia
+export const BAR_CSS = `
+.gn{flex:1;min-height:60px}
+.gn-marca{display:flex;align-items:center;gap:8px;color:var(--gn-ink,#0D1B33);text-decoration:none;font-weight:700;font-size:17px;
+  letter-spacing:-.01em;font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.gn-logo{height:28px;width:auto;flex:none}
+@media (max-width:720px){.gn-marca span{display:none}.gn{gap:6px}.gn-l>a,.gn-dd>button{padding:9px 9px}}
+.pqnav{border-bottom:1px solid var(--gn-line,#E1E6EC)}
+.pqnav .wrap{display:flex;align-items:stretch;gap:4px;overflow-x:auto;scrollbar-width:none;
+  font:500 14.5px/1 Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.pqnav .wrap::-webkit-scrollbar{display:none}
+.pqnav-n{font-weight:700;font-size:15.5px;padding:15px 14px 15px 0;margin-right:6px;border-right:1px solid var(--gn-line,#E1E6EC);
+  color:var(--gn-ink,#0D1B33);white-space:nowrap;display:flex;align-items:center}
+.pqnav a{display:flex;align-items:center;padding:15px 12px 13px;color:var(--gn-ink3,#7A8494);text-decoration:none;white-space:nowrap;
+  border-bottom:2px solid transparent}
+.pqnav a:hover{color:var(--gn-ink,#0D1B33)}
+.pqnav a[aria-current]{color:var(--gn-blau,#1F71B8);border-bottom-color:currentColor;font-weight:600}`;
 export const NAV_CSS = `
 .gn{display:flex;align-items:center;gap:18px;font:500 14.5px/1 Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
 .gn-l{display:flex;align-items:center;gap:2px;margin-left:auto}
@@ -51,9 +68,12 @@ export const NAV_CSS = `
 export const TONS = { canillo: '#4C8AD2', encamp: '#2F6FBF', ordino: '#3D7CC8', massana: '#9CC0E8', 'andorra-la-vella': '#86B0E0',
   escaldes: '#C7DBF2', 'sant-julia': '#D3E3F5' };
 // els nuclis que s'escriuen primer (la resta, si hi caben)
-const PRIORITAT = ['el Pas de la Casa', 'Soldeu', 'el Tarter', 'Arinsal', 'Santa Coloma', 'Pal', 'el Serrat', 'Llorts', 'Ransol',
-  'Incles', 'Grau Roig', 'Sispony', 'Anyós', 'Erts', 'la Cortinada', 'Meritxell', 'Prats', 'Vila', 'els Cortals', 'Engolasters',
-  'Aixovall', 'Bixessarri', 'Juberri', 'Fontaneda', 'Auvinyà', 'Nagol', 'les Salines', 'Arans', 'Ansalonga', 'Xixerella', 'Sornàs'];
+// l'ordre en què s'intenta escriure el nom dels nuclis (de més a menys habitants, 2021): si no hi cap, queda el punt
+const PRIORITAT = ['Arinsal', 'El Pas de la Casa', 'Santa Coloma', 'Les Bons', 'Vila', 'Aixirivall', 'Anyós', 'La Cortinada',
+  'El Tarter', "L'Aldosa de la Massana", 'Sispony', 'Soldeu', 'Erts', 'Incles', 'Sornàs', 'Ransol', 'Pal', "L'Aldosa de Canillo",
+  'Arans', 'Llorts', 'El Serrat', 'Auvinyà', 'Juberri', 'Nagol', 'Fontaneda', 'Certers', 'Aixovall', 'Prats', 'El Forn', 'Meritxell',
+  'Ansalonga', 'Bixessarri', 'Segudet', 'Escàs', 'Els Plans', 'Engolasters', 'Engordany', 'Ràmio', 'Entremesaigües',
+  "Els Vilars d'Engordany", 'La Margineda', 'El Tremat', 'El Puiol del Piu', 'Xixerella', 'El Vilar', 'Llumeneres'];
 
 export function mapaAndorra(M) {
   const tots = M.parroquies.flatMap(p => p.anells[0]);
@@ -64,6 +84,7 @@ export function mapaAndorra(M) {
   const U = W / 1000;               // unitats del dibuix per píxel, amb el plànol a 1000 px d'ample
   const camí = a => 'M' + a.map(([x, y]) => `${x} ${-y}`).join('L') + 'Z';
   const estat = Object.fromEntries(PARRS.map(p => [p[0], p]));
+  const idPq = Object.fromEntries(PARRS.map(p => [p[1], p[0]]));
 
   // etiquetes: primer les de les parròquies, després els caps i la resta de nuclis on no xoquin
   const caixes = [];
@@ -77,7 +98,7 @@ export function mapaAndorra(M) {
     const aw = Math.max(...linies.map(l => ample(l, mida, 1.12))), ah = mida * 1.15 * linies.length;
     caixes.push([ex - aw * 0.62, ey - ah * 0.75, ex + aw * 0.62, ey + ah * 0.6]);
     const clar = !['poup'].includes(estat[p.id][2]);
-    return `<text class="pq-n${clar ? ' clar' : ''}${petita ? ' petita' : ''}" x="${ex}" y="${ey}" font-size="${mida.toFixed(0)}">${
+    return `<text class="pq-n${clar ? ' clar' : ''}${petita ? ' petita' : ''}" data-pq="${p.id}" x="${ex}" y="${ey}" font-size="${mida.toFixed(0)}">${
       linies.map((l, i) => `<tspan x="${ex}" dy="${linies.length > 1 ? (i ? '1.1em' : '-0.2em') : '0.35em'}">${esc(l)}</tspan>`).join('')}</text>`;
   });
   const R = 3.6 * U, RC = 5.2 * U, MIDA = 11 * U;
@@ -93,7 +114,7 @@ export function mapaAndorra(M) {
       const b = [bx, by, bx + w, by + h];
       if (b[0] < x0 || b[2] > x1 || xoca(b)) continue;
       caixes.push(b);
-      etiqN.push(`<text class="nu-n${PRIORITAT.includes(n.nom) ? '' : ' menor'}" x="${tx.toFixed(0)}" y="${ty.toFixed(0)}" text-anchor="${anc}">${esc(n.nom)}</text>`);
+      etiqN.push(`<text class="nu-n${PRIORITAT.includes(n.nom) ? '' : ' menor'}" data-x="${n.x}" data-y="${-n.y}" data-pq="${idPq[n.pq]}" x="${tx.toFixed(0)}" y="${ty.toFixed(0)}" text-anchor="${anc}">${esc(n.nom)}</text>`);
       break;
     }
   }
@@ -101,7 +122,7 @@ export function mapaAndorra(M) {
   style="--u:${U.toFixed(2)}" xmlns="http://www.w3.org/2000/svg">
 <g class="pqs">${M.parroquies.map(p => `<path data-pq="${p.id}" class="pq${estat[p.id][2] ? '' : ' prox'}" fill="${TONS[p.id]}" d="${p.anells.map(camí).join('')}" fill-rule="evenodd"><title>${esc(p.nom)} · ${ESTAT[estat[p.id][2]]}</title></path>`).join('')}</g>
 <g class="ets" font-size="${MIDA.toFixed(0)}">${etiqPq.join('')}${etiqN.join('')}</g>
-<g class="nus">${M.poblacions.map(n => `<circle class="nu${n.cap ? ' cap' : ''}" cx="${n.x}" cy="${-n.y}" r="${(n.cap ? RC : R).toFixed(0)}"><title>${esc(n.nom)}</title></circle>`).join('')}</g>
+<g class="nus">${M.poblacions.map(n => `<circle class="nu${n.cap ? ' cap' : ''}" data-pq="${idPq[n.pq]}" cx="${n.x}" cy="${-n.y}" r="${(n.cap ? RC : R).toFixed(0)}"><title>${esc(n.nom)}</title></circle>`).join('')}</g>
 </svg>`;
   return svg;
 }
@@ -112,10 +133,10 @@ export const MAPA_CSS = `
 .and .pq{stroke:#fff;stroke-width:calc(var(--u) * 1.6);stroke-linejoin:round;cursor:pointer;transition:filter .18s}
 .and .pq:hover,.and .pq.sobre{filter:brightness(.88) saturate(1.15)}
 .and .pq.prox{cursor:default}.and .pq.prox:hover{filter:brightness(.97)}
-.and text{pointer-events:none;font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
-.and .pq-n{font-weight:750;letter-spacing:.04em;fill:#fff;text-anchor:middle;paint-order:stroke;stroke:rgba(11,42,87,.55);stroke-width:calc(var(--u) * 3);stroke-linejoin:round}
+.and text{pointer-events:none;cursor:pointer;font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.and .pq-n{pointer-events:auto;font-weight:750;letter-spacing:.04em;fill:#fff;text-anchor:middle;paint-order:stroke;stroke:rgba(11,42,87,.55);stroke-width:calc(var(--u) * 3);stroke-linejoin:round}
 .and .pq-n.clar{fill:#0B2A57;stroke:rgba(255,255,255,.75)}
-.and .nu-n{font-weight:550;fill:#0B2A57;paint-order:stroke;stroke:rgba(255,255,255,.85);stroke-width:calc(var(--u) * 2.6);stroke-linejoin:round}
+.and .nu-n{pointer-events:auto;font-weight:550;fill:#0B2A57;transition:fill .15s;paint-order:stroke;stroke:rgba(255,255,255,.85);stroke-width:calc(var(--u) * 2.6);stroke-linejoin:round}
 .and .nu{fill:#0B3FA0;stroke:#fff;stroke-width:calc(var(--u) * 1.3);pointer-events:none}
 .and .nu.cap{fill:#062B73;stroke-width:calc(var(--u) * 2)}
 .and-tip{position:absolute;pointer-events:none;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:10px;
@@ -123,6 +144,7 @@ export const MAPA_CSS = `
 .and-tip span{display:block;font-size:12px;color:var(--ink-3)}
 .and-vel{position:fixed;inset:0;background:var(--ground);opacity:0;pointer-events:none;z-index:100;transition:opacity .28s ease}
 .and-vel.on{opacity:1}
+.and .nu-n:hover{fill:#1F5FAF;text-decoration:underline}
 @media (max-width:700px){.and .nu-n{display:none}.and .pq-n{font-size:calc(var(--u) * 30px)}.and .pq-n.petita{font-size:calc(var(--u) * 19px)}}
 .and svg.zoom .ets,.and svg.zoom .nus{opacity:0;transition:opacity .15s}
 .and svg.zoom .pq{stroke-width:0}
@@ -146,44 +168,60 @@ function precarrega(id){
     const l = document.createElement('link'); l.rel = 'prefetch'; l.href = u; l.as = as; if (as === 'fetch') l.crossOrigin = 'anonymous'; document.head.appendChild(l); }
 }
 const punt = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; return p.matrixTransform(svg.getScreenCTM().inverse()); };
-function mostraTip(e, id){
+function mostraTip(e, id, poble){
   const r = caixa.getBoundingClientRect(), [nom, , txt] = ESTAT[id];
-  tip.innerHTML = '<b>' + nom + '</b><span>' + (ESTAT[id][1] ? txt + ' · clica per obrir el plànol' : 'Properament') + '</span>';
+  tip.innerHTML = '<b>' + (poble ? poble + ' · ' + nom : nom) + '</b><span>' + (!ESTAT[id][1] ? 'Properament'
+    : poble ? 'Clica per anar-hi' : txt + ' · clica per veure-la sencera') + '</span>';
   tip.style.display = 'block';
   tip.style.left = Math.min(e.clientX - r.left + 14, r.width - tip.offsetWidth - 4) + 'px'; tip.style.top = (e.clientY - r.top + 16) + 'px';
 }
-let sobre = null;
 svg.addEventListener('pointermove', e => {
-  const p = e.target.closest && e.target.closest('.pq');
+  const t = e.target.closest && e.target.closest('.nu-n'), p = t || (e.target.closest && e.target.closest('[data-pq]'));
   if (!p){ tip.style.display = 'none'; return; }
-  if (e.pointerType === 'mouse') mostraTip(e, p.dataset.pq);
+  if (e.pointerType === 'mouse') mostraTip(e, p.dataset.pq, t && t.textContent);
   precarrega(p.dataset.pq);
 });
 svg.addEventListener('pointerleave', () => { tip.style.display = 'none'; });
 let anant = false;
+const aLonLat = (x, y) => { const mx = x + O[0], my = -y + O[1];
+  return [mx / R * 180 / Math.PI, (2 * Math.atan(Math.exp(my / R)) - Math.PI / 2) * 180 / Math.PI]; };
+// el poble clicat: el seu nom, o el seu punt (amb uns píxels de marge, que al mòbil els punts són petits)
+function poble(e){
+  const t = e.target.closest && e.target.closest('.nu-n');
+  if (t) return { x: +t.dataset.x, y: +t.dataset.y, pq: t.dataset.pq };
+  const q = punt(e), marge = 14 * vb0[2] / svg.getBoundingClientRect().width;
+  const c = [...svg.querySelectorAll('.nu')].map(c => [c, Math.hypot(c.cx.baseVal.value - q.x, c.cy.baseVal.value - q.y)]).sort((a, b) => a[1] - b[1])[0];
+  return c && c[1] < marge ? { x: c[0].cx.baseVal.value, y: c[0].cy.baseVal.value, pq: c[0].dataset.pq } : null;
+}
 svg.addEventListener('click', e => {
-  const p = e.target.closest && e.target.closest('.pq'); if (!p || anant) return;
-  const id = p.dataset.pq;
+  if (anant) return;
+  const pb = poble(e), p = e.target.closest && e.target.closest('[data-pq]');
+  const id = pb ? pb.pq : p && p.dataset.pq; if (!id) return;
   if (!ESTAT[id][1]){ mostraTip(e, id); return; }
   precarrega(id);
-  // el punt clicat, o el nucli que hi ha a tocar si s'ha clicat a sobre d'un punt
-  let q = punt(e);
-  const prop = [...svg.querySelectorAll('.nu')].map(c => [c, Math.hypot(c.cx.baseVal.value - q.x, c.cy.baseVal.value - q.y)]).sort((a, b) => a[1] - b[1])[0];
-  if (prop && prop[1] < 12 * vb0[2] / svg.getBoundingClientRect().width) q = { x: prop[0].cx.baseVal.value, y: prop[0].cy.baseVal.value };
-  const mx = q.x + O[0], my = -q.y + O[1];
-  const lon = mx / R * 180 / Math.PI, lat = (2 * Math.atan(Math.exp(my / R)) - Math.PI / 2) * 180 / Math.PI;
-  const desti = '/' + id + '/?c=' + lon.toFixed(5) + ',' + lat.toFixed(5) + '&z=16';
+  // un poble: el plànol de la parròquia centrat en el poble; la resta (la parròquia, el seu nom): tota la parròquia
+  let desti, fi;
+  if (pb){
+    const [lon, lat] = aLonLat(pb.x, pb.y);
+    desti = '/' + id + '/?c=' + lon.toFixed(5) + ',' + lat.toFixed(5) + '&z=16';
+    fi = [pb.x - 450, pb.y - 450 * vb0[3] / vb0[2], 900, 900 * vb0[3] / vb0[2]];
+  } else {
+    desti = '/' + id + '/?vista=tot';
+    const b = svg.querySelector('.pq[data-pq="' + id + '"]').getBBox(), k = vb0[3] / vb0[2];
+    const w = Math.max(b.width, b.height / k) * 1.05;
+    fi = [b.x + b.width / 2 - w / 2, b.y + b.height / 2 - w * k / 2, w, w * k];
+  }
   anant = true; tip.style.display = 'none';
-  svg.classList.add('zoom');
   if (quiet){ location.href = desti; return; }
-  // zoom: el viewBox s'encongeix fins a uns 900 m al voltant del punt, i es fon cap al fons de la pàgina
-  const fi = [q.x - 450, q.y - 450 * vb0[3] / vb0[2], 900, 900 * vb0[3] / vb0[2]], T = 700, t0 = performance.now();
+  svg.classList.add('zoom');
+  const T = pb ? 700 : 560, t0 = performance.now();
   const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  const c0 = [vb0[0] + vb0[2] / 2, vb0[1] + vb0[3] / 2], c1 = [fi[0] + fi[2] / 2, fi[1] + fi[3] / 2];
   (function pas(ara){
     const t = Math.min(1, (ara - t0) / T), k = ease(t);
-    // interpolació logarítmica de la mida: el zoom sembla de velocitat constant
+    // la mida s'interpola en escala logarítmica: el zoom sembla de velocitat constant
     const w = Math.exp(Math.log(vb0[2]) * (1 - k) + Math.log(fi[2]) * k), h = w * vb0[3] / vb0[2];
-    const cx = (vb0[0] + vb0[2] / 2) * (1 - k) + q.x * k, cy = (vb0[1] + vb0[3] / 2) * (1 - k) + q.y * k;
+    const cx = c0[0] * (1 - k) + c1[0] * k, cy = c0[1] * (1 - k) + c1[1] * k;
     svg.setAttribute('viewBox', [cx - w / 2, cy - h / 2, w, h].join(' '));
     if (t > .55) vel.classList.add('on');
     if (t < 1) requestAnimationFrame(pas); else location.href = desti;
@@ -230,7 +268,7 @@ f.addEventListener('submit', async e => {
   e.preventDefault();
   const d = Object.fromEntries(new FormData(f)); d.t = t; d.des = document.referrer;
   if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(d.correu || '')){ est.className = 'ct-estat err'; est.textContent = 'Cal una adreça de correu vàlida per poder-te respondre.'; f.correu.focus(); return; }
-  if ((d.missatge || '').trim().length < 10){ est.className = 'ct-estat err'; est.textContent = 'Escriu una mica més el missatge.'; f.missatge.focus(); return; }
+  if ((d.missatge || '').trim().length < 10){ est.className = 'ct-estat err'; est.textContent = 'Feu una explicació més àmplia, si us plau.'; f.missatge.focus(); return; }
   const b = f.querySelector('button'); b.disabled = true; est.className = 'ct-estat'; est.textContent = 'Enviant…';
   try {
     const r = await fetch('/api/contacte', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
