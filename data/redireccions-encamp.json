@@ -1,0 +1,29 @@
+{
+ "_nota": "Adreces antigues de les unitats d'Encamp (abans eren a vercel.json): les llegeix scripts/cloudflare.mjs per fer dist/_redirects.",
+ "ua": [
+  {
+   "de": "/ua/CANEMAR",
+   "a": "/ua/CANEMAR_1"
+  },
+  {
+   "de": "/ua/TIRADER",
+   "a": "/ua/TIRADER_1"
+  },
+  {
+   "de": "/ua/BARTRA_DE_BAIX",
+   "a": "/ua/BARTRA_DE_BAIX_1"
+  },
+  {
+   "de": "/ua/PEDRAL_DE_BAIX",
+   "a": "/ua/PEDRAL_DE_BAIX_1"
+  },
+  {
+   "de": "/ua/NANTA_ALTA_1",
+   "a": "/ua/NANTA_ALTA"
+  },
+  {
+   "de": "/ua/NANTA_ALTA_2",
+   "a": "/ua/NANTA_ALTA"
+  }
+ ]
+}

@@ -11,6 +11,7 @@ import { join } from 'node:path';
 import { PARROQUIES, generaParroquia } from './parroquies.mjs';
 import { generaCanillo } from './canillo/build.mjs';
 import { generaOrdino } from './ordino/build.mjs';
+import { generaMassana } from './massana/build.mjs';
 import { PARRS, TONS as TONS_LLISTA, navGlobal, NAV_CSS, BAR_CSS, mapaAndorra, MAPA_CSS, MAPA_JS, CONTACTE_HTML, CONTACTE_CSS, CONTACTE_JS } from './portada.mjs';
 
 const ARREL = new URL('..', import.meta.url).pathname;
@@ -78,7 +79,7 @@ const nUA = (dades.ua || dades.unitats || []).length || 397;
 // 3b. les parròquies que de moment només tenen el cadastre (scripts/parroquies.mjs)
 const plantilla = await readFile(join(ENC, 'index.html'), 'utf8');
 const fets = {};
-for (const P of PARROQUIES.filter(P => P.id !== 'ordino')) {   // Ordino ja té el POUP (scripts/ordino/build.mjs)
+for (const P of PARROQUIES.filter(P => P.id !== 'ordino' && P.id !== 'massana')) {   // Ordino i la Massana ja tenen el POUP (scripts/<id>/build.mjs)
   const r = await generaParroquia(P, { ARREL, DIST, SITE, plantilla, encampData: dades,
     appFitxers: [join(PUB, 'app.js'), join(PUB, 'app.css'), ...['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'].map(f => join(MARCA, f))] });
   fets[P.nom] = r;
@@ -93,6 +94,11 @@ console.log(`  Canillo: ${can.unitats} unitats d'actuació, ${can.dibuixades} am
 const ord = await generaOrdino({ ARREL, DIST, SITE, plantilla, encampData: dades,
   appFitxers: [join(PUB, 'app.js'), join(PUB, 'app.css'), ...['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'].map(f => join(MARCA, f))] });
 fets.Ordino = ord;
+// 3d bis. la Massana: la 2a revisió del POUP (aprovació provisional, en tràmit) amb el cadastre del Comú (scripts/massana/build.mjs)
+const mas = await generaMassana({ ARREL, DIST, SITE, plantilla, encampData: dades,
+  appFitxers: [join(PUB, 'app.js'), join(PUB, 'app.css'), ...['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'].map(f => join(MARCA, f))] });
+fets['La Massana'] = mas;
+console.log(`  La Massana: ${mas.unitats} unitats d'actuació (POUP en tràmit), ${mas.parcelles} parcel·les`);
 console.log(`  Ordino: ${ord.unitats} unitats d'actuació, ${ord.dibuixades} amb perímetre`);
 const cad = n => fets[n] ? [`/${fets[n].id}/`, `Cadastre · ${fets[n].parcelles.toLocaleString('ca')} parcel·les`] : [];
 // 3e. el plànol d'Andorra de la portada (scripts/portada.mjs, dades de scripts/mapa-andorra.py)
@@ -100,7 +106,7 @@ const svgAndorra = mapaAndorra(JSON.parse(await readFile(join(ARREL, 'data/andor
 const marcaNav = `<a class="gn-marca" href="/">${simbol.replace('class="logo-u"', 'class="gn-logo"')}<span>Urbacad</span></a>`;
 const PARR = [
   ['Canillo', '/canillo/', `POUPC (text refós 2026) · ${can.unitats} unitats d'actuació`], ['Encamp', '/encamp/', `POUPE 2019 · ${nUA} unitats d'actuació`], ['Ordino', '/ordino/', `POUP 2025 · ${ord.unitats} unitats d'actuació`],
-  ['La Massana', ...cad('La Massana')], ['Andorra la Vella', ...cad('Andorra la Vella')],
+  ['La Massana', '/massana/', `POUP en tràmit (2a revisió) · ${mas.unitats} unitats d'actuació`], ['Andorra la Vella', ...cad('Andorra la Vella')],
   ['Sant Julià de Lòria'], ['Escaldes-Engordany']];
 const PEU = `<footer>
   <p><strong>Web independent, feta a títol particular. No és una web oficial ni té cap valor administratiu: no substitueix
@@ -363,12 +369,12 @@ Disallow: /admin/
 Sitemap: ${SITE}/sitemap.xml
 `);
 
-// 5. redireccions: les adreces antigues de les unitats (les mateixes que vercel.json), les de
-//    poupencamp.site escrites sobre urbacad.ad, i els fitxers massa grans, a la còpia de Vercel
-const vercel = JSON.parse(await readFile(join(ARREL, 'vercel.json'), 'utf8'));
-const red = vercel.redirects.filter(r => !r.has && r.source.startsWith('/ua/'))
-  .map(r => `/encamp${r.source} /encamp${r.destination} 301`);
-red.push(...grans.map(g => `/encamp/${g} ${VELL}/${g} 302`));
+// 5. redireccions: les adreces antigues de les unitats (data/redireccions-encamp.json) i les de
+//    poupencamp.site escrites sobre urbacad.ad (el domini poupencamp.site redirigeix a urbacad.ad/encamp des de Cloudflare)
+const antigues = JSON.parse(await readFile(join(ARREL, 'data', 'redireccions-encamp.json'), 'utf8'));
+const red = antigues.ua.map(r => `/encamp${r.de} /encamp${r.a} 301`);
+// Cloudflare no serveix fitxers de més de 25 MiB: abans anaven a la còpia de Vercel, que ja no existeix
+if (grans.length) console.warn(`  ATENCIÓ: fitxers de més de 25 MiB que no es publiquen: ${grans.join(', ')}`);
 red.push('/encamp/recintes.html /admin/encamp/recintes 301', '/encamp/recintes /admin/encamp/recintes 301',
   '/canillo/recintes.html /admin/canillo/recintes 301', '/canillo/recintes /admin/canillo/recintes 301', '/recintes.html /admin/encamp/recintes 301');
 red.push('/ua/* /encamp/ua/:splat 301', '/explora /encamp/explora 301', '/esquema.html /encamp/esquema.html 301');
