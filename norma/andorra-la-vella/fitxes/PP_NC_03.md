@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Torrent D’Enclar
+- **Nom**: Torrent D’Enclar
 - **Classificació (codi)**: SUNC
 - **Pàgines**: 15, 16
 - **apartat**: Unitats d’actuació en sòl urbà no consolidat
-- **pagina_planol**: 17
+- **Pàgina del plànol**: 17
 - **ubicacio**: Mitja vessant
 
 ## Descripció

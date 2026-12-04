@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Bosc De Salobre
+- **Nom**: Bosc De Salobre
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 161, 162
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 163
+- **Pàgina del plànol**: 163
 - **ubicacio**: Alta vessant
 
 ## Descripció

@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Pont D’Enclar
+- **Nom**: Pont D’Enclar
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 58, 59
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 60
+- **Pàgina del plànol**: 60
 - **ubicacio**: Fons de vall
 
 ## Descripció

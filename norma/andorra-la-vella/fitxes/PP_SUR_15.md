@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Mestre Xavier Plana
+- **Nom**: Mestre Xavier Plana
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 177
 - **apartat**: Unitats d’actuació amb pla parcial aprovat i urbanització pendent
-- **pagina_planol**: 178
+- **Pàgina del plànol**: 178
 
 ## Descripció
 

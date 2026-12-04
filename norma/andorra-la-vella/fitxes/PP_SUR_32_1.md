@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Pont De Santa Coloma
+- **Nom**: Pont De Santa Coloma
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 140, 141
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 142
+- **Pàgina del plànol**: 142
 - **ubicacio**: Fons de vall
 - **Descripció**: Unitat d’actuació en sòl urbanitzable situada entre el riu Valira i la CG-1A.
 - **Superfície (m²)**: 17431.92

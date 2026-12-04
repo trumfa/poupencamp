@@ -8,7 +8,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Carretera de la Margineda 2
+- **Nom**: Carretera de la Margineda 2
 - **Classificació (codi)**: SUNC
 - **Pàgines**: 182
 - **apartat**: Plans parcials aprovats amb obres d’urbanització recepcionades

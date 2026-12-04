@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Entorns Església Santa Coloma
+- **Nom**: Entorns Església Santa Coloma
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 61, 62
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 63
+- **Pàgina del plànol**: 63
 - **ubicacio**: Fons de vall
 - **Descripció**: Unitat d’actuació en sòl urbanitzable situada a l’entorn de l’església de Santa Coloma.
 - **Superfície (m²)**: 25791.62

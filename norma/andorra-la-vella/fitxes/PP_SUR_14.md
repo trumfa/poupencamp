@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Carrer Major De Santa Coloma
+- **Nom**: Carrer Major De Santa Coloma
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 85, 86
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 87
+- **Pàgina del plànol**: 87
 - **ubicacio**: Fons de vall
 
 ## Descripció

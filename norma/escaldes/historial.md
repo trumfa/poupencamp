@@ -8,4 +8,14 @@ El seguiment detallat de cada modificació (què canvia, estat, documents) és a
   - **III** (19-8-2019): art. 24.2, 119, 121, 127 i 175 (sencers o per apartats) i nota del croquis 10 bis a l'art. 18;
   - **VIII** (20-3-2023): art. 118 sencer, 25.1, 25.5, 19.3, 121.4.3 i 129.4.3.
 - Marcats «en tràmit» (només hi ha l'acord provisional): IV (art. 172), V (art. 19, 117, 118, 119, 127 i 174) i VI (art. 124).
-- Pendent: fitxes (03A–03D, modificacions I, II, III i V), plànols (1–12, modificacions III i VII), catàleg (VIII).
+
+## 2026-12-04 · Fitxes de les unitats d'actuació
+- Base: volums IIIa (UA en SUC, 12), IIIb (PA, 12), IIIc (UA en SUNC, 10) i IIId (UA en SUble, 45): 79 fitxes
+  (`fitxes-2018.json`), amb dades físiques, dades per al desenvolupament, apartats de text i quadre d'usos.
+- Aplicades les modificacions definitives (`fitxes.json`, el text anterior queda a `historial` de cada fitxa):
+  - **I** (26-2-2019): UA-SUble-11 (dades, desenvolupament i paràmetres);
+  - **II** (4-2-2019, resolucions de la CTU): UA-SUC-01, UA-SUble-10, UA-SUble-04.2 i UA-SUble-45 (només el plànol);
+  - **III** (19-8-2019): UA-SUble-21 i UA-SUble-30 (el text no canvia: canvia el plànol), PA-14, UA-SUNC-08,
+    UA-SUNC-09, UA-SUble-25, UA-SUble-13 i UA-SUble-08.
+- Marcades «en tràmit» per la V modificació (acord provisional): PA-06, PA-14 i UA-SUC-01.
+- Pendent: plànols (1–12, modificacions II —clau 5a de l'Hotel Panorama—, III i VII), catàleg (VIII).

@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: L’Aern
+- **Nom**: L’Aern
 - **Classificació (codi)**: SUNC
 - **Pàgines**: 12, 13
 - **apartat**: Unitats d’actuació en sòl urbà no consolidat
-- **pagina_planol**: 14
+- **Pàgina del plànol**: 14
 - **ubicacio**: Mitja vessant
 
 ## Descripció

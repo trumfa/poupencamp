@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Encorcers
+- **Nom**: Encorcers
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 95, 96
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 97
+- **Pàgina del plànol**: 97
 - **ubicacio**: Mitja vessant
 
 ## Descripció

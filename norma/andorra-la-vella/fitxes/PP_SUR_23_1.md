@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Borda Blau
+- **Nom**: Borda Blau
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 179
 - **apartat**: Unitats d’actuació amb pla parcial aprovat i urbanització pendent
-- **pagina_planol**: 180
+- **Pàgina del plànol**: 180
 
 ## Descripció
 

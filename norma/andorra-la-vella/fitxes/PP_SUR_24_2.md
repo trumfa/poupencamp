@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Sant Andreu
+- **Nom**: Sant Andreu
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 119, 120
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 121
+- **Pàgina del plànol**: 121
 - **ubicacio**: Mitja vessant
 
 ## Descripció

@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: La Grella
+- **Nom**: La Grella
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 110, 111
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 112
+- **Pàgina del plànol**: 112
 - **ubicacio**: Mitja vessant
 
 ## Descripció

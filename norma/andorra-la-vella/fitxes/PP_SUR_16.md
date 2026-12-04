@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Bonavista
+- **Nom**: Bonavista
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 88, 89
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 90
+- **Pàgina del plànol**: 90
 - **ubicacio**: Mitja vessant
 
 ## Descripció

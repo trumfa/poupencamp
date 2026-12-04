@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Avinguda Tarragona
+- **Nom**: Avinguda Tarragona
 - **Classificació (codi)**: SUNC
 - **Pàgines**: 45, 46
 - **apartat**: Unitats d’actuació en sòl urbà no consolidat
-- **pagina_planol**: 47
+- **Pàgina del plànol**: 47
 - **ubicacio**: Fons de vall
 
 ## Descripció
