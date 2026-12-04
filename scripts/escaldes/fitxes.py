@@ -177,7 +177,7 @@ def regim(t):
 
 NORM_US = {'i Restauració': 'Restauració', 'Oficines serveis': 'Oficines i serveis', 'i Agrícola': 'Agrícola',
            'Estacionament aparcament': 'Estacionament i aparcament', 'Comerç gran mitjà': 'Comerç gran i mitjà',
-           'i Comerç detall': 'Comerç detall'}
+           'i Comerç detall': 'Comerç detall', 'Estacion. i aparcament': 'Estacionament i aparcament'}
 
 
 def linies(pag):
