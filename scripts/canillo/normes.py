@@ -35,8 +35,31 @@ for l, pg in linies:
         arts.append(cur); continue
     if cur is not None: cur['linies'].append(s)
 
+def taula_alcades(ls):
+    """Art. 113: el quadre d'alçades surt (en l'ordre del PDF) al final de l'apartat 5, columna per columna.
+    Es treu d'aquí i es posa, en una línia per fila, a l'apartat 2 («…atendran al següent quadre:»)."""
+    if 'Nombre de plantes' not in ls: return ls
+    i = ls.index('Nombre de plantes')
+    cel = ls[i + 3:i + 15]
+    if len(cel) < 12 or not all(re.match(r'^PB', c) for c in cel[:4]): return ls
+    files = [f'{cel[k]}, alçada reguladora de {cel[4 + k]} i alçada màxima del carener de {cel[8 + k]}' for k in range(4)]
+    ls = ls[:i] + ls[i + 15:]
+    j = next((k for k, l in enumerate(ls) if l.rstrip().endswith('següent quadre:')), None)
+    if j is None: return ls
+    return ls[:j + 1] + [f + ('.' if k == 3 else ';') for k, f in enumerate(files)] + ls[j + 1:]
+
+
+def uneix_guions(text):
+    """«bar-\nrestaurant» → «bar-restaurant»; però un incís entre guions («-amb mitgera\ncomuna- de») queda amb espai"""
+    def f(m):
+        abans = text[max(0, m.start() - 120):m.start() + 1].split('\n')[-1]
+        obert = abans.count(' -') > abans.count('- ')
+        return m.group(1) + '-' + (' ' if obert else '') + m.group(2)
+    return re.sub(r'([a-zà-ú])-\n([a-zà-ú])', f, text)
+
+
 for a in arts:
-    text = '\n'.join(a.pop('linies'))
+    text = uneix_guions('\n'.join(taula_alcades(a.pop('linies'))))
     text = re.sub(r'([a-zà-ú,])\n(?=[a-zà-ú])', r'\1 ', text)       # línies partides a mitja frase
     aps, act = [], None
     for l in text.split('\n'):
