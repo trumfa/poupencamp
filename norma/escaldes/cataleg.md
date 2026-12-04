@@ -1,0 +1,594 @@
+# Catàleg comunal del POUPEE (Escaldes-Engordany)
+
+> Generat per `scripts/escaldes/cataleg.py` a partir de `cataleg.json`. No s'edita a mà.
+
+Catàleg d'edificis, espais o elements d'interès històric, monumental, cultural o ambiental (document 05 del POUPEE, maig del 2018), amb la VIII modificació aplicada.
+
+
+## Monument
+
+- **ES-001** Esglèsia de Sant Pere Màrtir
+  - Localitzacio: Escaldes
+  - Adreca: Plaça de l’Església
+  - Normativa: No prescrita en l’àmbit del POUPEE, però sí que és previst desenvolupar-la en el planejament derivat d’iniciativa pública La que es deriva de ser declarat bé d’interès cultural.
+  - Us actual: Centre de culte
+  - Us original: El mateix
+  - Estat: Correcte
+  - Titularitat: Pública
+  - Altres regims: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Entorn de protecció cautelar segons la mateixa Llei.
+  - Justificacio: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Element cultual simbòlic de la parròquia d’Escaldes-Engordany. Element significatiu del nucli històric i urbà d’Escaldes. Element significatiu del conjunt arquitectònic de l’arquitectura del granit, tant a escala parroquial com nacional. Obra d’arquitectura d’autor, d’un dels arquitectes catalans que han deixat obra significativa a Andorra.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar, presos des del perímetre del monument, té efectes en la unitat d’actuació següent: Control de l’envolupant (volums, materials, textures, colors, retolació, publicitat) i de l’ús dels edificis casa Prat, casa Til·lari i casa Pobill. El Pla especial determinarà les afectacions i les actuacions sobre els dos edificis de la riba esquerra de la Valira, entre l’hotel Pla i el pont del carrer del Copríncep De Gaulle.
+- **ES-002** Església deSant Miquel d’Engolasters
+  - Localitzacio: Engolasters
+  - Adreca: Engolasters
+  - Normativa: No prescrita en l’àmbit del POUPEE, però sí que és previst desenvolupar-la en el planejament derivat d’iniciativa pública. La que es deriva de ser declarat bé d’interès cultural.
+  - Us actual: Centre de culte
+  - Us original: El mateix
+  - Estat: Correcte
+  - Titularitat: Pública
+  - Altres regims: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Entorn de protecció cautelar segons la mateixa Llei.
+  - Justificacio: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Element significatiu del conjunt de les esglésies romàniques d’Escaldes-Engordany i d’Andorra. Fita paisatgística de gran simbolisme parroquial en què coincideixen elements geogràfics significatius com la tossa del Braibal i la plana d’Engolasters, elements culturals com el despoblat d’Engolasters, i aspectes immaterials com la referència visual del campanar en el paisatge o el fet que Sant Miquel constitueixi una diada festiva i simbòlica emblemàtica de la parròquia. Queda també associada al seu emplaçament una vista panoràmica excepcional sobre tota la cubeta glacial d’Andorra la Vella – Escaldes-Engordany. El bé està inclòs a la EPA d’església de St. Miquel d’Engolasters.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar, presos des del perímetre del monument, té efectes en les unitats d’actuació següents: Control de l’envolupant (volums, materials, textures, colors, retolació, publicitat, enllumenat públic i exterior) i de l’ús dels edificis d’aquesta unitat d’actuació, per la incidència en la percepció de la gran escena paisatgística que hom té des d’Escaldes-Engordany. En particular, cap nova construcció no podrà superar les cotes màximes d’edificació actuals. S’extremarà la qualitat i l’adequació a l’entorn del monument de llosats, terrasses, enjardinaments, murs i enllumenats exteriors de les edificacions situades entre els PK 3 de la CS200 i el monument. Els criteris que el Govern determini en aplicació de la Llei del patrimoni cultural d’Andorra.
+- **ES-003** Esglèsia de Sant Romà dels Vilars
+  - Localitzacio: Els Vilars d’Engordany
+  - Adreca: Camí dels Vilars
+  - Normativa: No prescrita en l’àmbit del POUPEE. La que es deriva de ser declarat bé d’interès cultural.
+  - Us actual: Centre de culte
+  - Us original: El mateix
+  - Estat: Millorable
+  - Titularitat: Pública
+  - Altres regims: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Entorn de protecció cautelar segons la mateixa Llei.
+  - Justificacio: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Element cultual simbòlic del poblament del solà d’Escaldes-Engordany. Element significatiu del conjunt de monuments romànics de la parròquia d’Escaldes-Engordany i d’Andorra. El bé està inclòs a la EPA d’església de St. Romà dels Vilars.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar, presos des del perímetre del monument, té efectes en les unitats d’actuació següents: Abocarà la cessió de terreny obligatòria al voltant de l’església, en especial en tota la zona sud del monument, on cap element construït, vegetal o altre superarà la cota del pla superior del fonament de l’església (això sense perjudici d’allò que en el seu moment disposi el decret de delimitació de l’entorn de protecció definitiu). Per sobre del vial previst i en l’extrem sud-oest d’aquesta part de la UA, en el cas d’emplaçar-hi una edificació, aquesta s’allunyarà al màxim possible de l’església i serà la de menor volum i la que pertorbi menys l’escena nord del monument. En les seves zones més orientals i pròximes al monument, quan no estiguin encara edificades, s’hi emplaçarà, allunyant-la al màxim possible de l’església, l’edificació de menor volum i que pertorbi menys l’escena occidental del monument. El nou vial projectat causarà el mínim impacte sobre el paisatge, minimitzarà els moviments de terres, es dissenyarà per tal que s’integri al màxim a la topografia i al paisatge, tant pel que fa a cotes com a textures, incorporarà una zona de trànsit específic de vianants i serà, pel que fa a vehicles motoritzats, d’intensitat i velocitat baixes. Els criteris que el Govern determini en aplicació de la Llei del patrimoni cultural d’Andorra.
+- **ES-005** Pont de la Tosca
+  - Localitzacio: Escaldes
+  - Adreca: El Barri
+  - Normativa: Es preveu la correcció del traçat del feix d’instal·lacions actualment aparents a la riba dreta del riu, entre el pont de la Tosca i la CG2. Aquesta riba quedarà lliure d’instal·lacions o altres elements que pertorbin la qualitat i l’autenticitat de l’entorn immediat del monument. Correcció i millora de les canalitzacions d’aigua calenta de la riba esquerra. Queden lliures d’edificació els solars/horts compresos entre la riba esquerra del riu Madriu i el camí d’Engolasters i el camí del safareig del Barri, des de la CG2 fins a l’antiga fàbrica de la llana. Aquest edifici, com a escena històrica moderna del pont de la Tosca, mantindrà el volum, el perfil, la composició i la textura exteriors. Control de l’envolupant (volums, materials, instal·lacions exteriors, textures, colors, retolació, publicitat) i de l’ús dels edificis Casa Tàsies i casa Xic. S’impulsaran accions de rehabilitació de la façana i l’entorn fluvial per millorar-ne significativament la qualitat i recuperar-ne, si estudis específics científics i tècnics així ho aconsellen en el seu moment, elements històrics com la peixera i la canal d’alimentació de l’antiga mola del Muntanya. La que es deriva de ser declarat bé d’interès cultural.
+  - Us actual: Trànsit de vianants
+  - Us original: El mateix. Camí ral Escaldes a Encamp
+  - Estat: Deficient
+  - Titularitat: Pública
+  - Altres regims: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Entorn de protecció cautelar segons la mateixa Llei.
+  - Justificacio: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Element integrant del paisatge cultural de la vall del Madriu-Perafita-Claror, declarada patrimoni mundial per la UNESCO. Element i punt significatiu del conjunt de les infraestructures viàries i de les connexions interparroquials tradicionals. Pont històric, element emblemàtic i simbòlic de la parròquia d’Escaldes-Engordany, i en concret del Barri i el seu entorn. Forma part d’un conjunt de tres ponts (la Tosca, el construït per FHASA i el de la rectificació de la CG2), a la desembocadura del riu Madriu, que permeten fer una lectura històrica dels últims dos segles pel que fa a l’evolució de la xarxa viària. Imatge gràfica corporativa del Comú d’Escaldes-Engordany.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar, presos des del perímetre del monument, té efectes en les unitats d’actuació següents: Control de l’envolupant (volums, materials, textures, colors, retolació, publicitat) i de l’ús dels edificis d’aquesta unitat d’actuació. Es tindrà una cura especial a dissenyar i condicionar el pas de vianants que ha d’unir la CG2 i el pont de la Tosca - camí d’Engolasters, paral·lel a la riba dreta del riu, vetllant perquè contribueixi a la posada en valor del monument i a la qualitat i la satisfacció de la visita i l’observació del pont. Els criteris que el Govern determini en aplicació de la Llei del patrimoni cultural d’Andorra.
+- **ES-006** Pont dels Escalls
+  - Localitzacio: Escaldes
+  - Adreca: Carrer dels Escalls
+  - Normativa: No prescrita en l’àmbit del POUPEE, però sí que és previst desenvolupar-la en el planejament derivat d’iniciativa pública. La que es deriva de ser declarat bé d’interès cultural.
+  - Us actual: Trànsit de vianants
+  - Us original: El mateix
+  - Estat: Deficient
+  - Titularitat: Pública
+  - Altres regims: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Entorn de protecció cautelar segons la mateixa Llei.
+  - Justificacio: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Element i punt significatiu del conjunt de les infraestructures viàries i de les connexions interparroquials tradicionals. Pont històric, element emblemàtic i simbòlic de la parròquia d’Escaldes-Engordany.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar, presos des del perímetre del monument, té efectes en les unitats d’actuació següents: Control de l’envolupant (volums, materials, textures, colors, retolació, publicitat) i de l’ús dels edificis d’aquesta unitat d’actuació. En el sector oest d’aquesta unitat d’actuació (lòbul pròxim al pont), es descarta qualsevol edificació o altra construcció, en aquesta unitat d’actuació, llevat d’algun equipament o servei de volum reduït i de màxima integració en el paisatge/entorn immediat del pont i destinat específicament a augmentar la qualitat de la percepció i de l’observació del monument i el grau de satisfacció i comoditat de la visita. La cessió obligatòria de sòl d’aquesta unitat s’abocarà en aquest sector oest. Els criteris que el Govern determini en aplicació de la Llei del patrimoni cultural d’Andorra.
+- **ES-007** Pont d’Engordany
+  - Localitzacio: Escaldes
+  - Adreca: Plaça Santa Anna / Carrer d’Engordany
+  - Normativa: No prescrita en l’àmbit del POUPEE, però sí que és previst desenvolupar-la en el planejament derivat d’iniciativa pública. La que es deriva de ser declarat bé d’interès cultural.
+  - Us actual: Trànsit de vianants
+  - Us original: El mateix
+  - Estat: Correcte
+  - Titularitat: Pública
+  - Altres regims: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Entorn de protecció cautelar segons la mateixa Llei.
+  - Justificacio: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Element i punt significatiu del conjunt de les infraestructures viàries i de les connexions interparroquials tradicionals. Pont històric, element emblemàtic i simbòlic de la parròquia d’Escaldes-Engordany. Punt significatiu i neuràlgic que actua com a ròtula entre dos sectors històrics (la plaça Santa Anna i el carrer d’Engordany) del nucli urbà, amb la diversitat i la riquesa tipològica que s’hi localitza. Balcó privilegiat i històric per observar, cap a orient, tant el riu com el paisatge hortícola d’Ensucaranes, en primer terme, i el d’Engolasters amb la Tossa del Braibal al fons i el campanar de l’església de Sant Miquel d’Engolasters com a fita paisatgística cultural.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar, presos des del perímetre del monument, té efectes en les unitats d’actuació o planejament derivat següents: Tindran especial cura a incorporar mesures per revaluar la relació pont-riu i a tractar amb rigor tots els elements i les intervencions que contribueixin a millorar la qualitat paisatgística fluvial i urbana. S’hi inclourà l’estudi específic d’enllumenat urbà, senyalística i enjardinament, adequat per a l’entorn immediat del monument. Control de l’envolupant (volums, materials, instal·lacions exteriors, textures, colors, retolació, publicitat) i de l’ús dels edificis d’aquestes unitats d’actuació. S’impulsaran accions de rehabilitació de la façana fluvial per millorar-ne significativament la qualitat. El paisatge hortícola d’Ensucaranes tindrà en compte la qualitat paisatgística i cultural que aporta a les perspectives des del monument i, en conseqüència, les actuacions que s’hi duguin a terme han de tendir a millorar-la. En la seva pròpia unitat d’actuació: Control de l’envolupant (volums, materials, textures, colors, retolació, publicitat i enllumenat exterior).
+- **ES-145** Pont Pla
+  - Localitzacio: Escaldes
+  - Adreca: Camí vell de la Massana
+  - Normativa: No prescrita en l’àmbit del POUPEE. La que es deriva de ser declarat bé d’interès cultural.
+  - Us actual: Trànsit de vianants
+  - Us original: El mateix
+  - Estat: Correcte
+  - Titularitat: Pública
+  - Altres regims: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Entorn de protecció cautelar segons la mateixa Llei.
+  - Justificacio: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Element i punt significatiu del conjunt de les infraestructures viàries i de les connexions interparroquials tradicionals. Pont històric, element emblemàtic i simbòlic de la parròquia d’Escaldes-Engordany.
+  - Efectes ua: Llevat dels efectes de l’entorn de protecció cautelar, presos des del perímetre del monument, no se n’han determinat d’altres.
+
+## Paisatge cultural
+
+- **EN-AN-SJ-ES-138** El Madriu
+  - Localitzacio: Vall del Madriu
+  - Normativa: La que es deriva de ser declarat BIC. La que es deriva de ser declarat patrimoni mundial. En l’àmbit de la parròquia d’Escaldes-Engordany, tots els béns culturals immobles que conformen el paisatge cultural de la vall del Madriu-Perafita- Claror, encara que no disposin de fitxa específica en el Catàleg comunal, es consideren catalogats amb el tractament de part integrant i substancial d’un BIC.
+  - Us actual: Divers
+  - Us original: Divers
+  - Estat: Bo
+  - Titularitat: Privada / pública
+  - Altres regims: Paisatge cultural declarat BIC (núm. IGPC:EN-AN-SJ-ES 138) i declarat patrimoni mundial per la UNESCO el juliol de 2004
+  - Justificacio: Bé d’interès cultural (BIC) en la classe de paisatge cultural i registrat a l’IGPC amb el núm. EN-AN-SJ-ES-138. Declarada patrimoni mundial per la UNESCO en la categoria de paisatge cultural. Paisatge cultural estretament vinculat, secularment, a la població d’Escaldes-Engordany. Testimoni singular i excel·lent de la relació secular entre natura i home i de l’ocupació i la gestió tradicionals del territori, als Pirineus, a Andorra i, en particular, a la parròquia d’Escaldes-Engordany. Paisatge cultural amb una gran càrrega històrica i simbòlica per a la població d’Escaldes-Engordany. El bé està inclòs a la EPA VMPC.
+  - Efectes ua: En totes les unitats d’actuació inscrites dins els límits determinats pel bé d’interès cultural i el seu entorn de protecció són d’aplicació els criteris que el Govern determini en aplicació de la Llei del patrimoni cultural d’Andorra.
+
+## Zona arqueològica
+
+- **ES-018** EPA Farga d’Andorra
+  - Localitzacio: Vall del Madriu
+  - Adreca: +
+  - Normativa: La que es deriva de ser part integrant de la vall del Madriu-Perafita-Claror, declarada bé d’interès cultural (BIC) en la classe de paisatge cultural. La que es deriva de ser part integrant de la vall del Madriu-Perafita-Claror, inscrita en la Llista del patrimoni mundial de la UNESCO. La que es deriva de les mesures preventives o altres que, en la matèria, elabori el Servei del Patrimoni Cultural. La que es deriva de ser declarat bé d’interès cultural (BIC)
+  - Us actual: Sense ús específic
+  - Us original: Farga
+  - Estat: -
+  - Titularitat: Pública
+  - Altres regims: Bé d’interès cultural (BIC), Llei 9/2003. Inventari general del patrimoni cultural (IGPC) núm. ES-018
+  - Justificacio: Bé d’interès cultural (BIC) Part integrant de la vall del Madriu-Perafita-Claror, declarada bé d’interès cultural (BIC) en la classe de paisatge cultural. Part integrant de la vall del Madriu-Perafita-Claror, declarada patrimoni mundial en la categoria de paisatge cultural per la UNESCO. Testimoni excepcional d’un dels estadis tecnològics de la manufactura de lingots de ferro amb el sistema directe desenvolupat als Pirineus a partir del segle XII i element que contribueix a explicar la cultura pirinenca. Unitat de producció siderúrgica rellevant dins el conjunt dels testimonis d’aquesta activitat a Andorra.
+  - Efectes ua: Sense efectes
+- **ES-147** EPA Gravats de Cal Diumenge
+  - Localitzacio: Solà d’Engordany
+  - Adreca: +
+  - Normativa: La que es deriva de ser bé d’interès cultural (BIC). La que es deriva de les mesures preventives o altres que, en la matèria, elabori el Servei del Patrimoni Cultural. Les promocions urbanístiques i edilícies i els moviments de terres en aquest espai han d’adjuntar al projecte per a la demanda de llicència, de forma preceptiva, un estudi específic de possibles afectacions i les corresponents mesures preventives previstes abans i durant les obres. És preceptiu l’informe del Servei del Patrimoni Cultural d’Andorra previ a l’atorgament de la llicència d’obres. Cal determinar ben clar l’article 14.1 de la llei 9/2003 de Patrimoni Cultural d’Andorra que: “Qualsevol obra o intervenció, tant si és de promoció pública com si és de promoció privada , que és pretengui realitzar en un monument, en una zona arqueològica o paleontològica, o en els entorns de protecció respectius ha de ser autoritzada pel ministeri titular de la cultura, prèviament a la concessió de la llicència d’obra o d’edificació, i se n’ha de controlar l’execució. El ministeri pot determinar, com a requisit previ a l’autorització de l’obra, la necessitat de realitzar una intervenció arqueològica. Si l’obra és de promoció privada, l’Estat ha de finançar el cost d’execució de la intervenció arqueològica.” El Tractament en un EPA i un EPP, com a l’entorn d’un BIC on s’afecti subsòl/ paraments: Calen unes mesures especifiques relatives al patrimoni arqueològic i paleontològic citades en la Llei 9/2003 del Patrimoni Cultural d’Andorra, concretament dels articles 23 i 24 de la citada Llei (relatives específicament a la protecció i la intervenció sobre el patrimoni arqueològic i paleontològic), l’Àrea de Béns Immobles del Departament de Patrimoni Cultural d’Andorra conclou que per tal que el projecte d’obra es pugui dur a terme cal aplicar les mesures següents:  Presència d’un tècnic arqueòleg de l’Àrea de Bens Immobles a les reunions de plantejament prèvies a l’inici de les obres.  En funció d’aquestes reunions es durà a terme una programació de seguiment i control arqueològic de les obres i dels moviments de terres per part d’un tècnic arqueòleg amb la finalitat de documentar qualsevol indici de restes de caràcter arqueològic d’interès.  En el cas que hi apareguessin restes arqueològiques se’n farà l’excavació o sostracció i la documentació d’aquestes (articles 24 i 25).  Caldrà comunicar l’inici de les obres amb un termini mínim de 3 setmanes d’antelació al tècnic arqueòleg de l’Àrea de Béns Immobles del Departament de Patrimoni Cultural, al telèfon 844 141. La que es deriva de ser declarat bé d’interès cultural (BIC)
+  - Us actual: -
+  - Us original: -
+  - Estat: -
+  - Titularitat: Pública
+  - Altres regims: Bé d’interès cultural (BIC), Llei 9/2003. Inventari general del patrimoni cultural (IGPC) núm. ES-147
+  - Justificacio: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Testimoni del conjunt de les estructures rituals. Zona amb potencial arqueològic.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar de 100 m de radi, té efectes en la unitat d’actuació següent: UA-SUC-20: Qualsevol actuació urbanística, edilícia, de moviments de terres, de canvis en la vegetació, en les zones que limiten amb el bé i el seu entorn de protecció cautelar haurà d’adjuntar al projecte un estudi específic de possibles afectacions i les corresponents mesures preventives previstes abans i durant les obres. És preceptiu l’informe del Servei del Patrimoni Cultural d’Andorra previ a l’atorgament de la llicència d’obres.
+- **ES-004** EPA Sant Jaume d’Engordany-L’Antuix
+  - Localitzacio: Escaldes
+  - Adreca: +
+  - Normativa: Les promocions urbanístiques i edilícies i els moviments de terres en aquest espai han d’adjuntar al projecte per a la demanda de llicència, de forma preceptiva, un estudi específic de possibles afectacions i les corresponents mesures preventives previstes abans i durant les obres. És preceptiu l’informe del Servei del Patrimoni Cultural d’Andorra previ a l’atorgament de la llicència d’obres. Cal determinar ben clar l’article 14.1 de la llei 9/2003 de Patrimoni Cultural d’Andorra que: “Qualsevol obra o intervenció, tant si és de promoció pública com si és de promoció privada , que és pretengui realitzar en un monument, en una zona arqueològica o paleontològica, o en els entorns de protecció respectius ha de ser autoritzada pel ministeri titular de la cultura, prèviament a la concessió de la llicència d’obra o d’edificació, i se n’ha de controlar l’execució. El ministeri pot determinar, com a requisit previ a l’autorització de l’obra, la necessitat de realitzar una intervenció arqueològica. Si l’obra és de promoció privada, l’Estat ha de finançar el cost d’execució de la intervenció arqueològica.” El Tractament en un EPA i un EPP, com a l’entorn d’un BIC on s’afecti subsòl/ paraments: Calen unes mesures especifiques relatives al patrimoni arqueològic i paleontològic citades en la Llei 9/2003 del Patrimoni Cultural d’Andorra, concretament dels articles 23 i 24 de la citada Llei (relatives específicament a la protecció i la intervenció sobre el patrimoni arqueològic i paleontològic), l’Àrea de Béns Immobles del Departament de Patrimoni Cultural d’Andorra conclou que per tal que el projecte d’obra es pugui dur a terme cal aplicar les mesures següents:  Presència d’un tècnic arqueòleg de l’Àrea de Bens Immobles a les reunions de plantejament prèvies a l’inici de les obres.  En funció d’aquestes reunions es durà a terme una programació de seguiment i control arqueològic de les obres i dels moviments de terres per part d’un tècnic arqueòleg amb la finalitat de documentar qualsevol indici de restes de caràcter arqueològic d’interès.  En el cas que hi apareguessin restes arqueològiques se’n farà l’excavació o sostracció i la documentació d’aquestes (articles 24 i 25).  Caldrà comunicar l’inici de les obres amb un termini mínim de 3 setmanes d’antelació al tècnic arqueòleg de l’Àrea de Béns Immobles del Departament de Patrimoni Cultural, al telèfon 844 141.  La que es deriva de ser declarat bé d’interès cultural (BIC)
+  - Us actual: Sòl urbà
+  - Us original: Divers
+  - Estat: -
+  - Titularitat: Mixta
+  - Altres regims: RGPC ES-171
+  - Justificacio: Espai de presumpció arqueològica que figura en el Registre general del patrimoni cultural (RGPC) amb el número ES-171. Espai d’interès arqueològic per a l’estudi de l’ocupació del fons de la vall d’Andorra durant la protohistòria, la romanització, l’època medieval i la moderna. Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra.
+  - Efectes ua: Sense efectes
+
+## Espai de presumpció arqueològica (EPA)
+
+- **ES-265** EPA Església Sant Romà dels Vilars
+  - Localitzacio: Els Vilars d’Engordany
+  - Adreca: Camí dels Vilars
+  - Normativa: No prescrita en l’àmbit del POUPEE. La que es deriva de ser declarat bé d’interès cultural. Cal determinar ben clar l’article 14.1 de la llei 9/2003 de Patrimoni Cultural d’Andorra que: “Qualsevol obra o intervenció, tant si és de promoció pública com si és de promoció privada , que és pretengui realitzar en un monument, en una zona arqueològica o paleontològica, o en els entorns de protecció respectius ha de ser autoritzada pel ministeri titular de la cultura, prèviament a la concessió de la llicència d’obra o d’edificació, i se n’ha de controlar l’execució. El ministeri pot determinar, com a requisit previ a l’autorització de l’obra, la necessitat de realitzar una intervenció arqueològica. Si l’obra és de promoció privada, l’Estat ha de finançar el cost d’execució de la intervenció arqueològica.” El Tractament en un EPA i un EPP, com a l’entorn d’un BIC on s’afecti subsòl/ paraments: Calen unes mesures especifiques relatives al patrimoni arqueològic i paleontològic citades en la Llei 9/2003 del Patrimoni Cultural d’Andorra, concretament dels articles 23 i 24 de la citada Llei (relatives específicament a la protecció i la intervenció sobre el patrimoni arqueològic i paleontològic), l’Àrea de Béns Immobles del Departament de Patrimoni Cultural d’Andorra conclou que per tal que el projecte d’obra es pugui dur a terme cal aplicar les mesures següents: • Presència d’un tècnic arqueòleg de l’Àrea de Bens Immobles a les reunions de plantejament prèvies a l’inici de les obres. • En funció d’aquestes reunions es durà a terme una programació de seguiment i control arqueològic de les obres i dels moviments de terres per part d’un tècnic arqueòleg amb la finalitat de documentar qualsevol indici de restes de caràcter arqueològic d’interès. • En el cas que hi apareguessin restes arqueològiques se’n farà l’excavació o sostracció i la documentació d’aquestes (articles 24 i 25). • Caldrà comunicar l’inici de les obres amb un termini mínim de 3 setmanes d’antelació al tècnic arqueòleg de l’Àrea de Béns Immobles del Departament de Patrimoni Cultural, al telèfon 844 141.
+  - Us actual: Centre de culte
+  - Us original: El mateix
+  - Estat: Millorable
+  - Titularitat: Pública
+  - Altres regims: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Entorn de protecció cautelar segons la mateixa Llei.
+  - Justificacio: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Element cultual simbòlic del poblament del solà d’Escaldes-Engordany. Element significatiu del conjunt de monuments romànics de la parròquia d’Escaldes-Engordany i d’Andorra. El bé està inclòs a la EPA d’església de St. Romà dels Vilars.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar de 100 m de radi, presos des del perímetre del monument, té efectes en les unitats d’actuació següents: Abocarà la cessió de terreny obligatòria al voltant de l’església, en especial en tota la zona sud del monument, on cap element construït, vegetal o altre superarà la cota del pla superior del fonament de l’església (això sense perjudici d’allò que en el seu moment disposi el decret de delimitació de l’entorn de protecció definitiu). Per sobre del vial previst i en l’extrem sud-oest d’aquesta part de la UA, en el cas d’emplaçar-hi una edificació, aquesta s’allunyarà al màxim possible de l’església i serà la de menor volum i la que pertorbi menys l’escena nord del monument. En les seves zones més orientals i pròximes al monument, quan no estiguin encara edificades, s’hi emplaçarà, allunyant-la al màxim possible de l’església, l’edificació de menor volum i que pertorbi menys l’escena occidental del monument. El nou vial projectat causarà el mínim impacte sobre el paisatge, minimitzarà els moviments de terres, es dissenyarà per tal que s’integri al màxim a la topografia i al paisatge, tant pel que fa a cotes com a textures, incorporarà una zona de trànsit específic de vianants i serà, pel que fa a vehicles motoritzats, d’intensitat i velocitat baixes. Els criteris que el Govern determini en aplicació de la Llei del patrimoni cultural d’Andorra.
+- **ES-261** EPA Església Sant Miquel d’Engolasters
+  - Localitzacio: Engolasters
+  - Adreca: Engolasters
+  - Normativa: No prescrita en l’àmbit del POUPEE, però sí que és previst desenvolupar-la en el planejament derivat d’iniciativa pública. La que es deriva de ser declarat bé d’interès cultural. Cal determinar ben clar l’article 14.1 de la llei 9/2003 de Patrimoni Cultural d’Andorra que: “Qualsevol obra o intervenció, tant si és de promoció pública com si és de promoció privada , que és pretengui realitzar en un monument, en una zona arqueològica o paleontològica, o en els entorns de protecció respectius ha de ser autoritzada pel ministeri titular de la cultura, prèviament a la concessió de la llicència d’obra o d’edificació, i se n’ha de controlar l’execució. El ministeri pot determinar, com a requisit previ a l’autorització de l’obra, la necessitat de realitzar una intervenció arqueològica. Si l’obra és de promoció privada, l’Estat ha de finançar el cost d’execució de la intervenció arqueològica.” El Tractament en un EPA i un EPP, com a l’entorn d’un BIC on s’afecti subsòl/ paraments: Calen unes mesures especifiques relatives al patrimoni arqueològic i paleontològic citades en la Llei 9/2003 del Patrimoni Cultural d’Andorra, concretament dels articles 23 i 24 de la citada Llei (relatives específicament a la protecció i la intervenció sobre el patrimoni arqueològic i paleontològic), l’Àrea de Béns Immobles del Departament de Patrimoni Cultural d’Andorra conclou que per tal que el projecte d’obra es pugui dur a terme cal aplicar les mesures següents: • Presència d’un tècnic arqueòleg de l’Àrea de Bens Immobles a les reunions de plantejament prèvies a l’inici de les obres. • En funció d’aquestes reunions es durà a terme una programació de seguiment i control arqueològic de les obres i dels moviments de terres per part d’un tècnic arqueòleg amb la finalitat de documentar qualsevol indici de restes de caràcter arqueològic d’interès. • En el cas que hi apareguessin restes arqueològiques se’n farà l’excavació o sostracció i la documentació d’aquestes (articles 24 i 25). • Caldrà comunicar l’inici de les obres amb un termini mínim de 3 setmanes d’antelació al tècnic arqueòleg de l’Àrea de Béns Immobles del Departament de Patrimoni Cultural, al telèfon 844 141.
+  - Us actual: Centre de culte
+  - Us original: El mateix
+  - Estat: Correcte
+  - Titularitat: Pública
+  - Altres regims: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Entorn de protecció cautelar segons la mateixa Llei.
+  - Justificacio: Bé d’interès cultural (BIC), segons la Llei 9/2003 del patrimoni cultural d’Andorra. Element significatiu del conjunt de les esglésies romàniques d’Escaldes-Engordany i d’Andorra. Fita paisatgística de gran simbolisme parroquial en què coincideixen elements geogràfics significatius com la tossa del Braibal i la plana d’Engolasters, elements culturals com el despoblat d’Engolasters, i aspectes immaterials com la referència visual del campanar en el paisatge o el fet que Sant Miquel constitueixi una diada festiva i simbòlica emblemàtica de la parròquia. Queda també associada al seu emplaçament una vista panoràmica excepcional sobre tota la cubeta glacial d’Andorra la Vella – Escaldes-Engordany. El bé està inclòs a la EPA d’església de St. Miquel d’Engolasters.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar de 100 m de radi, presos des del perímetre del monument, té efectes en les unitats d’actuació següents: Control de l’envolupant (volums, materials, textures, colors, retolació, publicitat, enllumenat públic i exterior) i de l’ús dels edificis d’aquesta unitat d’actuació, per la incidència en la percepció de la gran escena paisatgística que hom té des d’Escaldes-Engordany. En particular, cap nova construcció no podrà superar les cotes màximes d’edificació actuals. S’extremarà la qualitat i l’adequació a l’entorn del monument de llosats, terrasses, enjardinaments, murs i enllumenats exteriors de les edificacions situades entre els PK 3 de la CS200 i el monument. Els criteris que el Govern determini en aplicació de la Llei del patrimoni cultural d’Andorra.
+- **ZA.04** EPA Les Llenguaderes
+  - Localitzacio: Escaldes
+  - Adreca: El Fener +
+  - Normativa: Les promocions urbanístiques i edilícies i els moviments de terres en aquest espai han d’adjuntar al projecte per a la demanda de llicència, de forma preceptiva, un estudi específic de possibles afectacions i les corresponents mesures preventives previstes abans i durant les obres. És preceptiu l’informe del Servei del Patrimoni Cultural d’Andorra previ a l’atorgament de la llicència d’obres. Cal determinar ben clar l’article 14.1 de la llei 9/2003 de Patrimoni Cultural d’Andorra que: “Qualsevol obra o intervenció, tant si és de promoció pública com si és de promoció privada , que és pretengui realitzar en un monument, en una zona arqueològica o paleontològica, o en els entorns de protecció respectius ha de ser autoritzada pel ministeri titular de la cultura, prèviament a la concessió de la llicència d’obra o d’edificació, i se n’ha de controlar l’execució. El ministeri pot determinar, com a requisit previ a l’autorització de l’obra, la necessitat de realitzar una intervenció arqueològica. Si l’obra és de promoció privada, l’Estat ha de finançar el cost d’execució de la intervenció arqueològica.” El Tractament en un EPA i un EPP, com a l’entorn d’un BIC on s’afecti subsòl/ paraments: Calen unes mesures especifiques relatives al patrimoni arqueològic i paleontològic citades en la Llei 9/2003 del Patrimoni Cultural d’Andorra, concretament dels articles 23 i 24 de la citada Llei (relatives específicament a la protecció i la intervenció sobre el patrimoni arqueològic i paleontològic), l’Àrea de Béns Immobles del Departament de Patrimoni Cultural d’Andorra conclou que per tal que el projecte d’obra es pugui dur a terme cal aplicar les mesures següents: • Presència d’un tècnic arqueòleg de l’Àrea de Bens Immobles a les reunions de plantejament prèvies a l’inici de les obres. • En funció d’aquestes reunions es durà a terme una programació de seguiment i control arqueològic de les obres i dels moviments de terres per part d’un tècnic arqueòleg amb la finalitat de documentar qualsevol indici de restes de caràcter arqueològic d’interès. • En el cas que hi apareguessin restes arqueològiques se’n farà l’excavació o sostracció i la documentació d’aquestes (articles 24 i 25). • Caldrà comunicar l’inici de les obres amb un termini mínim de 3 setmanes d’antelació al tècnic arqueòleg de l’Àrea de Béns Immobles del Departament de Patrimoni Cultural, al telèfon 844 141.
+  - Us actual: Sòl urbà
+  - Us original: Divers
+  - Estat: -
+  - Titularitat: Mixta
+  - Altres regims: RGPC ES-170
+  - Justificacio: Espai de presumpció arqueològica que figura en el Registre general del patrimoni cultural (RGPC) amb el número ES-170. Espai d’interès arqueològic per a l’estudi de l’ocupació del fons de la vall d’Andorra durant la protohistòria, la romanització, l’època medieval i la moderna. Indret documentat del desaparegut poblat del Fener.
+  - Efectes ua: Sense efectes
+- **ZA.05** EPA Clot d’Emprivat
+  - Localitzacio: Escaldes
+  - Adreca: +
+  - Normativa: Les promocions urbanístiques i edilícies i els moviments de terres en aquest espai han d’adjuntar al projecte per a la demanda de llicència, de forma preceptiva, un estudi específic de possibles afectacions i les corresponents mesures preventives previstes abans i durant les obres. És preceptiu l’informe del Servei del Patrimoni Cultural d’Andorra previ a l’atorgament de la llicència d’obres. Cal determinar ben clar l’article 14.1 de la llei 9/2003 de Patrimoni Cultural d’Andorra que: “Qualsevol obra o intervenció, tant si és de promoció pública com si és de promoció privada , que és pretengui realitzar en un monument, en una zona arqueològica o paleontològica, o en els entorns de protecció respectius ha de ser autoritzada pel ministeri titular de la cultura, prèviament a la concessió de la llicència d’obra o d’edificació, i se n’ha de controlar l’execució. El ministeri pot determinar, com a requisit previ a l’autorització de l’obra, la necessitat de realitzar una intervenció arqueològica. Si l’obra és de promoció privada, l’Estat ha de finançar el cost d’execució de la intervenció arqueològica.” El Tractament en un EPA i un EPP, com a l’entorn d’un BIC on s’afecti subsòl/ paraments: Calen unes mesures especifiques relatives al patrimoni arqueològic i paleontològic citades en la Llei 9/2003 del Patrimoni Cultural d’Andorra, concretament dels articles 23 i 24 de la citada Llei (relatives específicament a la protecció i la intervenció sobre el patrimoni arqueològic i paleontològic), l’Àrea de Béns Immobles del Departament de Patrimoni Cultural d’Andorra conclou que per tal que el projecte d’obra es pugui dur a terme cal aplicar les mesures següents: • Presència d’un tècnic arqueòleg de l’Àrea de Bens Immobles a les reunions de plantejament prèvies a l’inici de les obres. • En funció d’aquestes reunions es durà a terme una programació de seguiment i control arqueològic de les obres i dels moviments de terres per part d’un tècnic arqueòleg amb la finalitat de documentar qualsevol indici de restes de caràcter arqueològic d’interès. • En el cas que hi apareguessin restes arqueològiques se’n farà l’excavació o sostracció i la documentació d’aquestes (articles 24 i 25). • Caldrà comunicar l’inici de les obres amb un termini mínim de 3 setmanes d’antelació al tècnic arqueòleg de l’Àrea de Béns Immobles del Departament de Patrimoni Cultural, al telèfon 844 141.
+  - Us actual: Sòl urbà
+  - Us original: Divers
+  - Estat: -
+  - Titularitat: Mixta
+  - Altres regims: RGPC ES-171
+  - Justificacio: Espai de presumpció arqueològica que figura en el Registre general del patrimoni cultural (RGPC) amb el número ES-171. Espai d’interès arqueològic per a l’estudi de l’ocupació del fons de la vall d’Andorra durant la protohistòria, la romanització, l’època medieval i l’època moderna.
+  - Efectes ua: Sense efectes
+- **ES-262** EPA Les Bordes d’Engolasters
+  - Localitzacio: Escaldes
+  - Adreca: +
+  - Normativa: Les promocions urbanístiques i edilícies i els moviments de terres en aquest espai han d’adjuntar al projecte per a la demanda de llicència, de forma preceptiva, un estudi específic de possibles afectacions i les corresponents mesures preventives previstes abans i durant les obres. És preceptiu l’informe del Servei del Patrimoni Cultural d’Andorra previ a l’atorgament de la llicència d’obres. Cal determinar ben clar l’article 14.1 de la llei 9/2003 de Patrimoni Cultural d’Andorra que: “Qualsevol obra o intervenció, tant si és de promoció pública com si és de promoció privada , que és pretengui realitzar en un monument, en una zona arqueològica o paleontològica, o en els entorns de protecció respectius ha de ser autoritzada pel ministeri titular de la cultura, prèviament a la concessió de la llicència d’obra o d’edificació, i se n’ha de controlar l’execució. El ministeri pot determinar, com a requisit previ a l’autorització de l’obra, la necessitat de realitzar una intervenció arqueològica. Si l’obra és de promoció privada, l’Estat ha de finançar el cost d’execució de la intervenció arqueològica.” El Tractament en un EPA i un EPP, com a l’entorn d’un BIC on s’afecti subsòl/ paraments: Calen unes mesures especifiques relatives al patrimoni arqueològic i paleontològic citades en la Llei 9/2003 del Patrimoni Cultural d’Andorra, concretament dels articles 23 i 24 de la citada Llei (relatives específicament a la protecció i la intervenció sobre el patrimoni arqueològic i paleontològic), l’Àrea de Béns Immobles del Departament de Patrimoni Cultural d’Andorra conclou que per tal que el projecte d’obra es pugui dur a terme cal aplicar les mesures següents: • Presència d’un tècnic arqueòleg de l’Àrea de Bens Immobles a les reunions de plantejament prèvies a l’inici de les obres. • En funció d’aquestes reunions es durà a terme una programació de seguiment i control arqueològic de les obres i dels moviments de terres per part d’un tècnic arqueòleg amb la finalitat de documentar qualsevol indici de restes de caràcter arqueològic d’interès. • En el cas que hi apareguessin restes arqueològiques se’n farà l’excavació o sostracció i la documentació d’aquestes (articles 24 i 25). • Caldrà comunicar l’inici de les obres amb un termini mínim de 3 setmanes d’antelació al tècnic arqueòleg de l’Àrea de Béns Immobles del Departament de Patrimoni Cultural, al telèfon 844 141.
+  - Us actual: -
+  - Us original: -
+  - Estat: -
+  - Titularitat: Privat
+  - Altres regims: RGPC ES-262
+  - Justificacio: Espai de presumpció arqueològica que figura en el Registre general del patrimoni cultural (RGPC) amb el número ES-262. Espai d’interès arqueològic per a l’estudi de l’ocupació del fons de la vall d’Andorra durant la protohistòria, la romanització, l’època medieval i la moderna.
+  - Efectes ua: Sense efectes
+- **ES-264** EPA Les Cases del Vilar
+  - Localitzacio: Escaldes
+  - Adreca: +
+  - Normativa: Les promocions urbanístiques i edilícies i els moviments de terres en aquest espai han d’adjuntar al projecte per a la demanda de llicència, de forma preceptiva, un estudi específic de possibles afectacions i les corresponents mesures preventives previstes abans i durant les obres. És preceptiu l’informe del Servei del Patrimoni Cultural d’Andorra previ a l’atorgament de la llicència d’obres. Cal determinar ben clar l’article 14.1 de la llei 9/2003 de Patrimoni Cultural d’Andorra que: “Qualsevol obra o intervenció, tant si és de promoció pública com si és de promoció privada , que és pretengui realitzar en un monument, en una zona arqueològica o paleontològica, o en els entorns de protecció respectius ha de ser autoritzada pel ministeri titular de la cultura, prèviament a la concessió de la llicència d’obra o d’edificació, i se n’ha de controlar l’execució. El ministeri pot determinar, com a requisit previ a l’autorització de l’obra, la necessitat de realitzar una intervenció arqueològica. Si l’obra és de promoció privada, l’Estat ha de finançar el cost d’execució de la intervenció arqueològica.” El Tractament en un EPA i un EPP, com a l’entorn d’un BIC on s’afecti subsòl/ paraments: Calen unes mesures especifiques relatives al patrimoni arqueològic i paleontològic citades en la Llei 9/2003 del Patrimoni Cultural d’Andorra, concretament dels articles 23 i 24 de la citada Llei (relatives específicament a la protecció i la intervenció sobre el patrimoni arqueològic i paleontològic), l’Àrea de Béns Immobles del Departament de Patrimoni Cultural d’Andorra conclou que per tal que el projecte d’obra es pugui dur a terme cal aplicar les mesures següents: • Presència d’un tècnic arqueòleg de l’Àrea de Bens Immobles a les reunions de plantejament prèvies a l’inici de les obres. • En funció d’aquestes reunions es durà a terme una programació de seguiment i control arqueològic de les obres i dels moviments de terres per part d’un tècnic arqueòleg amb la finalitat de documentar qualsevol indici de restes de caràcter arqueològic d’interès. • En el cas que hi apareguessin restes arqueològiques se’n farà l’excavació o sostracció i la documentació d’aquestes (articles 24 i 25). • Caldrà comunicar l’inici de les obres amb un termini mínim de 3 setmanes d’antelació al tècnic arqueòleg de l’Àrea de Béns Immobles del Departament de Patrimoni Cultural, al telèfon 844 141.
+  - Us actual: -
+  - Us original: -
+  - Estat: -
+  - Titularitat: Privat
+  - Altres regims: RGPC ES-264
+  - Justificacio: Espai de presumpció arqueològica que figura en el Registre general del patrimoni cultural (RGPC) amb el número ES-171. Espai d’interès arqueològic per a l’estudi de l’ocupació del fons de la vall d’Andorra durant la protohistòria, la romanització, l’època medieval i la moderna.
+  - Efectes ua: Sense efectes
+- **ES-267** EPA de les Valls de Madriu-Perafita-Claror
+  - Localitzacio: Escaldes
+  - Adreca: +
+  - Normativa: Les promocions urbanístiques i edilícies i els moviments de terres en aquest espai han d’adjuntar al projecte per a la demanda de llicència, de forma preceptiva, un estudi específic de possibles afectacions i les corresponents mesures preventives previstes abans i durant les obres. És preceptiu l’informe del Servei del Patrimoni Cultural d’Andorra previ a l’atorgament de la llicència d’obres. Cal determinar ben clar l’article 14.1 de la llei 9/2003 de Patrimoni Cultural d’Andorra que: “Qualsevol obra o intervenció, tant si és de promoció pública com si és de promoció privada , que és pretengui realitzar en un monument, en una zona arqueològica o paleontològica, o en els entorns de protecció respectius ha de ser autoritzada pel ministeri titular de la cultura, prèviament a la concessió de la llicència d’obra o d’edificació, i se n’ha de controlar l’execució. El ministeri pot determinar, com a requisit previ a l’autorització de l’obra, la necessitat de realitzar una intervenció arqueològica. Si l’obra és de promoció privada, l’Estat ha de finançar el cost d’execució de la intervenció arqueològica.” El Tractament en un EPA i un EPP, com a l’entorn d’un BIC on s’afecti subsòl/ paraments: Calen unes mesures especifiques relatives al patrimoni arqueològic i paleontològic citades en la Llei 9/2003 del Patrimoni Cultural d’Andorra, concretament dels articles 23 i 24 de la citada Llei (relatives específicament a la protecció i la intervenció sobre el patrimoni arqueològic i paleontològic), l’Àrea de Béns Immobles del Departament de Patrimoni Cultural d’Andorra conclou que per tal que el projecte d’obra es pugui dur a terme cal aplicar les mesures següents: • Presència d’un tècnic arqueòleg de l’Àrea de Bens Immobles a les reunions de plantejament prèvies a l’inici de les obres. • En funció d’aquestes reunions es durà a terme una programació de seguiment i control arqueològic de les obres i dels moviments de terres per part d’un tècnic arqueòleg amb la finalitat de documentar qualsevol indici de restes de caràcter arqueològic d’interès. • En el cas que hi apareguessin restes arqueològiques se’n farà l’excavació o sostracció i la documentació d’aquestes (articles 24 i 25). • Caldrà comunicar l’inici de les obres amb un termini mínim de 3 setmanes d’antelació al tècnic arqueòleg de l’Àrea de Béns Immobles del Departament de Patrimoni Cultural, al telèfon 844 141.
+  - Us actual: -
+  - Us original: Divers
+  - Estat: -
+  - Titularitat: Mixta
+  - Altres regims: RGPC ES-267
+  - Justificacio: Espai de presumpció arqueològica que figura en el Registre general del patrimoni cultural (RGPC) amb el número ES-267. Espai d’interès arqueològic per a l’estudi de l’ocupació del fons de la vall d’Andorra durant la protohistòria, la romanització, l’època medieval i la moderna.
+  - Efectes ua: Sense efectes
+
+## Conjunt arquitectònic
+
+- **CA.01** Els Vilars
+  - Localitzacio: Els Vilars d’Engordany
+  - Adreca: Camí dels Vilars
+  - Normativa: No es preveuen noves edificacions a l’interior del perímetre que defineix el conjunt arquitectònic dels Vilars, llevat d’aquelles auxiliars (domèstiques o agropecuàries) de volum reduït i proporcionat a l’ús i al conjunt i que s’hi integrin adequadament. Les intervencions de restauració o rehabilitació es faran després d’estudis tècnics previs que en garanteixin la idoneïtat i el respecte dels valors del conjunt i dels seus elements, així com la integritat actual. El límit de la UA-SUC-19 es considera perímetre del conjunt arquitectònic i la part delimitada en la UA-SUC-18, corresponent a la finca anomenada els Vilars (BOPA núm. 58 – any 21 – 5.8.2009/05). Això significa que els espais no edificats es consideren part substancial i indissociable del conjunt i han de ser tractats amb els mateixos criteris i la mateixa precaució que els elements edificats. Un Pla especial definirà en detall les actuacions en aquest conjunt i en cadascun dels elements que el constitueixen. Mentre aquest Pla especial no hagi estat aprovat, les llicències es resoldran després de l’informe previ preceptiu de la
+  - Us actual: Habitatge i horticultura domèstica
+  - Us original: Habitatge i agropecuari
+  - Estat: Correcte. Rehabilitat
+  - Titularitat: Privada
+  - Altres regims: Cap
+  - Justificacio: Conjunt representatiu d’una forma d’hàbitat i poblament d’arrels medievals a la parròquia d’Escaldes-Engordany i, en aquest cas concret, a la zona del solà de la parròquia. Es reconeixen els grans trets tipològics i la disposició espacial dels diferents edificis així com el modelat del territori per a emplaçar-los i fer-lo explotable agrícolament. Permet la lectura i la comprensió d’aquest tipus d’hàbitat.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar, té efectes en les unitats d’actuació següents: Les dues unitats d’actuació abocaran part de la cessió obligatòria de solar al voltant del conjunt dels Vilars per tal de garantir una corona verda lliure d’edificació, assegurant que el conjunt romangui inserit en un entorn vegetal-hortícola. Les primeres línies d’edificació a partir d’aquesta corona acolliran l’edificació de menor volum i densitat. Control de l’envolupant (volums, materials, textures, colors, retolació, publicitat, enllumenat) dels edificis d’aquestes unitats d’actuació que, per la seva situació respecte del conjunt i com a conseqüència del seu volum o disseny, poguessin afectar de manera significativa la percepció del conjunt.
+- **CA.02** Engordany
+  - Localitzacio: Engordany
+  - Normativa: En general: Són permesos en façana els paredats de pedra. També ho és el tractament de façanes amb arrebossats segons textura i paleta cromàtica determinada. Es fomenta el caràcter d’eix històric de vianants i les activitats i usos que contribueixin a posar-lo en valor. Control de retolació, publicitat, mobiliari urbà i il·luminació pública exterior. En particular: Un Pla especial definirà en detall les actuacions en aquest conjunt i en cadascun dels elements que el constitueixen. Mentre aquest Pla especial no hagi estat aprovat, les llicències es resoldran després de l’informe preceptiu previ de la
+  - Us actual: Habitatge / activitats terciàries
+  - Us original: Habitatge / agropecuari
+  - Estat: Variat, depenent dels diferents elements
+  - Titularitat: Privada
+  - Altres regims: Situació diversa depenent de l’abast del radi de l’entorn de protecció cautelar de Sant Jaume i del límit de la zona arqueològica de l’Antuix
+  - Justificacio: Conjunt arquitectònic de gran interès per a l’estudi, la lectura i la comprensió de l’evolució i la transformació urbanes d’Escaldes i del seu procés edilici, i en particular a la zona d’Engordany-l’Antuix. Representa un dels nuclis històrics precursors de l’actual aglomeració urbana d’Escaldes-Engordany. Conserva retalls de la morfologia urbana tradicional i algunes tipologies arquitectòniques de considerable interès. Illa de vianants de gran interès per a la qualitat urbana d’Escaldes-Engordany.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar que pugui comportar la presència de monuments o zones arqueològiques (església de Sant Jaume, zona arqueològica de l’Antuix), té efectes en les unitats d’actuació: S’evitarà que les edificacions pròximes al límit del conjunt hi puguin causar impactes negatius. Control de l’envolupant (volums, materials, textures, colors, publicitat, enllumenat exterior, instal·lacions exteriors) de les edificacions o espais limítrofes amb el conjunt.
+- **CA.03** Arquitectura del granit
+  - Localitzacio: Parroquial
+  - Adreca: Emplaçaments diversos (conjunt dispers)
+  - Normativa: En general: Es mantenen els volums. No s’altera la composició original de les façanes ni dels elements i materials que la caracteritzen. Es conserven, en els casos que resulti singular, exemplar o rellevant en el conjunt de l’edifici, tota o part, segons escaigui, de l’estructura funcional o portant i/o d’elements o espais interiors. Control de retolació, publicitat i il·luminació exterior. Correcció d’afegits, aplacats o altres elements, en particular en plantes baixes i façanes comercials que pertorbin la lectura correcta de l’edifici de les seves qualitats arquitectòniques o que en distorsionin la composició, l’expressivitat o la textura. Els usos hauran de ser compatibles amb el respecte als valors, les qualitats i la lectura del bé. Les intervencions en les façanes principals i significatives i a la coberta es tracten amb criteris de restauració. En particular: Un Pla especial definirà en detall les actuacions en aquest conjunt i en cadascun dels elements que el constitueixen. Mentre aquest Pla especial no hagi estat aprovat, les llicències es resoldran després de l‘informe preceptiu de la
+  - Us actual: Diversos
+  - Us original: Diversos
+  - Estat: Variat, depenent dels diferents elements
+  - Titularitat: Mixta
+  - Altres regims: Situació diversa depenent dels diferents elements que componen aquest conjunt arquitectònic.
+  - Justificacio: Conjunt arquitectònic parroquial, integrant d’un conjunt homòleg a escala nacional i amb elements inscrits a l’Inventari del Patrimoni Cultural (IGPC). Conjunt arquitectònic expressivament singular, que marca un període important de l’urbanisme i l’edificació a Escaldes i que punteja la façana urbana de la vila o zones més perifèriques com Ràmio (caseta del guarda de FEDA) o Engolasters (arribada del funicular). Conjunt arquitectònic que contribueix a la lectura i la comprensió d’un període significatiu de l’evolució econòmica, social i edilícia en general d’Andorra i, en particular, d’Escaldes. Conforma un conjunt arquitectònic coherent, amb una riquesa de variacions expressives molt interessants. Inclou una part important de l’obra de l’arquitecte Xavier Pla a Escaldes. Inclou diverses obres d’arquitectes catalans com Josep Danés, Celestí Gusi i Josep Puig i Cadafalch.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar que pugui comportar la presència de monuments, té efectes en les unitats d’actuació següents: En totes les unitats d’actuació o en altres instruments de planejament derivat es tindrà en compte, en el moment de noves edificacions, reconstruccions, modificacions, instal·lacions exteriors, retolació, publicitat i enllumenat exterior, que qualsevol d’aquestes actuacions, contigües a qualsevol dels elements integrants del conjunt de l’arquitectura del granit, respectarà els valors d’aquests béns, en minimitzarà els impactes i adoptarà mesures pel que fa al tractament de volums, materials i textures per tal de garantir l’harmonia entre aquest patrimoni històric i les noves realitzacions. En el cas d’edificacions o situacions existents, es corregiran els impactes negatius.
+- **CA.04** Carrer d’Engordany
+  - Localitzacio: Escaldes
+  - Adreca: Carrer d’Engordany
+  - Normativa: En general: No es preveuen aplacats de pedra. Es fomenta el tractament de façanes amb arrebossats segons textura i paleta cromàtica determinada. Es fomenta el caràcter d’eix històric de vianants i les activitats i usos que contribueixin a posar-lo en valor. Control de retolació, publicitat, mobiliari urbà i il·luminació pública i exterior. En particular: Es considera perímetre del conjunt arquitectònic el de la unitat d’actuació en què s’inscriu. Un Pla especial definirà en detall les actuacions en aquest conjunt i en cadascun dels elements que el constitueixen. Mentre aquest Pla especial no hagi estat aprovat, les llicències es resoldran després de l’informe preceptiu previ de la
+  - Us actual: Habitatge / Activitats terciàries
+  - Us original: Diversos
+  - Estat: Variat, depenent dels diferents elements
+  - Titularitat: Privada
+  - Altres regims: Cap
+  - Justificacio: Conjunt arquitectònic de gran interès per a l’estudi, la lectura i la comprensió de l’evolució i la transformació urbanes d’Escaldes i del seu procés edilici. Expressió singular de morfologia urbana a la parròquia. Constitueix una referència important d’un itinerari històric emblemàtic d’Escaldes i Engordany: aquell que unia els dos nuclis, situats en dos vessants oposats i a banda i banda de la Valira. Illa de vianants de gran interès per a la qualitat urbana d’Escaldes-Engordany.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar que pugui comportar la presència de monuments (pont de la Tosca, església de Sant Pere Màrtir), té efectes en les unitats d’actuació: S’evitarà que les edificacions pròximes al límit del conjunt li puguin causar impactes negatius o pertorbar-ne l’skyline. Control de l’envolupant (volums, materials, textures, colors, publicitat, enllumenat exterior, instal·lacions exteriors) de les edificacions o espais limítrofes amb el conjunt.
+- **CA.05** El Barri
+  - Localitzacio: Escaldes
+  - Adreca: El Barri
+  - Normativa: Queden lliures d’edificació els solars/horts compresos entre la riba esquerra del riu Madriu i camí d’Engolasters i el camí del safareig del Barri, des de la CG2 fins a l’antiga fàbrica de la llana. Aquest edifici, com a escena històrica moderna del pont de la Tosca, mantindrà el volum, el perfil, la composició i la textura exteriors. Es restaura l’àmbit del safareig del Barri, amb la recuperació de tots els seus elements i espais, inclosa l’aigua freda i calenta. Es manté el teixit viari actual, amb vocació per a vianants. Control sobre l’enllumenat públic, senyalística, mobiliari urbà i enjardinament i pavimentació. Un Pla especial definirà en detall les actuacions en aquest conjunt i en cadascun dels elements que el constitueixen. Mentre aquest Pla especial no hagi estat aprovat, les llicències es resoldran després de l’informe preceptiu previ de la
+  - Us actual: Habitatges / Activitats terciàries
+  - Us original: Barri tradicional amb habitatges i activitats agropecuàries
+  - Estat: Regular
+  - Titularitat: Privada
+  - Altres regims: Cap
+  - Justificacio: Conjunt arquitectònic singular pel seu emplaçament. Conjunt arquitectònic que permet la lectura i la comprensió de relacions, en èpoques anteriors, entre les vies de comunicació, la geografia i els recursos naturals. Nucli important per a futures lectures i interpretacions de les activitats tradicionals relacionades amb la llana. Representa un dels nuclis tradicionals que conformaven, i conformen, l’aglomeració d’Escaldes. Conjunt significatiu del teixit urbà històric d’Escaldes, amb algun edifici emblemàtic com l’antiga fàbrica de les mantes o la casa Joan Aleix (arquitectura del granit) i un BIC (pont de la Tosca). Assentament humà estretament relacionat amb el riu Madriu i l’aigua calenta, avui integrants del patrimoni mundial. Illa per a vianants, molt vinculada al medi natural i de gran interès urbanístic i per a la qualitat urbana de la vila.
+  - Efectes ua: Sense perjudici dels efectes de l’entorn de protecció cautelar que comporta la presència del pont de la Tosca. En totes aquestes unitats d’actuació i en els solars que limiten i que encara no s’hagin edificat, s’hi emplaçaran les edificacions de volum menor o els espais lliures d’edificació.
+- **CA.06** Mas del Noguer
+  - Localitzacio: El Noguer
+  - Adreca: Camí d’Engolasters
+  - Normativa: Es mantenen els volums. No s’altera la composició original de les façanes ni dels elements i els materials que la caracteritzen. Un Pla especial definirà en detall les actuacions en aquest conjunt i en cadascun dels elements que el constitueixen. Mentre aquest Pla especial no hagi estat aprovat, les llicències es resoldran després de l’informe preceptiu previ de la
+  - Us actual: Indefinit
+  - Us original: Habitatge / Agropecuari
+  - Estat: Regular
+  - Titularitat: Privada
+  - Altres regims: Cap
+  - Justificacio: Es podrà modificar l’alçada, amb la finalitat de fer habitable un mínim de tres quartes parts de la superfície de la planta sota teulada, com a màxim, fins al mínim reglamentari exigit i sempre que l’increment d’alçada no superi la meitat de la mínima alçada original que es pretén fer habitable. En el cas de la modificació d’un edifici amb una alçada interior, presa des del soler al carener, a partir de 4,50 metres d’alçada i sense cap forjat intermedi, hauran d’aplicar-se els criteris de modificació de l’alçada determinats anteriorment, entenent, però, que es podrà realitzar un forjat nou que s’entendrà com a planta sota teulada i que haurà de deixar una alçada lliure entre la solera actual i aquest forjat de 2,50 metres. En el cas d’un forjat existent, i en aplicació de criteris de conservació, s’haurà de mantenir malgrat que l’alçada lliure no sigui de 2,50 metres. Es podran fer modificacions puntuals, no generalitzades, de les obertures de la façana, sempre que no modifiquin substancialment la relació buit/ple de cadascuna de les façanes, ni el ritme i les proporcions de les obertures. Les intervencions es faran amb criteris de restauració i/o rehabilitació segons els diferents elements i sectors de l’obra en què s’intervingui. El resultat haurà de mantenir la dignitat i la comprensió de l’edifici original i la seva relació amb l’entorn. Es podran fer intervencions en els edificis segons els criteris establerts en el Catàleg comunal, sense necessitat de l’aprovació del corresponent planejament derivat de l’àmbit en què estan inscrits (Pla Parcial o Pla Especial), sempre, però, amb l’aprovació prèvia del Comú, que haurà de garantir que cap d’aquestes intervencions afectin el futur desenvolupament de l’àmbit i que compleixin, per tant, els objectius generals determinats per aquest Pla d’Ordenació i Urbanisme Parroquial, així com els propis del planejament derivat, i en especial pel que fa a la vialitat i la cessió. BOPA núm. 58 – any 21 – 5.8.2009/01).
+  - Efectes ua: En la unitat d’actuació en què es troba inclòs aquest conjunt: En aquesta unitat d’actuació s’abocarà la cessió preceptiva de sòl necessària per aconseguir una corona d’espai sense edificació, vegetalitzat, al voltant del conjunt, i a partir d’aquest perímetre s’emplaçaran els volums menors i menys densos i els que causin menys impacte sobre el conjunt. Es corregirà el paviment del camí dins el perímetre del conjunt i se’n controlarà l’enllumenat públic, la senyalística i el mobiliari urbà.
+- **CA.07** Bordes del Vilar
+  - Localitzacio: Camí d’Engolasters
+  - Normativa: Es mantenen els volums i les tipologies No es preveuen noves edificacions a l’interior del perímetre del conjunt, llevat d’aquelles que, adaptades i integrades a la dimensió i el caràcter del paisatge i respectant els valors del conjunt, es justifiquin com a necessàries per al desenvolupament d’activitats agropecuàries directament relacionades amb la superfície que ocupa el conjunt o per al desenvolupament d’activitats terciàries permeses. Són permesos usos terciaris, sempre que respectin els valors del conjunt i no posin en perill la qualitat paisatgística i ambiental. Un Pla especial definirà en detall les actuacions en aquest conjunt i en cadascun dels elements que el constitueixen. Mentre aquest Pla especial no hagi estat aprovat, les llicències es resoldran després de l’informe preceptiu previ de la
+  - Us actual: Divers
+  - Us original: Nucli agropecuari estacional
+  - Estat: Correcte
+  - Titularitat: Privada
+  - Altres regims: Cap
+  - Justificacio: Conjunt d’alt valor històric per a l’estudi i la comprensió de la colonització i la gestió secular del territori a la parròquia d’Escaldes-Engordany, i en particular dels territoris de la mitjana muntanya. Conjunt amb interès des d’un punt de vista de l’arquitectura vernacular rural i pel que fa a la serva inserció en un paisatge modelat i adaptat que fa possible aquest tipus d’assentament. Conjunt arquitectònic emblemàtic de l’itinerari del camí d’Engolasters. Conjunt que representa una fita paisatgística de gran interès i una icona del paisatge rural de la comarca d’Engolasters i, en general, de la parròquia d’Escaldes-Engordany.
+  - Efectes ua: Sobre la mateixa unitat d’actuació: S’abocarà la part necessària de cessió preceptiva de sòl per tal d’allunyar al màxim possible les noves edificacions o vials del conjunt i del paisatge immediat que li dóna suport. A partir d’aquest límit d’espai no edificat s’hi emplaçaran les edificacions de menor volum, alçada i densitat. Es controlarà l’enllumenat públic. No es preveuen línies de serveis aèries.
+- **CA.08** Engolasters
+  - Localitzacio: Engolasters
+  - Normativa: Es mantenen les alineacions. No es modifica la geometria, en planta, de les edificacions ni es preveuen noves edificacions dins els perímetres que defineixen els tres nuclis que componen el conjunt. Es mantenen els volums existents. Les intervencions de restauració / rehabilitació es duran a terme sobre la base de projectes respectius que les justifiquin de manera fonamentada i documentada. Els usos seran compatibles amb el respecte dels valors del conjunt. Les instal·lacions seran soterrades i es controlarà el tractament dels espais públics i no edificats, així com l’enllumenat, el mobiliari urbà, la senyalística i la publicitat exterior. Un Pla especial definirà en detall les actuacions en aquest conjunt i en cadascun dels elements que el constitueixen. Mentre aquest Pla especial no hagi estat aprovat, les llicències es resoldran després de l’informe preceptiu previ de la
+  - Us actual: Diversos
+  - Us original: Habitatge permanent / estacional i activitats agropecuàries
+  - Estat: Millorable
+  - Titularitat: Privada
+  - Altres regims: Cap
+  - Justificacio: Conjunt d’alt valor històric per a l’estudi i la comprensió de la colonització i la gestió secular del territori a la parròquia d’Escaldes-Engordany, i en particular dels territoris i planes de la mitjana muntanya. Conjunt amb molt interès des d’un punt de vista de l’arquitectura vernacular rural i pel que fa a la serva inserció en un paisatge modelat i adaptat que fa possible aquest tipus d’assentament. Conjunt arquitectònic emblemàtic de la parròquia d’Escaldes-Engordany, enclavat en un paisatge simbòlic de la parròquia.
+  - Efectes ua: En la unitat d’actuació: Control de l’envolupant (volums, materials, textures, colors i enllumenat exterior) de les edificacions que limiten amb el conjunt arquitectònic d’Engolasters. En la mateixa unitat del conjunt arquitectònic, s’abocarà al voltant de cadascun dels nuclis dispersos que constitueixen el conjunt sòl de cessió preceptiva per constituir-hi sengles corones de sòl no edificable i d’ús agrícola o amb tractament vegetal sense artificialitzar. En cap indret, l’amplada mínima d’aquestes corones no serà inferior a la magnitud màxima en planta del nucli que encerclen. Control de la geometria, del paviment i de l’enllumenat dels vials propers als diferents nuclis del conjunt arquitectònic.
+- **CA.09** Entremesaigües
+  - Localitzacio: Entremesaigües
+  - Adreca: Vall del Madriu
+  - Normativa: La que es deriva de ser part integrant del paisatge cultural declarat bé d’interès cultural. La que es deriva de ser part integrant del paisatge cultural declarat patrimoni mundial.
+  - Us actual: Diversos
+  - Us original: Habitatge permanent / estacional i activitats agropecuàries
+  - Estat: Regular
+  - Titularitat: Privada
+  - Altres regims: Integrant del paisatge cultural de la vall del Madriu-Perafita-Claror declarat BIC (núm. IGPC: EN-AN-SJ-ES-138) i declarat patrimoni mundial per la UNESCO el juliol de 2004.
+  - Justificacio: Part integrant de la vall del Madriu-Perafita-Claror, declarada bé d’interès cultural (BIC) en la classe de paisatge cultural. Part integrant de la vall del Madriu-Perafita-Claror, declarada Patrimoni mundial en la categoria de paisatge cultural per la UNESCO. Conjunt d’alt valor històric per a l’estudi i la comprensió de la colonització i la gestió secular del territori a la parròquia d’Escaldes-Engordany, i en particular dels territoris de la mitjana i alta muntanya i en especial de la vall del Madriu. Conjunt amb molt interès des d’un punt de vista de l’arquitectura vernacular rural i pel que fa a la serva inserció en un paisatge modelat i adaptat que fa possible aquest tipus d’assentament. Conjunt arquitectònic emblemàtic de la parròquia d’Escaldes-Engordany i de la vall del Madriu en particular.
+  - Efectes ua: Sense efectes.
+- **CA.10** Ràmio
+  - Localitzacio: Ràmio
+  - Adreca: Vall del Madriu
+  - Normativa: La que es deriva de ser part integrant del paisatge cultural declarat bé d’interès cultural. La que es deriva de ser part integrant del paisatge cultural declarat patrimoni mundial.
+  - Us actual: Diversos
+  - Us original: Habitatge permanent / estacional i activitats agropecuàries
+  - Estat: Millorable
+  - Titularitat: Privada
+  - Altres regims: Integrant del paisatge cultural de la vall del Madriu-Perafita-Claror declarat BIC (núm. IGPC: EN-AN-SJ-ES-138) i declarat patrimoni mundial per la UNESCO el juliol de 2004.
+  - Justificacio: Part integrant de la vall del Madriu-Perafita-Claror, declarada bé d’interès cultural (BIC) en la classe de paisatge cultural. Part integrant de la vall del Madriu-Perafita-Claror, declarada patrimoni mundial en la categoria de paisatge cultural per la UNESCO. Conjunt d’alt valor històric per a l’estudi i la comprensió de la colonització i la gestió secular del territori a la parròquia d’Escaldes-Engordany, i en particular dels territoris de la mitjana i alta muntanya i en especial de la vall del Madriu. Conjunt amb molt interès des d’un punt de vista de l’arquitectura vernacular rural i pel que fa a la serva inserció en un paisatge modelat i adaptat que fa possible aquest tipus d’assentament. Conjunt arquitectònic emblemàtic de la parròquia d’Escaldes-Engordany i de la vall del Madriu en particular.
+  - Efectes ua: Sense efectes.
+- **CA.11** Cabanes de pastor
+  - Localitzacio: Vall del Madriu
+  - Normativa: La que es deriva de ser part integrant del paisatge cultural declarat bé d’interès cultural. La que es deriva de ser part integrant del paisatge cultural declarat patrimoni mundial. Conservació integrada.
+  - Us actual: Cabana de pastor / refugi obert
+  - Us original: Cabana de pastor
+  - Estat: Millorable
+  - Titularitat: Pública
+  - Altres regims: Integrant del paisatge cultural de la vall del Madriu-Perafita-Claror declarat BIC (núm. IGPC: EN-AN-SJ-ES-138) i declarat patrimoni mundial per la UNESCO el juliol de 2004.
+  - Justificacio: Part integrant de la vall del Madriu-Perafita-Claror, declarada bé d’interès cultural (BIC) en la classe de paisatge cultural. Part integrant de la vall del Madriu-Perafita-Claror, declarada patrimoni mundial en la categoria de paisatge cultural per la UNESCO. Conjunt d’alt valor històric per a l’estudi i la comprensió de la colonització i la gestió secular del territori a la parròquia d’Escaldes-Engordany, i en particular dels territoris de la mitjana i l’alta muntanya, amb especial interès per l’estudi de la ramaderia a la vall del Madriu. Conjunt amb interès des d’un punt de vista de l’arquitectura vernacular de muntanya i pel que fa a la seva inserció estratègica a la muntanya en funció de les rutines i els aprofitaments ramaders. Conjunt d’interès per la introducció de materials contemporanis al servei de tipologies i expressions vernaculars. Conjunt arquitectònic de l’àmbit pastoral emblemàtic de la parròquia d’Escaldes-Engordany i de la vall del Madriu en particular.
+  - Efectes ua: Sense efectes.
+
+## Bé inventariat
+
+- **ES-010** Cal Ribot
+  - Localitzacio: Engordany
+  - Adreca: Hortalets de Ribot / Av. del Pessebre s/n 3 5
+  - Normativa: Les intervencions que s’hi puguin dur a terme hauran de seguir els criteris i les tècniques de la restauració per tal de no malmetre els valors de l’edifici. Es mantenen volums, façanes, composició i materials i acabats, així com qualsevol altre element determinant per a la seva definició i el seu caràcter. Els usos seran compatibles amb la conservació del bé i la seva posada en valor, no posaran en perill el bé i no en pertorbaran la lectura, la comprensió o la interpretació. 9
+  - Us actual: Sense ús específic
+  - Us original: Casa pairal
+  - Estat: Regular
+  - Titularitat: Privada
+  - Altres regims: Cap 2 ES-010 4
+  - Justificacio: Bé inventariat integrat a l’inventari general del patrimoni cultural, secció segona de la Llei 9/2003, del patrimoni cultural d’Andorra. Edicte d’inclusió del 2-3-2011 Exemple il·lustratiu singular d’una casa del conjunt d’una unitat domèstica pairal andorrana. Interès tipològic important. Nivells de conservació de valors arquitectònics i constructius i d’autenticitat importants. Qualitats interpretatives considerables. Construcció tradicional emblemàtica de la parròquia d’Escaldes-Engordany i en particular del solà i d’Engordany. Testimoni històric arquitectònic d’interès. 8
+  - Efectes ua: En les unitats d’actuació: Control de l’envolupant (volums, materials, textures, colors, retolació, publicitat, enllumenat exterior) dels edificis d’aquestes unitats d’actuació contigus a la unitat d’actuació que inclou la casa de cal Ribot. Es tindrà en compte la presència del colomer. Control de l’envolupant (volums, materials, textures, colors, retolació, publicitat, enllumenat exterior) dels edificis d’aquesta unitat d’actuació amb alineació a l’avinguda del Pessebre. El sòl no edificat entre dues construccions se centrarà amb la casa de cal Ribot per tal d’obrir-ne les perspectives. En la vialitat: Rectificació de l’alineació de l’avinguda del Pessebre (vegeu plànols), per tal d’esponjar el teixit urbà immediat al conjunt i millorar-ne les perspectives i la percepció. Control de l’enllumenat públic, en aquest tram, i de l’enjardinament, la senyalística i el mobiliari urbà. Al carrer Hortalets de Ribot, control de l’enllumenat públic, al llarg de tota la unitat d’actuació de la senyalística i el mobiliari urbà. Control del perfil del vial i del tractament del seu paviment en el tram que aquest carrer confronta amb la unitat d’actuació
+- **ES-011** Hotel Valira
+- **ES-013** Hotel Carlemany
+- **ES-014** Casa Lacruz
+- **ES-015** Garatge i cinema Valira
+- **ES-020** Pont de Sassanat
+- **ES-024** Casa Xurrina
+- **ES-035** Casa Vidal
+- **ES-038** Casa Duró
+- **ES-050** Galeries Cristall
+- **ES-065** Antiga fàbrica de pells
+- **ES-151** Terminal del funicular d’Engolasters i casa del
+- **ES-152** Casa Palmitjavila
+- **ES-160** Col·legi Sagrada Familia
+- **ES-182** Presa i Caseta del guarda de Ràmio
+- **ES-183** Font de la plaça Creu Blanca
+- **ES-184** Font de la plaça Santa Anna
+- **ES-185** Font de l’avinguda de les Escoles
+
+## Edifici inventariat
+
+- **EDi.01** Cal Barracà
+- **EDi.02** Cal Cistellaire
+- **EDi.03** Cal Tita
+- **EDi.04** Era de Cal Tita
+- **EDi.05** Era del Rafael
+- **EDi.06** Era de Cal Ricart
+- **EDi.07** Pallerò de Cal Ricart
+- **EDi.08** Cal Mestre del Tura
+- **EDi.09** Casa Vicari
+- **EDi.10** Era de la Font de Cal Mateu
+- **EDi.11** Cal Vicari
+- **EDi.12** Era de Cal Vicari
+- **EDi.13** Cal Fontana
+- **EDi.14** Cal Frare
+- **EDi.15** Cal Lleuger
+- **EDi.16** Cobert de Cal Tarrat
+- **EDi.17** Era de Cal Mandicó
+- **EDi.18** Era de Ca l’Estanyet
+- **EDi.19** Cal Trenella
+- **EDi.20** Era de Cal Lleuger
+- **EDi.21** Cal Guem
+- **EDi.22** Era de Cal Marió
+- **EDi.23** Era de Cal Pelegrí
+- **EDi.24** Era de Cal Muxella
+- **EDi.25** Forn de Cal Muxella
+- **EDi.26** Casa Joan Aleix
+- **EDi.27** Casa Agustí Vidal Nova
+- **EDi.28** Hotel Hiltor
+- **EDi.29** Molí del Sumanà
+- **EDi.30** Cal Bernat
+- **EDi.31** Cal Bernat (antiga Quimet Vell)
+- **EDi.32** Ca la Roseta de Noguer
+- **EDi.33** Cal Xurrina Pairal
+- **EDi.34** Cal Tanyut
+- **EDi.35** Cal Paleta
+- **EDi.36** Borda Molines
+- **EDi.37** Cal Cordonyer
+- **EDi.38** Era de Cal Pordiós
+- **EDi.39** Casa Trastet
+- **EDi.40** Era de Cal Trastet
+- **EDi.41** Antiga Fbrica de les Pells
+- **EDi.42** Casa de Cal Noguer
+- **EDi.43** Era de Cal Noguer
+- **EDi.44** Borda del Vilar de Cal Ricart
+- **EDi.45** Borda de Cal Guem I
+- **EDi.46** Borda de Cal Guemm II
+- **EDi.47** Cabana de Cal Guem
+- **EDi.48** Borda i cabana de Cal Ribot
+- **EDi.49** Borda de Cal Ribot
+- **EDi.50** Cabana de Cal Muxella
+- **EDi.51** Borda de Cal Xirro I
+- **EDi.52** Cabana de Cal Xirro II
+- **EDi.54** Borda i cabana de Cal Cases
+- **EDi.55** Borda i cabana de Cal Nogué
+- **EDi.56** Borda de Cal Noguer
+- **EDi.57** Borda i cabana de Cal Mandicó
+- **EDi.58** Borda de Cal Trenella
+- **EDi.59** Cabana de Cal Vidal
+- **EDi.60** Borda de Cal Vidal
+- **EDi.61** Borda de Cal Terrat
+- **EDi.62** Borda de Cal Diumenge
+- **EDi.63** Cabana de Cal Trenella
+- **EDi.64** Borda de Cal Peret de la Molinera/Cal Quimet
+- **EDi.65** Borda de Cal Peret de la Molinera
+- **EDi.66** Borda de Cal Sucarana
+- **EDi.67** Cabana de Cal Sucarana
+- **EDi.68** Cabana de Cal Peret de la Molinera
+- **EDi.69** Borda de Cal Jacó
+- **EDi.70** Cabana de Cal Jacó
+- **EDi.71** Cabana de Ca la Roseta del Noguer
+- **EDi.72** Borda de Ca la Roseta del Noguer 1
+- **EDi.73** Borda de Ca la Roseta del Noguer 2
+- **EDi.74** Antiga Borda de Cal Trastet
+- **EDi.75** Antiga Cabana de Cal Trastet
+- **EDi.76** Borda de Cal Xurrina
+- **EDi.77** Cabana de Cal Xurrina
+- **EDi.78** Antiga Borda del Trastet 2
+- **EDi.79** Cabana de Fontverd 1
+- **EDi.80** Cabana de Fontverd 2
+- **EDi.81** Cabana de la Farga
+- **EDi.82** Cabana de l’Estall Serrer
+- **EDi.83** Cabana de la Barracota
+- **EDi.84** Cabana de Setut
+- **EDi.85** Cabana dels Estanys
+- **EDi.86** Cabana de Perafita
+- **EDi.87** Borda de Cal Jepet
+- **EDi.88** Borda de Cal Ton del Quim
+- **EDi.89** Borda de Cal Xic
+- **EDi.90** Era de Cal Tomàs
+- **EDi.91** Cal Clavetaire
+- **EDi.92** Casa Agustí Vidal
+- **EDi.93** Casa Sara Pla
+- **EDi.94** Casa Felicia Nova
+- **EDi.95** Casa Mortés
+- **EDi.96** Casa Torm
+- **EDi.97** Xalet de l’Enric del Xirro
+- **EDi.98** Era de Cal Gabriel
+- **EDi.99** Casa Cul del Sisteró
+- **EDi.100** Edifici Avinguda Carlemany 55
+- **EDi.101** Casa Fusilé
+- **EDi.102** Era de Cal Ribot
+
+## Edifici d'interès
+
+- **Edin.01** Ca l’Estranyet
+- **Edin.02** Era del Mestre de Ca l’Estranyet
+- **Edin.03** Cal Mateu
+- **Edin.04** Cal Tita
+- **Edin.05** Cal Fuster del Rogetó
+- **Edin.06** Casa Felicia
+- **Edin.07** Borda de Cal Sabater
+- **Edin.08** Cal Perutxet
+- **Edin.09** Cal Sabater
+- **Edin.10** Casa Feliu
+- **Edin.11** Casa Tudel
+
+## Itinerari d'interès
+
+- **ITi.01** Rec d’Engordany
+  - Localitzacio: Engordany
+  - Normativa: Es conserva i es posa en valor aquesta infraestructura hidràulica i tots els elements que hi estan associats, com el pas i el trànsit de vianants i la vegetació en una franja de tres metres a banda i banda de l’eix del rec. Aquestes franges quedaran lliures de tota edificació, d’ús públic, sense modificacions de terreny llevat d’aquelles que recomani el projecte de posada en valor i conservació integrada d’aquest itinerari. Es conservaran les parets tradicionals de pedra seca, així com les qualitats mediambientals de l’itinerari. No hi és permès el trànsit motoritzat. Es procurarà condicionar un pas que permeti la marxa simultània de dues persones. Control sobre la senyalística, el tractament de paviments, les baranes, les àrees de repòs i l’enllumenat públic. Es procurarà mantenir els punts essencials que fan de mirador. Com a principi no es cobrirà el rec, llevat de trams puntuals, curts i sempre que sigui imprescindible per al condicionament i la posada en valor de l’itinerari. La làmina d’aigua del rec es considera un element fonamental en el paisatge de qualitat d’aquest itinerari. Un Pla especial s’encarregarà de determinar el detall de les actuacions i afectacions tant al rec d’Engordany com al de l’Obac.
+  - Us actual: Rec
+  - Us original: Rec
+  - Estat: Deficient
+  - Titularitat: Pública
+  - Altres regims: Cap
+  - Justificacio: Testimoni de construcció hidràulica per a abastament d’aigua amb finalitats agrícoles. Infraestructura útil per a la finalitat per a la qual fou dissenyada. Gran capacitat per assumir la funció de passeig per a vianants en un marc amb importants qualitats paisatgístiques i mediambientals. Element fonamental de la xarxa d’itineraris tradicionals que, inserits actualment en la trama urbana, han d’actuar com a itineraris i passeigs interconnectors dins la trama urbana. Recurs per contribuir a la millora de la qualitat de vida urbana, del paisatge i del medi ambient.
+  - Efectes ua: En les unitats d’actuació: S’abocarà sòl de cessió obligatòria al llarg de les franges determinades en l’apartat (8) i/o s’hi situaran les edificacions de menor volum i mínima densitat. En la primera línia d’edificacions, s’evitaran les modificacions de terreny i la utilització de murs per a l’elevació de l’edificació. Les edificacions s’integraran el màxim, formalment i cromàticament, en el paisatge. Les tanques, a partir de les franges lliures d’edificació descrites en l’apartat (8), no podran superar els dos metres i els materials i els tractaments emprats permetran la seva integració en el paisatge, sense causar impactes visuals. Atès que el rec travessa àrees qualificades com SUble, les actuacions d’urbanització i edificació hauran de considerar el rec d’Engordany com un element essencial del paisatge, integrant de la xarxa d’itineraris tradicionals, i hauran de projectar i actuar en conseqüència, tenint sempre present el principi de prudència i el de conservació de l’autenticitat i la integritat d’aquest bé i dels seus valors.
+- **ITi.02** Camí de la Muntanya
+  - Localitzacio: Vall del Madriu
+  - Normativa: Es conserva, es manté i es posa en valor aquesta infraestructura singular de la xarxa de comunicacions de la parròquia d’Escaldes-Engordany i d’Andorra, així com tots els elements directament associats, com parets de pedra seca, vegetació dels vorals, empedrat del camí, traçat, qualitats paisatgístiques i mediambientals. No hi és permès el trànsit motoritzat. Es garantirà una bona, segura i adequada continuïtat del camí, des del Barri fins al voral sud de la CS100. La que es deriva de ser part integrant del paisatge cultural vall del Madriu-Perafita-Claror, declarat bé d’interès cultural. La que es deriva de ser part integrant del paisatge cultural vall del Madriu-Perafita-Claror, inscrit a la Llista del patrimoni mundial.
+  - Us actual: Camí
+  - Us original: Camí
+  - Estat: Regular
+  - Titularitat: Pública
+  - Altres regims: La que es deriva de ser part integrant del paisatge cultural vall del Madriu-Perafita-Claror, declarat bé d’interès cultural i inscrit en la Llista del patrimoni mundial.
+  - Justificacio: Testimoni excepcional i singular de la xarxa de comunicacions tradicional de la parròquia d’Escaldes-Engordany i d’Andorra. Infraestructura útil per a la finalitat per a la qual va ser dissenyada, és a dir traginada, pas de persones, pas d’animals, explotació agropecuària i silvícola. Actualment acull els senders de gran recorregut europeu GR-7 i GR-11 i incorpora una utilitat turística de gran interès. Gran capacitat per assumir la funció de passeig per a vianants en un marc amb importants qualitats paisatgístiques i mediambientals, pedagògiques i educatives. Element fonamental de la xarxa d’itineraris tradicionals que, inserits actualment en la trama urbana, han d’actuar com a itineraris i passeigs interconnectors entre l’aglomeració urbana i les zones de la mitjana i l’alta muntanya. . Recurs per contribuir a la millora de la qualitat de vida urbana, del paisatge i del medi ambient.
+  - Efectes ua: Sense perjudici de les disposicions que es derivin del BIC (vall del Madriu-Perafita-Claror) i del seu entorn de protecció i de la condició de patrimoni mundial i de la seva zona tampó, en les unitats d’actuació: S’abocarà el màxim possible de sòl de cessió obligatòria al llarg del camí per tal de fer possible i efectiva la protecció prevista en l’apartat (8). Es garantirà que les perspectives des del camí cap a aquestes unitats no disminueixin la qualitat paisatgística i mediambiental actual. Totes les intervencions que s’hi duguin a terme garantiran la continuïtat, la integritat i l’autenticitat del camí i dels elements mediambientals i històrics directament associats i s’integraran al màxim en el paisatge, formalment i cromàticament, modificant al mínim el terreny natural i les cobertes vegetals. Atès que el rec travessa àrees qualificades com a SUble, les actuacions d’urbanització i edificació hauran de considerar aquest camí com un element essencial del paisatge i integrant de la xarxa d’itineraris tradicionals, i hauran de projectar i actuar en conseqüència, tenint sempre present el principi de prudència i de mínim impacte paisatgístic, visual i mediambiental i de màxim respecte pel bé. Totes les actuacions tindran en compte la posada en valor del camí i el respecte i el manteniment dels seus valors intrínsecs i associats.
+- **ITi.03** Camí d’Engolasters
+- **ITi.04** Camí dels Vilars
+- **ITi.05** Camí de la font del Pui
+- **ITi.06** Camí de la Canaleta
+- **ITi.07** Camí del Picó
+- **ITi.08** Camí de la Plana
+- **ITi.09** Camí Pla
+- **ITi.10** Camí del coll de Caldes
+- **ITi.11** Camí d’Ensucaranes
+- **ITi.12** Camí del Falgueró
+- **ITi.13** Camí de Coll de Jou
+- **ITi.14** Camí de les Llaus
+- **ITi.15** Camí de cal Diumenge
+- **ITi.16** Camí del pic de Padern
+- **ITi.17** Camí dels Matxos
+- **ITi.18** Camí del Solà
+- **ITi.19** Camí de Perafita (camí històric)
+- **ITi.20** Camí del Boïgot
+- **ITi.21** Camí del Ròdol (camí històric)
+- **ITi.22** Camí de la Maiana (camí històric)
+- **ITi.23** Camí del riu dels Orris (camí històric)
+- **ITi.24** Rec de l’Obac
+
+## Element d'interès
+
+- **ELi.01** Creu del pont dels Escalls
+- **ELi.02** Creu de la plaça de Santa Anna
+- **ELi.03** Safareig del Barri
+- **ELi.04** Safareig del carrer de la Font
+- **ELi.05** Font i cóm del carrer de la Font
+- **ELi.06** Font de la plaça de Santa Anna
+- **ELi.07** Font de l’avinguda de les Escoles
+- **ELi.08** Font de la plaça de l’Esbart Santa Anna
+- **ELi.09** Font de la placeta de l’Obac
+- **ELi.10** Roc del Metge i font
+- **ELi.11** Font de la Magnèsia
+- **ELi.12** Font del Pui
+- **ELi.13** Font de la Closa
+- **ELi.14** Font de les Ortigues
+- **ELi.15** Font de les Molleres
+- **ELi.16** Font dels Corralets
+- **ELi.17** Font del Coniol
+- **ELi.18** Font de Fontverd
+- **ELi.19** Font Peixadera
+- **ELi.20** Font del Boïgot
+- **ELi.21** Pont Cecenat
+- **ELi.23** Espai hortícola d’Ensucaranes
+- **ELi.24** Cóm del carrer de l’Anglada
+
+## Element documentable
+
+- **ELi.22** Pont de la CG2 (FHASA) sobre el Madriu · *VIII modificació: el Pont de la CG2 (al decret, «Eli 19») no reuneix les condicions d'element d'interès i passa a la llista d'Element documentable (annex 1 del decret).*
+- **Edoc.01** Xalet el Pomer
+- **Edoc.02** Cal Mandicó
+- **Edoc.03** Cal Coté
+- **Edoc.04** Casa Sinfreu
+- **Edoc.05** Cal Muxella
+- **Edoc.06** Cal Jaume de Roca
+- **Edoc.07** Casa Perelló
+- **Edoc.08** Casa el Coniller
+- **Edoc.09** Casa Pordiós
+- **Edoc.10** Cal Xic
+- **Edoc.11** Cal Tarrat
+- **Edoc.12** Cal Cabo
+- **Edoc.13** Edifici de Casa Laieta
+- **Edoc.14** Cal Jepet del Tura
+- **Edoc.15** Cal Tomàs
+- **Edoc.16** Casa Aristot
+- **Edoc.17** Era de Cal Feliu
+- **Edoc.18** Era de l’Obac de Cal Sabater
+- **Edoc.19** Era de Cal Quimet
+- **Edoc.20** Era de Cal fusilé
+- **Edoc.21** Ca l’Enriqueta del Parrilla
+- **Edoc.22** Colomer de Cal Diumenge
+- **Edoc.23** Era de l’Agustí Vidal
+- **Edoc.24** Clinica Meritxell
+- **Edoc.25** Hotel Santa Anna
+- **Edoc.26** Cortalet del Panxut
+- **Edoc.27** Hotel Muntanya
+- **Edoc.28** Borda de Cal Quimet
+- **Edoc.29** Casa de la Rectoria
+- **Edoc.30** Borda de Cal Muntanya
+- **Edoc.31** Feixes de la Plana
+- **Edoc.32** Feixes de l’Obac
+- **Edoc.33** Feixes del Coll de Caldes
+- **Edoc.34** Edifici Tudel
+- **Edoc.35** Borda de Cal Pordiós
