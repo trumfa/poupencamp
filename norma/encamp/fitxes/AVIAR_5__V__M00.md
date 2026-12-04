@@ -19,7 +19,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 ## ordenacio
 
-L'edificabilitat màxima privada de la unitat d'actuació és de 46.555,44 m7 . Subzona 4 (Clau 4) De l'edificabilitat màxima privada, 2.664,25m: podran tenir una alçada màxima (AM) de l'edificació fins a carener De l'edificabilitat màxima privada, 5.328,50m: podran tenir una alçada màxima (AM) de l'edificació fins a carener De l'edificabilitat màxima privada, 16.647,56m2 podran tenir una alçada màxima (AM) de l'edificació fins a carener de 24,00m. De l'edificabilitat màxima privada, 21.915,13m2: podran tenir una alçada màxima (AM) de l'edificació fins a carener de 17,00m.
+L'edificabilitat màxima privada de la unitat d'actuació és de 46.555,44 m2 . Subzona 4 (Clau 4) De l'edificabilitat màxima privada, 2.664,25m: podran tenir una alçada màxima (AM) de l'edificació fins a carener De l'edificabilitat màxima privada, 5.328,50m: podran tenir una alçada màxima (AM) de l'edificació fins a carener De l'edificabilitat màxima privada, 16.647,56m2 podran tenir una alçada màxima (AM) de l'edificació fins a carener de 24,00m. De l'edificabilitat màxima privada, 21.915,13m2: podran tenir una alçada màxima (AM) de l'edificació fins a carener de 17,00m.
 
 
 ## Règim d'usos

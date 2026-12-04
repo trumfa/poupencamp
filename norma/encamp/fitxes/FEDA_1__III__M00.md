@@ -39,7 +39,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora del riu Valira d'Orient, limítrof amb Escaldes-Engordany. La superfície de la unitat d'actuació és de 19.835 m7. Limita amb les unitats d'actuació Easa, Feda 2, Prat del Tura i Prat de Salt, en SUC i Tresoles 2, en SUNC. ol Ri UC 4 eda Í RS o — a Tresoles ZB6B Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora del riu Valira d'Orient, limítrof amb Escaldes-Engordany. La superfície de la unitat d'actuació és de 19.835 m2. Limita amb les unitats d'actuació Easa, Feda 2, Prat del Tura i Prat de Salt, en SUC i Tresoles 2, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona + sistema
 - **pdf_drive_id**: 1DR_UVP9dw4nv63HnI1kkgUcIG6L8vxLD

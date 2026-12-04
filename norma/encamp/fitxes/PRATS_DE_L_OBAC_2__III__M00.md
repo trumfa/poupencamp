@@ -40,7 +40,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa sobre la Desviació, a l'obac d'Encamp. La superfície de la unitat d'actuació és de 7.408 m2. Limita amb les unitats d'actuació Riu Blanc Alt, en SUC, Riu Blanc Baix, en SUCc i Prats de l'Obac 1, en SUBLE. SUBLE Prats de l'Obac SD ZB4-ZB6A fs 4 Si Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa sobre la Desviació, a l'obac d'Encamp. La superfície de la unitat d'actuació és de 7.408 m2. Limita amb les unitats d'actuació Riu Blanc Alt, en SUC, Riu Blanc Baix, en SUCc i Prats de l'Obac 1, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1jqDM6-kxraXucY6y2qOphxJOgbooVx7N

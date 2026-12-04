@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa al solà d'Encamp, a la carretera de Vila-Beixalís, sobre Vila. La superfície de la unitat d'actuació és de 3.544 m2. Limita amb les unitats d'actuació Camp de la Cirera de Baix 2, en SUC, Camp de la Cirera del Mig, en SUNC i Camps de Vila i Camps del Noguer, en SUBLE. Ctra de Vid-I fos RS Camp de la Cirera de Dalt Cirera del Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa al solà d'Encamp, a la carretera de Vila-Beixalís, sobre Vila. La superfície de la unitat d'actuació és de 3.544 m2. Limita amb les unitats d'actuació Camp de la Cirera de Baix 2, en SUC, Camp de la Cirera del Mig, en SUNC i Camps de Vila i Camps del Noguer, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1kl1NmA9FrS4mPC5pjEtXBT_AdtSH8k29

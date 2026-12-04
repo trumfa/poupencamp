@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a la vora del Tremat. La superfície de la unitat d'actuació és de 1.746 m2. Limita amb les unitats d'actuació Mirador de Dalt i Temat, en SUC i Mirador de Baix i Mirador del Mig 2, en SUNC. SUNC es irador de B4i: ZAA d'Encamp S$ adò Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a la vora del Tremat. La superfície de la unitat d'actuació és de 1.746 m2. Limita amb les unitats d'actuació Mirador de Dalt i Temat, en SUC i Mirador de Baix i Mirador del Mig 2, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1sdtWDJncV8NrUs40iuV34yh9YI6tc1-B

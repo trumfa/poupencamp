@@ -20,7 +20,7 @@ que deixa a sortida/recintes-de-pdf.png.
 
 Cal  pip install pymupdf opencv-python-headless numpy pyproj
 """
-import argparse, collections, csv, importlib.util, io, json, math, os, re, sys, urllib.request
+import argparse, collections, csv, importlib.util, io, json, math, os, re, sys
 import numpy as np, cv2, pymupdf
 from pyproj import Transformer
 
@@ -70,12 +70,15 @@ lut[1:len(zeros) + 1] = lab.ravel()[zeros]
 zona = lut[idx]
 
 # els noms de les unitats escrits al plànol
-llegeix = lambda t: urllib.request.urlopen(
-    'https://docs.google.com/spreadsheets/d/' + re.search(r"FULL = '([^']+)'", open(
-        os.path.join(ARREL, 'scripts', 'config.mjs')).read())[1] + f'/gviz/tq?tqx=out:csv&headers=1&sheet={t}',
-    timeout=60).read().decode('utf-8')
-unitats = list(csv.DictReader(io.StringIO(llegeix('unitats'))))
-fitxes = list(csv.DictReader(io.StringIO(llegeix('fitxes'))))
+def taula_encamp(t):
+    """una taula d'Encamp (norma/encamp/taules/<t>.json) com a llista de files amb totes les columnes, igual que el CSV
+    que abans es baixava del full de càlcul"""
+    j = json.load(open(os.path.join(ARREL, 'norma', 'encamp', 'taules', t + '.json'), encoding='utf-8'))
+    return [{c: f.get(c, '') for c in j['columnes']} for f in j['files']]
+
+
+unitats = taula_encamp('unitats')      # abans es llegien del full de càlcul
+fitxes = taula_encamp('fitxes')
 per_nom = {pn.nrm(u['nom_oficial']): u['id_ua'] for u in unitats}
 sup_fitxa = {}
 for f in fitxes:

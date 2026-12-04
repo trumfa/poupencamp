@@ -35,12 +35,12 @@ Usos: per a aquesta unitat d'actuació es permeten els usos establerts a la subz
 
 ## gestio
 
-Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel lació dels contractes de cens emfitèutic.
+Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel·lació dels contractes de cens emfitèutic.
 
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa entre la carretera general i el carrer Sant Jordi, a la perifèria de tot el sòl urbà. La superfície de la unitat d'actuació és de 11.590 m2. Limita amb les unitats d'actuació Coprínceps de Dalt i Pas de la Casa 1, en SUC. NÀ, Ú FRANÇA Sant Pere Veure plànols de classificació i ordenació.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa entre la carretera general i el carrer Sant Jordi, a la perifèria de tot el sòl urbà. La superfície de la unitat d'actuació és de 11.590 m2. Limita amb les unitats d'actuació Coprínceps de Dalt i Pas de la Casa 1, en SUC. Veure plànols de classificació i ordenació.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1n6YhxFvZBLlqkOlaSpz7mC2yrwW33WLJ

@@ -35,7 +35,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora del Llac d'Engolasters. La superfície de la unitat d'actuació és de 1.313 m2. Limita amb SNUBLE. SIÓ he. LL er N RR a Q RR RA L RAL LL EDON R RR NR I LL EA P RN LL LL LL Ya RO Ec ENMRVAN DE PROTECCIÓ VALL Lo 4 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora del Llac d'Engolasters. La superfície de la unitat d'actuació és de 1.313 m2. Limita amb SNUBLE. SIÓ he. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona + sistema
 - **pdf_drive_id**: 1XdScO5MRq2o5n3Odolc3ieSvru3Z5s8f

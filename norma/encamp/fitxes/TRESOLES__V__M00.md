@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a la vora de la carretera general, a l'altura de FEDA, limítrof amb Escaldes-Engordany. La superfície de la unitat d'actuació és de 15.324 m2. Limita amb les unitats d'actuació Feda 1 i Feda 2, en SUC. IC, IL SUN: — Eo— Ramon Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a la vora de la carretera general, a l'altura de FEDA, limítrof amb Escaldes-Engordany. La superfície de la unitat d'actuació és de 15.324 m2. Limita amb les unitats d'actuació Feda 1 i Feda 2, en SUC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1W-oq7IptvyLdMV4iPQ8v5N4-kwowtJNx

@@ -42,7 +42,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a l'obac d'Encamp, a la vora de la carretera general i de la desviació d'Encamp. La superfície de la unitat d'actuació és de 8.883 m7. Limita amb les unitats d'actuació Mirador de Dalt, Pialassos de Baix 1, Pialassos del Mig i Tirader, en SUC, Llisa Baixa i Llisa Alta, en SUCc, Cal Notari 10, en SUNC i Terres de l'Obac, en SUBLE. ES Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a l'obac d'Encamp, a la vora de la carretera general i de la desviació d'Encamp. La superfície de la unitat d'actuació és de 8.883 m2. Limita amb les unitats d'actuació Mirador de Dalt, Pialassos de Baix 1, Pialassos del Mig i Tirader, en SUC, Llisa Baixa i Llisa Alta, en SUCc, Cal Notari 10, en SUNC i Terres de l'Obac, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1lvooTbdnub3fYM1CMYvkQ7Kv1jFzcQSN

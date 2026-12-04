@@ -40,7 +40,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora del riu valira d'Orient i l'avinguda Joan Martí. La superfície de la unitat d'actuació és de 22.750 m7. Limita amb les unitats d'actuació Costelles Altes 1, Costelles Altes 2, Costelles Altes 3 i Tribala 2, en SUC, Costelles Baixes, en SUCc i Prada de Moles Baixa, en SUNC. ESP Z Ds a Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora del riu valira d'Orient i l'avinguda Joan Martí. La superfície de la unitat d'actuació és de 22.750 m2. Limita amb les unitats d'actuació Costelles Altes 1, Costelles Altes 2, Costelles Altes 3 i Tribala 2, en SUC, Costelles Baixes, en SUCc i Prada de Moles Baixa, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1QdQlLgq14zdgfUILQHuU0zrQXel2t1bJ

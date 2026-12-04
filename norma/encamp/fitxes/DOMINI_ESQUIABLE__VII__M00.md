@@ -30,7 +30,7 @@ Gestió directa amb tramitació de permís d'edificació. Cal confirmar, prèvia
 
 ## Descripció
 
-Àrea diferenciada comunal en Sòl No Urbanitzable (SNUBLE) per ser terreny comunal. Es situa als dos vessants del Port d'Envalira, excloent les àrees diferenciades comunals d'ús privat. La superfície de l'àrea diferenciada comunal és de 35.566.420 m7. Limita en general amb SNUBLE. Veure plànols de classificació i ordenació.
+Àrea diferenciada comunal en Sòl No Urbanitzable (SNUBLE) per ser terreny comunal. Es situa als dos vessants del Port d'Envalira, excloent les àrees diferenciades comunals d'ús privat. La superfície de l'àrea diferenciada comunal és de 35.566.420 m2. Limita en general amb SNUBLE. Veure plànols de classificació i ordenació.
 
 - **cobertura**: àrea diferenciada
 - **pdf_drive_id**: 1mPbHChUvoN41-fkulgUjjheiQZuegOuK

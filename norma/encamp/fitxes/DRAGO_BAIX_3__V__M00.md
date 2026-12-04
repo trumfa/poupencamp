@@ -36,7 +36,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'Obac d'Encamp, a la vora del carrer de la Plana. La superfície de la unitat d'actuació és de 2.203 m2. Limita amb les unitats d'actuació Dragó Alt 2, Dragó Baix 2, Dragó Baix 4 i Plana Baixa, en SUNC. UN Draaó Baix 4 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'Obac d'Encamp, a la vora del carrer de la Plana. La superfície de la unitat d'actuació és de 2.203 m2. Limita amb les unitats d'actuació Dragó Alt 2, Dragó Baix 2, Dragó Baix 4 i Plana Baixa, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1KlDweJPWz9pUjUrx2gJYTHcuZdLj1UrR

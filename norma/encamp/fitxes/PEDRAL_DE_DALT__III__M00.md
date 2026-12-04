@@ -40,7 +40,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora del carrer del Pedral, sobre el poblet d'Encamp. La superfície de la unitat d'actuació és de 6.903 m2. Limita amb les unitats d'actuació Encamp 1, Pedral de Baix, Sola i Terra del Sola, en SUC, Casa Areny 1, Casa Areny 2 i Hortals, en SUNC i Colomines, en SUBLE. RA RA RA DA DRAC: ACCIÓ) AL AARIACION PRI XL sats Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora del carrer del Pedral, sobre el poblet d'Encamp. La superfície de la unitat d'actuació és de 6.903 m2. Limita amb les unitats d'actuació Encamp 1, Pedral de Baix, Sola i Terra del Sola, en SUC, Casa Areny 1, Casa Areny 2 i Hortals, en SUNC i Colomines, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1wKSMQFFTfpuat-S6ysuVo-wE31wpCxV6

@@ -36,7 +36,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora del riu Valira d'Orient, limítrof amb Escaldes-Engordany. La superfície de la unitat d'actuació és de 3.686 m". Limita amb el riu Valira d'Orient. P IT COL IS rr a EN CNI Per OLI NO L A LL CIJO Vs PEN Lear i RN Fega o J RJ NN Ad Ra, RS Dar ls dl NE a, , III al fe As fa SL SS A DDAA fa ap En emesa 0 es el ES Meeeeence/ (ley, je SR LL AL AL A AA AA A) CD ço EES ES En AM as BR ee RR NA, (AD JJ Q RR errant (LS a // é Er N Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora del riu Valira d'Orient, limítrof amb Escaldes-Engordany. La superfície de la unitat d'actuació és de 3.686 m". Limita amb el riu Valira d'Orient. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona + sistema
 - **pdf_drive_id**: 14_Zka-W01GOdsbzibfXkCuyrmESGq2sN

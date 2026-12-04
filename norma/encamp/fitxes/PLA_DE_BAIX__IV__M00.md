@@ -40,7 +40,7 @@ Gestió directa condicionada pel respecte de l'eixample dels carrers d'accés, a
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora del riu Valira d'Orient, a la seva part nord, pròxima a les Bons. La superfície de la unitat d'actuació és de 14.181 m2. Limita amb les unitats d'actuació Roc de la Forca, en SUNC i Pla de Dalt, en SUBLE. RRI) XX CRA A DS Do a A 2 D dx Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora del riu Valira d'Orient, a la seva part nord, pròxima a les Bons. La superfície de la unitat d'actuació és de 14.181 m2. Limita amb les unitats d'actuació Roc de la Forca, en SUNC i Pla de Dalt, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1cNFUdk7NM0T5ZCeI3Boir-WkINfD67sv

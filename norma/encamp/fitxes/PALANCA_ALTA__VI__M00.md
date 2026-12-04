@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la riba esquerra del riu de les Pardines. La superfície de la unitat d'actuació és de 6.476 m2. Limita amb les unitats d'actuació Ajustants de Dalt 1, Ajustants de Dalt 2 i Palanca Baixa 2, en SUC i Ajustants de Baix i Ajustants del Mig, en SUBLE. — R SE UBLE J a f anta Alta 2 SNUBLE Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la riba esquerra del riu de les Pardines. La superfície de la unitat d'actuació és de 6.476 m2. Limita amb les unitats d'actuació Ajustants de Dalt 1, Ajustants de Dalt 2 i Palanca Baixa 2, en SUC i Ajustants de Baix i Ajustants del Mig, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1GzRzcjMZQr8-gx8rtxqpE_nwnkp70gc9

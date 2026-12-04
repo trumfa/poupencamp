@@ -17,7 +17,7 @@ No escriu res a data/. Deixa sortida/compara/<pàgina>.json, que després es res
 
 Cal  pip install pymupdf opencv-python-headless numpy pyproj shapely
 """
-import argparse, collections, csv, glob, importlib.util, io, json, math, os, re, sys, urllib.request
+import argparse, collections, csv, glob, importlib.util, io, json, math, os, re, sys
 
 ARREL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SORT = os.path.join(ARREL, 'sortida', 'compara')
@@ -33,10 +33,15 @@ ap.add_argument('--resum', action='store_true')
 a = ap.parse_args()
 os.makedirs(SORT, exist_ok=True)
 
-def full(t):
-    fid = re.search(r"FULL = '([^']+)'", open(os.path.join(ARREL, 'scripts', 'config.mjs')).read())[1]
-    u = f'https://docs.google.com/spreadsheets/d/{fid}/gviz/tq?tqx=out:csv&headers=1&sheet={t}'
-    return list(csv.DictReader(io.StringIO(urllib.request.urlopen(u, timeout=60).read().decode('utf-8'))))
+def taula_encamp(t):
+    """una taula d'Encamp (norma/encamp/taules/<t>.json) com a llista de files amb totes les columnes, igual que el CSV
+    que abans es baixava del full de càlcul"""
+    j = json.load(open(os.path.join(ARREL, 'norma', 'encamp', 'taules', t + '.json'), encoding='utf-8'))
+    return [{c: f.get(c, '') for c in j['columnes']} for f in j['files']]
+
+
+full = taula_encamp      # abans es llegia del full de càlcul
+
 
 unitats = full('unitats'); fitxes = full('fitxes')
 nom = {u['id_ua']: u['nom_oficial'] for u in unitats}

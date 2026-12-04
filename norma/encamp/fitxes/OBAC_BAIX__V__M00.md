@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'obac d'Encamp, entre la carretera dels Cortals i la Carretera General. La superfície de la unitat d'actuació és de 2.226 m2. Limita amb les unitats d'actuació Copríncep Francés, en SUC, Cal Notari 10 i Obac Alt, en SUNC i Planamondou 1, en SUBLE. xterrand Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'obac d'Encamp, entre la carretera dels Cortals i la Carretera General. La superfície de la unitat d'actuació és de 2.226 m2. Limita amb les unitats d'actuació Copríncep Francés, en SUC, Cal Notari 10 i Obac Alt, en SUNC i Planamondou 1, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1VBkcXVDnEVc3dQIP_uRYbHT6rOUaccVS

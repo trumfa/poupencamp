@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a la vora de la carretera general, a l'altura del túnel dels dos Valires, a prop de FEDA. La superfície de la unitat d'actuació és de 24.977 m.. Limita amb les unitats d'actuació Feda 1, Prat del Salt i Prat del Tura, en SUC. —és —ssssssssssssssssssss Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a la vora de la carretera general, a l'altura del túnel dels dos Valires, a prop de FEDA. La superfície de la unitat d'actuació és de 24.977 m.. Limita amb les unitats d'actuació Feda 1, Prat del Salt i Prat del Tura, en SUC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 13YoyzpfUjPSIJAhyuINfoGfR0NOzTcoK

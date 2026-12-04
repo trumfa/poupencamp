@@ -36,7 +36,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora de la carretera dels Cortals, per sota les Pardines. La superfície de la unitat d'actuació és de 4.690 m7. Limita amb les unitats d'actuació Noguer Mig, en SUC i Costes Baixes, Noguer Alt, Quer Alt i Quer Baix 2, en SUBLE. SUBLÍE Noguer Ali ZR2 QqQ East Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora de la carretera dels Cortals, per sota les Pardines. La superfície de la unitat d'actuació és de 4.690 m2. Limita amb les unitats d'actuació Noguer Mig, en SUC i Costes Baixes, Noguer Alt, Quer Alt i Quer Baix 2, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1jjkVf9A--qxbqeLQca-cWIW7VTWayZsm

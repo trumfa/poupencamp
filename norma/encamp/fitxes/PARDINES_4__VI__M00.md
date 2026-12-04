@@ -36,7 +36,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a l'obac d'Encamp, als Cortals, a la zona de les Pardines. La superfície de la unitat d'actuació és de 52 m:. Limita amb SNUBLE. 1 SUBLE gç Pardines 3 el lb Rardines de 2a CE / GE RR a LS LL LL II ALL LL LL LL LD RED i Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a l'obac d'Encamp, als Cortals, a la zona de les Pardines. La superfície de la unitat d'actuació és de 52 m:. Limita amb SNUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1oM4xR752bliSobgBLTJlSHEl8FWfzA-W

@@ -24,7 +24,7 @@ alçada reguladora del pla de façana màxima (ARPFM) de l'edificació: 14,00; a
 
 ## ordenacio
 
-L'edificabilitat màxima privada de la unitat d'actuació és de 19.675,36 m7. Subzona 4 (Clau 4) L'alçada reguladora del pla de façana màxima (ARPFM) de l'edificació és de 14,00 m, l'alçada reguladora Màxima (ARM) de l'edificació fins a carener és de 17,00 m. En cap cas, l'edificació pot sobrepassar l'alçada Màxima (AM) de l'edifici de 23,00 m, presos des del nivell més baix de la intersecció de les façanes amb el terreny.
+L'edificabilitat màxima privada de la unitat d'actuació és de 19.675,36 m2. Subzona 4 (Clau 4) L'alçada reguladora del pla de façana màxima (ARPFM) de l'edificació és de 14,00 m, l'alçada reguladora Màxima (ARM) de l'edificació fins a carener és de 17,00 m. En cap cas, l'edificació pot sobrepassar l'alçada Màxima (AM) de l'edifici de 23,00 m, presos des del nivell més baix de la intersecció de les façanes amb el terreny.
 
 
 ## Règim d'usos
@@ -39,7 +39,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a la vora del carrer Hort de Godí. La superfície de la unitat d'actuació és de 11.766 m7. Limita amb les unitats d'actuació Llenguadera i Torrent Estret 1, en SUC, Aviar 1 Godí, en SUCc, Aviar 2, Aviar 4 i Horta, en SUNC i Torrent Estret 2, en SUBLE. Aviar 3 4 Ú SUNC Aviarz 4 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a la vora del carrer Hort de Godí. La superfície de la unitat d'actuació és de 11.766 m2. Limita amb les unitats d'actuació Llenguadera i Torrent Estret 1, en SUC, Aviar 1 Godí, en SUCc, Aviar 2, Aviar 4 i Horta, en SUNC i Torrent Estret 2, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: sostre assignat a la fitxa
 - **edificabilitat_max_m2**: 19.675

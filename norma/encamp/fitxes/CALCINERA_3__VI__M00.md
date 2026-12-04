@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa al centre d'Encamp, a la vora de l'avinguda Joan Martí, del Carrer de la Vena i de la Desviació. La superfície de la unitat d'actuació és de 33.116 m. Limita amb les unitats d'actuació Cal Notari 6, Calcinera 2, Casa Areny 3, Copríncep Episcopal 3 i Tribala, en SUC, Riu Blanc Baix i Vena, en SUCc, Calcinera 1 i Clos 1, en SUNC i Coma Llarga i Prats de l'Obac 1, en SUBLE. SUBLE Prats de l'Obac (// ZB4-ZB6A ss Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa al centre d'Encamp, a la vora de l'avinguda Joan Martí, del Carrer de la Vena i de la Desviació. La superfície de la unitat d'actuació és de 33.116 m. Limita amb les unitats d'actuació Cal Notari 6, Calcinera 2, Casa Areny 3, Copríncep Episcopal 3 i Tribala, en SUC, Riu Blanc Baix i Vena, en SUCc, Calcinera 1 i Clos 1, en SUNC i Coma Llarga i Prats de l'Obac 1, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1QM6GIUeawXmV5rOsOip2pB2ui-ovT8qG

@@ -22,6 +22,7 @@ def carpetes(norma):
 
 
 PQS = sys.argv[1:] or carpetes(NORMA)
+text_de = lambda a: a.get('text') or ' '.join(x.get('t', '') for x in a.get('apartats', []))
 errors, avisos = [], []
 
 for pq in PQS:
@@ -68,6 +69,16 @@ for pq in PQS:
     sense = sorted({str(k) for f in fx for k in (f.get('claus') or []) if isinstance(k, (str, int)) and norm(k) not in claus_norm})
     if cl and sense:
         avisos.append(f'{pq}: fitxes amb claus que no són a claus.json: {", ".join(sense[:15])}')
+    # restes típiques de l'OCR o de l'extracció en el text (articles i fitxes): avís, no error
+    OCR = [(r'\d\s?m7\b', '«m7» (m2)'), (r'\b[Pp]arcel l(?:aci|es\b|a\b)', '«parcel l…» (parcel·l…)'),
+           (r'\b[Pp]arcel\.l', '«parcel.l…» (parcel·l…)'), (r'\b[Cc]ol\.l', '«col.l…» (col·l…)'),
+           (r'\s\d+\s+\d+\.\s+[A-ZÀ-Ú]{4,}', "text d'índex colat («31 2. BÉNS…»)"), (r'—s—s+|ssssssss', 'traços de plànol («—sssss»)')]
+    textos = [(f'article {a.get("n")}', (a.get('titol') or '') + ' ' + text_de(a)) for a in arts] + \
+             [(f'fitxa {f.get("id")}', json.dumps({k: v for k, v in f.items() if k not in ('historial', 'abans')}, ensure_ascii=False)) for f in fx]
+    for pat, nom in OCR:
+        on = [q for q, t in textos if re.search(pat, t)]
+        if on:
+            avisos.append(f'{pq}: possible error d\'OCR {nom} a {len(on)} llocs: {", ".join(on[:5])}{"…" if len(on) > 5 else ""}')
     print(f'{pq}: {len(arts)} articles, {len(cl)} claus, {len(fx)} fitxes')
 
 for a in avisos:

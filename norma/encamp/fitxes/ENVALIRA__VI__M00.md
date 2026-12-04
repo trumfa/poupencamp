@@ -36,7 +36,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa al nord de Grau Roig i a l'oest de la carretera general, limítrof amb la parròquia de Canillo. La superfície de la unitat d'actuació és de 88.854 m7. Limita amb SNUBLE i parròquia de Canillo. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa al nord de Grau Roig i a l'oest de la carretera general, limítrof amb la parròquia de Canillo. La superfície de la unitat d'actuació és de 88.854 m2. Limita amb SNUBLE i parròquia de Canillo. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1LLFQevm8EZW7TqSok8VqLBSvgiGqueYi

@@ -36,7 +36,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al solà d'Encamp, a la vora del riu Valira d'Orient. La superfície de la unitat d'actuació és de 11.152 m2. Limita amb les unitats d'actuació Cal Notari 4, Canemar, Pedral de Baix, Rossell, Sola i Valireta, en SUC i Casa Areny 1, en SUNC. NC JL, Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al solà d'Encamp, a la vora del riu Valira d'Orient. La superfície de la unitat d'actuació és de 11.152 m2. Limita amb les unitats d'actuació Cal Notari 4, Canemar, Pedral de Baix, Rossell, Sola i Valireta, en SUC i Casa Areny 1, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona + sistema
 - **pdf_drive_id**: 1LbakMU0hNEgptNZ_R1ytxGuZiznkwb6Q

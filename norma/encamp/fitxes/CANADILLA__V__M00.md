@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa al solà d'Encamp, al carrer del Torrent de la Canadilla. La superfície de la unitat d'actuació és de 12.397 m7. Limita amb les unitats d'actuació Arribes del Mig i Llenguadera, en SUC, Aviar 4, Cortadelles i Hortals, en SUNC i Casa Areny 4 i Travesseres, en SUBLE. Travesseres ZB2 Lo XI RCR CARA Ó 40 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa al solà d'Encamp, al carrer del Torrent de la Canadilla. La superfície de la unitat d'actuació és de 12.397 m2. Limita amb les unitats d'actuació Arribes del Mig i Llenguadera, en SUC, Aviar 4, Cortadelles i Hortals, en SUNC i Casa Areny 4 i Travesseres, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1mzSD1EAk9mP0s1GegUV2IuKUQD6GalPm

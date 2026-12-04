@@ -42,7 +42,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al centre d'Encamp, al llarg del riu Valira d'Orient i a la vora de l'hotel Rosaleda. La superfície de la unitat d'actuació és de 6.422 m". Limita amb les unitats d'actuació Cal Notari 3, Mosquera i Rosaleda, en SUC i Arínsols, en SUNC. vallers di L UÚUBL Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al centre d'Encamp, al llarg del riu Valira d'Orient i a la vora de l'hotel Rosaleda. La superfície de la unitat d'actuació és de 6.422 m". Limita amb les unitats d'actuació Cal Notari 3, Mosquera i Rosaleda, en SUC i Arínsols, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1-IvBUWln7WKQxPPO1mljfOWtLRJuJDr2

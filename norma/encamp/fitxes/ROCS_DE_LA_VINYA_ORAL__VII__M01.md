@@ -28,7 +28,7 @@ Gestió directa amb tramitació de permís d'edificació. Cal confirmar, prèvia
 
 ## Descripció
 
-Àrea diferenciada comunal en Sòl No Urbanitzable (SNUBLE) per ser terreny comunal. Es situa al Roc de la Vinya. La superfície de l'àrea diferenciada comunal és de 22.693 m2. Limita en general amb SNUBLE. Torrent de Jjiamàqera B uigut B2 TÚNEL DESVIACIÓ IO ANDORRA lats 4Pu/gEncamp 1 4-ZB6, Veure plànols de classificació i ordenació.
+Àrea diferenciada comunal en Sòl No Urbanitzable (SNUBLE) per ser terreny comunal. Es situa al Roc de la Vinya. La superfície de l'àrea diferenciada comunal és de 22.693 m2. Limita en general amb SNUBLE. Veure plànols de classificació i ordenació.
 
 - **cobertura**: àrea diferenciada
 - **pdf_drive_id**: 1QUwnLrHdaHNxh-BZJel1zaAWg2YkknWP

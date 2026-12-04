@@ -29,7 +29,7 @@ integrar-se dins de la UA Envalira del Mig en SUC, amb les mateixes condicions d
 
 ## Descripció
 
-Àrea diferenciada comunal d'ús privat en Sòl No Urbanitzable (SNUBLE) per afectació de localització d'allaus. Es situa al llarg del carrer de la Solana. La superfície de l'àrea diferenciada comunal d'ús privat és de 45 m.. Limita amb la unitat d'actuació Envalira del Mig, en SUC. RS FE boscao AA PX PAN DA PR RAS SCIC DES SRS SORRA RSS AS PELS LI RR PROP DL PD pos EN ALS PAS AS) SS AXÍ PoSASASd I ASC PR PSI IAC posss ds SAR DO SS C od SISÈ) Po Sool 00 Veure plànols de classificació i ordenació.
+Àrea diferenciada comunal d'ús privat en Sòl No Urbanitzable (SNUBLE) per afectació de localització d'allaus. Es situa al llarg del carrer de la Solana. La superfície de l'àrea diferenciada comunal d'ús privat és de 45 m.. Limita amb la unitat d'actuació Envalira del Mig, en SUC. Veure plànols de classificació i ordenació.
 
 - **cobertura**: àrea diferenciada
 - **pdf_drive_id**: 1BCpl6uU4hiSVViYRO6nPK5bBG2n8NsGk

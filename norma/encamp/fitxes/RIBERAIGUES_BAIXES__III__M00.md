@@ -40,7 +40,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la riba dreta del riu Valira d'Orient, a la rotonda sud de la Desviació d'Encamp. La superfície de la unitat d'actuació és de 5.091 m2. Limita amb les unitats d'actuació Aviar 5 i Casa Areny 1, en SUNC i Riberaigúes Altes, en SUBLE. LE —Riberaigdes Altes" Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la riba dreta del riu Valira d'Orient, a la rotonda sud de la Desviació d'Encamp. La superfície de la unitat d'actuació és de 5.091 m2. Limita amb les unitats d'actuació Aviar 5 i Casa Areny 1, en SUNC i Riberaigúes Altes, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1YILbHLMmC0ewBq_m4AgBRNN_2iLk00YT

@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora de Vila. La superfície de la unitat d'actuació és de 2.745 m2. Limita amb les unitats d'actuació Camp Bernat Tomàs, en SUC, Casa Areny 1 i Ordigal, en SUNC i Orals, en SUBLE. o Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora de Vila. La superfície de la unitat d'actuació és de 2.745 m2. Limita amb les unitats d'actuació Camp Bernat Tomàs, en SUC, Casa Areny 1 i Ordigal, en SUNC i Orals, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1pv2_66ZOhCQfu2ZcwqkQiVW3mUtL8CBi

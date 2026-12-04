@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa al Solà d'Encamp, a la vora del carrer Torrent de la Canadilla. La superfície de la unitat d'actuació és de 6.256 m2. Limita amb les unitats d'actuació Pedral de Dalt, en SUC, Aviar 4, Canadilla i Casa Areny 2, en SUNC i Casa Areny, en SUBLE. Aviar 4 A Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa al Solà d'Encamp, a la vora del carrer Torrent de la Canadilla. La superfície de la unitat d'actuació és de 6.256 m2. Limita amb les unitats d'actuació Pedral de Dalt, en SUC, Aviar 4, Canadilla i Casa Areny 2, en SUNC i Casa Areny, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1mFU3lEVZ11NNc-krh8WG6ysjs6MyQQTN

@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a l'obac d'Encamp, sobre la desviació d'Encamp. La superfície de la unitat d'actuació és de 42.091 m2. Limita amb les unitats d'actuació Torrents de l'Obac 1 i Calcinera 2, en SUC i Escarpiders i Prats de l'Obac 1, en SUBLE. LE orrents de l'Obac 2 2 ZB2-ZBGA BLE Torrents de l'Obac 4 ZB2-ZB6A Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a l'obac d'Encamp, sobre la desviació d'Encamp. La superfície de la unitat d'actuació és de 42.091 m2. Limita amb les unitats d'actuació Torrents de l'Obac 1 i Calcinera 2, en SUC i Escarpiders i Prats de l'Obac 1, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1tiepKkgsnNv4KUsRcq-ovhsrAApHMI6t

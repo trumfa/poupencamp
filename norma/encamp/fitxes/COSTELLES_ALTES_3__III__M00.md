@@ -40,7 +40,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora de la carretera general (avinguda Joan Martí) i de la Zona esportiva de Prada de Moles. La superfície de la unitat d'actuació és de 1.513 m2. Limita amb les unitats d'actuació Costelles Altes 2 i Prada de Moles Alta, en SUC i Costelles Baixes, en SUCc. Fai ss a Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora de la carretera general (avinguda Joan Martí) i de la Zona esportiva de Prada de Moles. La superfície de la unitat d'actuació és de 1.513 m2. Limita amb les unitats d'actuació Costelles Altes 2 i Prada de Moles Alta, en SUC i Costelles Baixes, en SUCc. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1pYStSz5WolA1P08z5pfH2K8s_AR-vTok

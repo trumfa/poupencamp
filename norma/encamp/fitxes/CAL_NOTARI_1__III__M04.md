@@ -26,7 +26,7 @@ alçada reguladora del pla de façana màxima (ARPFM) de l'edificació: 13,00; a
 
 ## ordenacio
 
-L'edificabilitat màxima privada de la unitat d'actuació és de 2.198,83 m7. Subzona 1 (Clau 1) L'alçada reguladora del pla de façana màxima (ARPFM) de l'edificació és de 13,00 m, l'alçada reguladora màxima (ARM) de l'edificació fins a carener és de 14,00 m. En cap cas, l'edificació pot sobrepassar l'alçada màxima (AM) de l'edifici de 20,00 m, presos des del nivell més baix de la intersecció de les façanes amb el terreny.
+L'edificabilitat màxima privada de la unitat d'actuació és de 2.198,83 m2. Subzona 1 (Clau 1) L'alçada reguladora del pla de façana màxima (ARPFM) de l'edificació és de 13,00 m, l'alçada reguladora màxima (ARM) de l'edificació fins a carener és de 14,00 m. En cap cas, l'edificació pot sobrepassar l'alçada màxima (AM) de l'edifici de 20,00 m, presos des del nivell més baix de la intersecció de les façanes amb el terreny.
 
 
 ## Règim d'usos

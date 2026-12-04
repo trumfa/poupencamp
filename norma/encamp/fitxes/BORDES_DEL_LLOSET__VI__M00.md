@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora de la carretera general, a la sortida cap a Canillo. La superfície de la unitat d'actuació és de 23.208 m7. Limita amb les unitats d'actuació Garganta 1, en SUCc i Lloset 2 i Oratori de Dalt, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora de la carretera general, a la sortida cap a Canillo. La superfície de la unitat d'actuació és de 23.208 m2. Limita amb les unitats d'actuació Garganta 1, en SUCc i Lloset 2 i Oratori de Dalt, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1j0URR8Z0ue8n2Z3hAzKXCswYcMlqEgYh

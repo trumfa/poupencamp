@@ -40,7 +40,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a l'obac d'Encamp. La superfície de la unitat d'actuació és de 18.535 m7. Limita amb les unitats d'actuació Traveneres, en SUC, Llisa Alta i Llisa Baixa, en SUCc, Calcinera 1, Mirador de Baix, Mirador del Mig 1 i Mirador del Mig 2, en SUNC i Coma llarga i Planamondou 1, en SUBLE. vallers del Mi — Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a l'obac d'Encamp. La superfície de la unitat d'actuació és de 18.535 m2. Limita amb les unitats d'actuació Traveneres, en SUC, Llisa Alta i Llisa Baixa, en SUCc, Calcinera 1, Mirador de Baix, Mirador del Mig 1 i Mirador del Mig 2, en SUNC i Coma llarga i Planamondou 1, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 15jswzKBvOh0YmoKJOF2Gi6M7qnZNgp8I

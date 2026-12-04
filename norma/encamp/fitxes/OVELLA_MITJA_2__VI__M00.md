@@ -36,7 +36,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora del riu de l'Ovella. La superfície de la unitat d'actuació és de 1.355 m:. Limita amb SNUBLE. CN Ra ja1 — Ovella Mitic RE SUNÇ a Ovella Baixa se SUNC ZR2 Grau de la Molina BL Ç la Alts RR A SUBLI ZR2 EE si Qvella ya 3 CTRA 1 RR a ar SON RAL E Re RR SNEB Gvelta. Nieep Ra RR XY Dve falg aixa Re SA) 18 RS LPL Parts Pa RRI a MA ES re UR Ra LORRS DS Da a) NO NIC RD RR LL: CG ED RR EI, SUN : A a LRRIN RR a RD Y 3 Grau de la MolimMg CEA) VERS SR LI RE RR IN de Ò Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora del riu de l'Ovella. La superfície de la unitat d'actuació és de 1.355 m:. Limita amb SNUBLE. CN Ra ja1 — Ovella Mitic RE SUNÇ a Ovella Baixa se SUNC ZR2 Grau de la Molina BL Ç la Alts RR A SUBLI ZR2 EE si Qvella ya 3 CTRA 1 RR a ar SON RAL E Re RR SNEB Gvelta. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 19A2uP79fgVGDp7PIzsFsOe0g0YdnmNB1

@@ -35,12 +35,12 @@ Usos: per a aquesta unitat d'actuació es permeten els usos establerts a la subz
 
 ## gestio
 
-Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel lació dels contractes de cens emfitèutic.
+Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel·lació dels contractes de cens emfitèutic.
 
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa entre el carrer de les Abelletes, el carrer Pere d'Urg i el carrer Major. La superfície de la unitat d'actuació és de 1.929 m7. Limita amb la unitat d'actuació Pas de la Casa 1, en SUC. Veure plànols de classificació i ordenació.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa entre el carrer de les Abelletes, el carrer Pere d'Urg i el carrer Major. La superfície de la unitat d'actuació és de 1.929 m2. Limita amb la unitat d'actuació Pas de la Casa 1, en SUC. Veure plànols de classificació i ordenació.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1zk8vHzNnQ5yN-IaQfnPF9xup65YOQUxv

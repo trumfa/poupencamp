@@ -36,7 +36,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a l'obac d'Encamp, a la vora de la carrer de la Plana. La superfície de la unitat d'actuació és de 3.013 m7. Limita amb les unitats d'actuació Rita Alta i Rita Mitja, en SUC i Dragó Baix 2, Plana Baixa, Plana Mitja 1 i Rita Baixa, en SUNC. CCS INT RS 1, RPC AA D n M t AA AA A ACC CSS ACS OS OS ASS AS ASC j PS OS PE) a aRRÇ OS RSS SS ARA Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a l'obac d'Encamp, a la vora de la carrer de la Plana. La superfície de la unitat d'actuació és de 3.013 m2. Limita amb les unitats d'actuació Rita Alta i Rita Mitja, en SUC i Dragó Baix 2, Plana Baixa, Plana Mitja 1 i Rita Baixa, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1g1sZHcgkLwiq5FGYq3muz4pcyANt5u3R

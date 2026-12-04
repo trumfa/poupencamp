@@ -40,7 +40,7 @@ Gestió directa condicionada pel respecte de l'eixample de la Desviació d'Encam
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora de l'inici Sud de la desviació d'Encamp i de la Zona esportiva de Prada de Moles. La superfície de la unitat d'actuació és de 31.440 m2. Limita amb les unitats d'actuació Costelles Altes 1, 2 i 3, Prada de Moles Alta, Riu Blanc Alt, Tribala 1 i 2i Vena 2, en SUC i Pui d'Encamp 2 i Prat de l'Obac 1, en SUBLE. —— ZMA RES aa A los, — Es UBLE —Pui iec— 2 — Torrents de l'Obac 4 ZB4-ZB6A ZB2-ZB6A Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora de l'inici Sud de la desviació d'Encamp i de la Zona esportiva de Prada de Moles. La superfície de la unitat d'actuació és de 31.440 m2. Limita amb les unitats d'actuació Costelles Altes 1, 2 i 3, Prada de Moles Alta, Riu Blanc Alt, Tribala 1 i 2i Vena 2, en SUC i Pui d'Encamp 2 i Prat de l'Obac 1, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1xYJD4a7UWHrOYxDJfZuKUfQcKi_s89Dp
