@@ -671,7 +671,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **5.** Els límits de potència fixats en el quadre anterior tant pel total de la instal·lació com per la potencia individual de cada motor podran ser superats en aquells casos en què, a judici dels serveis tècnics comunals i amb la conformitat del Ministeri de Medi Ambient, el grau de molèstia, nocivitat o perillositat no superi la categoria en l’emplaçament proposat. Per la posta en marxa precisarà una certificació del tècnic responsable de la instal·lació acreditativa de què la mateixa s’ha realitzat completament ajustada al projecte autoritzat.
 
-![Figura de la pàgina 50](../figures/p050-1.webp)
+![Límits de potència i de soroll de les activitats, per categoria](../figures/p050-1.webp)
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 49*
 
@@ -855,7 +855,7 @@ Les estacions de servei podran ubicar-se d’acord amb la normativa específica 
 
 **4.** Tant per la naturalesa de l'activitat en qüestió com per les característiques dels locals que les acullen s'exigirà en tots els expedients un projecte d'aïllament acústic.
 
-**5.** Les sol·licituds de llicència d'obertura, ampliació o modificació important de l'activitat (bar, bar- restaurant, croissanteria o similars) hauran de posar de manifest el valor de l'aïllament acústic mesurat "in situ", que es fiscalitzarà per l'Administració o aquell organisme delegat per ella, i que en cap cas serà inferior a 40 dB.
+**5.** Les sol·licituds de llicència d'obertura, ampliació o modificació important de l'activitat (bar, bar-restaurant, croissanteria o similars) hauran de posar de manifest el valor de l'aïllament acústic mesurat "in situ", que es fiscalitzarà per l'Administració o aquell organisme delegat per ella, i que en cap cas serà inferior a 40 dB.
 
 **6.** El nivell sonor màxim admissible variarà d'acord sigui mesurat durant l'horari diürn o bé en el nocturn.
 
@@ -890,7 +890,7 @@ Les estacions de servei podran ubicar-se d’acord amb la normativa específica 
 
 **6.** El Comú, en atenció a les peculiaritats del local i guardant sempre la proporcionalitat deguda, podrà exigir als peticionaris, amb caràcter previ a l'autorització de l'activitat, la redacció i la tramitació d'un Pla especial que ordeni l'estacionament a la zona i els accessos a l'aparcament.
 
-![Figura de la pàgina 57](../figures/p057-1.webp)
+![Quadre de limitació de soroll en decibels](../figures/p057-1.webp)
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 57*
 
@@ -1302,7 +1302,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **4.** Amb caràcter general, tot allò que no estigui específicament regulat en les presents normes, i les modificacions de terreny per a l’ús agrícola o de pastura s’ajustaran a les disposicions de l’article 11 RC.
 
-![Figura de la pàgina 80](../figures/p080-1.webp)
+![Modificacions del terreny natural (figures 1 a 4)](../figures/p080-1.webp)
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 79*
 
@@ -1335,7 +1335,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **1.** L’alçada reguladora és la distància, mesurada en sentit vertical, des del punt d’origen d’aplicació fins arribar a la línia d’arrencada de la coberta d’un edifici. El punt d’origen per a mesurar l’alçada es prendrà a partir dels criteris establerts en les figures d’aquest mateix Article.
 
-**2.** Les alçades reguladores i l’alçada màxima del carener en tots els sistemes d’ordenació, en funció del nombre màxim de plantes i de l’espai sotacoberta (ESC) atendran al següent quadre:
+**2.** Les alçades reguladores i l’alçada màxima del carener en tots els sistemes d’ordenació, en funció del nombre màxim de plantes i de l’espai sotacoberta (ESC) atendran al següent quadre: PB+ESC, alçada reguladora de 5,50 m i alçada màxima del carener de 7,00 m; PB+1PP+ESC, alçada reguladora de 9,20 m i alçada màxima del carener de 11,50 m; PB+2PP+ESC, alçada reguladora de 11,45 m i alçada màxima del carener de 13,75 m; PB+3PP+ESC, alçada reguladora de 14,70 m i alçada màxima del carener de 17,00 m.
 
 **3.** La determinació del punt d’origen d’aplicació de les alçades reguladores s’efectua en relació a dos conceptes bàsics: les rasants dels carrers i el terreny natural. En cada cas l’alçada reguladora serà la més restrictiva de les resultants d’aplicar els dos conceptes anomenats.
 
@@ -1345,7 +1345,9 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **b)** En relació al terreny natural (secció perpendicular al carrer): Els punts d’origen de l’aplicació de l’alçada reguladora venen definits per: • El punt d'intersecció entre la profunditat de l’edifici i el terreny natural i, • El punt d'intersecció entre la meitat de la profunditat de l’edifici i el terreny natural.
 
-**5.** En funció d’aquests dos conceptes, per habitatges unifamiliars, aparellats (amb mitgera comuna) o edificis plurifamiliars amb un sòl bloc, les alçades reguladores es prendran: Nombre de plantes Alçada reguladora Alçada màxima carener PB+ESC PB+1PP+ESC PB+2PP+ESC PB+3PP+ESC 5,50 m 9,20 m 11,45 m 14,70 m 7,00 m 11,50 m 13,75 m 17,00 m a) En relació a les rasants del carrer (front de façana): • Els punts d’origen de l’aplicació de l’alçada reguladora venen definits pel punt d’intersecció entre el punt més baix del front de façana i la rasant del carrer.
+**5.** En funció d’aquests dos conceptes, per habitatges unifamiliars, aparellats (amb mitgera comuna) o edificis plurifamiliars amb un sòl bloc, les alçades reguladores es prendran:
+
+**a)** En relació a les rasants del carrer (front de façana): • Els punts d’origen de l’aplicació de l’alçada reguladora venen definits pel punt d’intersecció entre el punt més baix del front de façana i la rasant del carrer.
 
 **b)** En relació al terreny natural (secció perpendicular al carrer): Els punts d’origen de l’aplicació de l’alçada reguladora venen definits per: • El punt d'intersecció entre la profunditat de l’edifici i el terreny natural i, • El punt d'intersecció entre la meitat de la profunditat de l’edifici i el terreny natural.
 
@@ -1357,11 +1359,13 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **9.** En el cas d’autoritzacions en règim d’obres i actuacions provisionals, el punt d’origen d’aplicació de l’alçada reguladora s’efectua en el punt més desfavorable de l’intersecció de la construcció amb el terreny natural.
 
-![Figura de la pàgina 84](../figures/p084-1.webp)
+![Alçades reguladores: façana i planta (figures 5 i 6)](../figures/p084-1.webp)
 
-![Figura de la pàgina 85](../figures/p085-1.webp)
+![Alçades reguladores: façana i planta (figures 7 i 8)](../figures/p085-1.webp)
 
-![Figura de la pàgina 86](../figures/p086-1.webp)
+![Alçades reguladores en terreny descendent i ascendent (figures 9 a 12)](../figures/p086-1.webp)
+
+![Alçades reguladores en terreny ascendent (figures 13 i 14)](../figures/p087-1.webp)
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 82*
 
@@ -1375,8 +1379,6 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 **3.** Constitueix el pati d’illa la part d’aquesta que no queda ocupada pels fronts edificables en vàries plantes. El pati pot ser tancat o obert, segons que el front edificable en vàries plantes s’estengui o no a tot el seu perímetre. En cas d’illes que no tinguin carrers en tot el seu perímetre, una ordinació comunal fixarà amb claredat els límits de l’illa i, mitjançant la fondària edificable, les parts d’aquesta que corresponen al front edificable i al pati d’illa.
 
 **4.** S’admetran construccions en el pati d’illa, en els llocs que així s’expliciti en els plànols normatius, a resguard de disposicions en contra en la regulació detallada de cada zona, en planta baixa, semisoterranis i/o soterranis, unides a la resta d’aquestes plantes situades dins la profunditat edificable. No podran sobrepassar l’alçada de la primera planta per sobre de la considerada com a soterrani de la resta de l’edifici, la seva coberta haurà de ser tractada com a terrat transitable, i en cap cas podran destinar-se a usos residencials.
-
-![Figura de la pàgina 87](../figures/p087-1.webp)
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 87*
 
@@ -1399,7 +1401,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **6.** En cas d’edificacions que no es portin a terme simultàniament, cal establir de forma vinculant, mitjançant escriptura de constitució de servitud recíproca de mancomunitat de patis, el compromís de la propietat de la parcel·la que s’hagi d’edificar amb posterioritat de disposar un pati de parcel·la de les dimensions necessàries en continuïtat amb el que disposa l’edifici que es construeix primer.
 
-![Figura de la pàgina 88](../figures/p088-1.webp)
+![Dimensions mínimes dels patis de parcel·la](../figures/p088-1.webp)
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 88*
 
@@ -1732,7 +1734,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **b)** En els terrenys indicats en el plànol d’ordenació O.4, les edificacions s’hauran de separar 3 metres de la carretera General 2 en planta baixa, podent sobrevolar aquest espai 1 metre a partir de planta primera. Les plantes soterrànies podran ocupar la totalitat de la parcel·la.
 
-**c)** Les parcel·les veïnes a construccions existents amb mitgeres al descobert, podran construir- se en ordenació entre mitgeres sense necessitat de respectar les separacions del règim general.
+**c)** Les parcel·les veïnes a construccions existents amb mitgeres al descobert, podran construir-se en ordenació entre mitgeres sense necessitat de respectar les separacions del règim general.
 
 **d)** La distància mínima de l’edificació als límits laterals de la parcel·la es fixa en tres (3) metres. La superfície d'aquestes franges, es pot destinar a jardí i a instal·lacions d'esbarjo i lleure no cobertes. En cap cas la distancia entre dos edificis contigus no serà inferior a 6 metres.
 
@@ -1858,7 +1860,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **c)** Càmping d) Restauració e) Oficines f) Educatiu g) Cultural h) Social i) Esportiu j) Aparcament k) Rural: Agrícola, Ramader i Forestal
 
-![Figura de la pàgina 108](../figures/p108-1.webp)
+![Planta d'accés a l'edificació en terreny descendent (figures 15 i 16)](../figures/p108-1.webp)
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 107*
 
@@ -2167,7 +2169,7 @@ Són actuacions permeses en sòls forestals, agrícoles i ramaders, sense necess
 <a id="art-163"></a>
 #### Article 163. Definició
 
-Aquesta zona s'estableix per ser suport de masses arbòries, que es preserven per tal d'assegurar- ne el manteniment en superfície i qualitat de tal forma que conservin llurs funcions ecològiques, protectores, productores i de creació del paisatge.
+Aquesta zona s'estableix per ser suport de masses arbòries, que es preserven per tal d'assegurar-ne el manteniment en superfície i qualitat de tal forma que conservin llurs funcions ecològiques, protectores, productores i de creació del paisatge.
 
 *Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 124*
 
@@ -2253,7 +2255,7 @@ La zona d’activitats esportivorecreatives correspon als sòls no urbanitzables
 
 **1.** El Pla recull la disposició dels elements que hi ha actualment en aquestes zones i els usos que s’hi donen. En els casos que es pretenguin ampliacions d’aquests espais, i noves edificacions i instal·lacions de rellevància, el concessionari redactarà un projecte que justifiqui la necessitat de les mateixes i quina és l’ordenació urbanística més adecuada per garantir la seva integració en el medi natural i la minoració dels impactes.
 
-**2.** En aquesta zona podran realitzar-se obres de nova planta i de rehabilitació per millora de les infrastructures i els equipaments tècnics i d'usos de restauració, d'oficines, sanitari- assistencials, esportius, recreatius, turístics i d'aparcament.
+**2.** En aquesta zona podran realitzar-se obres de nova planta i de rehabilitació per millora de les infrastructures i els equipaments tècnics i d'usos de restauració, d'oficines, sanitari-assistencials, esportius, recreatius, turístics i d'aparcament.
 
 **3.** No seran admeses les construccions destinades als usos residencials, d'allotjament i comercials.
 

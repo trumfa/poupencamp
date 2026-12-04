@@ -88,3 +88,29 @@ while i + 2 < len(toks) + 1 and i < len(toks):
     i += 3
 desa('equivalents', ['nom_2024', 'ua', 'id_ua', 'clau_2024', 'eur_m2_sostre', 'decret', 'bopa_num', 'bopa_data'], E)
 print('equivalents sense fitxa vigent:', sorted({e['nom_2024'] for e in E if not e['id_ua']}))
+
+# ------------------------------------------------------------------ ordinacions de definició volumètrica (art. 107-108)
+# Una per projecte: s'hi guarda què s'autoritza i on, sense els noms dels promotors ni dels tècnics.
+DV = [
+    dict(id='DV-2023', ua='SUC A-ALDOSA', parceles='', lloc="Carretera de l'Aldosa núm. 30, l'Aldosa", zona='casc antic',
+         projecte="Reforma i ampliació d'un cobert i modificació del terreny, en part d'una parcel·la", edicte='12-9-2023',
+         bopa_num='111', bopa_data='20 de setembre del 2023', url=drive('1JrrSixCW_NfE-_A1AyoZnP26TISAWBix')),
+    dict(id='DV-2024a', ua='SUC M-MERITXELL', parceles='', lloc='Carretera de Meritxell núm. 31, Meritxell', zona='casc antic',
+         projecte="Reforma i ampliació d'un xalet", edicte='7-3-2024',
+         bopa_num='33', bopa_data='13 de març del 2024', url=drive('1F4mp5949com9KwzfObAX6qbyTkaGjapU')),
+    dict(id='DV-2024b', ua='SUC T-TARTER', parceles='1P00006 1P00005', lloc='El Tarter', zona='casc antic',
+         projecte='Connexió de dos edificis existents', edicte='28-6-2024',
+         bopa_num='76', bopa_data='3 de juliol del 2024', url=drive('1n_OcrShVgj4eVeS-Ct3CSMudMCwqz3Q3')),
+    dict(id='DV-2024c', ua='SUC C1.1-CANILLO', parceles='1P00514 1P00513', lloc='Canillo', zona='casc antic (clau 1)',
+         projecte="Reforma i ampliació d'una casa i d'una era", edicte='14-10-2024',
+         bopa_num='112', bopa_data='16 d\'octubre del 2024', url=drive('1AMSx7RysC9oLQzBZ3tKoiz20ejzlhJ4J')),
+    dict(id='DV-2025a', ua='SUC T12-PP', parceles='1P03052 1P01243', lloc='Carretera General 2, tram del Tarter', zona='',
+         projecte="Edifici plurifamiliar d'habitatges i locals comercials", edicte='30-6-2025',
+         bopa_num='80', bopa_data='2 de juliol del 2025', url=drive('1R7db0FB7oBjS2fLHwQs39jsiFL2LGFWL')),
+    dict(id='DV-2025b', ua='SUC P-PRATS', parceles='1P01362', lloc='Camí Ral núm. 6, Prats', zona='',
+         projecte='Conjunt d\'habitatges: un edifici plurifamiliar i sis habitatges adossats, amb aparcaments i trasters', edicte='24-9-2025',
+         bopa_num='111', bopa_data="1 d'octubre del 2025", url=drive('1VUeMcRIyOIDN790wYgWQvne9NF8f-nw2')),
+]
+for d in DV:
+    d['id_ua'] = ID[d['ua']]
+desa('definicio_volumetrica', ['id', 'ua', 'id_ua', 'parceles', 'lloc', 'zona', 'projecte', 'edicte', 'bopa_num', 'bopa_data', 'url'], DV)

@@ -2,46 +2,55 @@
  {
   "pagina": 50,
   "fitxer": "p050-1.webp",
-  "article": 83
+  "article": 83,
+  "titol": "Límits de potència i de soroll de les activitats, per categoria"
  },
  {
   "pagina": 57,
   "fitxer": "p057-1.webp",
-  "article": 98
+  "article": 98,
+  "titol": "Quadre de limitació de soroll en decibels"
  },
  {
   "pagina": 80,
   "fitxer": "p080-1.webp",
-  "article": 110
+  "article": 110,
+  "titol": "Modificacions del terreny natural (figures 1 a 4)"
  },
  {
   "pagina": 84,
   "fitxer": "p084-1.webp",
-  "article": 113
+  "article": 113,
+  "titol": "Alçades reguladores: façana i planta (figures 5 i 6)"
  },
  {
   "pagina": 85,
   "fitxer": "p085-1.webp",
-  "article": 113
+  "article": 113,
+  "titol": "Alçades reguladores: façana i planta (figures 7 i 8)"
  },
  {
   "pagina": 86,
   "fitxer": "p086-1.webp",
-  "article": 113
+  "article": 113,
+  "titol": "Alçades reguladores en terreny descendent i ascendent (figures 9 a 12)"
  },
  {
   "pagina": 87,
   "fitxer": "p087-1.webp",
-  "article": 114
+  "article": 113,
+  "titol": "Alçades reguladores en terreny ascendent (figures 13 i 14)"
  },
  {
   "pagina": 88,
   "fitxer": "p088-1.webp",
-  "article": 115
+  "article": 115,
+  "titol": "Dimensions mínimes dels patis de parcel·la"
  },
  {
   "pagina": 108,
   "fitxer": "p108-1.webp",
-  "article": 144
+  "article": 144,
+  "titol": "Planta d'accés a l'edificació en terreny descendent (figures 15 i 16)"
  }
 ]

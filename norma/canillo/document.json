@@ -37,12 +37,15 @@
     "articles": "articles.json",
     "claus": "claus.json (escrit a mà a partir dels articles de zona)",
     "fitxes": "fitxes.json",
-    "planols": "data/canillo/ (recintes.geojson, georef.json, perimetres-manuals.json, encaix.json); imatges a static/canillo/planols/"
+    "planols": "data/canillo/ (recintes.geojson, georef.json, perimetres-manuals.json, encaix.json); imatges a static/canillo/planols/",
+    "taules": "taules/ (plans_parcials, gestio, equivalents, definicio_volumetrica)"
   },
   "guions": {
     "articles": "scripts/canillo/normes.py",
     "fitxes": "scripts/canillo/fitxes.py",
-    "actius": "scripts/canillo/actius.py"
+    "actius": "scripts/canillo/actius.py",
+    "figures": "genera.py --figures canillo i després scripts/canillo/figures.py (taules, articles i títols)",
+    "gestio": "scripts/canillo/gestio.py (taules/: plans parcials, gestió, equivalents, definició volumètrica)"
   },
   "estat_tramit": [
     {

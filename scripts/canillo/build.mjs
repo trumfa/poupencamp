@@ -61,6 +61,7 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   // plans parcials, reparcel·lacions, convenis i equivalents de la cessió (norma/canillo/taules/, scripts/canillo/gestio.py)
   const taula = async n => { const f = join(ARREL, 'norma', 'canillo', 'taules', n + '.json'); return existsSync(f) ? JSON.parse(await readFile(f, 'utf8')).files : []; };
   const perUA = rows => rows.reduce((m, r) => { if (r.id_ua) (m[r.id_ua] ||= []).push(r); return m; }, {});
+  const DVS = await taula('definicio_volumetrica'), DVUA = perUA(DVS);
   const PPS = perUA(await taula('plans_parcials')), GEST = perUA(await taula('gestio')), EQUIV = perUA(await taula('equivalents'));
   // l'ordinació de la clau 7 (construccions provisionals en sòl urbanitzable), norma/canillo/ordinacio-clau-7/
   const D7 = join(ARREL, 'norma', 'canillo', 'ordinacio-clau-7');
@@ -151,6 +152,9 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
     for (const g of GEST[f.id] || [])
       pr.push({ b: 'B7', o: 10, et: g.tipus[0].toUpperCase() + g.tipus.slice(1), aj: '', nk: null, c: '', niv: 'fitxa',
         pl: `${g.que} ${/conveni/.test(g.tipus) ? `Edicte d'informació pública del ${g.decret}` : `Aprovada pel decret del ${g.decret}`} (BOPA núm. ${g.bopa_num}, ${g.bopa_data}). ${g.obligacions || ''}`.trim() });
+    const dv = DVUA[f.id] || [];
+    if (dv.length) pr.push({ b: 'B4', o: 8, et: 'Definició volumètrica aprovada', aj: "Ordinació del Comú que fixa el volum d'un projecte concret, en lloc dels paràmetres generals de la clau.", nk: null, c: '', niv: 'fitxa', art: 'Article 108',
+      pl: dv.map(d => `${d.projecte}${d.lloc ? ` (${d.lloc}${d.parceles ? ', parcel·les ' + d.parceles.split(' ').join(' i ') : ''})` : ''}: edicte del ${d.edicte}, BOPA núm. ${d.bopa_num} (${d.bopa_data}).`).join(' ') });
     const eq = EQUIV[f.id] || [];
     if (eq.length) pr.push({ b: 'B7', o: 11, et: 'Equivalent econòmic de la cessió', aj: "Quan el Comú accepta que la cessió es pagui en diners en lloc de terreny, aquest és el preu per m² de sostre.", nk: null, c: '', niv: 'fitxa', art: 'Article 124',
       pl: (eq.some(e => e.nom_2024 !== f.nom) ? `Al decret hi surt com a «${[...new Set(eq.map(e => e.nom_2024))].join('», «')}». ` : '')
@@ -212,12 +216,17 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   // capes: el cadastre del plànol O.7 (parcel·les i codis) i el cercador
   const FONT_CAD = "POUPC, plànol O.7: cadastre a 13/09/2020";
   const CAPES = [
-    { i: 'parcelles', n: 'Parcel·les (plànol O.7 del POUPC)', c: '#8C6A4F', o: 20, m: 2, p: false, k: true, e: false, cerca: ['codi'] },
+    { i: 'parcelles', n: 'Parcel·les (plànol O.7 del POUPC, setembre del 2020)', c: '#8C6A4F', o: 20, m: 2, p: false, k: true, e: false, cerca: ['codi'] },
     { i: 'codis', n: 'Codis cadastrals', c: '#3B3F45', o: 30, m: 30, p: true, k: false, e: true, a: ['parcelles'] },
   ];
   const capes = [], cerca = [];
   for (const c of CAPES) {
     const g = corregeixGeoJSON(JSON.parse(await readFile(D_(`cadastre/${c.i}.geojson`), 'utf8')), camp);
+    // les parcel·les amb una ordinació de definició volumètrica ho diuen a la finestra
+    if (c.i === 'parcelles') for (const ft of g.features) {
+      const d = DVS.find(d => (d.parceles || '').split(' ').includes(ft.properties.codi));
+      if (d) ft.properties['definició volumètrica'] = `${d.projecte.split(':')[0]}. Edicte del ${d.edicte} (BOPA núm. ${d.bopa_num})`;
+    }
     const cos = JSON.stringify(formesDeGeoJSON(g, o, c.i));
     await writeFile(join(OUT, 'capes', `${c.i}.json`), cos);
     capes.push({ i: c.i, n: c.n, c: c.c, o: c.o, p: c.p, m: c.m, a: c.a || [], k: c.k, f: FONT_CAD, e: c.e, u: `capes/${c.i}.json?v=${v8(cos)}` });

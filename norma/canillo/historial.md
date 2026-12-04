@@ -2,6 +2,18 @@
 
 Una entrada per modificació, de la més nova a la més antiga. Vegeu `../INSTRUCCIONS.md` (procediment B).
 
+## 2026-12-04 · Definicions volumètriques, figures i normes
+- **Ordinacions de definició volumètrica** (art. 107-108): les 6 publicades del 2023 al 2025 (BOPA núm. 111/2023,
+  33/2024, 76/2024, 112/2024, 80/2025 i 111/2025), a `taules/definicio_volumetrica.json`, amb la unitat i les parcel·les,
+  sense noms de promotors ni de tècnics. A la web: apartat a la unitat i dada a la finestra de la parcel·la.
+- **Figures** (`scripts/canillo/figures.py`): les taules de les pàgines 50 (art. 83) i 88 (art. 115) es retallen
+  sense la resta de la pàgina; les figures 13 i 14 passen a l'article 113; totes porten títol.
+- **Normes** (`scripts/canillo/normes.py`):
+  - els guions de final de línia («bar-restaurant», «construir-se», «assegurar-ne», «sanitari-assistencials») ja no
+    deixen un espai;
+  - el quadre d'alçades de l'article 113 passa a l'apartat 2 (abans sortia barrejat al final de l'apartat 5).
+- **Parcel·lari:** la capa de parcel·les diu que és el plànol O.7 del setembre del 2020.
+
 ## 2026-12-04 · Ordinació de la clau 7 i gestió
 - **Ordinació del 26-3-2026** de les construccions provisionals en sòl urbanitzable amb clau 7 (BOPA núm. 33 de
   l'1-4-2026), que substitueix la del 14-10-2024 (BOPA núm. 112) i la seva modificació del 17-4-2025:
