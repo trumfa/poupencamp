@@ -70,19 +70,24 @@ SUBST = [
     ('O.10', 'M03', '2019-08-19', 'm3a7.pdf', "III modificació, annex 7: edificacions fora d'ordenació (UA-SUC-1.3, 1.5, 1.13 i 1.15; "
                                                "Hortalets de Ribot 6 i 8). El full nou està redibuixat sencer: la comparació automàtica no "
                                                "aïlla els canvis i cal revisar-lo a mà.", 'pendent de revisió manual'),
+    ('O.5', 'M07', '2022-06-08', 'm7a1.pdf', "VII modificació, annex 1: sistema viari (alineacions). La CTU en va excloure el cul de sac "
+                                              "de la Plana i el de Sacalma, les escales del Falgueró i del carrer Peces Caldes i l'avinguda "
+                                              "de les Escoles: on el full ho dibuixi, no és vigent.", 'revisat'),
+    ('O.12', 'M07', '2022-06-08', 'm7a2.pdf', 'VII modificació, annex 2: plànol resum.', 'revisat'),
+    ('O.10', 'M07', '2022-06-08', 'm7a3.pdf', "VII modificació, annex 3: l'avinguda del Pessebre 1 i 1b passen a fora d'ordenació.", 'revisat'),
 ]
 PENDENTS = {
-    'O.5': ["VII modificació (decret del 8-6-2022): sistema viari. Falta l'annex amb el plànol."],
-    'O.12': ["VII modificació (decret del 8-6-2022): plànol resum. Falta l'annex amb el plànol."],
-    'O.10': ["VII modificació (decret del 8-6-2022): avinguda del Pessebre 1 i 1b passen a fora d'ordenació. Falta l'annex amb el plànol."],
-    'O4.c': ["II modificació (acord del 4-2-2019): l'Hotel Panorama i el seu terreny passen a la clau 5a. La II no publica plànol: "
-             "cal comprovar si el full de la III modificació ja ho recull."],
+    'O4.c': ["II modificació (acord del 4-2-2019): l'Hotel Panorama (carrer de l'Obac 64) i el seu terreny passen a la clau 5a. "
+             "La II no publica plànol. Al full O4.c (2018 i III) la parcel·la del costat del PA-06, a la carretera de l'Obac, ja "
+             "és 5a: sembla recollit, però la ubicació s'ha deduït de la cartografia i convé confirmar-ho."],
 }
-for f in ('O.2', 'O.3', 'O3.2', 'O3.3', 'O.4', 'O.9', 'O.12'):
+for f in ('O.2', 'O.3', 'O3.2', 'O3.3', 'O.4', 'O.9'):
     PENDENTS.setdefault(f, []).append("La III modificació canvia límits d'unitats als fulls O4.a i O4.c però no torna a publicar "
                                       "aquest full: on no coincideixin, val el full O4 modificat.")
-TRAMIT = {f: ["V modificació (acord provisional del 19-8-2019): canvis de límits (PA-06, UA-SUC-1.5, 1.11, Can Diumenge, PA-14). "
-              "No aplicada: falta l'aprovació definitiva."] for f in ('O4.a', 'O4.b', 'O.3', 'O.12')}
+for f in ('O.3', 'O3.1', 'O4.a', 'O4.b', 'O4.c', 'O.12'):
+    PENDENTS.setdefault(f, []).append("La V (2019) i la IX (2024) modifiquen límits d'unitats (PA-06, PA-14 suprimit, UA-SUC-1.3, 1.5, "
+                                      "1.11, Can Diumenge, UA-SUC-1.4 i UA-SUble-28) només amb plànols de fitxa: val la fitxa.")
+TRAMIT = {}
 
 DPI = 60
 
@@ -123,31 +128,29 @@ def webp(arr, fitxer, amplada=2600):
 
 
 per_full = {f[0]: f for f in FULLS}
-subst = {s[0]: s for s in SUBST}
 out = []
 for full, titol, escala, pdf, pag, web in FULLS:
     e = {'full': full, 'titol': titol, 'escala': escala, 'font_2018': {'document': f'Plànols d\'ordenació {re.sub(r"\D", "", pdf)}', 'pagina': pag + 1},
          'vigent': 'REV1', 'historial': []}
-    A = None
-    if full in subst:
-        _, mod, data, annex, nota, revisio = subst[full]
-        A = img(os.path.join(PL, pdf + '.pdf'), pag)
-        B = img(os.path.join(AN, annex), 0)
+    ant_pdf, ant_pag, ant_nom = os.path.join(PL, pdf + '.pdf'), pag, '2018'
+    for _, mod, data, annex, nota, revisio in [x for x in SUBST if x[0] == full]:
+        nou_pdf = os.path.join(AN, annex)
+        A, B = img(ant_pdf, ant_pag), img(nou_pdf, 0)
         Bw, caixes, inl, nm = compara(A, B)
         H, W = A.shape[:2]
         if revisio != 'revisat':
             caixes = []
         zones = [[round(x / W, 3), round(y / H, 3), round(w / W, 3), round(h / H, 3)] for x, y, w, h in caixes]
         e['vigent'] = mod
-        e['historial'].append({'per': mod, 'data': data, 'annex': annex, 'nota': nota, 'revisio': revisio, 'alineacio': f'{inl}/{nm} punts',
-                               'zones_canviades': zones})
-        # revisió: el full nou amb les zones i una làmina abans/després per zona
+        e['historial'].append({'per': mod, 'data': data, 'annex': annex, 'nota': nota, 'revisio': revisio, 'compara_amb': ant_nom,
+                               'alineacio': f'{inl}/{nm} punts', 'zones_canviades': zones})
+        nomr = f'{full}-{mod}'
         vis = (Bw * .85 + 255 * .15).astype(np.uint8)
         for k, (x, y, w, h) in enumerate(caixes, 1):
             cv2.rectangle(vis, (x, y), (x + w, y + h), (220, 0, 0), 3)
             cv2.putText(vis, str(k), (x + 4, y + 28), cv2.FONT_HERSHEY_SIMPLEX, 1, (220, 0, 0), 2)
-        Image.fromarray(vis).save(os.path.join(REV, f'{full}.jpg'), quality=70)
-        A2, B2 = img(os.path.join(PL, pdf + '.pdf'), pag, 150), img(os.path.join(AN, annex), 0, 150)
+        Image.fromarray(vis).save(os.path.join(REV, f'{nomr}.jpg'), quality=70)
+        A2, B2 = img(ant_pdf, ant_pag, 150), img(nou_pdf, 0, 150)
         Bw2, _, _, _ = compara(A2, B2)
         f2 = 150 / DPI
         trossos = []
@@ -156,10 +159,9 @@ for full, titol, escala, pdf, pag, web in FULLS:
             X0, Y0 = max(0, int((x - m) * f2)), max(0, int((y - m) * f2))
             X1, Y1 = min(A2.shape[1], int((x + w + m) * f2)), min(A2.shape[0], int((y + h + m) * f2))
             a, b = A2[Y0:Y1, X0:X1], Bw2[Y0:Y1, X0:X1]
-            sep = np.full((a.shape[0], 12, 3), 255, np.uint8)
-            fila = np.hstack([a, sep, b])
+            fila = np.hstack([a, np.full((a.shape[0], 12, 3), 255, np.uint8), b])
             cap = np.full((34, fila.shape[1], 3), 255, np.uint8)
-            cv2.putText(cap, f'{full} zona {k}: 2018 (esquerra) / {mod} (dreta)', (6, 24), cv2.FONT_HERSHEY_SIMPLEX, .7, (0, 0, 0), 2)
+            cv2.putText(cap, f'{full} zona {k}: {ant_nom} (esquerra) / {mod} (dreta)', (6, 24), cv2.FONT_HERSHEY_SIMPLEX, .7, (0, 0, 0), 2)
             trossos.append(np.vstack([cap, fila]))
         if trossos:
             amp = max(t.shape[1] for t in trossos)
@@ -167,12 +169,11 @@ for full, titol, escala, pdf, pag, web in FULLS:
             lam = Image.fromarray(np.vstack(trossos))
             if lam.width > 2400:
                 lam = lam.resize((2400, round(lam.height * 2400 / lam.width)))
-            lam.save(os.path.join(REV, f'{full}-zones.jpg'), quality=72)
-        if web:
-            webp(img(os.path.join(AN, annex), 0, 110), f'static/escaldes/planols/{full}.webp')
-        print(f'{full}: {mod} · {len(caixes)} zones · alineació {inl}/{nm}')
-    elif web:
-        webp(img(os.path.join(PL, pdf + '.pdf'), pag, 110), f'static/escaldes/planols/{full}.webp')
+            lam.save(os.path.join(REV, f'{nomr}-zones.jpg'), quality=72)
+        print(f'{full}: {mod} (sobre {ant_nom}) · {len(caixes)} zones · alineació {inl}/{nm}')
+        ant_pdf, ant_pag, ant_nom = nou_pdf, 0, mod
+    if web:
+        webp(img(ant_pdf, ant_pag, 110), f'static/escaldes/planols/{full}.webp')
     if web:
         e['imatge'] = f'static/escaldes/planols/{full}.webp'
     if full in PENDENTS:

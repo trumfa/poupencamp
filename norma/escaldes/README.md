@@ -2,20 +2,23 @@
 
 > Generat per `scripts/norma/genera.py` a partir dels JSON d'aquesta carpeta. No s'edita a mà.
 
-**Versió vigent:** Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)  
+**Versió vigent:** Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit  
 **Parròquia:** Escaldes-Engordany
 
 ## Documents d'origen
 
 - **REV1** · Primera revisió del POUPEE: normes urbanístiques (document 04) · BOPA núm. 44, 2018-07-18 · [enllaç](https://drive.google.com/file/d/1Pcasq6VSE2gu9j4KlPnVni5Ll6tlkf67/view)
 - **M01** · I modificació: fitxa UA-SUble-11 Étang Salé · 2019-02-26
-- **M02** · II modificació: fitxes modificades per resolucions de la CTU (UA-SUble-02, 10, 45, UA-SUC-01) · 2019-02-04
+- **M02** · II modificació: fitxes modificades per resolucions de la CTU (UA-SUC-01, UA-SUble-10, UA-SUble-45, UA-SUble-04.2) i clau 5a de l'Hotel Panorama · 2019-02-04
 - **M03** · III modificació: fitxes, articles 18, 24, 119, 121, 127 i 175, plànols O4.a–c i O.10 · 2019-08-19
-- **M04** · IV modificació (acord provisional): article 172 · 2019-08-19
-- **M05** · V modificació (acord provisional): PA-06, PA-14, UA-SUC-1.x, articles 19, 117, 118, 119, 127 i 174 · 2019-08-19
-- **M06** · VI modificació (acord provisional): article 124
+- **M04** · IV modificació: article 172 (amplada dels camins) · BOPA núm. 102, 2019-11-27
+- **M05** · V modificació: PA-06, PA-14 (suprimit), UA-SUC-1.x, articles 19, 117, 118, 119, 127 i 174 · BOPA núm. 102, 2019-11-27
+- **M06** · VI modificació: articles 122, 124, 125 i 128 (zona 4a, adaptació topogràfica) · 2021-01-25
 - **M07** · VII modificació: plànols O.5, O.12 i O.10 (alineacions de vialitat) · 2022-06-08
 - **M08** · VIII modificació: articles 19, 25, 118, 121 i 129; catàleg (Pont de la CG2) · 2023-03-20
+- **M09** · IX modificació: límits de la UA-SUble-28 i de la UA-SUC-1.4 · BOPA núm. 51, 2024-05-02
+- **M10** · X modificació (acord provisional): suspensió de plans parcials, parcel·lacions, urbanitzacions i edificacions de nova planta fins als estudis de capacitat de càrrega (Llei 32/2022) · BOPA núm. 3, 2024-01-09
+- **VAL2023** · Decret del 19-10-2023 sobre els valors unitaris tipus del sòl (valors de cessió per unitat d'actuació) · BOPA núm. 128, 2023-10-25
 
 ## Normes urbanístiques
 

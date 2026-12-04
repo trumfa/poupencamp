@@ -6,7 +6,9 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # UA-SUble-28
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit*
+
+> **Modificada per M09** (2024-04-29): IX modificació (decret del 29-4-2024, BOPA núm. 51): s'ajusta el límit de la unitat als de la propietat per incorporar uns terrenys de l'extrem nord qualificats de vialitat pública, que eren a la UA-SUC-1.4 (plànol de l'annex 1). Canvia: plànol.
 
 - **Nom**: Camí de les Molleres
 - **Classificació (codi)**: SUBLE

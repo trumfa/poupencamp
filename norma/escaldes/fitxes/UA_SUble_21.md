@@ -6,7 +6,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # UA-SUble-21
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit*
 
 > **Modificada per M03** (2019-08-19): Fitxa redactada de nou (annex 1 de la III modificació). Canvia: plànol.
 

@@ -28,3 +28,14 @@ El seguiment detallat de cada modificació (què canvia, estat, documents) és a
   redibuixat sencer: cal revisar-lo a mà.
 - Pendent: annexos de la VII modificació (O.5, O.12 i O.10); comprovar si el full O4.c de la III ja recull la clau 5a de
   l'Hotel Panorama (II modificació); catàleg (VIII).
+
+## 2026-12-04 · Modificacions IV, V, VI, VII (plànols) i IX; X en tràmit
+- **IV i V**: el text de la VIII cita l'aprovació definitiva de la V al BOPA núm. 102 del 27-11-2019. S'apliquen amb el
+  text de l'acord provisional: art. 172 (IV) i art. 19.2, 117 (4.1 i 4.2), 119.4.1, 127.4.3 i 174.3 (V); l'art. 118 ja el
+  recull la VIII. Fitxes: PA-06 i UA-SUC-01 substituïdes, PA-14 suprimit (passa a la UA-SUC-1.3).
+- **VI** (vigent per indicació de l'usuari; BOPA definitiu no localitzat): art. 124 i adaptació topogràfica dels art. 122,
+  124, 125 i 128.
+- **VII**: fulls O.5, O.12 i O.10 substituïts (l'O.10 encadena la III i la VII); comparats amb la versió anterior.
+- **IX** (decret del 29-4-2024): límit de la UA-SUble-28 i de la UA-SUC-1.4 (nota a les fitxes).
+- **X** (acord provisional del 9-1-2024): suspensió de llicències de nova planta i de planejament derivat fins als
+  estudis de capacitat de càrrega: avís general (`document.json`, `estat_tramit`).

@@ -40,10 +40,8 @@
    "historial": [],
    "imatge": "static/escaldes/planols/O.3.webp",
    "pendent": [
-    "La III modificació canvia límits d'unitats als fulls O4.a i O4.c però no torna a publicar aquest full: on no coincideixin, val el full O4 modificat."
-   ],
-   "en_tramit": [
-    "V modificació (acord provisional del 19-8-2019): canvis de límits (PA-06, UA-SUC-1.5, 1.11, Can Diumenge, PA-14). No aplicada: falta l'aprovació definitiva."
+    "La III modificació canvia límits d'unitats als fulls O4.a i O4.c però no torna a publicar aquest full: on no coincideixin, val el full O4 modificat.",
+    "La V (2019) i la IX (2024) modifiquen límits d'unitats (PA-06, PA-14 suprimit, UA-SUC-1.3, 1.5, 1.11, Can Diumenge, UA-SUC-1.4 i UA-SUble-28) només amb plànols de fitxa: val la fitxa."
    ]
   },
   {
@@ -56,7 +54,10 @@
    },
    "vigent": "REV1",
    "historial": [],
-   "imatge": "static/escaldes/planols/O3.1.webp"
+   "imatge": "static/escaldes/planols/O3.1.webp",
+   "pendent": [
+    "La V (2019) i la IX (2024) modifiquen límits d'unitats (PA-06, PA-14 suprimit, UA-SUC-1.3, 1.5, 1.11, Can Diumenge, UA-SUC-1.4 i UA-SUble-28) només amb plànols de fitxa: val la fitxa."
+   ]
   },
   {
    "full": "O3.2",
@@ -119,6 +120,7 @@
      "annex": "m3a4.pdf",
      "nota": "III modificació, annex 4: límits de les UA-SUble-13 i 14 i del PA-10, de la UA-SUble-08 i de les UA-SUble-07.1 i 07.2 amb la UA-SUC-03. Algunes zones marcades només canvien el traç del límit parroquial.",
      "revisio": "revisat",
+     "compara_amb": "2018",
      "alineacio": "2803/3000 punts",
      "zones_canviades": [
       [
@@ -215,8 +217,8 @@
     }
    ],
    "imatge": "static/escaldes/planols/O4.a.webp",
-   "en_tramit": [
-    "V modificació (acord provisional del 19-8-2019): canvis de límits (PA-06, UA-SUC-1.5, 1.11, Can Diumenge, PA-14). No aplicada: falta l'aprovació definitiva."
+   "pendent": [
+    "La V (2019) i la IX (2024) modifiquen límits d'unitats (PA-06, PA-14 suprimit, UA-SUC-1.3, 1.5, 1.11, Can Diumenge, UA-SUC-1.4 i UA-SUble-28) només amb plànols de fitxa: val la fitxa."
    ]
   },
   {
@@ -235,6 +237,7 @@
      "annex": "m3a3.pdf",
      "nota": "III modificació, annex 3: el sòl sense designació específica (8e) del voltant de la UA-SUC-1.15, entre les UA-SUble-38 i 44 (Engolasters), passa a la clau 4b.",
      "revisio": "revisat",
+     "compara_amb": "2018",
      "alineacio": "2432/3000 punts",
      "zones_canviades": [
       [
@@ -253,8 +256,8 @@
     }
    ],
    "imatge": "static/escaldes/planols/O4.b.webp",
-   "en_tramit": [
-    "V modificació (acord provisional del 19-8-2019): canvis de límits (PA-06, UA-SUC-1.5, 1.11, Can Diumenge, PA-14). No aplicada: falta l'aprovació definitiva."
+   "pendent": [
+    "La V (2019) i la IX (2024) modifiquen límits d'unitats (PA-06, PA-14 suprimit, UA-SUC-1.3, 1.5, 1.11, Can Diumenge, UA-SUC-1.4 i UA-SUble-28) només amb plànols de fitxa: val la fitxa."
    ]
   },
   {
@@ -273,6 +276,7 @@
      "annex": "m3a5.pdf",
      "nota": "III modificació, annex 5: nova subzona 5a.1 a les UA-SUNC-08 i 09 i al costat de la UA-SUble-25 (Obac), nous límits d'aquestes unitats i una peça de clau 1a al nucli d'Engordany.",
      "revisio": "revisat",
+     "compara_amb": "2018",
      "alineacio": "2687/3000 punts",
      "zones_canviades": [
       [
@@ -298,7 +302,8 @@
    ],
    "imatge": "static/escaldes/planols/O4.c.webp",
    "pendent": [
-    "II modificació (acord del 4-2-2019): l'Hotel Panorama i el seu terreny passen a la clau 5a. La II no publica plànol: cal comprovar si el full de la III modificació ja ho recull."
+    "II modificació (acord del 4-2-2019): l'Hotel Panorama (carrer de l'Obac 64) i el seu terreny passen a la clau 5a. La II no publica plànol. Al full O4.c (2018 i III) la parcel·la del costat del PA-06, a la carretera de l'Obac, ja és 5a: sembla recollit, però la ubicació s'ha deduït de la cartografia i convé confirmar-ho.",
+    "La V (2019) i la IX (2024) modifiquen límits d'unitats (PA-06, PA-14 suprimit, UA-SUC-1.3, 1.5, 1.11, Can Diumenge, UA-SUC-1.4 i UA-SUble-28) només amb plànols de fitxa: val la fitxa."
    ]
   },
   {
@@ -321,12 +326,39 @@
     "document": "Plànols d'ordenació 5",
     "pagina": 1
    },
-   "vigent": "REV1",
-   "historial": [],
-   "imatge": "static/escaldes/planols/O.5.webp",
-   "pendent": [
-    "VII modificació (decret del 8-6-2022): sistema viari. Falta l'annex amb el plànol."
-   ]
+   "vigent": "M07",
+   "historial": [
+    {
+     "per": "M07",
+     "data": "2022-06-08",
+     "annex": "m7a1.pdf",
+     "nota": "VII modificació, annex 1: sistema viari (alineacions). La CTU en va excloure el cul de sac de la Plana i el de Sacalma, les escales del Falgueró i del carrer Peces Caldes i l'avinguda de les Escoles: on el full ho dibuixi, no és vigent.",
+     "revisio": "revisat",
+     "compara_amb": "2018",
+     "alineacio": "2708/3000 punts",
+     "zones_canviades": [
+      [
+       0.256,
+       0.314,
+       0.284,
+       0.178
+      ],
+      [
+       0.127,
+       0.187,
+       0.101,
+       0.125
+      ],
+      [
+       0.313,
+       0.499,
+       0.051,
+       0.036
+      ]
+     ]
+    }
+   ],
+   "imatge": "static/escaldes/planols/O.5.webp"
   },
   {
    "full": "O.6",
@@ -649,7 +681,7 @@
     "document": "Plànols d'ordenació 10",
     "pagina": 1
    },
-   "vigent": "M03",
+   "vigent": "M07",
    "historial": [
     {
      "per": "M03",
@@ -657,14 +689,83 @@
      "annex": "m3a7.pdf",
      "nota": "III modificació, annex 7: edificacions fora d'ordenació (UA-SUC-1.3, 1.5, 1.13 i 1.15; Hortalets de Ribot 6 i 8). El full nou està redibuixat sencer: la comparació automàtica no aïlla els canvis i cal revisar-lo a mà.",
      "revisio": "pendent de revisió manual",
+     "compara_amb": "2018",
      "alineacio": "2876/3000 punts",
      "zones_canviades": []
+    },
+    {
+     "per": "M07",
+     "data": "2022-06-08",
+     "annex": "m7a3.pdf",
+     "nota": "VII modificació, annex 3: l'avinguda del Pessebre 1 i 1b passen a fora d'ordenació.",
+     "revisio": "revisat",
+     "compara_amb": "M03",
+     "alineacio": "2873/3000 punts",
+     "zones_canviades": [
+      [
+       0.024,
+       0.064,
+       0.442,
+       0.432
+      ],
+      [
+       0.457,
+       0.03,
+       0.523,
+       0.276
+      ],
+      [
+       0.211,
+       0.461,
+       0.09,
+       0.405
+      ],
+      [
+       0.455,
+       0.371,
+       0.156,
+       0.138
+      ],
+      [
+       0.256,
+       0.463,
+       0.202,
+       0.099
+      ],
+      [
+       0.477,
+       0.494,
+       0.101,
+       0.177
+      ],
+      [
+       0.652,
+       0.297,
+       0.078,
+       0.161
+      ],
+      [
+       0.267,
+       0.144,
+       0.066,
+       0.064
+      ],
+      [
+       0.29,
+       0.589,
+       0.051,
+       0.073
+      ],
+      [
+       0.434,
+       0.229,
+       0.05,
+       0.04
+      ]
+     ]
     }
    ],
-   "imatge": "static/escaldes/planols/O.10.webp",
-   "pendent": [
-    "VII modificació (decret del 8-6-2022): avinguda del Pessebre 1 i 1b passen a fora d'ordenació. Falta l'annex amb el plànol."
-   ]
+   "imatge": "static/escaldes/planols/O.10.webp"
   },
   {
    "full": "O.11",
@@ -686,15 +787,131 @@
     "document": "Plànols d'ordenació 12",
     "pagina": 1
    },
-   "vigent": "REV1",
-   "historial": [],
+   "vigent": "M07",
+   "historial": [
+    {
+     "per": "M07",
+     "data": "2022-06-08",
+     "annex": "m7a2.pdf",
+     "nota": "VII modificació, annex 2: plànol resum.",
+     "revisio": "revisat",
+     "compara_amb": "2018",
+     "alineacio": "2782/3000 punts",
+     "zones_canviades": [
+      [
+       0.455,
+       0.029,
+       0.526,
+       0.27
+      ],
+      [
+       0.204,
+       0.46,
+       0.092,
+       0.412
+      ],
+      [
+       0.024,
+       0.101,
+       0.148,
+       0.145
+      ],
+      [
+       0.151,
+       0.251,
+       0.089,
+       0.194
+      ],
+      [
+       0.656,
+       0.291,
+       0.085,
+       0.166
+      ],
+      [
+       0.25,
+       0.485,
+       0.176,
+       0.078
+      ],
+      [
+       0.513,
+       0.421,
+       0.133,
+       0.074
+      ],
+      [
+       0.359,
+       0.311,
+       0.07,
+       0.119
+      ],
+      [
+       0.516,
+       0.548,
+       0.063,
+       0.128
+      ],
+      [
+       0.324,
+       0.219,
+       0.102,
+       0.064
+      ],
+      [
+       0.494,
+       0.494,
+       0.07,
+       0.069
+      ],
+      [
+       0.471,
+       0.397,
+       0.04,
+       0.101
+      ],
+      [
+       0.216,
+       0.162,
+       0.055,
+       0.066
+      ],
+      [
+       0.298,
+       0.278,
+       0.045,
+       0.055
+      ],
+      [
+       0.404,
+       0.258,
+       0.034,
+       0.066
+      ],
+      [
+       0.229,
+       0.28,
+       0.037,
+       0.053
+      ],
+      [
+       0.208,
+       0.306,
+       0.029,
+       0.053
+      ],
+      [
+       0.433,
+       0.222,
+       0.034,
+       0.033
+      ]
+     ]
+    }
+   ],
    "imatge": "static/escaldes/planols/O.12.webp",
    "pendent": [
-    "VII modificació (decret del 8-6-2022): plànol resum. Falta l'annex amb el plànol.",
-    "La III modificació canvia límits d'unitats als fulls O4.a i O4.c però no torna a publicar aquest full: on no coincideixin, val el full O4 modificat."
-   ],
-   "en_tramit": [
-    "V modificació (acord provisional del 19-8-2019): canvis de límits (PA-06, UA-SUC-1.5, 1.11, Can Diumenge, PA-14). No aplicada: falta l'aprovació definitiva."
+    "La V (2019) i la IX (2024) modifiquen límits d'unitats (PA-06, PA-14 suprimit, UA-SUC-1.3, 1.5, 1.11, Can Diumenge, UA-SUC-1.4 i UA-SUble-28) només amb plànols de fitxa: val la fitxa."
    ]
   }
  ]
