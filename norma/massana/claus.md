@@ -5,7 +5,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Claus de zona · Pla d'Ordenació i Urbanisme Parroquial de la Massana (POUP), segona revisió
 
-*Segona revisió, document per a l'aprovació provisional (octubre del 2026)*
+*Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026)*
 
 <a id="clau-zc"></a>
 ## Clau ZC. Zona de casc antic

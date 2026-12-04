@@ -14,9 +14,9 @@ import { aMercator, formesDeGeoJSON } from '../geo.mjs';
 const v8 = t => createHash('sha1').update(t).digest('hex').slice(0, 8);
 const esc = t => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fmt = n => n == null ? '' : Math.round(n).toLocaleString('ca-ES').replace(/\s/g, '.');
-const FASE = "2a revisió, aprovació provisional (octubre del 2026)";
-const TRAMIT = "Document en tràmit: és la 2a revisió del POUP per a l'aprovació provisional (octubre del 2026). " +
-  "Encara no és vigent; fins que no se'n publiqui l'aprovació definitiva al BOPA, val el pla anterior.";
+const FASE = "2a revisió, aprovació provisional (BOPA núm. 122 del 28-10-2026)";
+const TRAMIT = "Document en tràmit: és la 2a revisió del POUP, aprovada provisionalment pel decret del 23-10-2026 (BOPA núm. 122 del 28-10-2026). " +
+  "Encara no és vigent: fins que no se'n publiqui l'aprovació definitiva al BOPA, val la 1a revisió (2016) amb les seves modificacions.";
 const TG = 'https://tecnogeows-documents.s3.amazonaws.com/storage-massana-ad/{tipus}/{codi}.pdf';
 const VISOR = 'https://citymap.tecnogeows.com/user/101541732748033251548/map/HoDWdfW73RaK4Pu8b1HuVS';
 const FONT_CAD = 'Comú de la Massana · cadastre';
@@ -32,6 +32,10 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
   const fitxes = await llegeix(N('fitxes.json'));
   const articles = await llegeix(N('articles.json'));
   const { claus: CLAUS } = await llegeix(N('claus.json'));
+  // la suspensió de llicències i les modificacions del pla vigent (norma/massana/document.json, estat_tramit)
+  const DOCJ = await llegeix(N('document.json'));
+  const SUSP = (DOCJ.estat_tramit || []).filter(t => t.tipus === 'suspensio').map(t => t.nota).join(' ');
+  const VIG = (DOCJ.estat_tramit || []).filter(t => t.tipus === 'vigent');
   await mkdir(join(OUT, 'capes'), { recursive: true });
 
   // ---------------------------------------------------------------- normes i claus de zona
@@ -93,6 +97,10 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
     const res = [`${TIPUS[f.cls]}${sup ? ` de ${fmt(sup)} m²` : ''}${f.quart ? `, al quart de ${f.quart}` : ''}.`,
       zones.length ? `Zones: ${zones.join(', ')}.` : ''].filter(Boolean);
     const av = [{ to: 'atencio', x: TRAMIT }];
+    if (SUSP) av.push({ to: 'atencio', x: SUSP });
+    for (const t of VIG) if ((t.unitats || []).includes(f.nom)) av.push({ to: 'info', x: t.nota });
+    if (f.discrepancia_06) av.push({ to: 'info', x: f.discrepancia_06 + " Consulteu l'original abans de fer servir aquestes xifres." });
+    if (f.font_desglossament) posa('B3', 5, "D'on surten les superfícies", "Les superfícies de sistemes i zones d'aquesta unitat són les de l'estudi d'edificabilitat global (document 06 de la revisió), perquè la lectura de la fitxa escanejada no sumava.");
     if (f.cls === 'SUBLE') av.push({ to: 'atencio', x: 'Sòl urbanitzable: abans de construir-hi cal aprovar un pla parcial i fer la reparcel·lació i la urbanització de la unitat.' });
     if (f.cls === 'SUNC') av.push({ to: 'atencio', x: "Sòl urbà no consolidat: abans d'edificar cal un pla parcial i completar la urbanització i les cessions de la unitat." });
     ua.push({ id: f.id, n: f.nom, tf: TIPUS[f.cls],
@@ -147,14 +155,14 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
   const T = { ...encampData.T,
     home_titol: 'El POUP de la Massana (en tràmit)',
     home_subtitol: "Consulta què diu la 2a revisió del Pla d'Ordenació i Urbanisme Parroquial de la Massana sobre cada unitat d'actuació, " +
-      "en llenguatge planer i amb el cadastre del Comú. Atenció: és el document per a l'aprovació provisional (octubre del 2026), encara no vigent.",
+      "en llenguatge planer i amb el cadastre del Comú. Atenció: és la revisió aprovada provisionalment (BOPA núm. 122 del 28-10-2026), encara no vigent, i comporta la suspensió de llicències en els sectors on canvia el règim urbanístic.",
     cerca_placeholder: "Unitat (A-, AE-, N-, E-), codi de parcel·la o adreça",
     cerca_ajuda: "Busca la unitat pel codi (per exemple «E-040», «N-12» o «A-33»), o una parcel·la o un edifici pel codi, la referència cadastral o l'adreça. Les unitats encara no surten dibuixades al plànol.",
-    peu_credits: "Projecte independent · Dades de la 2a revisió del POUP de la Massana (document per a l'aprovació provisional, octubre del 2026, no vigent) i del cadastre del Comú de la Massana",
+    peu_credits: "Projecte independent · Dades de la 2a revisió del POUP de la Massana (aprovació provisional, BOPA núm. 122 del 2026, no vigent) i del cadastre del Comú de la Massana",
     ua_intro: '', avis_bopa: "Document en tràmit, no vigent. L'únic text vàlid serà el que es publiqui al BOPA.",
     btn_fitxa_bopa: 'Document original (PDF)',
     planol_nota: "Plànol de la fitxa (POUP de la Massana, 2a revisió, aprovació provisional).",
-    historic_nota: TRAMIT };
+    historic_nota: TRAMIT + (SUSP ? ' ' + SUSP : '') };
   const nUA = ua.length;
   const titol = "POUP la Massana (en tràmit) · 2a revisió: unitats d'actuació i cadastre";
   const desc = `La 2a revisió del POUP de la Massana (aprovació provisional, octubre 2026, no vigent): què diu de cada una de les ${nUA} unitats d'actuació, amb la fitxa i el cadastre del Comú.`;

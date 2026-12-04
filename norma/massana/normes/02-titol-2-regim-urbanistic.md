@@ -1,7 +1,7 @@
 ---
 parroquia: massana
 pla: POUPM
-versio: Segona revisió, document per a l'aprovació provisional (octubre del 2026)
+versio: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026)
 titol: "Títol 2. Règim urbanístic"
 articles: 30-221
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,9 +9,9 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol 2. Règim urbanístic
 
-*Pla d'Ordenació i Urbanisme Parroquial de la Massana (POUP), segona revisió · Segona revisió, document per a l'aprovació provisional (octubre del 2026)*
+*Pla d'Ordenació i Urbanisme Parroquial de la Massana (POUP), segona revisió · Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026)*
 
-> **En tràmit: aprovació provisional, encara no vigent:** Aquest és el document de la segona revisió per a l'aprovació provisional. Fins que no se'n publiqui l'aprovació definitiva al BOPA, el pla vigent és l'anterior.
+> **En tràmit: aprovació provisional (bopa núm. 122 del 28-10-2026), encara no vigent:** Aquest és el document de la segona revisió aprovat provisionalment pel decret del 23-10-2026 (BOPA núm. 122 del 28-10-2026). Fins que no se'n publiqui l'aprovació definitiva al BOPA, el pla vigent és la primera revisió (2016) amb les seves modificacions. Mentrestant hi ha suspensió necessària de llicències de parcel·lació, d'urbanitzacions noves i d'obres de nova planta i de consolidació en tots els sectors on la revisió canvia el règim urbanístic (art. 3 del decret; art. 91 i 92 de la LGOTU).
 
 ## Capítol 1. Generalitats
 
@@ -20,7 +20,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 D'acord amb la legislació vigent, es classifica el sòl de tot l'àmbit del terme parroquial de La Massana en sòl urbà, sòl urbanitzable o sòl no urbanitzable. La delimitació de les tres classes de sòl s'especifica en la documentació gràfica del present Pla.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 24*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 24*
 
 <a id="art-31"></a>
 #### Article 31. Destí del sòl en l'ordenació
@@ -41,7 +41,7 @@ Els destins que el POUP adjudica als diferents sòls de cada àmbit, en funció 
 
 **g)** Àrees edificables per a aprofitaments privats, públics o col·lectius
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 24*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 24*
 
 <a id="art-32"></a>
 #### Article 32. Zonificació
@@ -52,7 +52,7 @@ Els destins que el POUP adjudica als diferents sòls de cada àmbit, en funció 
 
 **3.** Així mateix, els plans parcials o especials, que s’han de desenvolupar en les unitats d’actuació, previstes en el POUP, també hauran d’ordenar el seu territori mitjançant la seva pròpia zonificació.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 24*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 24*
 
 <a id="art-33"></a>
 #### Article 33. Sistemes urbanístics
@@ -61,7 +61,7 @@ Els destins que el POUP adjudica als diferents sòls de cada àmbit, en funció 
 
 **2.** Dins dels sistemes urbanístics generals s’inclouen els terrenys dels diferents instruments d’ordenació del Govern, siguin directrius d’ordenació, projectes d’interès nacional o plans sectorials amb incidència supracomunal, i aquells que inclou el POUP.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 24*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 24*
 
 <a id="art-34"></a>
 #### Article 34. Les zones
@@ -70,7 +70,7 @@ Els destins que el POUP adjudica als diferents sòls de cada àmbit, en funció 
 
 **2.** El POUP, en algunes zones de sòl urbà no consolidat o de sòl urbanitzable, contigües als nuclis urbans existents, incorpora determinacions de caràcter obligatori, relatives als sistemes locals i generals, la tipologia edificatòria i/o característiques de l’ordenació, que han de desenvolupar els plans parcials o especials.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 24*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 24*
 
 <a id="art-35"></a>
 #### Article 35. Estructura general i orgànica del territori
@@ -87,7 +87,7 @@ Els destins que el POUP adjudica als diferents sòls de cada àmbit, en funció 
 
 **2.** També es consideren en l’estructura del territori els rius, els torrents, els llacs i els embassaments que formen el sistema de protecció d’aigües (A).
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 25*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 25*
 
 <a id="art-36"></a>
 #### Article 36. Determinació dels sistemes generals
@@ -96,14 +96,14 @@ Els destins que el POUP adjudica als diferents sòls de cada àmbit, en funció 
 
 **2.** L'alteració de la seva situació, dimensions, característiques o de qualsevol altra de les previsions que determinen les presents ordinacions, només podrà efectuar-se a través de la modificació del POUP.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 25*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 25*
 
 <a id="art-37"></a>
 #### Article 37. Determinació dels sistemes locals
 
 El POUP determina la situació i característiques dels sistemes locals en sòl urbà consolidat i contenen les directrius bàsiques per la seva configuració en sòl urbà no consolidat i sòl urbanitzable. En aquest tipus de sòl seran els plans parcials o els plans especials, que s'hauran de formalitzar, en el desenvolupament d'aquestes ordinacions d'acord amb allò disposat en la LGOTU, en el present Pla i en la seva documentació gràfica.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 25*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 25*
 
 <a id="art-38"></a>
 #### Article 38. Titularitat i afectació de sòl per a sistemes
@@ -114,14 +114,14 @@ El POUP determina la situació i característiques dels sistemes locals en sòl 
 
 **3.** Els equipaments de nova creació, seran preferentment de titularitat pública. Els equipaments de titularitat privada no podran situar-se en sòl que provingui ni de l’expropiació forçosa ni de cessions gratuïtes a l’administració.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 25*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 25*
 
 <a id="art-39"></a>
 #### Article 39. Precisió dels límits de les zones
 
 Les zones queden determinades en els plànols d'ordenació, sense perjudici del sòl que, ubicat en l'interior físic d'una zona, estigui destinat a algun sistema urbanístic. Cada una de les zones ocupa una extensió de sòl, contínua o discontínua, sotmesa a un règim uniforme.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 25*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 25*
 
 <a id="art-40"></a>
 #### Article 40. Nomenclatura i codi d’identificació zonal
@@ -142,7 +142,7 @@ El POUP determina en sòl urbà i sòl urbanitzable les zones diferents en funci
 
 **g)** Verd privat VP
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 26*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 26*
 
 <a id="art-41"></a>
 #### Article 41. Nomenclatura i codi de les qualificacions en sòl no urbanitzable
@@ -163,7 +163,7 @@ El POUP determina en sòl urbà i sòl urbanitzable les zones diferents en funci
 
 **b)** d’un entorn de béns d’interès històric i natural, d’un itinerari d’interès o d’una àrea exposada a riscos naturals.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 26*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 26*
 
 ## Capítol 2. Sistemes
 
@@ -176,7 +176,7 @@ El POUP determina en sòl urbà i sòl urbanitzable les zones diferents en funci
 
 **2.** El règim establert, serà també aplicable als corresponents sistemes locals, pels que els plans parcials o especials, respectius podran completar i especificar la seva regulació, respectant les regles establertes en les presents ordinacions.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 26*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 26*
 
 <a id="art-43"></a>
 #### Article 43. Obtenció de sòls qualificats com a sistemes urbanístics
@@ -185,7 +185,7 @@ El POUP determina en sòl urbà i sòl urbanitzable les zones diferents en funci
 
 **2.** Els sòls que destinats a sistemes generals estiguin compresos en unitats d'actuació, se cediran gratuïtament a l'administració, sense perjudici de l'equitativa distribució de beneficis i càrregues entre tots els propietaris compresos en l’àmbit.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 27*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 27*
 
 ### Secció 2. 2. sistema de comunicació (c)
 
@@ -202,7 +202,7 @@ El sistema de comunicació (clau C) inclou el sòl necessari per mantenir els ad
 
 **d)** les seves zones de protecció (clau CP).
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 27*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 27*
 
 <a id="art-45"></a>
 #### Article 45. Tipus de vies a la xarxa viària
@@ -229,7 +229,7 @@ El sistema de comunicació (clau C) inclou el sòl necessari per mantenir els ad
 
 **5.** Els vials que limiten dues o més unitats d’actuació seran objecte de desenvolupament urbanístic per part dels propietaris de la primera unitat que es desenvolupi fins al 100% de la calçada, amb l’acord del propietari o propietaris del terreny afectat per referit vial. Altrament, el Comú haurà d’aprovar un ajustament d’alienacions viàries del POUP, per tal d’incloure tota la calçada del vial dins d’aquella unitat d’actuació en què s’avanci el desenvolupament urbanístic a través d’un Pla Parcial.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 27*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 27*
 
 <a id="art-46"></a>
 #### Article 46. Règim de les vies públiques i el seu entorn
@@ -250,7 +250,7 @@ El sistema de comunicació (clau C) inclou el sòl necessari per mantenir els ad
 
 **6.** Els espais i edificis situats en sòl qualificat d’aparcament (clau CA) es regularan per les disposicions generals de l’ús d’aparcament.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 28*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 28*
 
 ### Secció 2. 3. sistema d'espais lliures (p)
 
@@ -267,7 +267,7 @@ El sistema de comunicació (clau C) inclou el sòl necessari per mantenir els ad
 
 **5.** Els espais cívics són espais, sovint situats en punts urbans cèntrics, destinats bàsicament a la relació social, a la celebració d’actes cívics, a la creació d’un entorn adequat a edificis representatius o d’ús col·lectiu o a ubicar terrasses de restauració.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 28*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 28*
 
 <a id="art-48"></a>
 #### Article 48. Condicions dels espais lliures
@@ -286,7 +286,7 @@ El sistema de comunicació (clau C) inclou el sòl necessari per mantenir els ad
 
 **7.** La urbanització dels espais lliures es regirà per les disposicions del Reglament d’accessibilitat.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 29*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 29*
 
 ### Secció 2. 4. sistema d'equipaments comunitaris (e)
 
@@ -295,7 +295,7 @@ El sistema de comunicació (clau C) inclou el sòl necessari per mantenir els ad
 
 El sistema d’equipaments comunitaris comprèn les edificacions, instal·lacions i demés serveis, existents o previstos, destinats al servei directe de la comunitat.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 29*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 29*
 
 <a id="art-50"></a>
 #### Article 50. Tipus d'equipaments comunitaris
@@ -312,7 +312,7 @@ Dins de la comuna afectació a equipaments comunitaris, segons el seu destí en 
 
 **e)** Cívicoadministratius i de seguretat: centres o edificis al servei de l'administració pública o de seguretat i altres d'interès públic.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 29*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 29*
 
 <a id="art-51"></a>
 #### Article 51. Destí dels equipaments i dotacions actuals
@@ -321,7 +321,7 @@ Dins de la comuna afectació a equipaments comunitaris, segons el seu destí en 
 
 **2.** Per la mutació del tipus d'algun d'aquests equipaments es requerirà la redacció d'un Pla especial, que garanteixi el manteniment de la coherència general establerta en aquest Pla.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 29*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 29*
 
 <a id="art-52"></a>
 #### Article 52. Condicions d'edificació
@@ -334,7 +334,7 @@ Dins de la comuna afectació a equipaments comunitaris, segons el seu destí en 
 
 **b)** Pels equipaments d’iniciativa pública, l’edificació es regirà pels paràmetres que consideri el Comú en funció de les necessitats específiques de cada equipament.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 30*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 30*
 
 ### Secció 2. 5. sistema de serveis tècnics (s)
 
@@ -345,14 +345,14 @@ Dins de la comuna afectació a equipaments comunitaris, segons el seu destí en 
 
 **2.** Els espais no ocupats per l'edificació, que constitueixen l'entorn d'aquests serveis, es consideraran com a espais lliures.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 30*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 30*
 
 <a id="art-54"></a>
 #### Article 54. Reserves de sòl
 
 Queden incorporats a aquest Pla els espais reservats per les infraestructures dels serveis d'electricitat, radiocomunicació, enllumenat, xarxa de clavegueres i aigua potable, amb tots els seus elements, així com els esquemes bàsics de traçat i distribució de xarxes, emanats de les legislacions sectorials que són d'aplicació.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 30*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 30*
 
 ### Secció 2. 6. sistema de protecció d’aigües (a)
 
@@ -377,14 +377,14 @@ Queden incorporats a aquest Pla els espais reservats per les infraestructures de
 
 **9.** L’aprofitament urbanístic corresponent als terrenys afectats per aquesta limitació, se situarà en les corresponents unitats d’actuació dels terrenys contigus edificables.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 30*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 30*
 
 <a id="art-56"></a>
 #### Article 56. Fonts
 
 Tota actuació (modificació de terreny, construcció, etc.) que es vulgui realitzar en la zona de influència d’una font necessitarà obligatòriament la prèvia autorització del Govern. Reglamentàriament es determinaran quines activitats romandran prohibides dins el perímetre de protecció i que, conseqüentment no seran susceptibles d’autorització. El Govern fixarà, cas per cas, la ubicació del perímetre de protecció, en funció d’un estudi geològic que donarà la relació entre les zones d’infiltració i el punt de recollida que s’haurà de protegir. En general seran aplicables les disposicions específiques vigents en aquesta matèria.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 31*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 31*
 
 ### Secció 2. 7. sistema de cessió indicativa (ci)
 
@@ -397,7 +397,7 @@ Tota actuació (modificació de terreny, construcció, etc.) que es vulgui reali
 
 **3.** Els sòls inclosos dins el sistema de cessió indicativa (CI) podran destinar-se, entre altres, a equipaments col·lectius, espais lliures, zones verdes, serveis públics, aparcaments o altres dotacions d’interès públic compatibles amb el model territorial i urbà establert pel POUP.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 31*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 31*
 
 ## Capítol 3. Règim dels usos i de les activitats
 
@@ -420,7 +420,7 @@ Tota actuació (modificació de terreny, construcció, etc.) que es vulgui reali
 
 **5.** Els dispositius de generació d’energia elèctrica d’origen renovable d’una edificació són compatibles amb qualsevol ús urbanístic.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 32*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 32*
 
 <a id="art-59"></a>
 #### Article 59. Usos en soterrani
@@ -431,7 +431,7 @@ Tota actuació (modificació de terreny, construcció, etc.) que es vulgui reali
 
 **3.** Es poden admetre altres usos en soterrani, sempre que estiguin funcionalment associats als usos de plantes no soterrani contigües a aquestes plantes, i s’estableixi una relació espacial directa i perceptible entre ambdues plantes. La contigüitat es pot establir amb la planta immediatament superior o amb la part que no té consideració de soterrani en el mateix nivell d’una planta semisoterrani. Pel que fa l’ús hoteler i l’ús residencial queden restringits a la planta soterrani (-1), sense que en cap cas es puguin estendre a plantes inferiors a aquesta, les quals només es poden destinar a aparcament i a serveis tècnics de l’edifici. L’ús hoteler i l’ús residencial únicament poden acollir en planta soterrani espais de caràcter tècnic, funcionals i recreatius associats a l’activitat (com per exemple, espais de rehabilitació, gimnàs, sales de cinema i d’esbarjo, espais de culte i vestidors del personal).
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 32*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 32*
 
 <a id="art-60"></a>
 #### Article 60. Situacions relatives de les activitats i altres limitacions
@@ -444,7 +444,7 @@ Tota actuació (modificació de terreny, construcció, etc.) que es vulgui reali
 
 ![Figura de la pàgina 33](../figures/p033-1.webp)
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 32*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 32*
 
 ### Secció 3. 2. preservació de l’entorn i del medi ambient
 
@@ -461,7 +461,7 @@ Tota actuació (modificació de terreny, construcció, etc.) que es vulgui reali
 
 **5.** El Comú podrà requerir al sol·licitant de l’activitat i a càrrec d’aquest, un informe per part d’un organisme independent que avaluï el compliment dels paràmetres establerts en la normativa associada a la prevenció de l’entorn i el medi ambient, així com la resta de documentació que consideri necessària per a l’obertura i posada en funcionament de l’activitat.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 34*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 34*
 
 <a id="art-62"></a>
 #### Article 62. Prohibició del dipòsit i emmagatzematge exterior de materials
@@ -490,7 +490,7 @@ Tota actuació (modificació de terreny, construcció, etc.) que es vulgui reali
 
 ![Figura de la pàgina 34](../figures/p034-1.webp)
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 34*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 34*
 
 <a id="art-63"></a>
 #### Article 63. Regulació de l’ús industrial
@@ -503,14 +503,14 @@ L’ús industrial comprèn les activitats destinades al tractament o la transfo
 
 **c)** Indústria separada: Són aquelles activitats industrials que, per raó del seu procés productiu, les matèries manipulades o emmagatzemades, o el seu volum tenen els majors impactes, fins al punt de ser incompatibles amb els usos d’habitatge i residencials i amb edificis adossats que contenen altres activitats industrials. A títol no exclusiu, s’inclouen en aquest apartat les activitats industrials recollides a l’Annex I, categoria A del Reglament del control de la contaminació atmosfèrica o la normativa que el substitueixi.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 35*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 35*
 
 <a id="art-64"></a>
 #### Article 64. Usos disconformes amb el planejament
 
 Els usos preexistents que siguin incompatibles amb el Pla es poden seguir exercint en les condicions actuals mentre no es produeixin modificacions, ampliacions o trasllats d’activitat i/o mentre no s’executi el planejament urbanístic. En cas contrari, el Comú denegarà l’autorització d’obertura, modificació o trasllat de l’activitat. En el supòsit que es realitzin activitats o usos que siguin interdits, incloent els supòsits d’emmagatzematge de mercaderies o de dipòsits de runa fora dels llocs expressament autoritzats, el Comú incoarà el procediment de legalitat urbanística previst a la legislació vigent.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 36*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 36*
 
 <a id="art-65"></a>
 #### Article 65. Usos provisionals
@@ -531,21 +531,21 @@ Els usos provisionals i, si escau, les obres associades que es puguin autoritzar
 
 **c)** L’alçada màxima a carener és de 11 m.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 36*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 36*
 
 <a id="art-66"></a>
 #### Article 66. Usos rurals
 
 Sense perjudici del que estableix el present Pla, els usos rurals podran ser objecte d’una normativa específica que reguli les condicions per al seu exercici.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 36*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 36*
 
 <a id="art-67"></a>
 #### Article 67. Magatzems
 
 En tot el terme de la Parròquia es prohibeixen els magatzems a l’aire lliure, incloent l’amàs de qualsevol element i material. Es poden acceptar, sota autorització provisional degudament acreditada únicament en zona de serveis.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 36*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 36*
 
 ### Secció 3. 3. regulació de l'ús d'aparcament
 
@@ -556,7 +556,7 @@ En tot el terme de la Parròquia es prohibeixen els magatzems a l’aire lliure,
 
 **2.** Segons els casos, l’aparcament el constituiran: espais públics a cel obert, soterranis a l’espai públic, espais privats a cel obert o en edificis públics o privats ja sigui en soterrani o en altres plantes de l'edifici.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 37*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 37*
 
 <a id="art-69"></a>
 #### Article 69. Previsió d’aparcaments en els edificis
@@ -565,7 +565,7 @@ En tot el terme de la Parròquia es prohibeixen els magatzems a l’aire lliure,
 
 **2.** El nombre mínim de places d'aparcament que cal preveure en els edificis, seran d'aplicació els determinats al Reglament de construcció, per als edificis de nova planta, ampliacions i per l'establiment de nous usos en els edificis existents:
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 37*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 37*
 
 <a id="art-70"></a>
 #### Article 70. Aparcament en ampliacions i canvi d’ús
@@ -574,7 +574,7 @@ En tot el terme de la Parròquia es prohibeixen els magatzems a l’aire lliure,
 
 **2.** Quan les condicions del solar o de l'edificació existent no permetin la ubicació de les places d'aparcament a crear dintre de l'àmbit del solar, caldrà per a l'autorització de l'ampliació o el canvi d'ús, satisfer l'augment d'exigència d'aparcament en un altre lloc, per alguna de les vies previstes al Reglament de construcció. En el supòsit de contribució econòmica compensatòria, els valors d’equivalència econòmica s’obtindran mitjançant valoració econòmica puntual, realitzada al moment de decretar el projecte.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 37*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 37*
 
 <a id="art-71"></a>
 #### Article 71. Condicions dels aparcaments
@@ -585,7 +585,7 @@ En tot el terme de la Parròquia es prohibeixen els magatzems a l’aire lliure,
 
 **3.** Es requereix la previsió, sense cablejar, per poder fer arribar un punt de càrrega lenta a cada plaça. Aquesta previsió ha d’incloure el dimensionament dels locals tècnics, d’acord a les previsions de la normativa elèctrica de baixa tensió. En el cas dels edificis unifamiliars, aquesta previsió es limita a un únic punt de càrrega.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 37*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 37*
 
 ## Capítol 4. Condicions d’habitabilitat i de construcció en els edificis
 
@@ -596,7 +596,7 @@ En tot el terme de la Parròquia es prohibeixen els magatzems a l’aire lliure,
 
 **2.** El projecte d'edificació justificarà el compliment de les condicions d'habitabilitat i de la normativa d'edificació, que seran objecte d'especial fiscalització al moment de l'atorgament de la llicència.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 38*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 38*
 
 <a id="art-73"></a>
 #### Article 73. Adaptació a l’entorn
@@ -655,7 +655,7 @@ En tot el terme de la Parròquia es prohibeixen els magatzems a l’aire lliure,
 
 ![Figura de la pàgina 41](../figures/p041-3.webp)
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 38*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 38*
 
 <a id="art-74"></a>
 #### Article 74. Condicions de les cobertes
@@ -680,7 +680,7 @@ En tot el terme de la Parròquia es prohibeixen els magatzems a l’aire lliure,
 
 ![Figura de la pàgina 42](../figures/p042-1.webp)
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 42*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 42*
 
 <a id="art-75"></a>
 #### Article 75. Condicions de les façanes i de les parets mitgeres
@@ -695,7 +695,7 @@ En tot el terme de la Parròquia es prohibeixen els magatzems a l’aire lliure,
 
 **5.** En l’àmbit de l’eficiència energètica i de les energies renovables, en edificis existents anteriors a la Modificació del Reglament de Construcció de 18 de novembre de 2015, permet les variacions dels paràmetres d’ordenació o de l’edificació que resultin de l’execució d’obres o d’instal·lacions de millora de l’eficiència energètica d’edificis existents per assolir els nivells de la normativa energètica vigent, o que resultin de l’execució d’obres o d’instal·lacions d’energies de font renovable, no es comptabilitzen en els paràmetres reguladors de l’edificació excepte els límits d’edificacions en planta baixa respecte a la via pública. Es limita l’increment d’aplicació de l’envolupant exterior a un màxim de 35 cm.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 43*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 43*
 
 <a id="art-76"></a>
 #### Article 76. Incidència de les obres particulars a la via pública
@@ -706,14 +706,14 @@ En tot el terme de la Parròquia es prohibeixen els magatzems a l’aire lliure,
 
 **3.** La construcció de la voravia és obligatòria i va a càrrec del propietari o promotor de l'edificació. El paviment ha d'ésser del tipus, model i la qualitat homologats pel Comú.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 44*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 44*
 
 <a id="art-77"></a>
 #### Article 77. Edificació en zones inundables
 
 Els terrenys catalogats com a inundables seran permeses actuacions de conformitat amb la legislació general, sectorial de caràcter mediambiental i d’altre tipus aplicable.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 44*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 44*
 
 <a id="art-78"></a>
 #### Article 78. Edificació en zones afectades per riscos naturals
@@ -726,14 +726,14 @@ Els terrenys catalogats com a inundables seran permeses actuacions de conformita
 
 **3.** En terrenys subjectes a riscos naturals produïts per allaus, rius, torrents i corrents d’aigua, la legislació aplicable.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 44*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 44*
 
 <a id="art-79"></a>
 #### Article 79. Denegació de permís d’obertura
 
 El Comú podrà denegar el permís d’obertura sempre que hagi presència evident de qualsevol molèstia greu, perill o pol·lució, sota qualsevulla forma que sigui, o que es perjudiqui la bona estètica.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 44*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 44*
 
 <a id="art-80"></a>
 #### Article 80. Ús hoteler
@@ -746,7 +746,7 @@ El Comú podrà denegar el permís d’obertura sempre que hagi presència evide
 
 **4.** S’admetrà l’ús d’allotjament rural, un cop es decreti una normativa al respecte.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 44*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 44*
 
 <a id="art-81"></a>
 #### Article 81. Edificis Singulars
@@ -787,7 +787,7 @@ El Comú podrà denegar el permís d’obertura sempre que hagi presència evide
 
 **6.** Es potestat del Comú aprovar o desestimar el projecte, en funció de l’interès de la parròquia, la ubicació, l’entorn, normatives, accessos, etc.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 45*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 45*
 
 ## Capítol 5. Sistemes d’ordenació
 
@@ -798,7 +798,7 @@ El Comú podrà denegar el permís d’obertura sempre que hagi presència evide
 
 Els preceptes continguts en aquest capítol són d'aplicació, tant per a les noves edificacions en sòl urbà, com per a les aixecades en les restants classes de sòl, i poden ser ajustades i completades en els documents urbanístics que desenvolupin el present Pla.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 45*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 45*
 
 <a id="art-83"></a>
 #### Article 83. Sistemes d'ordenació
@@ -807,7 +807,7 @@ Els preceptes continguts en aquest capítol són d'aplicació, tant per a les no
 
 **2.** Els paràmetres específics de cada tipus d'ordenació fixen de forma conjunta i independent els màxims embolcalls dels volums d'edificació que permeten aquest Pla. No obstant això, aquests embolcalls no són obligatoris fins els seus valors màxims, ni en les edificacions de nova planta ni en les ampliacions, a resguard de tot allò disposat en la zona corresponent.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 45*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 45*
 
 <a id="art-84"></a>
 #### Article 84. Parcel·la
@@ -822,7 +822,7 @@ Els preceptes continguts en aquest capítol són d'aplicació, tant per a les no
 
 **c)** Perquè una parcel·la tingui la condició de solar haurà de complir les condicions mínimes d'urbanització assenyalades a la LGOTU.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 46*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 46*
 
 <a id="art-85"></a>
 #### Article 85. Plantes
@@ -853,7 +853,7 @@ Els preceptes continguts en aquest capítol són d'aplicació, tant per a les no
 
 **c)** Aquests nivells no computarà en el nombre total de plantes aèries. La seva superfície computarà als efectes del càlcul de la superfície edificable.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 46*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 46*
 
 <a id="art-86"></a>
 #### Article 86. Alçada màxima, alçada reguladora de l’edificació i nombre de plantes edificables
@@ -864,7 +864,7 @@ Els preceptes continguts en aquest capítol són d'aplicació, tant per a les no
 
 **3.** El nombre màxim de plantes és el nombre de plantes, amb una alçada lliure no inferior a 2,50 metres, que, com a màxim, pot incloure l’edificació en el volum definit entre la cota que serveix de referència per determinar l’alçada reguladora i aquesta mateixa alçada. Per sobre d’aquestes plantes només pot desenvolupar-se, directament sota la coberta, una planta àtic, en la qual, la totalitat o una part del seu volum està situat per sobre de l’alçada reguladora.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 47*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 47*
 
 <a id="art-87"></a>
 #### Article 87. Alçades lliures de les plantes
@@ -873,7 +873,7 @@ Els preceptes continguts en aquest capítol són d'aplicació, tant per a les no
 
 **2.** L’alçada lliure de les plantes, o part de les plantes destinades a aparcament, podrà reduir-se fins a 2,20 metres. Aquesta alçada podrà rebaixar-se a 2,00 metres en la part interior de les places d’aparcament per la situació d’elements estructurals o el pas d’instal·lacions.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 47*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 47*
 
 <a id="art-88"></a>
 #### Article 88. Construccions per damunt de l’alçada reguladora
@@ -886,7 +886,7 @@ Per damunt de l’alçada màxima i del nombre màxim de plantes edificables sol
 
 **c)** Les construccions admeses per damunt de l’alçada reguladora, no poden superar l’alçada màxima que el planejament urbanístic estableixi, excepte xemeneies, antenes i badalots d’ascensor, línies de vida i altres elements regulats pel Reglament de Construcció.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 47*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 47*
 
 <a id="art-89"></a>
 #### Article 89. Cossos i elements volats
@@ -899,7 +899,7 @@ Per damunt de l’alçada màxima i del nombre màxim de plantes edificables sol
 
 **4.** La distància vertical, entre el punt més baix dels cossos i elements volats i la rasant de la voravia, no pot ser inferior a 3,00 metres, llevat disposicions diferents en les regulacions específiques de les zones.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 48*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 48*
 
 <a id="art-90"></a>
 #### Article 90. Càlcul de l’edificabilitat
@@ -918,21 +918,21 @@ A efectes de determinar el sostre edificable s’atendran les prescripcions seg�
 
 **f)** Pel que fa als edificis destinats a equipament esportiu, cada mòdul d’alçada que vagi de 0,00 a 6,00 metres computarà com una planta.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 48*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 48*
 
 <a id="art-91"></a>
 #### Article 91. Elements tècnics de les instal·lacions
 
 Els elements tècnics de les instal·lacions, com els dipòsits de reserva d'aigua, els elements de refrigeració, la maquinària d’ascensor i anàlegs, hauran de situar-se dins el volum màxim edificable resultant de l’aplicació normativa en les diverses zones. Aquests elements seran dimensionats en funció de les exigències tècniques de cada un, i es preveuran mitjançant una composició arquitectònica conjunta amb tot l'edifici en el moment de sol·licitar la corresponent llicència comunal d'edificació. Es permet superar l’alçada màxima per a instal·lacions dels elements generadors d’energies renovables, fins a un màxim de 1,5 metres, aquesta limitació s’aplica a les parts no rotatives en el cas dels elements eòlics. En noves edificacions, com a mínim el 40% de la producció d’aigua calenta sanitària ha de provenir d’energies renovables.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 49*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 49*
 
 <a id="art-92"></a>
 #### Article 92. Solars amb més d’una qualificació
 
 Si el sòl pertanyent a un solar està dividit en més d’una qualificació urbanística, el seu sostre edificable global serà la suma dels productes de la superfície de cadascuna de les qualificacions pel seu corresponent índex d’edificabilitat neta. S’aplicaran les condicions de l’edificació (unitats d’edificació, llargada màxima, separacions de parcel·la, ocupació, alçada reguladora, densitat, ...) i els usos admesos de la qualificació de la superfície majoritària.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 49*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 49*
 
 ### Secció 5. 2. sistema d'ordenació per alineacions de carrer
 
@@ -1005,7 +1005,7 @@ Si el sòl pertanyent a un solar està dividit en més d’una qualificació urb
 
 ![Figura de la pàgina 52](../figures/p052-1.webp)
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 49*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 49*
 
 ### Secció 5. 3. sistema d’ordenació per edificació aïllada segons parcel·lació
 
@@ -1014,7 +1014,7 @@ Si el sòl pertanyent a un solar està dividit en més d’una qualificació urb
 
 En el sistema d'ordenació per edificació aïllada segons parcel·lació, els edificis se separen dels límits amb les parcel·les veïnes, de forma que per damunt de la rasant del terreny tot el seu perímetre estaria constituït per façanes.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 53*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 53*
 
 <a id="art-95"></a>
 #### Article 95. Paràmetres del sistema d’ordenació per edificació aïllada segons parcel·lació
@@ -1085,7 +1085,7 @@ En les zones regulades pel sistema d'ordenació per edificació aïllada segons 
 
 **b.** No és permeten els badalots d’escala o ascensors, ni les instal·lacions que es puguin ubicar en un altre espai. Les instal·lacions que s’ubiquin en coberta caldrà justificar que no són visibles des de cap espai públic.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 53*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 53*
 
 ### Secció 5. 4. sistema d’ordenació per definició volumètrica
 
@@ -1096,7 +1096,7 @@ En les zones regulades pel sistema d'ordenació per edificació aïllada segons 
 
 **2.** El present Pla contempla una única zona on s’aplica, tant en el sòl urbà com en el sòl urbanitzable, el sistema
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 56*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 56*
 
 <a id="art-97"></a>
 #### Article 97. Paràmetres del sistema d’ordenació per definició volumètrica
@@ -1121,7 +1121,7 @@ Els paràmetres del sistema per definició volumètrica són els següents:
 
 **i)** A les tanques, construccions auxiliars i moviments de terres, seran d’aplicació les disposicions de l’ordenació per edificació aïllada segons parcel·lació.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 56*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 56*
 
 ## Capítol 6. Zonificació
 
@@ -1132,7 +1132,7 @@ Els paràmetres del sistema per definició volumètrica són els següents:
 
 La zona de casc antic (clau ZC) correspon a les àrees compactes del nuclis urbans que formen part del teixit històric, amb notables valors patrimonials com a conjunt.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 58*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 58*
 
 **6.1.1. ZONA DE CASC ANTIC GENÈRICA**
 
@@ -1141,7 +1141,7 @@ La zona de casc antic (clau ZC) correspon a les àrees compactes del nuclis urba
 
 En cas que l’edificació existent s’enderroqui o sigui objecte d’un procés de reconstrucció, la nova edificació haurà de complir les condicions que s’especifiquen en els articles posteriors. En cas de rehabilitació o reforma no es podrà modificar el pendent del terreny no edificat. En aquesta mateixa zona, l’aparcament exterior de vehicles queda totalment prohibit. Es permetrà únicament el seu jardinatge o el seu aprofitament agrícola. En tot cas, aquesta zona podrà ser pavimentada en un màxim del 33% de la seva superfície. La zona així definida podrà ser tancada mitjançant una paret d’una alçada no inferior a 1,20 metres i no superior a 2 metres, acabada en la seva totalitat amb pedra natural. La porta o tancament d’accés no superarà en cap cas l’alçada del tancament.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 58*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 58*
 
 <a id="art-100"></a>
 #### Article 100. Condicions de l'edificació en cas d’ampliació o de nova planta
@@ -1174,7 +1174,7 @@ En cas que l’edificació existent s’enderroqui o sigui objecte d’un procé
 
 **3.** Les zones de casc antic on existeixin cases velles – incloses en el catàleg comunali bordes de muntanya, els tractaments de reforma i manteniment de les façanes hauran de ser molt acurats i consensuats amb el Comú, a fi efecte de mantenir el patrimoni històric cultural. Les respectives fitxes del catàleg exposaran en cada cas els criteris d’intervenció.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 58*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 58*
 
 **6.1.2. ZONA DE CASC ANTIC DE SISPONY (clau ZC1)**
 
@@ -1183,7 +1183,7 @@ En cas que l’edificació existent s’enderroqui o sigui objecte d’un procé
 
 En el casc antic de Sispony, s’ha de preservar l’equilibri entre les zones edificades i el context agrícola i paisatgístic, tenint cura de les dimensions en planta i alçada, mitjançant l’adaptació de l’edificació a les característiques topogràfiques del seu emplaçament.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 59*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 59*
 
 <a id="art-102"></a>
 #### Article 102. Condicions de l’edificació
@@ -1244,7 +1244,7 @@ En el casc antic de Sispony, s’ha de preservar l’equilibri entre les zones e
 
 ![Figura de la pàgina 61](../figures/p061-2.webp)
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 59*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 59*
 
 **6.1.3. ZONA DE CASC ANTIC DE PAL (clau ZC2)**
 
@@ -1253,7 +1253,7 @@ En el casc antic de Sispony, s’ha de preservar l’equilibri entre les zones e
 
 En el casc antic de Pal, s’ha de preservar l’equilibri entre les zones edificades i el context agrícola i paisatgístic, tenint cura de les dimensions en planta i alçada, mitjançant l’adaptació de l’edificació a les característiques topogràfiques del seu emplaçament, atenent a l’especificitat característica del poble i altres determinacions sectorials.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 62*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 62*
 
 <a id="art-104"></a>
 #### Article 104. Condicions de l’edificació
@@ -1358,7 +1358,7 @@ En el casc antic de Pal, s’ha de preservar l’equilibri entre les zones edifi
 
 ![Figura de la pàgina 64](../figures/p064-2.webp)
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 62*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 62*
 
 <a id="art-105"></a>
 #### Article 105. Especificitats sectorials
@@ -1399,7 +1399,7 @@ En el casc antic de Pal, s’ha de preservar l’equilibri entre les zones edifi
 
 **g)** A les altres façanes es poden fer modificacions o incloure obertures, sempre que no superin en superfície el doble de les existents o, si no n’hi ha, el 10%.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 66*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 66*
 
 <a id="art-106"></a>
 #### Article 106. Condicions d’ús
@@ -1444,7 +1444,7 @@ En el casc antic de Pal, s’ha de preservar l’equilibri entre les zones edifi
 
 **5.** Les construccions complementàries (llenyers, galliners, barraques ...) es tracten amb els mateixos criteris que la resta d’edificacions. Les que no compleixin aquesta condició , han d’adaptar-s’hi en el termini màxim de tres anys. Les obres necessàries per fer-ho són considerades, a efectes d’ajuda, obres de rehabilitació.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 67*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 67*
 
 ### Secció 6. 2. ZONA URBANA (clau ZU)
 
@@ -1485,7 +1485,7 @@ La zona urbana (clau ZU) correspon a les àrees més compactes del nucli urbà q
 
 ![Figura de la pàgina 74](../figures/p074-2.webp)
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 68*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 68*
 
 **6.2.1. ZONA URBANA GENÈRICA (clau ZU)**
 
@@ -1506,14 +1506,14 @@ Les condicions generals d’edificació, en zona Urbana, són les següents:
 
 **f)** En cas de solars entre dos vials i separació entre ells superior a 22 metres, es definirà una línia imaginària de límit d’edificació d’un vial a l’altre i s’obtindran dos edificis; cadascun d’ells es configurarà a partir de la volumetria que s’obtingui a partir de cadascun dels vials.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 75*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 75*
 
 <a id="art-109"></a>
 #### Article 109. Cobertes
 
 La coberta de l’edifici haurà de tenir un pendent mínim del 0% i màxim del 100%. Es permet la coberta plana al 100% de la superfície de la coberta.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 75*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 75*
 
 **6.2.2. ZONA URBANA 1 (clau ZU1)**
 
@@ -1534,7 +1534,7 @@ Les condicions d’edificació, en zona Urbana 1, són les següents:
 
 **f)** La coberta de l’edifici haurà de tenir un pendent mínim del 0% i màxim del 100%. Es permet la coberta plana al 100% de la superfície de la coberta.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 75*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 75*
 
 **6.2.3. REGULACIÓ ESPECÍFICA DE LA ZONA URBANA DE L'AVINGUDA SANT ANTONI (CLAU ZU*)**
 
@@ -1543,7 +1543,7 @@ Les condicions d’edificació, en zona Urbana 1, són les següents:
 
 Els terrenys situats a l'avinguda Sant Antoni, identificats en els plànols d'ordenació del POUP amb la clau ZU* es regiran per les disposicions aplicables a la zona urbana genèrica (clau ZU), amb les particularitats i excepcions establertes en aquest apartat. L'ordenació d'aquests terrenys tindrà com a objectiu compatibilitzar el desenvolupament edificatori amb la preservació de les visuals sobre el paisatge de la vall, mitjançant la configuració d'obertures paisatgístiques contínues entre les edificacions, accessibles des de l'avinguda Sant Antoni.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 76*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 76*
 
 <a id="art-112"></a>
 #### Article 112. Condicions d’edificació
@@ -1592,7 +1592,7 @@ Els terrenys situats a l'avinguda Sant Antoni, identificats en els plànols d'or
 
 **g)** Condicions generals i tramitació: en tot allò que no estigui expressament regulat en aquest apartat, seran aplicables les disposicions corresponents a la zona urbana genèrica (clau ZU). Les condicions específiques establertes per a la clau ZU* prevaldran sobre les condicions generals de la zona urbana en els aspectes que regulin expressament.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 76*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 76*
 
 **6.2.4. CONDICIONS D’ÚS DE LES (claus ZU, ZU1 i ZU*)**
 
@@ -1639,7 +1639,7 @@ Els terrenys situats a l'avinguda Sant Antoni, identificats en els plànols d'or
 
 **-** Magatzems (màxim 300m2 de local)
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 78*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 78*
 
 ### Secció 6. 3. ZONA D’EIXAMPLE URBÀ (clau ZE)
 
@@ -1648,7 +1648,7 @@ Els terrenys situats a l'avinguda Sant Antoni, identificats en els plànols d'or
 
 La zona d’eixample urbà (clau ZE) correspon a les àrees de densitat mitjana que es desenvolupen en edificis aïllats.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 79*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 79*
 
 **6.3.1. ZONA D’EIXAMPLE URBÀ GENÈRICA**
 
@@ -1693,7 +1693,7 @@ La zona d’eixample urbà (clau ZE) correspon a les àrees de densitat mitjana 
 
 **p)** La coberta de l’edifici haurà de tenir un pendent mínim del 30% i màxim del 100%, salvat de contraindicacions en zones concretes. En qualsevol cas, es permetrà que fins a un 33% de la superfície de la coberta formi una terrassa o tingui un cobriment Pla, sempre per sota de la volumetria definida per la coberta en pendent, sense que en cap cas aquesta superfície se situï en el punt més alt de la coberta.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 79*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 79*
 
 **6.3.2. ZONA D’EIXAMPLE URBÀ DE SISPONY**
 
@@ -1702,14 +1702,14 @@ La zona d’eixample urbà (clau ZE) correspon a les àrees de densitat mitjana 
 
 La Zona d’eixample urbà de Sispony, ha de preservar l’equilibri entre les zones edificades i el context agrícola i paisatgístic, tenint cura de les dimensions en planta i alçada mitjançant l’adaptació de l’edificació a les característiques topogràfiques del seu emplaçament.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 80*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 80*
 
 <a id="art-117"></a>
 #### Article 117. Definició
 
 La zona d’eixample urbà (clau ZE) correspon a les àrees de densitat mitjana que es desenvolupen en edificis aïllats.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 80*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 80*
 
 <a id="art-118"></a>
 #### Article 118. Condicions de l’edificació
@@ -1766,7 +1766,7 @@ La zona d’eixample urbà (clau ZE) correspon a les àrees de densitat mitjana 
 
 ![Figura de la pàgina 83](../figures/p083-1.webp)
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 80*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 80*
 
 **6.3.3. CONDICIONS D’ÚS**
 
@@ -1817,7 +1817,7 @@ La zona d’eixample urbà (clau ZE) correspon a les àrees de densitat mitjana 
 
 **-** Agrícola.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 84*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 84*
 
 ### Secció 6. 4. ZONA INTERMITJA (clau ZI)
 
@@ -1826,7 +1826,7 @@ La zona d’eixample urbà (clau ZE) correspon a les àrees de densitat mitjana 
 
 La zona intermitja (clau ZI) correspon a les àrees de densitat baixa que es desenvolupen en edificis aïllats.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 84*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 84*
 
 **6.4.1. ZONA INTERMITJA GENÈRICA**
 
@@ -1875,7 +1875,7 @@ La zona intermitja (clau ZI) correspon a les àrees de densitat baixa que es des
 
 **j)** Coberta. La coberta de l’edifici haurà de tenir un pendent mínim del 30% i màxim del 100%, tret de contraindicacions en zones concretes. Es permet que fins a un 33% de la superfície de la coberta formi una terrassa o tingui un cobriment Pla, sempre per sota de la volumetria definida per la coberta inclinada i sense situar-se al punt més alt de la coberta. En ampliacions d’edificis existents amb pendents de coberta superiors al 100%, la nova coberta no pot superar la superfície de l’edifici existent.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 84*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 84*
 
 <a id="art-122"></a>
 #### Article 122. Condicions d’ús
@@ -1918,7 +1918,7 @@ La zona intermitja (clau ZI) correspon a les àrees de densitat baixa que es des
 
 **3.** Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 86*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 86*
 
 ### Secció 6. 5. ZONA RESIDENCIAL (clau ZR)
 
@@ -1927,7 +1927,7 @@ La zona intermitja (clau ZI) correspon a les àrees de densitat baixa que es des
 
 La zona residencial (clau ZR) correspon a les àrees de densitat baixa que es desenvolupen en habitatges independents o agrupats.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 87*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 87*
 
 **6.5.1. ZONA RESIDENCIAL GENÈRICA**
 
@@ -1978,7 +1978,7 @@ La zona residencial (clau ZR) correspon a les àrees de densitat baixa que es de
 
 **l)** No s’admeten parapets.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 87*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 87*
 
 <a id="art-125"></a>
 #### Article 125. Condicions d’ús
@@ -2003,7 +2003,7 @@ La zona residencial (clau ZR) correspon a les àrees de densitat baixa que es de
 
 **3.** Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 88*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 88*
 
 **ZONA RESIDENCIAL 1 (clau ZR1)**
 
@@ -2042,7 +2042,7 @@ La zona residencial (clau ZR) correspon a les àrees de densitat baixa que es de
 
 **2.** La resta de les condicions de l’edificació són les establertes en la zona residencial genèrica (clau ZR).
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 89*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 89*
 
 <a id="art-127"></a>
 #### Article 127. Condicions d’ús
@@ -2059,7 +2059,7 @@ La zona residencial (clau ZR) correspon a les àrees de densitat baixa que es de
 
 **-** Agrícola.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 89*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 89*
 
 **6.5.3. ZONA RESIDENCIAL 2 (clau ZR2)**
 
@@ -2082,14 +2082,14 @@ La zona residencial (clau ZR) correspon a les àrees de densitat baixa que es de
 
 **2.** La resta de les condicions de l’edificació són les establertes en la zona residencial genèrica (clau ZR), tret de les façanes que han d'estar recobertes amb pedra (paredat tradicional del país), com a mínim en el 70% de la seva superfície de cada façana; la resta ha de quedar recoberta amb fusta natural, acabat vernís tradicional.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 90*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 90*
 
 <a id="art-129"></a>
 #### Article 129. Condicions d’ús
 
 S’admeten els mateixos usos que la zona residencial 1.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 90*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 90*
 
 **ZONA RESIDENCIAL RECREATIVA 3 (clau ZR3)**
 
@@ -2104,7 +2104,7 @@ S’admeten els mateixos usos que la zona residencial 1.
 
 **2.** La resta de les condicions de l’edificació són les establertes en la zona residencial genèrica (clau ZR), tret de les façanes que han d'estar recobertes amb pedra (paredat tradicional del país), com a mínim en el 70% de la seva superfície de cada façana; la resta ha de quedar recoberta amb fusta natural, acabat vernís tradicional.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 90*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 90*
 
 <a id="art-131"></a>
 #### Article 131. Condicions d’usos
@@ -2127,7 +2127,7 @@ En la zona residencial recreativa 3, s’admeten com usos:
 
 **-** Estacions de servei
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 90*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 90*
 
 **ZONA RESIDENCIAL A (ZRA)**
 
@@ -2136,7 +2136,7 @@ En la zona residencial recreativa 3, s’admeten com usos:
 
 Comprèn aquells sòls urbanitzables classificats com a “adequats” amb el criteri d’idoneïtat territorial recollit a la memòria d’ordenació. dels que cal realitzar una protecció en la implementació de noves edificacions, que poden incorporar-se a través de plans parcials o especials als processos d’urbanització, com a previsió d’un creixement limitat.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 91*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 91*
 
 <a id="art-133"></a>
 #### Article 133. Condicions d’edificació
@@ -2171,7 +2171,7 @@ Comprèn aquells sòls urbanitzables classificats com a “adequats” amb el cr
 
 **m.** Coberta. La coberta de l’edifici ha de tenir un pendent mínim del 30% i màxim del 100%, tret de contraindicacions en zones concretes. Es permet que fins a un 33% de la superfície de la coberta formi una terrassa o tingui cobriment pla, sempre per sota de la volumetria definida per la coberta inclinada i sense situar-se al punt més alt de la coberta. En ampliacions d’edificis existents amb pendents de coberta superiors al 100%, la nova coberta no pot superar la superfície de l’edifici existent.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 91*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 91*
 
 <a id="art-134"></a>
 #### Article 134. Condicions d’ús
@@ -2196,7 +2196,7 @@ Comprèn aquells sòls urbanitzables classificats com a “adequats” amb el cr
 
 **3.** Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 92*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 92*
 
 **ZONA RESIDENCIAL B (ZRB)**
 
@@ -2205,7 +2205,7 @@ Comprèn aquells sòls urbanitzables classificats com a “adequats” amb el cr
 
 Comprèn aquells sòls urbanitzables classificats com a “condicionats” amb el criteri d’idoneïtat territorial recollit a la memòria d’ordenació. dels que cal realitzar una protecció en la implementació de noves edificacions, que poden incorporar-se a través de plans parcials o especials als processos d’urbanització, com a previsió d’un creixement limitat.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 92*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 92*
 
 <a id="art-136"></a>
 #### Article 136. Condicions d’edificació
@@ -2242,7 +2242,7 @@ Comprèn aquells sòls urbanitzables classificats com a “condicionats” amb e
 
 **o.** al punt més alt de la coberta. En ampliacions d’edificis existents amb pendents de coberta superiors al 100%, la nova coberta no pot superar la superfície de l’edifici existent.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 93*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 93*
 
 <a id="art-137"></a>
 #### Article 137. Condicions d’ús
@@ -2267,7 +2267,7 @@ Comprèn aquells sòls urbanitzables classificats com a “condicionats” amb e
 
 **3.** Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 94*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 94*
 
 **ZONA RESIDENCIAL C (ZRC)**
 
@@ -2276,7 +2276,7 @@ Comprèn aquells sòls urbanitzables classificats com a “condicionats” amb e
 
 Comprèn aquells sòls urbanitzables classificats com a “limitats” amb el criteri d’idoneïtat territorial recollit a la memòria d’ordenació. dels que cal realitzar una protecció en la implementació de noves edificacions, que poden incorporar-se a través de plans parcials o especials als processos d’urbanització, com a previsió d’un creixement limitat.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 94*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 94*
 
 <a id="art-139"></a>
 #### Article 139. Condicions d’edificació
@@ -2313,7 +2313,7 @@ Comprèn aquells sòls urbanitzables classificats com a “limitats” amb el cr
 
 **o.** al punt més alt de la coberta. En ampliacions d’edificis existents amb pendents de coberta superiors al 100%, la nova coberta no pot superar la superfície de l’edifici existent.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 94*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 94*
 
 <a id="art-140"></a>
 #### Article 140. Condicions d’ús
@@ -2338,7 +2338,7 @@ Comprèn aquells sòls urbanitzables classificats com a “limitats” amb el cr
 
 **3.** Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 96*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 96*
 
 **ZONA RESIDENCIAL D (ZRD)**
 
@@ -2347,7 +2347,7 @@ Comprèn aquells sòls urbanitzables classificats com a “limitats” amb el cr
 
 Comprèn aquells sòls urbanitzables classificats com a “deficients” amb el criteri d’idoneïtat territorial recollit a la memòria d’ordenació. dels que cal realitzar una protecció en la implementació de noves edificacions, que poden incorporar-se a través de plans parcials o especials als processos d’urbanització, com a previsió d’un creixement limitat.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 96*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 96*
 
 <a id="art-142"></a>
 #### Article 142. Condicions d’edificació
@@ -2384,7 +2384,7 @@ Comprèn aquells sòls urbanitzables classificats com a “deficients” amb el 
 
 **o.** al punt més alt de la coberta. En ampliacions d’edificis existents amb pendents de coberta superiors al 100%, la nova coberta no pot superar la superfície de l’edifici existent.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 96*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 96*
 
 <a id="art-143"></a>
 #### Article 143. Condicions d’ús
@@ -2409,7 +2409,7 @@ Comprèn aquells sòls urbanitzables classificats com a “deficients” amb el 
 
 **3.** Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 97*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 97*
 
 **ZONA RESIDENCIAL E (ZRE)**
 
@@ -2418,7 +2418,7 @@ Comprèn aquells sòls urbanitzables classificats com a “deficients” amb el 
 
 Comprèn aquells sòls urbanitzables classificats com a “molt deficient” amb el criteri d’idoneïtat territorial recollit a la memòria d’ordenació. dels que cal realitzar una protecció en la implementació de noves edificacions, que poden incorporar-se a través de plans parcials o especials als processos d’urbanització, com a previsió d’un creixement limitat.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 98*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 98*
 
 <a id="art-145"></a>
 #### Article 145. Condicions d’edificació
@@ -2455,7 +2455,7 @@ Comprèn aquells sòls urbanitzables classificats com a “molt deficient” amb
 
 **o.** pla, sempre per sota de la volumetria definida per la coberta inclinada i sense situar-se al punt més alt de la coberta. En ampliacions d’edificis existents amb pendents de coberta superiors al 100%, la nova coberta no pot superar la superfície de l’edifici existent.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 98*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 98*
 
 <a id="art-146"></a>
 #### Article 146. Condicions d’ús
@@ -2480,7 +2480,7 @@ Comprèn aquells sòls urbanitzables classificats com a “molt deficient” amb
 
 **3.** Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 99*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 99*
 
 ### Secció 6. 6. ZONA DE SERVEIS (clau ZS)
 
@@ -2489,7 +2489,7 @@ Comprèn aquells sòls urbanitzables classificats com a “molt deficient” amb
 
 La zona de serveis (clau ZS) correspon a les àrees destinades a l’assentament d’activitats que en general no són compatibles amb l’habitatge.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 100*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 100*
 
 <a id="art-148"></a>
 #### Article 148. Condicions d’ús
@@ -2522,7 +2522,7 @@ La zona de serveis (clau ZS) correspon a les àrees destinades a l’assentament
 
 **-** S’admet un únic habitatge de 150m2 de sostre màxim per al guarda o conserge de l’activitat.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 100*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 100*
 
 **6.6.1. ZONA DE SERVEIS 1 (clau ZS1)**
 
@@ -2551,14 +2551,14 @@ La zona de serveis (clau ZS) correspon a les àrees destinades a l’assentament
 
 **j)** Es permet la coberta plana al 100% de la superfície de la coberta.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 100*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 100*
 
 <a id="art-150"></a>
 #### Article 150. Condicions d’ús
 
 S’admeten tots els usos principals i compatibles regulats per la zona de serveis (clau ZS), així com l’ús sanitari com a ús compatible.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 101*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 101*
 
 **6.6.2. ZONA DE SERVEIS 2 (clau ZS2)**
 
@@ -2587,7 +2587,7 @@ S’admeten tots els usos principals i compatibles regulats per la zona de serve
 
 **j)** Es permet la coberta plana al 100% de la superfície de la coberta.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 101*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 101*
 
 ### Secció 6. 7. ZONA DEL TELECABINA (clau ZT)
 
@@ -2596,7 +2596,7 @@ S’admeten tots els usos principals i compatibles regulats per la zona de serve
 
 La zona de serveis (clau ZT) correspon a les àrees que es desenvolupen per sota el telecabina.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 101*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 101*
 
 <a id="art-153"></a>
 #### Article 153. Condicions de l’edificació
@@ -2615,7 +2615,7 @@ Les autoritzacions de sobrevol de propietats privades i edificis queden supedita
 
 **b.4)** Realització de plans d’emergència amb la participació de cossos de seguretat, propietaris i/o llogaters dels edificis afectats i personal de l’empresa que explota la instal·lació. A més dels requisits tècnics del propi edifici, cal tenir en compte per part de la propietat de la instal·lació la reserva de les prerrogatives o drets derivats de les necessitats d’intervenció per a la construcció, modificació, reparació, manteniment, salvament d’usuaris (en cas d’evacuacions verticals) així com de les eventuals molèsties produïdes per la pròpia instal·lació (soroll, impacte visual, etc.)
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 101*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 101*
 
 ### Secció 6. 8. zona de verd privat
 
@@ -2624,14 +2624,14 @@ Les autoritzacions de sobrevol de propietats privades i edificis queden supedita
 
 Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qualificació en els quals es manté l’ús i la propietat privada del sòl atenent als valors paisatgístic o d’idoneïtat territorial.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 102*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 102*
 
 <a id="art-155"></a>
 #### Article 155. Condicions d’edificació i ús
 
 Els sòls subjectes a aquesta zonificació han de ser preservats de l’edificació i destinats a espais lliures de caràcter privat. Es procurarà la mínima transformació d’aquests sòls, no permetent-se cap actuació que desfiguri el seu caràcter o funcionalitat ecològica. L’enjardinament de qualsevulla modalitat d’espai lliure de nova creació es disposarà amb plantació d’espècies autòctones i adaptades a l’àmbit.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 102*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 102*
 
 ## Capítol 7. Sòl urbà
 
@@ -2652,7 +2652,7 @@ D'acord amb la legislació vigent, tenen la condició de sòl urbà els terrenys
 
 **e)** Sòl urbà no consolidat, que compren els terrenys inclosos en una unitat d’actuació de sòl urbà pel fet d’estar en àrees urbanitzades en el 40% o més de la seva superfície i no es classifiquin com a sòl urbà consolidat per no tenir definida l’ordenació i no tractar-se d’àrees consolidades per l’edificació. En aquest cas, l’ordenació del Pla d’ordenació i urbanisme parroquial no és necessari que arribi al nivell de detall, ja que l’ordenació detallada d’aquestes àrees s’ha de fer mitjançant l’aprovació d’un Pla parcial especial.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 102*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 102*
 
 <a id="art-157"></a>
 #### Article 157. Determinacions en el sòl urbà
@@ -2685,7 +2685,7 @@ En el sòl qualificat de sòl urbà el Pla pren les determinacions següents: De
 
 **h)** Previsions, en cada unitat d’actuació, per a la supressió de barreres arquitectòniques, físiques i sensorials, en aplicació de la Llei d'accessibilitat.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 103*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 103*
 
 <a id="art-158"></a>
 #### Article 158. Cessió de reserves per a espais lliures i equipaments
@@ -2698,14 +2698,14 @@ En les unitats d’actuació en sòl urbà, la cessió de sòl obligatòria i gr
 
 **-** L’equivalent econòmic de les anteriors cessions.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 104*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 104*
 
 <a id="art-159"></a>
 #### Article 159. Regulació de les zones en sòl urbà
 
 **1.** La regulació de les diverses zones edificables que es desenvolupen en el sòl urbà, en quant als aspectes detallats relatius a l’edificabilitat, els tipus d’ordenació, les condicions d’edificació i d’ús, i tots els altres aspectes complementaris, es detallen en la zonificació.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 104*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 104*
 
 ## Capítol 8. Sòl urbanitzable
 
@@ -2716,14 +2716,14 @@ En les unitats d’actuació en sòl urbà, la cessió de sòl obligatòria i gr
 
 Tenen la condició de sòl urbanitzable, d'acord amb la legislació vigent, tots aquells terrenys situats en unitats d'actuació que no hagin estat qualificats de sòls urbans ni de sòls no urbanitzables pel present Pla, i per tant que es consideren aptes per a ser urbanitzats, ja que no estan inclosos en les zones afectades per riscos naturals ni són de titularitat comunal.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 105*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 105*
 
 <a id="art-161"></a>
 #### Article 161. Sòls urbanitzables
 
 Els sòls urbanitzables, delimitats en unitats d’actuació que inclouen els terrenys que, per la seva proximitat al perímetre urbà i a les xarxes de serveis existents, siguin més idonis des de la perspectiva de l’ús racional del territori i de l’equilibri ecològic i la sostenibilitat del creixement, per acollir els nous desenvolupaments urbans. També s’hi han d’incloure els terrenys que requereixin obres d’urbanització en més del seixanta per cent de la seva superfície als quals fa la LGOTU.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 105*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 105*
 
 <a id="art-162"></a>
 #### Article 162. Desplegament dels sòls urbanitzables
@@ -2754,7 +2754,7 @@ Els sòls urbanitzables, delimitats en unitats d’actuació que inclouen els te
 
 **c)** Obtinguda la superfície de terreny net segons l’apartat “b”, s’aplica l’índex d’edificabilitat net, segons zona, i s’obté l’edificabilitat total de la unitat d’actuació.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 105*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 105*
 
 <a id="art-163"></a>
 #### Article 163. Categorització del sòls urbanitzables
@@ -2769,7 +2769,7 @@ Els sòls urbanitzables, delimitats en unitats d’actuació que inclouen els te
 
 **5.** Les qualificacions urbanístiques i les condicions específiques aplicables a cada unitat d’actuació en sòl urbanitzable queden definides en les corresponents fitxes urbanístiques i als plànols d’ordenació del present POUP.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 106*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 106*
 
 <a id="art-164"></a>
 #### Article 164. Cessió de reserves per a espais lliures i equipaments
@@ -2784,21 +2784,21 @@ Els sòls urbanitzables, delimitats en unitats d’actuació que inclouen els te
 
 **5.** Als efectes d’aquest article, els plànols d’ordenació del POUP identifiquen i classifiquen els sòls segons si presenten pendents inferiors o superiors al 20%, d’acord amb el criteri de preferència del sòl útil establert en l’article 5 de les presents normes.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 106*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 106*
 
 <a id="art-165"></a>
 #### Article 165. Regulació de les zones en sòl urbanitzable
 
 La regulació de les diverses zones edificables que es desenvolupen en el sòl urbanitzable, en quant als aspectes detallats relatius a l’edificabilitat, els tipus d’ordenació, les condicions d’edificació i d’ús, i tots els altres aspectes complementaris, es detallen en la zonificació.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 107*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 107*
 
 <a id="art-166"></a>
 #### Article 166. Règim de sòl urbanitzable
 
 Mentre el sòl urbanitzable no hagi obtingut la qualificació d’urbà, hi seran permeses les mateixes actuacions d’excepció, i en les mateixes condicions, que en el sòl no urbanitzable.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 107*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 107*
 
 <a id="art-167"></a>
 #### Article 167. Previsions
@@ -2809,7 +2809,7 @@ Malgrat la classificació de sòl urbanitzable, no es podrà iniciar cap procés
 
 **2.** En terrenys subjectes a riscos naturals produïts per allaus, rius, torrents i corrents d’aigua, la legislació vigent. En les unitats d’actuació serà prioritari garantir la connexió a la xarxa general de sanejament d’aigües residuals, i en cas que sigui tècnicament inviable, es podrà connectar a la xarxa secundària. El projecte d’urbanització de les unitats d’actuació definirà el sistema de sanejament a adoptar, els traçats fins al col·lector, els diàmetres necessaris i totes les característiques tècniques i normatives que garanteixin el seu correcte funcionament. En casos excepcionals, es permetrà aplicar el sanejament autònom, i en aquests casos s’hauran de garantir mesures de salubritat i el tractament i gestió adequats de les aigües residuals que el Conveni de col·laboració entre el Govern i el Comú determinin. La gestió dels recursos, els consums d’aigua i energia, la generació de residus i altres aspectes que es considerin, seran gestionats en el Conveni de Col·laboració entre el Govern i el Comú. Les zones de protecció dels espais naturals s’hauran de tenir en consideració per a la ubicació de sòl destinat a sistema d’espais lliures. Les noves infraestructures viàries hauran de ser permetre el pas de la fauna i minimitzar la fragmentació de les zones d’especial interès per a la conservació de la fauna.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 107*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 107*
 
 ## Capítol 9. Sòl no urbanitzable
 
@@ -2824,7 +2824,7 @@ Malgrat la classificació de sòl urbanitzable, no es podrà iniciar cap procés
 
 **3.** Tal com figura igualment indicat en la Memòria d’ordenació, durant la vigència d’aquest POUP el Comú pot plantejar-se i executar per les vies que s’escaiguin la desafectació de terrenys de caràcter demanial. Aquests terrenys, en el moment de l’aprovació definitiva del POUP estan classificats, d’acord amb la llei, com a no urbanitzables. En el supòsit que es desafectessin, aquests esdevindrien patrimonials; i, per tant, haurien necessàriament de reclassificar-se i qualificar-se. Per raó que l’art. 103.3 de la LGOTU considera com a contingut essencial la classificació del sòl; i, per tant, només possible en el marc d’una revisió de l’esmentat instrument de planejament general, queda establert i previst que en el cas que es desafectin terrenys demanials, s’habilita ja des d’ara el Comú per a, coherentment amb una desafectació, formalitzi la classificació que s’escaigui d’aquests sols, els qualifiqui i elabori i publiqui la fitxa corresponent amb utilització dels mecanismes legalment previstos”.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 108*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 108*
 
 <a id="art-169"></a>
 #### Article 169. Divisió del sòl no urbanitzable
@@ -2847,7 +2847,7 @@ Malgrat la classificació de sòl urbanitzable, no es podrà iniciar cap procés
 
 **2.** El sòl no urbanitzable, amb independència de la categoria a què pertany, pot formar part de l’estructura general i orgànica del territori per tenir la qualificació d’algun sistema, o pot estar afectat per formar part de l’entorn d’un bé d’interès històric o natural, d’un itinerari d’interès o d’un àrea exposada per riscos naturals de perillositat alta.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 108*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 108*
 
 <a id="art-170"></a>
 #### Article 170. Desplegament del Pla en el sòl no urbanitzable
@@ -2868,28 +2868,28 @@ Malgrat la classificació de sòl urbanitzable, no es podrà iniciar cap procés
 
 **d)** La protecció i adequació de les vies i camins rurals.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 109*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 109*
 
 <a id="art-171"></a>
 #### Article 171. Condicions estètiques
 
 Les construccions, autoritzades en el sòl no urbanitzable, hauran d'adaptar-se al medi on s'emplacen, amb una l'alçada i composició volumètrica pròpia del medi natural; és a dir, es tractarà de composicions basades en l'agregació jeràrquica de volums purs, coberts amb pendents de lloses, amb una disposició d'obertures d'eixos verticals i una alçada màxima de planta baixa i una planta pis. S'utilitzaran els materials tradicionals, els paraments de pedra i les cobertes enllosades, prohibintse tots aquells que es considerin aliens a l'ambient rural. En determinats immobles catalogats s’indicaran uns criteris d’adequació ambiental, per tal de revertir elements que pertorben la qualitat del bé declarat, el paisatge o l’entorn on se situa.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 109*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 109*
 
 <a id="art-172"></a>
 #### Article 172. Condicions de caràcter tècnic i higiènic
 
 L'atorgament de qualsevol llicència o autorització estarà supeditada al compliment de les normes generals i específiques sobre condicions higièniques, en especial d'evacuació d'aigües residuals, i tècnica constructives, dictades per les diferents administracions sectorials competents. A tal efecte, el projecte contindrà les solucions adoptades respecte a cada una de les condicions higiènica sanitàries de la legislació aplicable i, en especial, a la necessitat d'obrir un període d'exposició pública, amb notificació als veïns immediats, en el temps de tràmit de llicències.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 109*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 109*
 
 <a id="art-173"></a>
 #### Article 173. Procediment de les autoritzacions en el sòl no urbanitzable
 
 El procediment d'autorització per a les actuacions i usos d'excepció en sòl no urbanitzable, previstos a la LGOTU, s'haurà d'ajustar als tràmits definits en la mateixa llei, i de les autoritzacions de treballs per protegir els terrenys dels riscos naturals i es tramitaran segons les disposicions del Reglament de construcció.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 110*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 110*
 
 <a id="art-174"></a>
 #### Article 174. Prohibicions en el sòl no urbanitzable
@@ -2902,7 +2902,7 @@ El procediment d'autorització per a les actuacions i usos d'excepció en sòl n
 
 **4.** Aquestes limitacions i prohibicions tenen un caràcter general, a resguard de les establertes en els règims de protecció de les diferents zones de sòl no urbanitzable.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 110*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 110*
 
 <a id="art-175"></a>
 #### Article 175. Actuacions excepcionals en sòl no urbanitzable
@@ -2911,14 +2911,14 @@ El procediment d'autorització per a les actuacions i usos d'excepció en sòl n
 
 **2.** En relació a la construcció i restauració de cabanes i bordes de muntanya és d’aplicació la normativa específica en la matèria.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 110*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 110*
 
 <a id="art-176"></a>
 #### Article 176. Actuacions no sotmeses a autorització
 
 Són actuacions permeses en sols forestals i agrícoles i ramaders, sense necessitat d'obtenir autorització prèvia, la crema de vegetació i el desbrossament per aprofitar la llenya que no comporti la tala d'arbres, segons les disposicions de la LGOTU.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 110*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 110*
 
 ### Secció 9. 2. sòl forestal (clau sf)
 
@@ -2927,7 +2927,7 @@ Són actuacions permeses en sols forestals i agrícoles i ramaders, sense necess
 
 Aquesta zona s'estableix per ser suport de masses arbòries, que es preserven per tal d'assegurarne el manteniment en superfície i qualitat, de tal forma que conservin llurs funcions ecològiques, protectores, productores i de creació del paisatge.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 110*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 110*
 
 <a id="art-178"></a>
 #### Article 178. Regulació general
@@ -2936,7 +2936,7 @@ Aquesta zona s'estableix per ser suport de masses arbòries, que es preserven pe
 
 **2.** En aquest tipus de sòl no urbanitzable, seran d’aplicació les prohibicions, i també seran admeses les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 110*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 110*
 
 ### Secció 9. 3. sòl agrícola i ramader (clau sa)
 
@@ -2945,7 +2945,7 @@ Aquesta zona s'estableix per ser suport de masses arbòries, que es preserven pe
 
 Aquesta zona s'estableix per preservar els terrenys de qualitat agrícola, avalada per llurs característiques edàfiques, o pel fet d'haver-hi prats i pastures aprofitables per la ramaderia.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 111*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 111*
 
 <a id="art-180"></a>
 #### Article 180. Usos i aprofitaments
@@ -2956,7 +2956,7 @@ Aquesta zona s'estableix per preservar els terrenys de qualitat agrícola, avala
 
 **3.** S'autoritza la rehabilitació, conservació i millora de les edificacions existents emplaçades en el medi rural de caràcter residencial i edificis auxiliars annexes, amb la possibilitat d'ampliar-les en un 20% del volum actual, seguint les mateixes pautes compositives dels edificis existents.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 111*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 111*
 
 <a id="art-181"></a>
 #### Article 181. Condicions d'edificació per a construccions agropecuàries
@@ -2967,7 +2967,7 @@ Aquesta zona s'estableix per preservar els terrenys de qualitat agrícola, avala
 
 **b)** Les edificacions se separaran un mínim de 15 metres de tots els límits de la finca.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 111*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 111*
 
 ### Secció 9. 4. zones de protecció d’aigües (clau pa)
 
@@ -2976,14 +2976,14 @@ Aquesta zona s'estableix per preservar els terrenys de qualitat agrícola, avala
 
 Aquesta zona s'estableix per preservar els indrets i espais ocupats per brolladors o captacions d’aigües superficials o subterrànies, els marges i riberes dels rius, torrents i corrents d’aigua continus o discontinus, llits i fons de llacs, estanys, embassaments i aiguamolls.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 111*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 111*
 
 <a id="art-183"></a>
 #### Article 183. Regulació general
 
 En aquest tipus de sòl no urbanitzable, seran d'aplicació les prohibicions, les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 111*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 111*
 
 ### Secció 9. 5. espais naturals (clau en)
 
@@ -2992,7 +2992,7 @@ En aquest tipus de sòl no urbanitzable, seran d'aplicació les prohibicions, le
 
 Aquesta zona s'estableix per protegir les formacions físiques, geològiques, biològiques, o bé grups d'aquestes formacions que tenen un valor estètic o científic, i tots els que per les seves condicions fisiogràfiques constitueixen l'hàbitat d'espècies animals o vegetals mereixedores de protecció.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 111*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 111*
 
 <a id="art-185"></a>
 #### Article 185. Regulació general
@@ -3013,14 +3013,14 @@ Aquesta zona s'estableix per protegir les formacions físiques, geològiques, bi
 
 **8.** Es procurarà evitar la canalització de rius que actuïn com a barreres físiques per a la fauna, i mantenir i conservar franges de vegetació de ribera naturals per permetre el manteniment de la diversitat intrínseca d’aquests espais, i afavorir la seva funcionalitat com a connectors faunístics. En aquest sentit s’estableix a efectes de preservació ambiental una franja no construïble per iniciativa privada de 5 m d’amplada en cada un dels marges del riu.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 111*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 111*
 
 <a id="art-186"></a>
 #### Article 186. Usos
 
 Es mantindran els usos existents, admetent-se només canvis en base a les disposicions de caràcter general establertes en aquest Pla, adaptades al tipus d'edificació actual. Aquests canvis no podran suposar modificacions de l'estructura parcel·laria i la seva autorització es farà mitjançant els tràmits previstos a la LGOTU.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 112*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 112*
 
 ### Secció 9. 6. entorns de béns d’interès històric i cultural (clau bi)
 
@@ -3031,14 +3031,14 @@ Es mantindran els usos existents, admetent-se només canvis en base a les dispos
 
 **2.** Són béns d’interès històric i cultural tots els qualificats així en el catàleg del patrimoni nacional.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 112*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 112*
 
 <a id="art-188"></a>
 #### Article 188. Regulació general
 
 En aquest tipus de sòl no urbanitzable, seran d'aplicació les prohibicions, les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 112*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 112*
 
 ### Secció 9. 7. sòl sense designació específica (clau ss)
 
@@ -3047,14 +3047,14 @@ En aquest tipus de sòl no urbanitzable, seran d'aplicació les prohibicions, le
 
 Constitueixen els sòls no urbanitzables sense designació específica els terrenys del Comú i quarts, que no han estat qualificats dintre de les diferents categories de sòl no urbanitzables.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 113*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 113*
 
 <a id="art-190"></a>
 #### Article 190. Regulació general
 
 En aquest tipus de sòl no urbanitzable, seran d'aplicació les prohibicions, les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 113*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 113*
 
 ### Secció 9. 8. itineraris d'interès
 
@@ -3063,14 +3063,14 @@ En aquest tipus de sòl no urbanitzable, seran d'aplicació les prohibicions, le
 
 Es defineixen com a itineraris d’interès, en el sòl no urbanitzable, els camins, senders, passos de pescador a les vores dels rius, marges de recs i, fins i tot, vies ferrates, que possibiliten les activitats d’oci com l’excursionisme, i de treball en el medi rural. S’inclouen com a itineraris d’interès no solament els indicats en el plànol del sòl no urbanitzable sinó també tots aquells que tenen un caràcter públic. La xarxa viaria rural inclou el conjunt d’itineraris i recorreguts d’interès: camí ral, i els camins i itineraris d’interès. Els camins i vies rurals d’estructura bàsica estableixen relacions territorials entre nuclis i indrets amb una especial significació, i entre les diferents àrees homogènies del conjunt del sòl no urbanitzable. Inclou la zona d’influència dels camins i vies rurals, amb llur funció estructuradora del medi rural i natural, amb les activitats socials i econòmiques que s’hi desenvolupen i també paisatgística, atès que són les vies d’accés al territori, tant per part de gestors i usuaris habituals com de visitants esporàdics o ocasionals. també paisatgística, atès que són les vies d’accés al territori, tant per part de gestors i usuaris habituals com de visitants esporàdics o ocasionals.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 113*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 113*
 
 <a id="art-192"></a>
 #### Article 192. Regulació general
 
 A cada banda dels itineraris d’interès es fixa una franja de protecció de 1,5 metres, en sòl urbà no consolidat i sòl urbanitzable. La disposició del terreny i les activitats desenvolupades en aquesta franja no solament no han de lesionar la qualitat dels itineraris sinó que també han de realçar la seva estètica i les seves vistes. En qualsevol cas, la franja haurà de quedar lliure d’edificació.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 113*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 113*
 
 ### Secció 9. 9. àrees exposades a riscos naturals (rn)
 
@@ -3079,7 +3079,7 @@ A cada banda dels itineraris d’interès es fixa una franja de protecció de 1,
 
 Són zones exposades a riscos naturals totes les qualificades així pels estudis geològics i geotècnics, i per la cartografia d’allaus, de despreniments i d’altres riscos naturals que aprovi i publiqui el Govern, previ el tràmit d’informació pública corresponent. Aquests estudis poden diferenciar nivells de perillositat del risc.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 113*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 113*
 
 <a id="art-194"></a>
 #### Article 194. Autorització de treballs per protegir els terrenys dels riscos naturals
@@ -3090,7 +3090,7 @@ Són zones exposades a riscos naturals totes les qualificades així pels estudis
 
 **3.** Quan, d’acord amb la normativa sectorial esmentada, la naturalesa i el grau dels riscos naturals existents permetin dur a terme treballs de protecció que facin compatible l’ocupació i l’edificació eventual dels terrenys afectats, l’atorgament de les llicències urbanístiques que en cada cas siguin procedents resta condicionada a l’autorització prèvia del treball de protecció, i també a la determinació prèvia de les característiques constructives de les edificacions, en els termes que disposi la reglamentació establerta pel Govern, d’acord amb la Llei general d’ordenació del territori i urbanisme. Tant l’autorització comunal dels treballs de protecció com la llicència d’edificació requereixen l’informe favorable previ del Govern.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 113*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 113*
 
 ## Capítol 10. Entorns de protecció
 
@@ -3101,7 +3101,7 @@ Són zones exposades a riscos naturals totes les qualificades així pels estudis
 
 El límit de l’entorn de protecció de la Casa Rull i de l’església Sant Joan de Sispony s’inicia a l’est del clot de les Comes, aproximadament a sota del cementiri de Sispony, a l’encreuament de la carretera de Sispony amb la corba de nivell 1.265 m, seguint-la en direcció sud i girant cap a l’oest d’acord amb l’orografia del terreny i el sòl privat fins a arribar al petit afluent del riu Montaner, entre els termes de Vallat i Cucut. A partir d’aquest punt remunta la vall d’aquest rierol en direcció nord fins a la cota 1.445 m, flanqueja la costa de la Font i es manté en aquesta cota fins a trobar-se amb la cresta dels rocs del Colomer. El límit de l’entorn baixa cap a l’est seguint aquesta cresta fins a trobar-se amb la carretera de Sispony. Des d’aquí es voreja la carretera en direcció sud fins al mas Juvell (antiga casa Teixidor), el rodeja i travessa els camps de Sispony en direcció sud-est, va fins a l’extrem nord del camí de la Cominal per seguir un altre cop cap al sud-est fins que troba la cota 1.270 m, que segueix en direcció sud-oest, fins que enllaça amb el punt d’inici.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 115*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 115*
 
 <a id="art-196"></a>
 #### Article 196. Definició dels criteris arquitectònics i urbanístics que han de regir les intervencions sobre
@@ -3118,7 +3118,7 @@ l’entorn de la Casa Rull i de l’església de Sant Joan de Sispony Tot projec
 
 **e)** nt que cal efectuar en els monuments.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 115*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 115*
 
 <a id="art-197"></a>
 #### Article 197. Definició dels criteris arquitectònics i urbanístics que han de regir les intervencions
@@ -3213,14 +3213,14 @@ sobre l’entorn de protecció
 
 **2.** En els casos de dubtes o contradiccions que no es puguin resoldre per aplicació del principi de jerarquia normativa, preval la solució més favorable a la major protecció del patrimoni cultural i preval la normativa que imposi la protecció més gran. ZONA 1: ZONA D’ACOMPANYAMENT – A1
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 115*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 115*
 
 <a id="art-198"></a>
 #### Article 198. Caràcter general i objectius
 
 La zona 1, també anomenada zona d’acompanyament, està formada per les cases històriques i els terrenys adjacents de la costa on es recolzen, que estan vinculats històricament i visualment amb un monument o l’altre. Constitueix un espai característic de l’entorn de protecció que està en estreta connexió amb els dos béns. En conseqüència, el manteniment i la preservació de les característiques arquitectòniques i de les tipologies originals de la zona són essencials per no alterar el significat i els valors associats als monuments, i són imprescindibles per comprendre’ls. Les edificacions existents han de continuar sent mitgeres o aïllades, qualitats que han de conservar si es rehabiliten. Amb aquesta mateixa finalitat, també és necessari preservar la tipologia tradicional que combina edificació i sòl lliure domèstic que cal vegetalitzar.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 117*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 117*
 
 <a id="art-199"></a>
 #### Article 199. Criteris arquitectònics i urbanístics particulars
@@ -3345,14 +3345,14 @@ La zona 1, també anomenada zona d’acompanyament, està formada per les cases 
 
 **-** Es pintin les instal·lacions de seguretat vial i els suports dels panells en un to fosc que s’acordi amb l’entorn. Es podrà requerir l’informe favorable del Consell de Qualitat Arquitectònica i Paisatgística de la Massana o l’òrgan que assumeixi aquestes competències, en cas que el mateix no estigui constituït. ZONA 2a: ZONA SENSIBLE – S2a
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 118*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 118*
 
 <a id="art-200"></a>
 #### Article 200. Caràcter general i objectius
 
 Aquesta zona, que agrupa unes parcel·les no edificades, integra part dels camps de conreu del clot de les Comes i de les terres de la costa de la Font. Aquests dos sectors donen suport ambiental als dos monuments i configuren el caràcter paisatgístic de l’àrea que els dóna suport. La salvaguarda del seu caràcter és indispensable per preservar la qualitat i l’autenticitat de la visualització dels béns. Qualsevol intervenció de valorització que es prevegi en aquest sector es planificarà en col·laboració amb els serveis del Departament de Patrimoni Cultural per tal d’adequar-la als objectius patrimonials de la zona.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 120*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 120*
 
 <a id="art-201"></a>
 #### Article 201. Criteris arquitectònics i urbanístics particulars
@@ -3411,14 +3411,14 @@ Aquesta zona, que agrupa unes parcel·les no edificades, integra part dels camps
 
 **-** Es limiti l’enllumenat públic al mínim per evitar que les lluminàries escampin la llum inútilment, i que s’afavoreixin les que es poden instal·lar prop del terra. Es podrà requerir l’informe favorable del Consell de Qualitat Arquitectònica i Paisatgística de la Massana o l’òrgan que assumeixi aquestes competències, en cas que el mateix no estigui constituït. ZONA 2b: ZONA SENSIBLE – S2b
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 120*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 120*
 
 <a id="art-202"></a>
 #### Article 202. Caràcter general i objectius
 
 Un dels objectius en aquesta zona és vetllar per un desenvolupament harmoniós de l’entorn immediat dels monuments. Una altra exigència de protecció és la salvaguarda de la qualitat de les visuals existents sobre els monuments i des dels monuments. Aquest sector és omnipresent en totes les perspectives, ja sigui directament o indirectament, perquè es preveu que l’edificació que s’hi aixequi integrarà el teló de fons visual perceptible des dels béns i cap als béns. La seva finalitat és assegurar la permanència de la qualitat de la contemplació dels monuments. És edificable sempre que el POUP ho permeti, però per assolir aquests objectius s’ha de controlar l’alçada de les edificacions.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 122*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 122*
 
 <a id="art-203"></a>
 #### Article 203. Criteris arquitectònics i urbanístics particulars
@@ -3573,14 +3573,14 @@ Un dels objectius en aquesta zona és vetllar per un desenvolupament harmoniós 
 
 **-** S’exclogui tota mena de dispositiu artificial de vegetació com ara jardineres, parterres i plantacions exòtiques. Es podrà requerir l’informe favorable del Consell de Qualitat Arquitectònica i Paisatgística de la Massana o l’òrgan que assumeixi aquestes competències, en cas que el mateix no estigui constituït. ZONA 3: ZONA D’INFLUÈNCIA – I3
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 122*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 122*
 
 <a id="art-204"></a>
 #### Article 204. Caràcter general i objectius
 
 Anomenada zona d’influència, la zona 3 constitueix els espais perimetrals de l’est i del sud de l’entorn de protecció. És edificable sempre que el POUP ho permeti. En aquesta zona, les parcel·les nues existents o la futura edificació que s’hi pugui aixecar pot interferir en les visuals llunyanes generades des dels monuments o cap als monuments, l’objectiu és preservar la qualitat de les noves construccions per tal d’evitar pertorbar la qualitat de l’entorn.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 125*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 125*
 
 <a id="art-205"></a>
 #### Article 205. Criteris arquitectònics i urbanístics particulars
@@ -3651,7 +3651,7 @@ Anomenada zona d’influència, la zona 3 constitueix els espais perimetrals de 
 
 **-** S’encastin els comptadors elèctrics en la maçoneria a peu de façana. Es poden dissimular darrere un portaló de tons foscos sense que sobresurtin del pla exterior del mur. Es podrà requerir l’informe favorable del Consell de Qualitat Arquitectònica i Paisatgística de la Massana o l’òrgan que assumeixi aquestes competències, en cas que el mateix no estigui constituït.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 125*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 125*
 
 ### Secció 10. 2. entorn de protecció de la farga rossell (clau epf)
 
@@ -3670,14 +3670,14 @@ Farga Rossell Tot projecte d’intervenció sobre el monument ha de contenir:
 
 **e)** Els projectes de restauració i les direccions d’obra són encomanats a arquitectes qualificats i amb experiència en la conservació i la restauració de monuments històrics.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 126*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 126*
 
 <a id="art-207"></a>
 #### Article 207. Definició dels criteris arquitectònics i urbanístics que han de regir les intervencions sobre
 
 l’entorn de protecció L’entorn de protecció de la Farga Rosell està constituït per 3 zones, graduades en funció de la seva relació amb el monument. Els criteris establerts per a cada zona no són obligatòriament més restrictius sinó que estan adaptats al caràcter i a la relació que ha de tenir cadascuna d’elles amb el monument.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 127*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 127*
 
 **10.2.1. ZONA 1: ZONA D’ACOMPANYAMENT – A1**
 
@@ -3686,7 +3686,7 @@ l’entorn de protecció L’entorn de protecció de la Farga Rosell està const
 
 La zona 1 està formada pels entorns immediats del monument i constitueix la unitat estructural que permet una lectura completa de la relació que s’estableix entre el monument i el territori en el qual s’implanta, amb els elements, ja siguin naturals o antròpics, que en defineixen i determinen l’espai vital immediat.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 127*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 127*
 
 <a id="art-208-bis"></a>
 #### Article 208 bis. Criteris arquitectònics i urbanístics particulars
@@ -3725,7 +3725,7 @@ Per assolir aquests objectius cal:
 
 **-** Desplaçar als límits exteriors de la zona tota infraestructura per tal de no entrar en competència visual amb la percepció del monument.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 127*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 127*
 
 **10.2.2. ZONA 2: ZONA SENSIBLE – S2**
 
@@ -3734,7 +3734,7 @@ Per assolir aquests objectius cal:
 
 Aquesta zona ha de conservar aquells espais i característiques naturals que encara manté. En aquesta zona no s’hi pot construir res, a excepció dels vials en els termes previstos. Els enderrocs, les modificacions de feixes, les remocions de terra i talussos, la tala d’arbres i els desbrossaments, estan sotmesos a autoritzacions. Amb la finalitat que el mur de sosteniment que voreja el riu serveixi com una “pantalla neutra” i tenint en compte que té un aspecte envellit, cal que, a partir del seu coronament cap a l’est, es planti una filera d’arbres de tronc alt, paral·lela al mur, amb l’objectiu de crear un filtre vegetal entre el monument i les construccions que es puguin fer en aquesta zona.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 128*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 128*
 
 <a id="art-210"></a>
 #### Article 210. Criteris arquitectònics i urbanístics particulars
@@ -3785,7 +3785,7 @@ Aquesta zona ha de conservar aquells espais i característiques naturals que enc
 
 **-** Es realitzin totes les infraestructures indispensables de tal manera que siguin invisibles.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 128*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 128*
 
 **10.2.3. ZONA 3: ZONA D’INFLUÈNCIA – I3**
 
@@ -3794,7 +3794,7 @@ Aquesta zona ha de conservar aquells espais i característiques naturals que enc
 
 Amb la finalitat d’utilitzar el mur de sosteniment que voreja el riu com una “pantalla neutra”, vist que ja existeix i que té un aspecte envellit, cal que a partir del seu coronament cap a l’est, i per sobre del vial del ministeri titular de l’ordenament territorial, es planti una filera d’arbres de tronc alt, paral·lela al mur, amb l’objectiu de crear un filtre vegetal entre el monument i les construccions que es puguin fer en aquesta zona. Pel que fa als comerços o altres activitats terciàries que es vulguin instal·lar en aquesta zona s’han d’implantar i tractar de manera a no entrar en competència amb el monument i amb els equipaments públics. Es recorda que la publicitat, no els rètols, està prohibida a l’entorn de protecció dels monuments.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 129*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 129*
 
 <a id="art-212"></a>
 #### Article 212. Criteris arquitectònics i urbanístics particulars
@@ -3947,7 +3947,7 @@ Amb la finalitat d’utilitzar el mur de sosteniment que voreja el riu com una �
 
 **-** S’integri sistemàticament en cada projecte una reflexió prèvia sobre la relació visual possible entre el lloc on s’implanta el monument i el projecte d’infraestructura, tenint en compte la visió diürna i la nocturna. Es podrà requerir l’informe favorable del Consell de Qualitat Arquitectònica i Paisatgística de la Massana o l’òrgan que assumeixi aquestes competències, en cas que el mateix no estigui constituït.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 129*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 129*
 
 ### Secció 10. 3. entorns de protecció
 
@@ -3956,7 +3956,7 @@ Amb la finalitat d’utilitzar el mur de sosteniment que voreja el riu com una �
 
 Totes les unitats d’actuació pròximes a l’entorn de la Farga, l’entorn de Sispony, l’església St. Iscle i Sta. Victòria, i l’església St. Cristòfol d'Anyós, església de St. Andreu d’Arinsal, església de St. Romà, església de St. Armengol d’Aldosa, església de St. Clement, església de St. Joan de Sispony, Museu Casa Rull, Pont de St. Antoni, per integrar-se, minimitzar l’impacte visual i paisatgístic, preservar les visuals importants al monument, etc., i sempre previ informe favorable de Patrimoni Cultural i del Comú, podran proposar modificacions dels paràmetres complementaris: d’ocupació, de volumetria, d’alçada reguladora, cobertes planes o altres elements singulars, etc. sense augmentar l’edificabilitat, la densitat o qualsevol altre paràmetre bàsic de la normativa. I aportant justificació argumentada i gràfica (visuals, alçats seccions de conjunt i entorn) de la proposta per a la seva avaluació. Es podrà requerir l’informe favorable del Consell de Qualitat Arquitectònica i Paisatgística de la Massana o l’òrgan que assumeixi aquestes competències, en cas que el mateix no estigui constituït.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 132*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 132*
 
 ## Capítol 11. Estudis de detall de zones afectades per fenòmens geològics
 
@@ -3967,7 +3967,7 @@ Totes les unitats d’actuació pròximes a l’entorn de la Farga, l’entorn d
 
 La zonificació del terreny per riscos naturals geològics-geotècnics fou aprovada l’any 2005 mitjançant el decret de 2 de març. En aquest decret es va aprovar la cartografia general, a escala 1/5000, i també estudis de detall de determinades zones del Principat d’Andorra afectades de forma significativa per fenòmens geològics abastant fraccions del territori gran, tot un vessant o una conca. En la parròquia de la Massana és d’aplicació l’estudi de detall dels Corrents d’arrossegalls de Pal. També és d’aplicació l’estudi del Gran Moviment dels Oriosos. Del present estudi se’n deriven uns plànols i unes classificacions del terreny per a l’edificabilitat, de manera que segons l’estudi i en funció de la seva classificació se’n desprenen una sèrie de consideracions, ja siguin recomanacions, requeriments, restriccions o prohibicions. Aquestes consideracions per a l’edificació tenen implicacions urbanístiques importants, com són la necessitat de proteccions enfront els riscos, limitació de l’alçada de les edificacions, prohibició de bastir alguns tipus d’edificacions, limitació de l’alçada de les excavacions, etc; així mateix, hi ha sectors catalogats amb perillositat mitjana i baixa que resten no edificables fins que les actuacions de protecció no estiguin efectuades de manera satisfactòria, als efectes d’evitar els riscos existents. L’àmbit d’aplicació i la zonificació determinada per l’estudi de detall queda grafiat en els plànols d’informació A08.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 134*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 134*
 
 <a id="art-215"></a>
 #### Article 215. Zones establertes en l’estudi de detall dels Corrents d’arrossegalls de Pal
@@ -3998,7 +3998,7 @@ L’estudi de detall dels Corrents d’arrossegalls de Pal estableix quatre zone
 
 **-** Es desaconsellen els soterranis. ZONES D – NO EDIFICABLES. Les zones D es caracteritzen perquè presenten una activitat important de corrents d’arrossegalls de gran magnitud, amb velocitats superiors a 1 m/s i alçades superiors a 1 metre. La magnitud dels corrents d’arrossegalls no permet la realització d’obres de defensa racionals. Tot i efectuar obres de defensa desmesurades, sempre quedaria un grau d’incertesa en l’efectivitat de les mateixes. Per aquests motius s’ha considerat catalogar aquestes zones com a no edificables o no urbanitzables. Aquesta qualificació de “no edificable” pensem que només es podria reconsiderar en el cas d’efectuar un projecte d’estabilització de tota la zona de sortida dels corrents d’arrossegalls basada en un estudi molt aprofundit dels diferents factors geomètrics, geològics, hidrològics i geotècnics locals. Una vegada efectuades les obres d’estabilització i en una segona fase, s’hauria de demostrar que els treballs d’estabilització són realment efectius després d’un període de precipitació important similar al de l’any 1982. Cal destacar que com a zona no edificable s’inclou l’edifici situat al costat del Pont de la Coma. En aquest cas les obres de protecció proposades faran disminuir la perillositat existent, tot i que el risc residual permanent serà encara massa elevat per una zona edificada.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 134*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 134*
 
 <a id="art-216"></a>
 #### Article 216. Actuacions necessàries per autoritzar l’edificació
@@ -4021,7 +4021,7 @@ Les actualitzacions necessàries per autoritzar l’edificació en les zones def
 
 **-** Reforç de l’escullera lateral.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 136*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 136*
 
 ### Secció 11. 2. estudi de detall del gran moviment dels oriosos.
 
@@ -4030,7 +4030,7 @@ Les actualitzacions necessàries per autoritzar l’edificació en les zones def
 
 La zonificació del terreny per riscos naturals geològics-geotècnics fou aprovada l’any 2005 mitjançant el decret de 2 de març. En aquest decret es va aprovar la cartografia general, a escala 1/5000, i també estudis de detall de determinades zones del Principat d’Andorra afectades de forma significativa per fenòmens geològics abastant fraccions del territori gran, tot un vessant o una conca. En la parròquia de la Massana és d’aplicació l’estudi del Gran moviment dels Oriosos, aprovat pel Govern; també és d’aplicació l’estudi de Corrents d’arrossegalls de Pal. Del present estudi se’n deriven uns plànols i unes classificacions del terreny per a l’edificabilitat, de manera que segons l’estudi i en funció de la seva classificació se’n desprenen una sèrie de consideracions, ja siguin recomanacions, requeriments, restriccions o prohibicions. Aquestes consideracions per a l’edificació tenen implicacions urbanístiques importants, com són la necessitat de proteccions enfront els riscos, limitació de l’alçada de les edificacions, prohibició de bastir alguns tipus d’edificacions, limitació de l’alçada de les excavacions, etc; així mateix, hi ha sectors catalogats amb perillositat mitjana i baixa que resten no edificables fins que les actuacions de protecció no estiguin efectuades de manera satisfactòria, als efectes d’evitar els riscos existents. L’àmbit d’aplicació i la zonificació determinada per l’estudi de detall queda grafiat en els plànols d’informació A08. Zones establertes en l’estudi de detall del Gran moviment dels Oriosos. L’estudi de detall del Gran moviment dels Oriosos estableix tres zones amb implicacions urbanístiques diferents:
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 137*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 137*
 
 <a id="art-218"></a>
 #### Article 218. ZONES A – EDIFICABLES SENSE NECESSITAT D’ACTUACIONS
@@ -4043,7 +4043,7 @@ Són zones on no es descarta que es puguin presentar localment unes velocitats d
 
 **-** Estudi geotècnic normal en base al reglament per a la realització de treballs o activitats que modifiquin l’estat actual del terreny. L’estudi s’efectuarà en base a les prospeccions i assaigs necessaris d’acord amb el criteri del tècnic responsable en geologia i geotècnia que tindrà en compte l’abast dels treballs de modificació del terreny projectats per l’arquitecte que dissenyi els possibles edificis a construir.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 137*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 137*
 
 <a id="art-219"></a>
 #### Article 219. ZONES B – EDIFICABLES AMB LIMITACIONS D’EXCAVACIÓ I TIPUS D’EDIFICACIÓ
@@ -4070,14 +4070,14 @@ Són zones on no es descarta que es puguin presentar localment unes velocitats d
 
 **-** Estudi de possibles empentes hidrostàtiques sobre els murs i estructures de sosteniment. L’estudi s’efectuarà en base a les prospeccions i assaigs necessaris d’acord amb el criteri del tècnic responsable en geologia i geotècnica que tindrà en compte l’abast dels treballs de modificació del terreny projectats per l’arquitecte que dissenyi els possibles edificis a construir i el reglament per a la realització de treballs o activitats que modifiquin l’estat actual del terreny. B) Per altra banda s’aconsella demanar la realització d’un control auscultatiu a base de piezòmetres i inclinòmetres (en nombre a determinar segons la taula següent) almenys durant varis mesos abans de l’inici de les obres (entre 4 mesos i 1 any), amb els corresponents informes de seguiment, i el compromís de la propietat de continuar les mesures d’auscultació mentre durin les obres de construcció. L’objectiu dels inclinòmetres serà descartar l’existència de possibles moviments residuals del terreny que puguin afectar el disseny de les obres projectades. Relació de sondejos amb auscultacions necessàries per cada parcel·la Àrea de la parcel·la en Zona B (m2) Fins a 500 m2 500 – 1000 m2 Superior a 1000 m2 Núm. de sondejos equipats amb tub inclinomètric (sondejos amb recuperació contínua i profunditat 50 metres). Mínim 1 Mínim 2 Mínim 1 + (A/1000) Núm. de sondejos equipats amb tub piezomètric (poden ser en destructiu). Mínim 1 Mínim 2 Mínim 1 + (A/1000) Essent A l’àrea de la parcel·la La profunditat mínima de cada sondeig hauria de ser d’uns 50 metres per tal d’assegurar que es travessi la massa esllavissada.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 138*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 138*
 
 <a id="art-220"></a>
 #### Article 220. ZONES C – NO EDIFICABLES
 
 Zones que presenten unes velocitats de moviment, segons Cruden i Varnes, que podrien presentar moviments de Classe 1 en períodes secs, i que podrien passar a moviments de Classe 2 o superiors en períodes de precipitacions significatives, en condicions climàtiques similars a les actuals. Límits de la zonificació determinats per criteris geomorfològics. També ho són les zones de peu del moviment que a causa d’excavacions es pot reactivar localment. Aquesta qualificació de “no edificable” pensem que només es podria reconsiderar en el cas d’efectuar un projecte d’estabilització de la zona afectada basada en un estudi molt aprofundit dels diferents factors geomètrics, geològics, hidrològics i geotècnics locals. Una vegada efectuades les obres d’estabilització i en una segona fase, s’hauria de demostrar que els treballs d’estabilització són realment efectius mitjançant una auscultació continuada i precisa que abastés períodes de precipitació importants i condicionants hidrogeològics extrems.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 139*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 139*
 
 <a id="art-221"></a>
 #### Article 221. Actuacions necessàries per autoritzar l’edificació
@@ -4098,4 +4098,4 @@ Les actualitzacions necessàries per autoritzar l’edificació en les zones def
 
 **b)** Les obres amb autorització concedida però no iniciades, disposaran d’un termini d’un any i mig per a iniciarse a comptar de la data del Decret de ratificació, i de tres anys per acabar estructures i façanes de l’edificació. DISPOSICIÓ FINAL DISPOSICIÓ DEROGATÒRIA Queden derogades les normes urbanístiques i totes les disposicions comunals anteriors que s’hi oposen. CRÈDITS COMPOSICIÓ DEL GOVERN DEL COMÚ DEL DOCUMENT PER A L'APROVACIÓ PROVISIONAL Càrrecs electes: Hble. Eva Sansa Jordan, Cònsol Major Hble. Roger Fité Santamaria, Cònsol Menor Hble. Agustí Garcia Puig, Conseller Menor Hble. Elisabet Rossell Terradellas, Capitana i Consellera de Comú Hble. Marc Jové Martínez, Conseller de Comú Hble. Guillem Forné Gispert, Conseller de Comú Hble. Laura Cristina Bragança Varela, Consellera de Comú EQUIP REDACTOR: JORNET – LLOP - PASTOR, S.L.P: Arquitectes associats Sebastià Jornet Forner arquitecte director del Pla Joan Enric Pastor Fernández arquitecte Equip de coordinació Carla Guerrero Blanco arquitecta coordinadora del Pla Alba Reig Llamas arquitecta coordinadora del Pla Equip d’execució Yago Fernández Barriuso estudiant d’arquitectura Ana Jimeno Bravo estudiant d’arquitectura Lucía Martínez López estudiant d’arquitectura Oliver Unigwe Robert estudiant d’arquitectura Equip Jornet Llop Pastor SLP Sebastià Jornet i Forner arquitecte Joan Enric Pastor i Fernández arquitecte Gabriel Jubete i Andreu arquitecte Anna Pastor Fernàndez arquitecta Lorena Rius Verdaguer arquitecta Miriam Ruiz López arquitecta Marco Casu arquitecte Alba Reig Llamas arquitecta Carla Guerrero Blanco arquitecta Ana Jimenez Avila arquitecta Oriol Cruz Trullàs arquitecte Eulàlia Colomina Wiegerinck arquitecta Elisabet Barba i Colomer arquitecta Luís Rodríguez Jordà arquitecte Yago Fernàndez Barriuso estudiant d’arquitectura Lucía Martínez López estudiant d’arquitectura Oliver Unigwe Robert estudiant d’arquitectura Iván Delgado Guerrero estudiant d’arquitectura Mariona Izquierdo Llosa estudiant d’arquitectura Ana Jimeno Bravo estudiant d’arquitectura Clara Martínez Sánchez estudiant d’arquitectura Ferran Murtró Barcells estudiant d’arquitectura Juleysi Machicela Maldonado estudiant d’arquitectura Elisabeth Cazalla Borrull estudiant d’arquitectura COMÚ DE LA MASSANA Ricard Lacambra Fernández cap del departament d’obres Lorenzo Gabella Urrutia cap del departament d’urbanisme Robert Ambatlle Martin cap del departament de cadastre Agnès Escaler Sol arquitecta i assessora del departament d’urbanisme i obres Mònica Bordas Subirats assessora en comunicació COL·LABORADORS ASSESSORAMENT JURÍDIC ARQUÉS RIBERT ADVOCATS Jaume Ribert, advocat Guillem Fiñana, advocat ASSESSORAMENT AMBIENTAL IGREMAP Ignasi Grau Roca, enginyer agrònom Ricard Molina Castellà, enginyer de forest Nil Marlès González, geògraf Mariana Lessa Raimonda, arquitecta Laia Borràs, geògrafa Alba Pesquet, biòloga Matí Esteve, ambientòleg Candela Martínez Moya, administració ASSESSORAMENT AL RESPECTE DEL PATRIMONI HISTÒRIC I CULTURAL Antoni Vilanova, arquitecte Susanna Moya, arquitecta Sebastià Jornet Forner, Arquitecte director del pla 40915099P SEBASTIA ANDREU JORNET (R: B64750300) Firmado digitalmente por 40915099P SEBASTIA ANDREU JORNET (R: B64750300) Fecha: 2026.10.19 11:18:38 +02'00'
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 140*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 140*

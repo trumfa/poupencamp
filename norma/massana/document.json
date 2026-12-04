@@ -2,9 +2,9 @@
   "parroquia": "La Massana",
   "nom": "Pla d'Ordenació i Urbanisme Parroquial de la Massana (POUP), segona revisió",
   "pla": "POUPM",
-  "versio": "Segona revisió, document per a l'aprovació provisional (octubre del 2026)",
-  "estat": "en tràmit: aprovació provisional, encara no vigent",
-  "estat_nota": "Aquest és el document de la segona revisió per a l'aprovació provisional. Fins que no se'n publiqui l'aprovació definitiva al BOPA, el pla vigent és l'anterior.",
+  "versio": "Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026)",
+  "estat": "en tràmit: aprovació provisional (BOPA núm. 122 del 28-10-2026), encara no vigent",
+  "estat_nota": "Aquest és el document de la segona revisió aprovat provisionalment pel decret del 23-10-2026 (BOPA núm. 122 del 28-10-2026). Fins que no se'n publiqui l'aprovació definitiva al BOPA, el pla vigent és la primera revisió (2016) amb les seves modificacions. Mentrestant hi ha suspensió necessària de llicències de parcel·lació, d'urbanitzacions noves i d'obres de nova planta i de consolidació en tots els sectors on la revisió canvia el règim urbanístic (art. 3 del decret; art. 91 i 92 de la LGOTU).",
   "vigent_des_de": null,
   "normes_pdf": "static/massana/normes.pdf",
   "desfasament_pagines": 0,
@@ -14,8 +14,9 @@
       "titol": "Normes urbanístiques (02a)",
       "tipus": "normes",
       "bopa": {
-        "num": null,
-        "data": "2026-10"
+        "num": "122",
+        "data": "2026-10-28",
+        "nota": "documentació aprovada provisionalment pel decret del 23-10-2026"
       },
       "url": "https://drive.google.com/file/d/1_KexLNwEXt7-XYbfSjcsTuUItsNdHjmj/view",
       "extracte_local": {
@@ -27,37 +28,107 @@
       "id": "REV2-PRO-05a",
       "titol": "Fitxes de les unitats d'actuació en sòl urbà consolidat (05a, SUC)",
       "tipus": "fitxes",
-      "url": "https://drive.google.com/file/d/1lvW7jYJ22xjLPKP2q7mnbGwg4YEugNsG/view"
+      "url": "https://drive.google.com/file/d/1lvW7jYJ22xjLPKP2q7mnbGwg4YEugNsG/view",
+      "bopa": {
+        "num": "122",
+        "data": "2026-10-28",
+        "nota": "documentació aprovada provisionalment pel decret del 23-10-2026"
+      }
     },
     {
       "id": "REV2-PRO-05b",
       "titol": "Fitxes de les unitats d'actuació en sòl urbà no consolidat (05b, SUNC)",
       "tipus": "fitxes",
-      "url": "https://drive.google.com/file/d/1zMGPX0U-ZisYF86hF-eTtXYvRSIXEjx0/view"
+      "url": "https://drive.google.com/file/d/1zMGPX0U-ZisYF86hF-eTtXYvRSIXEjx0/view",
+      "bopa": {
+        "num": "122",
+        "data": "2026-10-28",
+        "nota": "documentació aprovada provisionalment pel decret del 23-10-2026"
+      }
     },
     {
       "id": "REV2-PRO-05c",
       "titol": "Fitxes de les unitats d'actuació en sòl urbanitzable (05c, SUBLE)",
       "tipus": "fitxes",
-      "url": "https://drive.google.com/file/d/15a24CJuVBPOFJOcuH1zCJrKMt78oi_dW/view"
+      "url": "https://drive.google.com/file/d/15a24CJuVBPOFJOcuH1zCJrKMt78oi_dW/view",
+      "bopa": {
+        "num": "122",
+        "data": "2026-10-28",
+        "nota": "documentació aprovada provisionalment pel decret del 23-10-2026"
+      }
     },
     {
       "id": "REV2-PRO-06",
       "titol": "Estudi d'edificabilitat global (06)",
       "tipus": "annex",
-      "url": "https://drive.google.com/file/d/1_2FlhXp0AffLxc3bFw4MYpB_jZ2WTtm1/view"
+      "url": "https://drive.google.com/file/d/1_2FlhXp0AffLxc3bFw4MYpB_jZ2WTtm1/view",
+      "bopa": {
+        "num": "122",
+        "data": "2026-10-28",
+        "nota": "documentació aprovada provisionalment pel decret del 23-10-2026"
+      }
     },
     {
       "id": "REV2-PRO-07",
       "titol": "Plànols d'ordenació (07)",
       "tipus": "plànols",
-      "url": "https://drive.google.com/file/d/13ywS4cV4LaKXglLWkI4szWaCRola1SM_/view"
+      "url": "https://drive.google.com/file/d/13ywS4cV4LaKXglLWkI4szWaCRola1SM_/view",
+      "bopa": {
+        "num": "122",
+        "data": "2026-10-28",
+        "nota": "documentació aprovada provisionalment pel decret del 23-10-2026"
+      }
     },
     {
       "id": "REV2-PRO-10",
       "titol": "Catàleg comunal de béns arquitectònics, arqueològics, socioculturals-etnològics, naturals, ambientals i paisatgístics (10)",
       "tipus": "catàleg",
-      "url": "https://drive.google.com/file/d/1v50Ni9WoRxOAwTG4YbrBUOd-lKIauOpT/view"
+      "url": "https://drive.google.com/file/d/1v50Ni9WoRxOAwTG4YbrBUOd-lKIauOpT/view",
+      "bopa": {
+        "num": "122",
+        "data": "2026-10-28",
+        "nota": "documentació aprovada provisionalment pel decret del 23-10-2026"
+      }
+    },
+    {
+      "id": "REV2-DECRET-PRO",
+      "titol": "Decret del 23-10-2026 pel qual s'aprova provisionalment la segona revisió del POUP de la Massana (amb suspensió necessària de llicències)",
+      "tipus": "aprovació provisional",
+      "bopa": {
+        "num": "122",
+        "data": "2026-10-28"
+      },
+      "url": "https://drive.google.com/file/d/1kWSRfsSn4-iJDVHr_s_Lq_j7HULlVIO8/view",
+      "portal": "https://www.lamassana.ad/portal-poup"
+    },
+    {
+      "id": "REV1-MP-E124",
+      "titol": "Modificació puntual del POUP vigent (1a revisió): la unitat de sòl urbanitzable E-124 passa de zona residencial (ZR) a zona de serveis (ZS1) i s'ajusta el límit amb E-125 (aprovació definitiva)",
+      "tipus": "modificació puntual del pla vigent",
+      "bopa": {
+        "num": "122",
+        "data": "2026-10-28"
+      },
+      "url": "https://drive.google.com/file/d/1HTFjWxsmgpwQ9tS4e8TWZQ2-9r3sAD7j/view",
+      "unitats": [
+        "E-124",
+        "E-125"
+      ],
+      "tramit": "aprovació provisional: edicte del 20-7-2026 (BOPA núm. 97 del 26-8-2026); aprovació prèvia del Govern el 30-9-2026; aprovació definitiva: edicte del 23-10-2026"
+    },
+    {
+      "id": "REV1-MP-N012",
+      "titol": "Modificació puntual del POUP vigent (1a revisió): correcció de les xifres d'edificabilitat dels lòbuls 3, 6A, 6B, 6C i 7 de la unitat N-012, que tornen a les de la 1a revisió del 2016 (aprovació definitiva)",
+      "tipus": "modificació puntual del pla vigent",
+      "bopa": {
+        "num": "122",
+        "data": "2026-10-28"
+      },
+      "url": "https://drive.google.com/file/d/1bO0c7-UZuNJ67Z25EP-vmU6d6XV_gj_i/view",
+      "unitats": [
+        "N-12"
+      ],
+      "tramit": "aprovació provisional: 20-7-2026 (BOPA núm. 86 del 29-7-2026); aprovació prèvia del Govern el 30-9-2026; aprovació definitiva: edicte del 23-10-2026"
     }
   ],
   "altres_documents": "Memòries (01, 02, 03), atles d'informació (04), estudi ambiental (08) i de mobilitat (09): al Drive, carpeta https://drive.google.com/drive/folders/1QkSp_l6W3Z62wph3feX6kDBQCWAKmfVP. No són normatius.",
@@ -65,11 +136,38 @@
     "articles": "articles.json",
     "claus": "claus.json (scripts/massana/claus.py, articles de zona del capítol 6 i 9)",
     "fitxes": "fitxes.json (scripts/massana/fitxes.py: OCR de les pàgines escanejades; «_revisar» marca el que no és segur)",
-    "planols": "pendent (07)"
+    "planols": "pendent (07)",
+    "edificabilitat": "edificabilitat.json (scripts/massana/edificabilitat.py, del document 06: referència per contrastar les fitxes)"
   },
   "guions": {
     "articles": "scripts/massana/normes.py",
     "claus": "scripts/massana/claus.py",
-    "fitxes": "scripts/massana/fitxes.py"
-  }
+    "fitxes": "scripts/massana/fitxes.py",
+    "edificabilitat": "scripts/massana/edificabilitat.py",
+    "contrast": "scripts/massana/contrasta-06.py (corregeix codis i superfícies de fitxes.json amb el document 06)"
+  },
+  "estat_tramit": [
+    {
+      "per": "REV2-DECRET-PRO",
+      "tipus": "suspensio",
+      "nota": "Suspensió necessària de llicències (art. 3 del decret del 23-10-2026, BOPA núm. 122): mentre es tramita la 2a revisió no es donen llicències de parcel·lació, d'urbanitzacions noves ni d'obres de nova planta o de consolidació en els sectors on la revisió canvia el règim urbanístic. Té els límits de temps de l'article 92 de la LGOTU."
+    },
+    {
+      "per": "REV1-MP-E124",
+      "tipus": "vigent",
+      "unitats": [
+        "E-124",
+        "E-125"
+      ],
+      "nota": "El pla vigent (1a revisió) s'ha modificat en aquesta unitat: la E-124 passa de zona residencial (ZR) a zona de serveis (ZS1) i s'ajusta el límit i el vial amb la E-125. Aprovació definitiva, en vigor des del 28-10-2026 (BOPA núm. 122); s'hi aixeca la suspensió de llicències d'aquella modificació. La 2a revisió en tràmit ja recull aquest canvi."
+    },
+    {
+      "per": "REV1-MP-N012",
+      "tipus": "vigent",
+      "unitats": [
+        "N-12"
+      ],
+      "nota": "El pla vigent (1a revisió) s'ha modificat en aquesta unitat: les xifres d'edificabilitat dels lòbuls 3, 6A, 6B, 6C i 7 tornen a les de la 1a revisió del 2016, segons la fitxa annexa a l'edicte. Aprovació definitiva, en vigor des del 28-10-2026 (BOPA núm. 122). Les xifres d'aquesta pàgina són les de la 2a revisió en tràmit, no les del pla vigent."
+    }
+  ]
 }
