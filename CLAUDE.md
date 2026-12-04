@@ -11,6 +11,8 @@ El pla urbanístic (POUP) i el cadastre de les parròquies d'Andorra, en llengua
   plànols, administració.
 - **L'administració** (`/admin/`) és protegida amb Cloudflare Access (2FA). Les eines desen al repositori a
   través del worker. El token de GitHub és un secret del worker; no es demana ni s'escriu mai al xat.
+- **Què es publica:** `data/activacio.json` diu si es publica el POUP i el cadastre de cada parròquia. Es canvia des de
+  `/admin/parroquies`; el que s'apaga no es genera (404 amb noindex, fora de menús i sitemaps).
 - **Fitxers grans:** no s'hi afegeixen PDF originals ni imatges a mida completa (vegeu
   `norma/INSTRUCCIONS.md`, principi 4).
 - **Última actualització:** cada cop que es carrega un BOPA nou d'una parròquia, s'actualitza `norma/ultim-bopa.json`

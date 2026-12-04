@@ -14,6 +14,7 @@
 // Configuració: wrangler.jsonc (vars ACCESS_TEAM, ACCESS_AUD, REPO, BRANCA) i el secret.
 
 const FITXERS = new Set([
+  'data/activacio.json',          // què es publica de cada parròquia (/admin/parroquies)
   'data/recintes.csv',            // Encamp: assignació de recintes a unitats (/admin/encamp/recintes)
   'data/canillo/revisio.json',    // Canillo: revisió dels perímetres (/admin/canillo/recintes)
   'data/canillo/encaix.json',     // Canillo: encaix sobre l'ortofoto (/admin/canillo/encaix)
