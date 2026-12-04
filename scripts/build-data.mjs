@@ -43,7 +43,17 @@ function aObjectes(files) {
 // en comptes d'anar als fulls de càlcul. Serveix per treballar sense connexió.
 const LOCAL = process.env.POUPE_CSV || '';
 
+// Per defecte, les pestanyes es llegeixen dels JSON del repositori (norma/encamp/taules i norma/encamp/web, vegeu
+// scripts/encamp/full-a-json.mjs): són la font. Amb POUPE_FULL=1 es llegeixen encara del full de càlcul de Google.
+const DES_DEL_FULL = !!process.env.POUPE_FULL;
+const PESTANYES_BD = new Set(PESTANYES.bd);
+
 async function pestanya(id, nom) {
+  if (!LOCAL && !DES_DEL_FULL) {
+    const { readFile } = await import('node:fs/promises');
+    const j = JSON.parse(await readFile(`${ARREL}norma/encamp/${PESTANYES_BD.has(nom) ? 'taules' : 'web'}/${nom}.json`, 'utf8'));
+    return comprova(nom, j.files.map(f => Object.fromEntries(j.columnes.map(c => [c, f[c] ?? '']))));
+  }
   if (LOCAL) {
     const { readFile } = await import('node:fs/promises');
     return comprova(nom, aObjectes(parseCSV(await readFile(`${LOCAL}/${nom}.csv`, 'utf8'))));
@@ -183,9 +193,9 @@ const llista = xs => {
 };
 
 /* ------------------------------------------------------------------ build */
-if (!LOCAL && /^POSA_AQUI/.test(FULL))
+if (DES_DEL_FULL && /^POSA_AQUI/.test(FULL))
   throw new Error("Falta l'identificador del full a scripts/config.mjs.");
-console.log('Llegint les pestanyes de la base de dades…');
+console.log(`Llegint les pestanyes de la base de dades (${LOCAL ? 'CSV de ' + LOCAL : DES_DEL_FULL ? 'full de càlcul' : 'norma/encamp/'})…`);
 const F = await llegeixFull(FULL, PESTANYES.bd);
 console.log('Llegint les pestanyes de contingut…');
 const C = await llegeixFull(FULL, PESTANYES.contingut);

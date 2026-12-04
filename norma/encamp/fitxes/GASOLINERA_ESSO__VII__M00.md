@@ -1,0 +1,38 @@
+---
+parroquia: encamp
+id: "GASOLINERA_ESSO__VII__M00"
+generat: scripts/norma/genera.py (no editar a mà)
+---
+
+# Gasolinera Esso
+
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE) · POUPE 2021 consolidat amb les modificacions fins a la M05*
+
+- **ua**: GASOLINERA_ESSO
+- **volum**: VII
+- **modificacio**: M00
+- **vigent_des_de**: 2 de juny del 2021
+- **tipus_fitxa**: àrea diferenciada
+- **Classificació**: SNUBLE
+- **Superfície (m²)**: 672
+- **zones**: S (Clau S)
+- **subzones**: 7B (Clau 7B)
+
+## ordenacio
+
+Zona S (Clau S) Subzona 7B (Clau 7B) L'alçada de l'edificació mesurada entre la cota del nivell més baix del perímetre de les façanes i la cota més alta del carener de la coberta, no pot superar els 14 m. les "
+
+- **Règim d'usos**: Usos: Gasolinera segons contracte. Equipaments i serveis tècnics.
+
+## gestio
+
+Gestió directa amb tramitació de permís d'edificació. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. Amb cessió per aprofitament a càrrec del Comú. Tots els límits s'han de precisar amb el Departament d'Administració del Comú d'Encamp.
+
+
+## Descripció
+
+Àrea diferenciada comunal d'ús privat en Sòl No Urbanitzable (SNUBLE) per ser terreny comunal. Es situa al Cap del Port d'Envalira. La superfície de l'àrea diferenciada comunal d'ús privat és de 672 m. Limita en general amb SNUBLE. EES RSS EEES DGE ES res RD GCI III I CID I III SCIC SI CI I ICS III CID III CID SS III SIS DOSI CSS STS SES SOSel RSS DS aC VO IOIO IO OOOO OD OI SOD OO DDD DOS DOCODA OD R OSSOS ADA DA CADS O DADES SO E OE O SOS OS OO DEA O OD Sa GD ODOR OSSOS ESO OO E OSSOS OO EO O EOI ESO DE OO SO SES EE SA RA SS RS SA RES SO DOGC ERROR SA EEES RES GS RISC RRCRA, VO ORIOL AREROSA SCG eo SD OSSOS ICO CSIC ERC IN ES Pablo eres o oa o ee c ca ese ese oca ce eeçe coca esegoc caca etègecad RS RS SS RA) RSS CSS CR A DR A A YYY POSADA OIGOIEIEEOACOG SS CRERESI SA ROSER OIEE SOTS OS SES StGoSol ee SRA DC CCAA COAC CAC OOG CIE CADA G AIS OOGOGOSEESASAGOS SL EI RA TL RSS dl RS A So ao ió tecció RI A Roca opa Bec SS cs eres ex csosscs et cs tacs o es tece o o cros co EINES DIR Ro PED ROSA DIOSO DI CDOORO ORDRE RSS RCR Ro eereocoroostoroosco eco simi taaa RI RR RR RSS CER SA Ral DA EE ss RSS LD SS DL YD Ral EES LAS Po RE SR DD A AS EES RSS op DD RD El ia RS YY YY OO G OO ICO DO GO OD CCOO SOD ODODC OSSOS ODODO DOS OO OOOOO ESO GO OI COS OS S GO GOSSOS SON dates fatereserenests DOS DICI SS ar IO GOO PG OGOODODO GO ODOCODO DOS GO DOC OC OGSODGOCOCESSGOSOSod ILLA cos 1 — —— 99A00000L00L IPA IL IC CC OC ICO COS ICC OC IC OC OC OC OC OC OC OCOd 9292 IA II CIACA CADA G CIDO A DOGOGCROACODOG OSOR OCI RG DIADA SIG OS EOCODSSOSÈ LD RR GIS GO DGS OSOR DRDRSDS ROS DR SR Dl Rooeoososce o ososco ie esorccecoscsosttetesoosorcolllieconègiociesscoconó o RI IR RR RR SR DS NE Le —— el RS Yo el SR DR RSS RRI g LL RR RS SS SS RSS A RS RACC RAC d SC AS A i LARA ARA cs o Rec aio ca reac Sooe eco co co Neeg eso eco Sclle RSS RI RRI LLAR GCI CISAG DGE PIA GOSCOIIA CAD GS SES SS IV SS RSS ES YYYYYYÓ LS RR LL DR i TI SL LS LL LL RR RR PE RR BR RR LAS RS GR CRC GRA IG DAR SGR DR DO DO DES LOS A RREaSSSODO RAL LL RMN RI ere eo RS RRI RR RSS RGE SR RR PER RR SI I GCI SAR A A LL LL Co PD SCA DOSSIER DOS DDD, Ce XI IR PERO RO ESC DDD DOR RS CSS SI RC AS RRI RODRIGO GRES CSC CROS RES DD, "A RR DA OC A GAICIAA CIDO EOI GE SOCI CODI GOG EAC SOREA CADS ERESA SIS SSS eo PO OSSGOGO ISO PSOE CIOSO SOS SOCIS O SOS SS COS DOS DI OO DS OS OD SOO OS OS DDD CS SOS DGE ESO OO CSC DS OSSOS OS SS SS Ca SRA RR GROC CES OC DOR SOD DDOE OO SR REGIDIESASGISOSOO GOS OIEA COR GOG OI ERO CO GASOS EIEGA OO OPGOS OSOR GOS OS REOA OA OO GRES CCD DOSI CODI G OGASSA OO DOG IES S SOS ERROR RSS RAE CC SERRES RR CE SS SA SS SS SA) CRIA A SS TG PRODODODIOG GCI PG DOOGOGO CID OSOGOGOCOCOSOSOGOCICDGOSOS OO TCE ES OS OGOCIGDOOSOCOCOGSGOSOSOGOCICOGOSOSOCOCICESO SOCI CS goSoSoc a l'àm Lo RCD CROS DES C OS ORODOSOCOPSOSIGOCICOCOSONIDICICSSoSoGogod 2000 CA CCAA ICC ICC IC CICLE CIA ICC ICC CIC IC PAI IC IAC IC PCC IC ICC IC CIC IC IC IC DC IC IC DA ICC IC ICC IC IC Id) ORTEGA S SOC ICICICICICICICICICICOC ad el 0000020 CIC IC CCAA IC IC CCC IC IC DAR COI ICICICOL SCI DR LL LL LL LL RR LL LL LL ERP SSL LL RE DS EOI A III SIS ESA SIAD SIS ESO DAG ISO SAGESSA DGE ESO SAGESSA SOS GOSSOS OSSOS OSSOS IP, RR RRI A AIS SIS SIS GOS NI SOS SIS SOS SGAE SÒR GASOS SGR ESO SS ESO SO SOSOSOS Veure plànols de classificació i ordenació.
+
+- **cobertura**: només sistema: sense aprofitament privat
+- **pdf_drive_id**: 19YQsCKeeLcAYO9HG-YDWRsSFujNrdZO8
+- **Claus**: S, 7B

@@ -15,7 +15,7 @@ Dues peces, i cadascuna té un sol ofici:
 
 | Peça | Què hi ha | Qui la toca |
 |---|---|---|
-| **El full de càlcul** | 15 pestanyes en tres famílies: la **font** (`documents`, `fitxes`, `unitats`), la **norma** (`articles`, `apartats`, `claus`, `claus_parametres`, `proteccions`) i el **contingut públic** (`config`, `textos`, `blocs`, `parametres`, `avisos`, `glossari`, `capes`) | Les de contingut, tu. Les altres, l'extracció |
+| **Les taules (abans, el full de càlcul)** | Des del desembre del 2026 són JSON al repositori: `norma/encamp/taules/` (font i norma) i `norma/encamp/web/` (contingut públic). El full de Google ja no es llegeix (només amb `POUPE_FULL=1`). 16 pestanyes en tres famílies: la **font** (`documents`, `fitxes`, `unitats`), la **norma** (`articles`, `apartats`, `claus`, `claus_parametres`, `proteccions`) i el **contingut públic** (`config`, `textos`, `blocs`, `parametres`, `avisos`, `glossari`, `capes`) | Les de contingut, tu. Les altres, l'extracció |
 | **Aquest repositori** | La pàgina, el guió que llegeix el full, la geometria del plànol i **`data/recintes.csv`** —quin tros del plànol és de quina unitat— | El disseny i la lògica, només si canvien. Els recintes, des de `recintes.html` |
 
 ```

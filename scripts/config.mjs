@@ -1,4 +1,6 @@
-// Identificador del full de càlcul del POUPE.
+// Identificador del full de càlcul del POUPE. DES DEL DESEMBRE DEL 2026 JA NO ÉS LA FONT: les pestanyes són JSON a
+// norma/encamp/taules/ i norma/encamp/web/ (scripts/encamp/full-a-json.mjs). El full només es llegeix amb POUPE_FULL=1.
+//
 //
 // És un de sol i ho porta tot: les pestanyes de la base de dades (surten de l'extracció, no es
 // toquen a mà) i les de contingut (els textos planers, que edites tu). Ha d'estar compartit com a

@@ -1,0 +1,14 @@
+{
+ "columnes": ["id_capa","nom_public","fitxer","ordre","color","per_defecte","clicable","font","visible","etiquetes","cerca","ordre_menu","amb_capa"],
+ "files": [
+  {"id_capa":"unitats","nom_public":"Unitats d'actuació","fitxer":"data/recintes.geojson","per_defecte":"SÍ","clicable":"SÍ","font":"DWG cadastral, capes 01 1 a 01 11","visible":"SÍ","ordre_menu":"1"},
+  {"id_capa":"saetde","nom_public":"Concessió de Saetde","fitxer":"data/cadastre/saetde.geojson","ordre":"3","color":"#2E7D9A","per_defecte":"NO","clicable":"SÍ","font":"Comú d'Encamp · cadastre","visible":"SÍ","cerca":"nom","ordre_menu":"6"},
+  {"id_capa":"solana","nom_public":"La Solana d'Andorra","fitxer":"data/cadastre/solana.geojson","ordre":"3","color":"#5E8C31","per_defecte":"NO","clicable":"SÍ","font":"Comú d'Encamp · cadastre","visible":"SÍ","cerca":"nom","ordre_menu":"7"},
+  {"id_capa":"parcelles","nom_public":"Parcel·les del cadastre","fitxer":"data/cadastre/parcelles.geojson","ordre":"20","color":"#8C6A4F","per_defecte":"NO","clicable":"SÍ","font":"Comú d'Encamp · cadastre","visible":"SÍ","cerca":"codi;referència cadastral;nom;adreça","ordre_menu":"2"},
+  {"id_capa":"edificis","nom_public":"Edificis del cadastre","fitxer":"data/cadastre/edificis.geojson","ordre":"21","color":"#55606E","per_defecte":"NO","clicable":"SÍ","font":"Comú d'Encamp · cadastre","visible":"SÍ","cerca":"codi;nom;adreça","ordre_menu":"3"},
+  {"id_capa":"diposits","nom_public":"Zones de dipòsit temporal de materials","fitxer":"data/cadastre/diposits.geojson","ordre":"22","color":"#B7791F","per_defecte":"NO","clicable":"SÍ","font":"Comú d'Encamp · cadastre","visible":"SÍ","ordre_menu":"8"},
+  {"id_capa":"discrepancies","nom_public":"Discrepàncies territorials","fitxer":"data/cadastre/discrepancies.geojson","ordre":"23","color":"#C2410C","per_defecte":"NO","clicable":"SÍ","font":"Comú d'Encamp · cadastre","visible":"SÍ","ordre_menu":"5"},
+  {"id_capa":"codis","nom_public":"Codis cadastrals","fitxer":"data/cadastre/codis.geojson","ordre":"30","color":"#3B3F45","per_defecte":"SÍ","clicable":"NO","font":"Comú d'Encamp · cadastre","visible":"SÍ","etiquetes":"SÍ","amb_capa":"parcelles"},
+  {"id_capa":"toponims","nom_public":"Toponímia","fitxer":"data/toponims.geojson","ordre":"31","color":"#7A2E1F","per_defecte":"SÍ","clicable":"SÍ","font":"Comú d'Encamp · plànol de toponímia","visible":"SÍ","etiquetes":"lluny","cerca":"nom","ordre_menu":"4"}
+ ]
+}

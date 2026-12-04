@@ -1,0 +1,15 @@
+{
+ "columnes": ["id_bloc","ordre","titol_public","subtitol","icona","condicio","visible"],
+ "files": [
+  {"id_bloc":"B15","ordre":"15","titol_public":"Les teves claus","subtitol":"Què vol dir cada zona i subzona d'aquesta unitat","icona":"clau","condicio":"sempre","visible":"SÍ"},
+  {"id_bloc":"B1","ordre":"10","titol_public":"La teva unitat d'actuació","subtitol":"Fos amb la capçalera de la fitxa: el nom, els xips i el plànol ja hi surten","icona":"mapa","condicio":"sempre","visible":"NO"},
+  {"id_bloc":"B2","ordre":"20","titol_public":"Què s'hi pot fer","subtitol":"Els usos que la norma permet","icona":"usos","condicio":"sempre","visible":"SÍ"},
+  {"id_bloc":"B3","ordre":"30","titol_public":"Quant pots construir","subtitol":"El sostre màxim i d'on surt","icona":"metre","condicio":"si_te_aprofitament","visible":"SÍ"},
+  {"id_bloc":"B4","ordre":"40","titol_public":"Com ha de ser l'edifici","subtitol":"Alçades, ocupació i separacions","icona":"edifici","condicio":"si_te_aprofitament","visible":"SÍ"},
+  {"id_bloc":"B5","ordre":"50","titol_public":"La parcel·la","subtitol":"Mida mínima, front a carrer i espai lliure","icona":"parcela","condicio":"si_te_aprofitament","visible":"SÍ"},
+  {"id_bloc":"B6","ordre":"60","titol_public":"L'aspecte exterior","subtitol":"Façanes, cobertes i volats","icona":"pinzell","condicio":"si_te_aprofitament","visible":"SÍ"},
+  {"id_bloc":"B7","ordre":"70","titol_public":"Com es desenvolupa","subtitol":"Què cal fer abans de poder construir","icona":"tramit","condicio":"sempre","visible":"SÍ"},
+  {"id_bloc":"B8","ordre":"80","titol_public":"Proteccions i afectacions","subtitol":"Patrimoni, riscos naturals i sistemes","icona":"escut","condicio":"si_te_proteccions","visible":"SÍ"},
+  {"id_bloc":"B9","ordre":"90","titol_public":"Documents i fonts","subtitol":"La fitxa en PDF i els articles citats","icona":"document","condicio":"sempre","visible":"SÍ"}
+ ]
+}

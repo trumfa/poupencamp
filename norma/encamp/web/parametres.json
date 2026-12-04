@@ -1,0 +1,31 @@
+{
+ "columnes": ["parametre_bd","id_bloc","ordre","etiqueta_publica","ajuda_curta","visible"],
+ "files": [
+  {"parametre_bd":"Usos","id_bloc":"B2","ordre":"10","etiqueta_publica":"Què s'hi pot fer","visible":"SÍ"},
+  {"parametre_bd":"Coeficient màxim d'edificabilitat","id_bloc":"B3","ordre":"10","etiqueta_publica":"Sostre que pots construir","ajuda_curta":"Multiplica els m² de la teva parcel·la per aquest coeficient i obtindràs els m² de sostre màxims.","visible":"SÍ"},
+  {"parametre_bd":"Densitat màxima habitatges","id_bloc":"B3","ordre":"20","etiqueta_publica":"Nombre màxim d'habitatges","ajuda_curta":"Quants habitatges es poden fer, com a màxim.","visible":"SÍ"},
+  {"parametre_bd":"Alçades reguladores","id_bloc":"B4","ordre":"10","etiqueta_publica":"Alçada màxima","ajuda_curta":"Fins on pot arribar l'edifici. En la majoria de casos la fixa la fitxa de la teva UA, no la subzona.","visible":"SÍ"},
+  {"parametre_bd":"Aplicació de les alçades reguladores","id_bloc":"B4","ordre":"20","etiqueta_publica":"Com es mesura l'alçada","ajuda_curta":"Des d'on i fins on es compta l'alçada.","visible":"SÍ"},
+  {"parametre_bd":"Ocupació màxima de la parcel·la","id_bloc":"B4","ordre":"30","etiqueta_publica":"Quant terreny pot cobrir l'edifici","ajuda_curta":"Percentatge de la parcel·la que pot quedar ocupat per l'edificació.","visible":"SÍ"},
+  {"parametre_bd":"Separació a vial","id_bloc":"B4","ordre":"40","etiqueta_publica":"Distància al carrer","ajuda_curta":"Si l'edifici s'ha de reculdre respecte del carrer o s'hi pot alinear.","visible":"SÍ"},
+  {"parametre_bd":"Separacions a veïns","id_bloc":"B4","ordre":"50","etiqueta_publica":"Distància als veïns","ajuda_curta":"Quant s'ha de separar l'edifici del límit amb la parcel·la del costat.","visible":"SÍ"},
+  {"parametre_bd":"Dimensió màxima en planta","id_bloc":"B4","ordre":"60","etiqueta_publica":"Mida màxima de l'edifici","ajuda_curta":"Longitud màxima de l'edificació vista en planta.","visible":"SÍ"},
+  {"parametre_bd":"Planta soterrani","id_bloc":"B4","ordre":"70","etiqueta_publica":"Soterrani","ajuda_curta":"Quant pot ocupar la planta soterrani.","visible":"SÍ"},
+  {"parametre_bd":"Planta sota coberta","id_bloc":"B4","ordre":"80","etiqueta_publica":"Planta sota coberta","ajuda_curta":"Si es pot aprofitar l'espai sota la teulada i amb quina alçada.","visible":"SÍ"},
+  {"parametre_bd":"Modificació del terreny","id_bloc":"B4","ordre":"90","etiqueta_publica":"Moviments de terres","ajuda_curta":"Fins on es pot rebaixar o omplir el terreny natural.","visible":"SÍ"},
+  {"parametre_bd":"Parcel·la mínima","id_bloc":"B5","ordre":"10","etiqueta_publica":"Mida mínima de la parcel·la","ajuda_curta":"Superfície que ha de tenir el terreny per poder-hi construir o per poder-lo dividir.","visible":"SÍ"},
+  {"parametre_bd":"Front mínim de parcel·la","id_bloc":"B5","ordre":"20","etiqueta_publica":"Amplada mínima a carrer","ajuda_curta":"Metres seguits que la parcel·la ha de tocar el carrer.","visible":"SÍ"},
+  {"parametre_bd":"Acabats de la parcel·la lliure d’edificació","id_bloc":"B5","ordre":"30","etiqueta_publica":"L'espai lliure de la parcel·la","ajuda_curta":"Com pot quedar acabada la part del terreny que no s'edifica.","visible":"SÍ"},
+  {"parametre_bd":"Edificacions auxiliars","id_bloc":"B5","ordre":"40","etiqueta_publica":"Construccions auxiliars","ajuda_curta":"Garatges, coberts i similars.","visible":"SÍ"},
+  {"parametre_bd":"Composició i acabats de façanes","id_bloc":"B6","ordre":"10","etiqueta_publica":"Façanes: materials i colors","ajuda_curta":"Amb què i de quin color pot quedar acabada la façana.","visible":"SÍ"},
+  {"parametre_bd":"Cobertes","id_bloc":"B6","ordre":"20","etiqueta_publica":"Teulada","ajuda_curta":"Forma, pendent i materials de la coberta.","visible":"SÍ"},
+  {"parametre_bd":"Cossos volats sobre la via pública","id_bloc":"B6","ordre":"30","etiqueta_publica":"Balcons i voladissos","ajuda_curta":"Si es pot volar sobre el carrer i quant.","visible":"SÍ"},
+  {"parametre_bd":"Apartat 1","ordre":"0","ajuda_curta":"Text de context de la norma, no és un paràmetre. No es publica.","visible":"NO"},
+  {"parametre_bd":"Apartat 2","ordre":"0","ajuda_curta":"Text de context de la norma, no és un paràmetre. No es publica.","visible":"NO"},
+  {"parametre_bd":"Apartat 3","ordre":"0","ajuda_curta":"Text de context de la norma, no és un paràmetre. No es publica.","visible":"NO"},
+  {"parametre_bd":"Apartat 4","ordre":"0","ajuda_curta":"Text de context de la norma, no és un paràmetre. No es publica.","visible":"NO"},
+  {"parametre_bd":"Apartat 5","ordre":"0","ajuda_curta":"Text de context de la norma, no és un paràmetre. No es publica.","visible":"NO"},
+  {"parametre_bd":"Apartat 7","ordre":"0","ajuda_curta":"Text de context de la norma, no és un paràmetre. No es publica.","visible":"NO"},
+  {"parametre_bd":"Apartat 8","ordre":"0","ajuda_curta":"Text de context de la norma, no és un paràmetre. No es publica.","visible":"NO"}
+ ]
+}
