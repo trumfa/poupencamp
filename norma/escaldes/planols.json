@@ -1,0 +1,701 @@
+{
+ "_nota": "Plànols d'ordenació del POUPEE: versió vigent de cada full (REV1 = primera revisió del 2018; Mnn = full substituït per la modificació). Generat per scripts/escaldes/planols.py. Les zones canviades són rectangles relatius al full [x, y, amplada, alçada] trobats comparant el full nou amb el del 2018.",
+ "fulls": [
+  {
+   "full": "O.1",
+   "titol": "Qualificació del sòl no urbanitzable",
+   "escala": "1:17.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 1",
+    "pagina": 1
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O.1.webp"
+  },
+  {
+   "full": "O.2",
+   "titol": "Classificació del sòl urbà i urbanitzable",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 2",
+    "pagina": 1
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O.2.webp",
+   "pendent": [
+    "La III modificació canvia límits d'unitats als fulls O4.a i O4.c però no torna a publicar aquest full: on no coincideixin, val el full O4 modificat."
+   ]
+  },
+  {
+   "full": "O.3",
+   "titol": "Delimitació de les unitats d'actuació",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 3",
+    "pagina": 1
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O.3.webp",
+   "pendent": [
+    "La III modificació canvia límits d'unitats als fulls O4.a i O4.c però no torna a publicar aquest full: on no coincideixin, val el full O4 modificat."
+   ],
+   "en_tramit": [
+    "V modificació (acord provisional del 19-8-2019): canvis de límits (PA-06, UA-SUC-1.5, 1.11, Can Diumenge, PA-14). No aplicada: falta l'aprovació definitiva."
+   ]
+  },
+  {
+   "full": "O3.1",
+   "titol": "Classificació del sòl: sòl urbà consolidat",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 3",
+    "pagina": 2
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O3.1.webp"
+  },
+  {
+   "full": "O3.2",
+   "titol": "Classificació del sòl: sòl urbà no consolidat",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 3",
+    "pagina": 3
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O3.2.webp",
+   "pendent": [
+    "La III modificació canvia límits d'unitats als fulls O4.a i O4.c però no torna a publicar aquest full: on no coincideixin, val el full O4 modificat."
+   ]
+  },
+  {
+   "full": "O3.3",
+   "titol": "Classificació del sòl: sòl urbanitzable",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 3",
+    "pagina": 4
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O3.3.webp",
+   "pendent": [
+    "La III modificació canvia límits d'unitats als fulls O4.a i O4.c però no torna a publicar aquest full: on no coincideixin, val el full O4 modificat."
+   ]
+  },
+  {
+   "full": "O.4",
+   "titol": "Zonificació del sòl urbà i urbanitzable (full de conjunt)",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 4",
+    "pagina": 1
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O.4.webp",
+   "pendent": [
+    "La III modificació canvia límits d'unitats als fulls O4.a i O4.c però no torna a publicar aquest full: on no coincideixin, val el full O4 modificat."
+   ]
+  },
+  {
+   "full": "O4.a",
+   "titol": "Zonificació del sòl urbà i urbanitzable (full A)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 4",
+    "pagina": 2
+   },
+   "vigent": "M03",
+   "historial": [
+    {
+     "per": "M03",
+     "data": "2019-08-19",
+     "annex": "m3a4.pdf",
+     "nota": "III modificació, annex 4: límits de les UA-SUble-13 i 14 i del PA-10, de la UA-SUble-08 i de les UA-SUble-07.1 i 07.2 amb la UA-SUC-03. Algunes zones marcades només canvien el traç del límit parroquial.",
+     "revisio": "revisat",
+     "alineacio": "2803/3000 punts",
+     "zones_canviades": [
+      [
+       0.516,
+       0.409,
+       0.277,
+       0.09
+      ],
+      [
+       0.427,
+       0.35,
+       0.103,
+       0.153
+      ],
+      [
+       0.884,
+       0.108,
+       0.097,
+       0.162
+      ],
+      [
+       0.17,
+       0.327,
+       0.11,
+       0.134
+      ],
+      [
+       0.331,
+       0.554,
+       0.054,
+       0.27
+      ],
+      [
+       0.38,
+       0.271,
+       0.062,
+       0.078
+      ],
+      [
+       0.261,
+       0.207,
+       0.081,
+       0.046
+      ],
+      [
+       0.217,
+       0.255,
+       0.056,
+       0.059
+      ],
+      [
+       0.114,
+       0.251,
+       0.059,
+       0.043
+      ],
+      [
+       0.837,
+       0.412,
+       0.053,
+       0.041
+      ],
+      [
+       0.453,
+       0.592,
+       0.038,
+       0.043
+      ],
+      [
+       0.912,
+       0.816,
+       0.03,
+       0.052
+      ],
+      [
+       0.395,
+       0.618,
+       0.03,
+       0.051
+      ],
+      [
+       0.853,
+       0.648,
+       0.045,
+       0.026
+      ],
+      [
+       0.105,
+       0.038,
+       0.037,
+       0.025
+      ]
+     ]
+    }
+   ],
+   "imatge": "static/escaldes/planols/O4.a.webp",
+   "en_tramit": [
+    "V modificació (acord provisional del 19-8-2019): canvis de límits (PA-06, UA-SUC-1.5, 1.11, Can Diumenge, PA-14). No aplicada: falta l'aprovació definitiva."
+   ]
+  },
+  {
+   "full": "O4.b",
+   "titol": "Zonificació del sòl urbà i urbanitzable (full B)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 4",
+    "pagina": 3
+   },
+   "vigent": "M03",
+   "historial": [
+    {
+     "per": "M03",
+     "data": "2019-08-19",
+     "annex": "m3a3.pdf",
+     "nota": "III modificació, annex 3: el sòl sense designació específica (8e) del voltant de la UA-SUC-1.15, entre les UA-SUble-38 i 44 (Engolasters), passa a la clau 4b.",
+     "revisio": "revisat",
+     "alineacio": "2432/3000 punts",
+     "zones_canviades": [
+      [
+       0.627,
+       0.294,
+       0.231,
+       0.226
+      ],
+      [
+       0.67,
+       0.291,
+       0.03,
+       0.052
+      ]
+     ]
+    }
+   ],
+   "imatge": "static/escaldes/planols/O4.b.webp",
+   "en_tramit": [
+    "V modificació (acord provisional del 19-8-2019): canvis de límits (PA-06, UA-SUC-1.5, 1.11, Can Diumenge, PA-14). No aplicada: falta l'aprovació definitiva."
+   ]
+  },
+  {
+   "full": "O4.c",
+   "titol": "Zonificació del sòl urbà i urbanitzable (full C)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 4",
+    "pagina": 4
+   },
+   "vigent": "M03",
+   "historial": [
+    {
+     "per": "M03",
+     "data": "2019-08-19",
+     "annex": "m3a5.pdf",
+     "nota": "III modificació, annex 5: nova subzona 5a.1 a les UA-SUNC-08 i 09 i al costat de la UA-SUble-25 (Obac), nous límits d'aquestes unitats i una peça de clau 1a al nucli d'Engordany.",
+     "revisio": "revisat",
+     "alineacio": "2687/3000 punts",
+     "zones_canviades": [
+      [
+       0.831,
+       0.028,
+       0.112,
+       0.167
+      ],
+      [
+       0.759,
+       0.113,
+       0.101,
+       0.053
+      ],
+      [
+       0.707,
+       0.073,
+       0.051,
+       0.056
+      ]
+     ]
+    }
+   ],
+   "imatge": "static/escaldes/planols/O4.c.webp",
+   "pendent": [
+    "II modificació (acord del 4-2-2019): l'Hotel Panorama i el seu terreny passen a la clau 5a. La II no publica plànol: cal comprovar si el full de la III modificació ja ho recull."
+   ]
+  },
+  {
+   "full": "O4.d",
+   "titol": "Zonificació del sòl urbà i urbanitzable (full D)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 4",
+    "pagina": 5
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O4.d.webp"
+  },
+  {
+   "full": "O.5",
+   "titol": "Sistema viari",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 5",
+    "pagina": 1
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O.5.webp",
+   "pendent": [
+    "VII modificació (decret del 8-6-2022): sistema viari. Falta l'annex amb el plànol."
+   ]
+  },
+  {
+   "full": "O.6",
+   "titol": "Sistemes generals",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 6",
+    "pagina": 1
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O.6.webp"
+  },
+  {
+   "full": "O.7",
+   "titol": "Catàleg (full de conjunt)",
+   "escala": "",
+   "font_2018": {
+    "document": "Plànols d'ordenació 7",
+    "pagina": 1
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O7.A",
+   "titol": "Catàleg (full A)",
+   "escala": "",
+   "font_2018": {
+    "document": "Plànols d'ordenació 7",
+    "pagina": 2
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O7.B",
+   "titol": "Catàleg (full B)",
+   "escala": "",
+   "font_2018": {
+    "document": "Plànols d'ordenació 7",
+    "pagina": 3
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O7.C",
+   "titol": "Catàleg (full C)",
+   "escala": "",
+   "font_2018": {
+    "document": "Plànols d'ordenació 7",
+    "pagina": 4
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O7.D",
+   "titol": "Catàleg (full D)",
+   "escala": "",
+   "font_2018": {
+    "document": "Plànols d'ordenació 7",
+    "pagina": 5
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.1",
+   "titol": "Xarxes bàsiques: àmbit de la conca",
+   "escala": "",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 1
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.2",
+   "titol": "Xarxa bàsica de subministrament d'aigua",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 2
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.2A",
+   "titol": "Xarxa bàsica de subministrament d'aigua (full A)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 3
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.2B",
+   "titol": "Xarxa bàsica de subministrament d'aigua (full B)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 4
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.2C",
+   "titol": "Xarxa bàsica de subministrament d'aigua (full C)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 5
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.2D",
+   "titol": "Xarxa bàsica de subministrament d'aigua (full D)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 6
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.3",
+   "titol": "Xarxa bàsica de subministrament d'electricitat (conjunt)",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 7
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.3A",
+   "titol": "Xarxa bàsica de subministrament d'electricitat (full A)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 8
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.3B",
+   "titol": "Xarxa bàsica de subministrament d'electricitat (full B)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 9
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.3C",
+   "titol": "Xarxa bàsica de subministrament d'electricitat (full C)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 10
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.3D",
+   "titol": "Xarxa bàsica de subministrament d'electricitat (full D)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 11
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.4",
+   "titol": "Xarxa bàsica de telecomunicacions (conjunt)",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 12
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.4A",
+   "titol": "Xarxa bàsica de telecomunicacions (full A)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 13
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.4B",
+   "titol": "Xarxa bàsica de telecomunicacions (full B)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 14
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.4C",
+   "titol": "Xarxa bàsica de telecomunicacions (full C)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 15
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.4D",
+   "titol": "Xarxa bàsica de telecomunicacions (full D)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 16
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.5",
+   "titol": "Xarxa bàsica de sanejament (conjunt)",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 17
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.5A",
+   "titol": "Xarxa bàsica de sanejament (full A)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 18
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.5B",
+   "titol": "Xarxa bàsica de sanejament (full B)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 19
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.5C",
+   "titol": "Xarxa bàsica de sanejament (full C)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 20
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O8.5D",
+   "titol": "Xarxa bàsica de sanejament (full D)",
+   "escala": "1:2.500",
+   "font_2018": {
+    "document": "Plànols d'ordenació 8",
+    "pagina": 21
+   },
+   "vigent": "REV1",
+   "historial": []
+  },
+  {
+   "full": "O.9",
+   "titol": "Unitats d'actuació sobre vista aèria",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 9",
+    "pagina": 1
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O.9.webp",
+   "pendent": [
+    "La III modificació canvia límits d'unitats als fulls O4.a i O4.c però no torna a publicar aquest full: on no coincideixin, val el full O4 modificat."
+   ]
+  },
+  {
+   "full": "O.10",
+   "titol": "Edificacions afectades (fora d'ordenació)",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 10",
+    "pagina": 1
+   },
+   "vigent": "M03",
+   "historial": [
+    {
+     "per": "M03",
+     "data": "2019-08-19",
+     "annex": "m3a7.pdf",
+     "nota": "III modificació, annex 7: edificacions fora d'ordenació (UA-SUC-1.3, 1.5, 1.13 i 1.15; Hortalets de Ribot 6 i 8). El full nou està redibuixat sencer: la comparació automàtica no aïlla els canvis i cal revisar-lo a mà.",
+     "revisio": "pendent de revisió manual",
+     "alineacio": "2876/3000 punts",
+     "zones_canviades": []
+    }
+   ],
+   "imatge": "static/escaldes/planols/O.10.webp",
+   "pendent": [
+    "VII modificació (decret del 8-6-2022): avinguda del Pessebre 1 i 1b passen a fora d'ordenació. Falta l'annex amb el plànol."
+   ]
+  },
+  {
+   "full": "O.11",
+   "titol": "Hàbitats i riscos de les unitats d'actuació",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 11",
+    "pagina": 1
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O.11.webp"
+  },
+  {
+   "full": "O.12",
+   "titol": "Plànol resum",
+   "escala": "1:5.000",
+   "font_2018": {
+    "document": "Plànols d'ordenació 12",
+    "pagina": 1
+   },
+   "vigent": "REV1",
+   "historial": [],
+   "imatge": "static/escaldes/planols/O.12.webp",
+   "pendent": [
+    "VII modificació (decret del 8-6-2022): plànol resum. Falta l'annex amb el plànol.",
+    "La III modificació canvia límits d'unitats als fulls O4.a i O4.c però no torna a publicar aquest full: on no coincideixin, val el full O4 modificat."
+   ],
+   "en_tramit": [
+    "V modificació (acord provisional del 19-8-2019): canvis de límits (PA-06, UA-SUC-1.5, 1.11, Can Diumenge, PA-14). No aplicada: falta l'aprovació definitiva."
+   ]
+  }
+ ]
+}

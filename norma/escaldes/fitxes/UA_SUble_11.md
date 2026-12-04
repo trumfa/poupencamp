@@ -6,7 +6,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # UA-SUble-11
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)*
 
 > **Modificada per M01** (2019-02-26): Dades físiques, dades per al desenvolupament i paràmetres per al desenvolupament de l'àmbit (annexos 1 i 2). Canvia: Dades físiques, Desenvolupament, Superfície (m²), Determinacions.
 

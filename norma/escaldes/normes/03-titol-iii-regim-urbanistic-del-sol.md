@@ -1,7 +1,7 @@
 ---
 parroquia: escaldes
 pla: POUPEE
-versio: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents
+versio: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)
 titol: "Títol III. Règim urbanístic del sòl"
 articles: 39-43
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol III. Règim urbanístic del sòl
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)*
 
 ## Capítol I. Disposicions generals
 
@@ -18,14 +18,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 La funció social i urbanística de la propietat establerta a la Llei general d’ordenació del territori i urbanisme delimita el contingut de les facultats urbanístiques susceptibles d’adquisició i en condiciona l’exercici.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 24*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 24*
 
 <a id="art-40"></a>
 #### Article 40. Contingut de la propietat del sòl
 
 Les facultats del dret de propietat s’exerciran dins dels límits i amb el compliment dels deures establerts a l’ordenament urbanístic per aquest Pla d’Ordenació i Urbanisme Parroquial i el planejament que el desenvolupi, d’acord amb la classificació i la qualificació urbanístiques del sòl establertes en el mateix Pla.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 24*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 24*
 
 ## Capítol II. Règim urbanístic del sòl
 
@@ -34,7 +34,7 @@ Les facultats del dret de propietat s’exerciran dins dels límits i amb el com
 
 El règim urbanístic del sòl i, per tant, les facultats urbanístiques que confereix la seva propietat, d’acord amb allò que preveu la Llei general d’ordenació del territori i urbanisme i el Reglament urbanístic que la desenvolupa, es defineixen a través de la classificació del sòl i la qualificació del sòl.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 24*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 24*
 
 <a id="art-42"></a>
 #### Article 42. Classificació del sòl
@@ -45,7 +45,7 @@ El règim urbanístic del sòl i, per tant, les facultats urbanístiques que con
 
 **3.** La regulació de cadascuna de les classes de sòl s’estableix al títol IV (Classificació del sòl) d’aquestes Normes urbanístiques.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 24*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 24*
 
 <a id="art-43"></a>
 #### Article 43. Qualificació del sòl
@@ -56,4 +56,4 @@ El règim urbanístic del sòl i, per tant, les facultats urbanístiques que con
 
 **3.** La regulació detallada de cadascuna de les zones i sistemes s’estableix al títol V (Qualificació del sòl) d’aquestes Normes urbanístiques.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 24*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 24*

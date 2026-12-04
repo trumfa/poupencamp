@@ -2,7 +2,7 @@
 
 > Generat per `scripts/norma/genera.py` a partir dels JSON d'aquesta carpeta. No s'edita a mà.
 
-**Versió vigent:** Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents  
+**Versió vigent:** Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)  
 **Parròquia:** Escaldes-Engordany
 
 ## Documents d'origen

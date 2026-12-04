@@ -1,7 +1,7 @@
 ---
 parroquia: escaldes
 pla: POUPEE
-versio: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents
+versio: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)
 titol: "Títol I. Disposicions generals"
 articles: 1-15
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol I. Disposicions generals
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)*
 
 ## Capítol I. Definició, contingut i vigència del Pla
 
@@ -18,7 +18,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 La revisió del Pla d’Ordenació i Urbanisme Parroquial d’Escaldes-Engordany (POUPEE) té per objecte l’ordenació i la planificació urbanística de tot el territori de la Parròquia, de conformitat amb allò que disposa la legislació urbanística i en el marc de les competències atribuïdes per la Llei qualificada de delimitació de competències dels Comuns i les que es deriven, en relació amb els drets i principis econòmics, socials i culturals, dels articles 31, 33 i 34 de la Constitució.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 4*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 4*
 
 <a id="art-2"></a>
 #### Article 2. Marc legal
@@ -29,7 +29,7 @@ La revisió del Pla d’Ordenació i Urbanisme Parroquial d’Escaldes-Engordany
 
 **3.** En cas de pèrdua de vigència de la normativa citada, els esments a aquesta s’hauran d’entendre referits a aquella que vingui a substituir-la.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 4*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 4*
 
 <a id="art-3"></a>
 #### Article 3. Contingut i interpretació
@@ -58,14 +58,14 @@ La revisió del Pla d’Ordenació i Urbanisme Parroquial d’Escaldes-Engordany
 
 **7.** La Memòria, els annexos i els plànols de la informació urbanística, relacionats a la Memòria d’ordenació, tenen caràcter informatiu i justificatiu.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 4*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 4*
 
 <a id="art-4"></a>
 #### Article 4. Obligatorietat
 
 Tant l’Administració com els particulars estan obligats a complir les determinacions i disposicions del Pla. Qualsevol actuació o intervenció sobre el territori, tingui caràcter definitiu o provisional, sigui d’iniciativa pública o privada, s’ha d’ajustar a les disposicions d’aquest Pla, d’acord amb el que preveu el Reglament urbanístic.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 5*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 5*
 
 <a id="art-5"></a>
 #### Article 5. Vigència, publicitat i dret d’informació
@@ -76,7 +76,7 @@ Tant l’Administració com els particulars estan obligats a complir les determi
 
 **3.** El Pla, les seves Normes urbanístiques i qualsevol altre document que l’integra són públics i qualsevol persona pot consultar-los i demanar-ne informació al Comú. Són també públics els plans, estudis o altres instruments urbanístics que s’aprovin en execució del Pla.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 5*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 5*
 
 <a id="art-6"></a>
 #### Article 6. Modificació i revisió del Pla
@@ -107,7 +107,7 @@ Tant l’Administració com els particulars estan obligats a complir les determi
 
 **8.** La previsió mitjançant planejament parcial o especial de majors superfícies de sòl destinades a sistemes, respecte als estàndards o percentatges mínims fixats per aquest Pla, no requerirà la seva modificació.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 5*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 5*
 
 <a id="art-7"></a>
 #### Article 7. Actualització del Pla
@@ -116,7 +116,7 @@ Tant l’Administració com els particulars estan obligats a complir les determi
 
 **2.** Aquest text refós es tramitarà d’acord amb el procediment establert per a les modificacions del Pla d’Ordenació i Urbanisme Parroquial a la legislació urbanística vigent.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 6*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 6*
 
 ## Capítol II. Desenvolupament del Pla
 
@@ -129,7 +129,7 @@ Tant l’Administració com els particulars estan obligats a complir les determi
 
 **3.** El Comú, en exercici de les seves competències, procurarà la major intervenció i col·laboració dels ciutadans en el desenvolupament de l’acció urbanística.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 7*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 7*
 
 <a id="art-9"></a>
 #### Article 9. Desenvolupament del Pla
@@ -154,14 +154,14 @@ Tant l’Administració com els particulars estan obligats a complir les determi
 
 **6.** Els plans, projectes i qualsevol altre document urbanístic que s’elabori en desenvolupament de les previsions d’aquest Pla d’Ordenació i Urbanisme Parroquial hauran de determinar les característiques i el traçat de les galeries i xarxes d’abastament d’aigua, clavegueram, energia elèctrica, telecomunicacions i d’altres previstes. La distribució dels serveis haurà de fer-se mitjançant xarxa subterrània i caldrà preveure la ubicació de les centrals de transformació i/o distribució local necessàries, en sòls amb qualificació apropiada a tal efecte. En la seva tramitació es requeriran els informes de les administracions sectorials competents per raó de la matèria.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 7*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 7*
 
 <a id="art-10"></a>
 #### Article 10. Determinacions i documentació dels Plans Parcials i dels Plans Especials com a instrument
 
 d’ordenació urbanística i d’execució Com a instruments d’ordenació urbanística i d’execució, destinats a desenvolupar i complementar les determinacions d’ordenació física establertes pel POUP, els Plans Parcials i els Plans Especials, així com la documentació que han de contenir, serà la que es determini a la normativa aplicable.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 7*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 7*
 
 <a id="art-11"></a>
 #### Article 11. Precisió de límits
@@ -176,7 +176,7 @@ Els límits dels àmbits de desenvolupament de les unitats d’actuació podran 
 
 **-** Existència d’arbres o d’altres elements d’interès.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 8*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 8*
 
 ## Capítol III. Gestió i execució del planejament
 
@@ -213,7 +213,7 @@ Els límits dels àmbits de desenvolupament de les unitats d’actuació podran 
 
 **e)** Es permet la concentració de les cessions corresponents a diverses unitats d’actuació en una o més unitats d’actuació receptores quan, si no fos així, no fóra possible assolir l’equilibri entre els beneficis i les càrregues derivats del planejament. En qualsevol cas, s’haurà de respectar el principi rector de la distribució equitativa dels beneficis i càrregues de l’ordenació urbanística entre els propietaris afectats
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 9*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 9*
 
 <a id="art-13"></a>
 #### Article 13. Unitats d’actuació
@@ -224,7 +224,7 @@ Els límits dels àmbits de desenvolupament de les unitats d’actuació podran 
 
 **3.** Es podrà modificar l’àmbit de les unitats d’actuació amb l’objectiu de facilitar-ne la gestió o efectuar una millor equidistribució de beneficis i càrregues, d’acord amb el procediment establert per la Llei general d’ordenació del territori i urbanisme.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 10*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 10*
 
 <a id="art-14"></a>
 #### Article 14. Precisió de límits de les unitats d’actuació delimitades pel Pla
@@ -235,7 +235,7 @@ Els límits dels àmbits de desenvolupament de les unitats d’actuació podran 
 
 **3.** En cap cas la precisió de límits no comportarà un augment d’edificabilitat ni del sostre màxim assignat en els articles corresponents.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 10*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 10*
 
 <a id="art-15"></a>
 #### Article 15. Projectes d’urbanització
@@ -246,4 +246,4 @@ Els límits dels àmbits de desenvolupament de les unitats d’actuació podran 
 
 **3.** Els projectes d’urbanització hauran de preveure que les infraestructures i les instal·lacions s’executin preveient la seva capacitat d’adaptació als criteris de sostenibilitat i a les noves tecnologies (estalvi energètic i aplicació d’energies renovables, paviments drenants, recollida selectiva de residus, fibra òptica, etc.). La distribució dels serveis haurà de fer-se mitjançant xarxa subterrània i caldrà preveure la ubicació de les centrals de transformació i/o distribució local necessàries, en sòls amb qualificació apropiada a tal efecte. Les xarxes de clavegueram seran separatives (pluvials i residuals) i es procurarà unificar els punts d’abocament.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 10*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 10*

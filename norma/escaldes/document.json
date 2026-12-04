@@ -2,7 +2,7 @@
  "parroquia": "Escaldes-Engordany",
  "nom": "Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió",
  "pla": "POUPEE",
- "versio": "Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents",
+ "versio": "Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)",
  "vigent_des_de": "2018-07-18",
  "normes_pdf": "static/escaldes/normes.pdf",
  "desfasament_pagines": 0,
@@ -94,12 +94,13 @@
   "articles": "articles.json (consolidat: scripts/escaldes/modificacions.py sobre articles-2018.json)",
   "seguiment": "modificacions.md",
   "fitxes": "fitxes.json (consolidat: scripts/escaldes/fitxes_mod.py sobre fitxes-2018.json, llegit dels volums IIIa–IIId amb scripts/escaldes/fitxes.py)",
-  "planols": "pendent (plànols d'ordenació 1–12 i modificacions II, III i VII)"
+  "planols": "planols.json i planols.md (scripts/escaldes/planols.py): versió vigent de cada full; imatges a static/escaldes/planols/"
  },
  "guions": {
   "articles": "scripts/escaldes/normes.py",
   "consolidacio": "scripts/escaldes/modificacions.py",
   "fitxes": "scripts/escaldes/fitxes.py",
-  "consolidacio_fitxes": "scripts/escaldes/fitxes_mod.py"
+  "consolidacio_fitxes": "scripts/escaldes/fitxes_mod.py",
+  "planols": "scripts/escaldes/planols.py"
  }
 }

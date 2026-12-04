@@ -1,7 +1,7 @@
 ---
 parroquia: escaldes
 pla: POUPEE
-versio: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents
+versio: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)
 titol: "Títol IV. Classificació del sòl"
 articles: 44-57
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol IV. Classificació del sòl
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)*
 
 ## Capítol I. Regulació del sòl urbà
 
@@ -24,7 +24,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3.** En el cas de sòls que hagin adquirit la condició d’urbà consolidat a causa de l’execució d’un pla parcial o especial, la classificació com a urbà consolidat no deslliura els propietaris afectats del total compliment de les obligacions derivades del pla parcial.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 25*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 25*
 
 <a id="art-45"></a>
 #### Article 45. Delimitació i ordenació del sòl urbà
@@ -37,7 +37,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4.** Complementàriament a la definició de les zones que es fa en el títol V sobre (Qualificació del sòl), per a l’execució i el desenvolupament del sòl urbà s’assenyalen i es delimiten unitats d’actuació i plans especials. Les condicions d’ordenació i de gestió de les esmentades unitats d’actuació i plans especials es detallen en els articles corresponents.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 25*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 25*
 
 <a id="art-46"></a>
 #### Article 46. Regulació del sòl urbà
@@ -48,7 +48,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **7.** Les cessions gratuïtes i obligatòries en actuacions en sòl urbà consolidat i no consolidat s’efectuaran tal com preveu la Llei general d’ordenament del territori i urbanisme. . Aquestes cessions es faran seguint els criteris indicats a l’article relatiu a cada unitat d’actuació, i podran ser modificades en el cas de mutu acord entre el Comú i els titulars representatius de la unitat en qüestió sense necessitat de revisar el POUPEE. En cas de no estar indicats la forma i l’indret on fer-se, serà el Comú qui en cada cas ho decidirà.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 25*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 25*
 
 ### Secció 2. Desenvolupament del pla en sòl urbà
 
@@ -61,7 +61,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3.** Aquest Pla d’Ordenació i Urbanisme Parroquial preveu diferents tipus d’unitats d’actuació a desenvolupar mitjançant planejament especial.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 26*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 26*
 
 <a id="art-48"></a>
 #### Article 48. Classificació i definició de les unitats d’actuació de desenvolupament en sòl urbà
@@ -112,7 +112,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **d)** Condicions de gestió i execució.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 26*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 26*
 
 ## Capítol II. Regulació del sòl urbanitzable
 
@@ -123,7 +123,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 El sòl urbanitzable (SUble) comprèn aquells terrenys que el Pla d’Ordenació i Urbanisme Parroquial declara aptes per a ser urbanitzats i que no estan classificats com a sòl urbà o sòl no urbanitzable. Aquest Pla d’Ordenació i Urbanisme Parroquial delimita tots els sectors del sòl urbanitzable i preveu les condicions de desenvolupament de tot el sòl urbanitzable existent en el terme de la parròquia d’Escaldes-Engordany.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 29*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 29*
 
 <a id="art-50"></a>
 #### Article 50. Delimitació i ordenació del sòl urbanitzable
@@ -134,7 +134,7 @@ El sòl urbanitzable (SUble) comprèn aquells terrenys que el Pla d’Ordenació
 
 **3.** Per a cada unitat d’actuació el Pla descriu els objectius del seu desenvolupament i en determina les condicions d’ordenació, edificació, ús i gestió.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 29*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 29*
 
 <a id="art-51"></a>
 #### Article 51. Regulació del sòl urbanitzable
@@ -145,7 +145,7 @@ El sòl urbanitzable (SUble) comprèn aquells terrenys que el Pla d’Ordenació
 
 **3.** Les cessions gratuïtes i obligatòries en actuacions en sòl urbanitzable s’efectuaran tal com preveu la LGOTU. Aquestes cessions es faran seguint els criteris indicats a l’article relatiu a cada unitat d’actuació, i podran ser modificades en el cas de mutu acord entre el Comú i els titulars representatius de la unitat en qüestió sense necessitat de revisar el POUPEE. En cas de no estar indicats la forma i l’indret on fer-se, serà el Comú qui en cada cas ho decidirà.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 29*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 29*
 
 <a id="art-52"></a>
 #### Article 52. Determinacions
@@ -168,7 +168,7 @@ Respecte al sòl urbanitzable, aquest Pla d’Ordenació i Urbanisme Parroquial 
 
 **4.** Les condicions de gestió i el sistema d’actuació preferent.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 29*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 29*
 
 ### Secció 2. Desenvolupament del pla en sòl urbanitzable
 
@@ -217,7 +217,7 @@ Respecte al sòl urbanitzable, aquest Pla d’Ordenació i Urbanisme Parroquial 
 
 **6.** Les determinacions del planejament parcial o especial hauran de tenir la precisió suficient per a permetre’n l’execució immediata. Així mateix, i si fa al cas, hauran de preveure la delimitació de sectors i el sistema d’actuació aplicable a cada pla i fixar l’ordre de prioritat d’execució entre ells.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 30*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 30*
 
 ## Capítol III. Regulació del sòl no urbanitzable
 
@@ -248,7 +248,7 @@ Respecte al sòl urbanitzable, aquest Pla d’Ordenació i Urbanisme Parroquial 
 
 **i)** Protegir els espais de Protecció d’Aigües.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 33*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 33*
 
 <a id="art-55"></a>
 #### Article 55. Delimitació i ordenació del sòl no urbanitzable
@@ -261,7 +261,7 @@ Respecte al sòl urbanitzable, aquest Pla d’Ordenació i Urbanisme Parroquial 
 
 **4.** Aquest Pla estableix les determinacions generals que regulen el sòl no urbanitzable, sens perjudici de l’aplicació de la legislació governamental vigent corresponent per raó de la matèria de què es tracti i aquelles determinacions que disposin les altres administracions competents en cada matèria.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 33*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 33*
 
 ### Secció 2. Desenvolupament en el sòl no urbanitzable
 
@@ -290,7 +290,7 @@ Respecte al sòl urbanitzable, aquest Pla d’Ordenació i Urbanisme Parroquial 
 
 **7.** Llevat de les excepcions regulades específicament als articles 51 i 52 de la LGOTU, cap mena de treball o activitat que comporti modificació de l'estat natural del terreny, moviment de terres, extraccions de pedra, grava o sorra, tala d'arbres, obertura de pistes o camins, construcció o instal·lacions de cap mena, no són autoritzats en terrenys qualificats de sòl no urbanitzable".
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 34*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 34*
 
 <a id="art-57"></a>
 #### Article 57. Classificació i definició dels sectors de desenvolupament en el sòl no urbanitzable
@@ -301,4 +301,4 @@ Respecte al sòl urbanitzable, aquest Pla d’Ordenació i Urbanisme Parroquial 
 
 **-** Pla especial de protecció del medi ambiental, la conservació de la natura, la fauna i els ecosistemes.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 35*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 35*
