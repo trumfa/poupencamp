@@ -156,6 +156,12 @@ def llegeix(pdf, pg, tsv):
     if ck not in CACHE:
         CACHE[ck] = codi_ocr(p, W, clip)
     c_ocr, c_brut = CACHE[ck]
+    tk = 'dalt:' + ck
+    if tk not in CACHE and pag[0] == 1:     # el bloc «Aspectes generals», a 400 ppp: les xifres hi surten més netes
+        c = pymupdf.Rect(clip.x0, clip.y0 + clip.height * 0.08, clip.x0 + clip.width * 0.58, clip.y0 + clip.height * 0.30)
+        p.get_pixmap(dpi=400, colorspace=pymupdf.csGRAY, clip=c).save(TMP + 'd.png')
+        CACHE[tk] = subprocess.run(['tesseract', TMP + 'd.png', '-', '-l', 'cat', '--psm', '6'], capture_output=True, text=True, env=ENV).stdout
+    D2 = CACHE.get(tk, '')
     f = {'pagina': pg, 'pagines_de': pag, 'codi_ocr': c_ocr, 'codi_brut': c_brut}
     D = '\n'.join(t for _, _, t in dalt)
     f['classe'] = next((neteja(t) for _, _, t in dalt if re.match(r'^S[òo]l\s', t)), None)
@@ -164,18 +170,33 @@ def llegeix(pdf, pg, tsv):
         m = re.search(pat, D, re.M)
         if m:
             f[camp] = neteja(m.group(1))
-    m = re.search(r'Superf[íi]cie de la unitat d.actuaci[óo]\s*:?\s*([\d.,]+)', D)
-    f['superficie_m2'] = m2(m.group(1)) if m else None
-    m = re.search(r'Coeficient brut d.edificabilitat\s*:?\s*([\d,.]+)', D)
-    f['coeficient'] = m.group(1).replace('.', ',') if m else None
-    m = re.search(r'Sostre edificable m[àa]xim\s*:?\s*([\d.,]+)', D)
-    f['sostre_m2'] = m2(m.group(1)) if m else None
+    def xifra(pat):
+        for txt in (D2, D):
+            m = re.search(pat + r'\s*:?\s*[—-]*\s*(\d[\d.,]*\d|\d)', txt or '')
+            if m:
+                return m.group(1)
+        return None
+    v = xifra(r'Superf[íi]cie de (?:la|\w) unitat d.actuaci[óo]')
+    f['superficie_m2'] = m2(re.sub(r'[,.](?=\d{3}\b)', '', v)) if v else None
+    v = xifra(r'Coeficient brut d.edificabilitat')
+    f['coeficient'] = v.replace('.', ',') if v else None
+    v = xifra(r'Sostre \S+ m[àaòo]xim')
+    f['sostre_m2'] = m2(re.sub(r'[,.](?=\d{3}\b)', '', v)) if v else None
+    try:
+        cc = float(f['coeficient'].replace(',', '.'))
+        if f['superficie_m2'] and f['sostre_m2'] and abs(f['superficie_m2'] * cc / f['sostre_m2'] - 1) > 0.05:
+            f['revisar'] = 'superfície × coeficient no dona el sostre: cal revisar les xifres amb la fitxa original'
+    except (AttributeError, ValueError):
+        pass
     mo = re.search(r'Observacions\s*\n(.*)', D, re.S)
     f['observacions'] = neteja(mo.group(1)) if mo else ''
     # ordinacions: «Etiqueta: valor» i les línies de continuació
     camps, lliure, act = {}, [], None
     for _, x, t in baix:
         t = re.sub(r'^Ordinacions de normativa subsidi.ria\s*', '', t)
+        t = re.sub(r'^[^A-Za-zÀ-ú(]{1,4}\s*(?=[A-ZÀ-Ú])', '', t)          # «— Execució», «a) Sistema»: brossa de l'OCR al marge
+        t = re.sub(r'^[a-z]\)\s*(?=[A-Z])', '', t)
+        t = re.sub(r'\s+[—\-|]+\s*$', '', t)
         if not t.strip() or re.match(r'^[—\-_ ]+$', t):
             continue
         e = next((k for k, pat in ETIQ if re.match(pat, t)), None)
@@ -251,7 +272,7 @@ for codi, fs in out.items():
     cls = re.match(r'^(SUCS-N|SUCS-U|SUNC-N|SUNC|SURB|SUCS|SUC)', codi or '')
     r = {'id': id_, 'nom': codi, 'cls': cls.group(1) if cls else None, 'classe': v['classe'], 'font': v['font'],
          'pagines': v['pagines'], 'pdf': v['pdf'], 'imatges': [f'{id_}{"" if k == 0 else "-" + str(k + 1)}.webp' for k in range(len(v['_ims']))],
-         **{k: v.get(k) for k in ('nucli', 'urbanitzacio', 'classificacio', 'resolucio', 'decret', 'bopa', 'superficie_m2', 'coeficient', 'sostre_m2')
+         **{k: v.get(k) for k in ('nucli', 'urbanitzacio', 'classificacio', 'resolucio', 'decret', 'bopa', 'superficie_m2', 'coeficient', 'sostre_m2', 'revisar')
             if v.get(k) is not None},
          'observacions': v['observacions'], 'ordinacions': v['ordinacions'], 'altres': v['altres']}
     if len(fs) > 1:
