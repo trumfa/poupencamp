@@ -2,12 +2,13 @@
 
 > Generat per `scripts/norma/genera.py` a partir dels JSON d'aquesta carpeta. No s'edita a mà.
 
-**Versió vigent:** Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026  
+**Versió vigent:** Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026)  
 **Parròquia:** Canillo
 
 ## Documents d'origen
 
-- **M05** · Modificació 5 del POUPC, text refós (normes urbanístiques i fitxes de les unitats d'actuació) · BOPA núm. 33, 2026-04-01
+- **M05** · Modificació 5 del POUPC, text refós (normes urbanístiques i fitxes de les unitats d'actuació) · BOPA núm. 33, 2026-04-01 · [enllaç](https://drive.google.com/file/d/1wXiXEvHYTC1p7QzAYKSimPyLkRHGF8If/view)
+- **M06** · Modificació 6 del POUPC en tràmit (aprovació provisional, decret del 8-10-2026): marges dels rius, obres provisionals, aclariments, claus 1, 4, 6.1, 6.2 i 7, i 12 fitxes · BOPA núm. 116, 2026-10-14 · [enllaç](https://drive.google.com/file/d/1CTBdfkTwz9zOR2nGFoiY1zAyVl6lVO-r/view)
 
 ## Normes urbanístiques
 

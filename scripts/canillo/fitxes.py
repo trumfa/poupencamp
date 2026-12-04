@@ -22,6 +22,9 @@ PDF, SORTIDA = sys.argv[1], sys.argv[2]
 BOPA = {'num': '33', 'data': "1 d'abril del 2026", 'mod': 'M05'}
 VOLUMS = [(130, 229, 'IIIa'), (230, 330, 'IIIb'), (331, 510, 'IVa'), (511, 680, 'IVb')]
 
+# errades de l'original revisades a mà: {fitxa: (superfície bona, nota)}
+CORR_SUP = {'PA-21': (882.43, "La taula de la fitxa original diu 82,43 m², però el text de l'àmbit diu 882,43 m². Aquí es fa servir la xifra del text; en cas de dubte, consulteu el Comú.")}
+
 doc = pymupdf.open(PDF)
 CAP = re.compile(r'^\s*COMÚ DE CANILLO\s*\n\s*\d+/\d+\s*\n\s*www\.bopa\.ad\s*\n.*?\n\s*Núm\.\s*\d+\s*\n.*?Dipòsit legal: AND\.2-2015\s*\n', re.S)
 MOD = re.compile(r"^\s*Modificació nº \d del Pla d.[Oo]rdenació i urbanisme de la parròquia de Canillo\s*\n")
@@ -116,6 +119,9 @@ for f in fitxes:
     m = re.search(r'Superfície (?:bruta )?de la unitat d.actuació\s*([\d.,\s]+)\s*m', params)
     if not m: m = re.search(r'superfície (?:total )?de l.àmbit és de\s*([\d.,]+)\s*m', cos)
     f['superficie_m2'] = num(m.group(1)) if m else None
+    # contrast amb el text de l'àmbit: si l'original es contradiu, val la correcció revisada a mà
+    if f['nom'] in CORR_SUP:
+        f['superficie_nota'] = CORR_SUP[f['nom']][1]; f['superficie_m2'] = CORR_SUP[f['nom']][0]
     subs = re.findall(r'^\s*([a-z])\s*\n\s*([\d.,]+)\s*m2', params, re.M)
     if subs: f['subunitats'] = [{'id': s, 'superficie_m2': num(v)} for s, v in subs]
     cond = subparteix(ap.get('CONDICIONS D’ORDENACIÓ, EDIFICACIÓ I ÚS', ''))
