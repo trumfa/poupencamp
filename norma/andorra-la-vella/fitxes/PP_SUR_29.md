@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Les Lloses
+- **Nom**: Les Lloses
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 134, 135
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 136
+- **Pàgina del plànol**: 136
 - **ubicacio**: Mitja vessant
 
 ## Descripció

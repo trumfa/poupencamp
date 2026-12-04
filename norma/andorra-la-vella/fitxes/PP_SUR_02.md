@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Torre Dels Russos
+- **Nom**: Torre Dels Russos
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 55, 56
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 57
+- **Pàgina del plànol**: 57
 - **ubicacio**: Mitja vessant
 
 ## Descripció

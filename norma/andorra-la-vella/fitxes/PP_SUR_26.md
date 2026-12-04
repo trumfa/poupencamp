@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: La Bartra
+- **Nom**: La Bartra
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 125, 126
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 127
+- **Pàgina del plànol**: 127
 - **ubicacio**: Alta vessant
 
 ## Descripció

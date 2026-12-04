@@ -268,7 +268,7 @@ def valor_md(v, nivell=0):
                              f'{x.get("t") or x.get("text") or x.get("v") or x.get("valor") or ""}' for x in v)
         return '\n'.join('- ' + valor_md(x, nivell + 1).replace('\n', '\n  ') for x in v)
     if isinstance(v, dict):
-        return '\n'.join(f'- **{k}**: ' + valor_md(x, nivell + 1).replace('\n', '\n  ') for k, x in v.items() if valor_md(x))
+        return '\n'.join(f'- **{ETIQ.get(k, k)}**: ' + valor_md(x, nivell + 1).replace('\n', '\n  ') for k, x in v.items() if valor_md(x))
     return str(v)
 
 
@@ -284,7 +284,13 @@ ETIQ = {'index_edificabilitat_net': 'Índex d\'edificabilitat net', 'sostre_maxi
         'proteccio': 'Protecció', 'condicions': 'Condicions', 'apartats': 'Apartats', 'descripcio': 'Descripció',
         'objectius': 'Objectius', 'ambit_territorial': 'Àmbit territorial', 'parametres': 'Paràmetres', 'taula': 'Sistemes i zones',
         'totals': 'Totals', 'seccions': 'Altres determinacions', 'habitat': 'Habitatge', 'origen': 'Document d\'origen',
-        'pagines': 'Pàgines', 'titol_original': 'Títol original', 'vol': 'Volum', 'codi': 'Codi', 'capcalera': 'Capçalera'}
+        'usos': 'Règim d\'usos', 'us': 'Ús', 'regim': 'Règim', 'quadre': 'Quadre', 'dades': 'Dades físiques',
+        'sup_ambit_m2': 'Superfície de l\'àmbit (m²)', 'no_computable_m2': 'Sòl no computable (m²)', 'sup_bruta_m2': 'Superfície bruta (m²)',
+        'no_edificable_m2': 'Superfície no edificable (m²)', 'vialitat_m2': 'Vialitat (m²)', 'sup_neta_m2': 'Superfície neta (m²)',
+        'edificabilitat_maxima_m2': 'Edificabilitat màxima (m²)', 'index_edificabilitat_brut': 'Índex d\'edificabilitat brut (m²st/m²sòl)',
+        'concepte': 'Concepte', 'm2': 'm² de sòl', 'pct_ambit': '% de l\'àmbit', 'aprofitament_m2': 'm² (aprofitament)',
+        'pct_aprofitament': '% (aprofitament)', 'pagina_planol': 'Pàgina del plànol', 'planol_font': 'Plànol vigent', 'titol': 'Nom',
+        'us_llegit': 'Ús (lectura)', 'pagines': 'Pàgines', 'titol_original': 'Títol original', 'vol': 'Volum', 'codi': 'Codi', 'capcalera': 'Capçalera'}
 TREU = {'id', 'planol', 'bopa', 'quadra'}
 
 
@@ -295,8 +301,13 @@ def fitxes(pq, doc, fx):
         id_ = f.get('id') or slug(f.get('nom', ''))
         cos = [f'---\nparroquia: {pq}\nid: "{id_}"\ngenerat: scripts/norma/genera.py (no editar a mà)\n---\n',
                f'# {f.get("nom") or id_}\n', f'*{doc["nom"]} · {doc["versio"]}*\n']
+        for t in f.get('en_tramit') or []:
+            cos.append(f'> **Modificació en tràmit ({t.get("per")}):** {t.get("nota")}\n')
+        for h in f.get('historial') or []:
+            canvia = ', '.join(ETIQ.get(c, c) for c in h.get('canvia') or [])
+            cos.append(f'> **Modificada per {h.get("per")}** ({h.get("data")}): {h.get("nota", "")}' + (f' Canvia: {canvia}.' if canvia else '') + '\n')
         for k, v in f.items():
-            if k in TREU or k == 'nom':
+            if k in TREU or k == 'nom' or k in ('historial', 'en_tramit'):
                 continue
             if k == 'text' and isinstance(v, dict):      # la segona pàgina de la fitxa: apartats de text
                 for sec, txt in v.items():

@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Prada Del Ganxo
+- **Nom**: Prada Del Ganxo
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 82, 83
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 84
+- **Pàgina del plànol**: 84
 - **ubicacio**: Mitja vessant
 
 ## Descripció

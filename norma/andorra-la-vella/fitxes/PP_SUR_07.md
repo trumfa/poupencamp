@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Escola Andorrana
+- **Nom**: Escola Andorrana
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 67, 68
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 69
+- **Pàgina del plànol**: 69
 - **ubicacio**: Fons de vall
 
 ## Descripció

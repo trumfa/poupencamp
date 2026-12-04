@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Plana Borda Mateu
+- **Nom**: Plana Borda Mateu
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 79, 80
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 81
+- **Pàgina del plànol**: 81
 - **ubicacio**: Fons de vall
 - **Descripció**: Unitat d’actuació en sòl urbanitzable ubicada a la plana de Santa Coloma.
 - **Superfície (m²)**: 109501.0

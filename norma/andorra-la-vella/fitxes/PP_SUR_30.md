@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Camí De La Costa
+- **Nom**: Camí De La Costa
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 137, 138
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 139
+- **Pàgina del plànol**: 139
 - **ubicacio**: Alta vessant
 
 ## Descripció

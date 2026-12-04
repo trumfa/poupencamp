@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Parc D’Enclar
+- **Nom**: Parc D’Enclar
 - **Classificació (codi)**: SUNC
 - **Pàgines**: 175
 - **apartat**: Unitats d’actuació amb pla parcial aprovat i urbanització pendent
-- **pagina_planol**: 176
+- **Pàgina del plànol**: 176
 - **Descripció**: Unitat d’actuació situada a l’avinguda d’Enclar on s’ubica l’Espai Columba.
 - **Superfície (m²)**: 4442.52
 

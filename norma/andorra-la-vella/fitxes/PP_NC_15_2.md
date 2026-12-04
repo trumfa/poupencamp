@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: El Cedre
+- **Nom**: El Cedre
 - **Classificació (codi)**: SUNC
 - **Pàgines**: 42, 43
 - **apartat**: Unitats d’actuació en sòl urbà no consolidat
-- **pagina_planol**: 44
+- **Pàgina del plànol**: 44
 - **ubicacio**: Fons de vall
 - **Descripció**: Unitat d’actuació en sòl urbà no consolidat entre l’avinguda d’Enclar i el cementiri.
 - **Superfície (m²)**: 3743.29

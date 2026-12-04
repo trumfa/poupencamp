@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Roureda De Sansa
+- **Nom**: Roureda De Sansa
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 70, 71
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 72
+- **Pàgina del plànol**: 72
 - **ubicacio**: Mitja vessant
 
 ## Descripció

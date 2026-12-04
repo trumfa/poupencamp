@@ -1,7 +1,7 @@
 ---
 parroquia: escaldes
 pla: POUPEE
-versio: Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols
+versio: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents
 titol: "Títol VII. Condicions de construcció i d’habitabilitat en els"
 articles: 167-177
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol VII. Condicions de construcció i d’habitabilitat en els
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents*
 
 ## Capítol I. Condicions de construcció
 
@@ -18,49 +18,49 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 Les cobertes dels edificis han d’integrar-se paisatgísticament, tant en forma com en materials, segons les normes establertes per a cada zona. Els pendents de les cobertes seran adequats per recollir l’aigua de pluja i la neu a fi que no caiguin sobre les voravies ni als carrers i per a la seva conducció cap a la xarxa general d’aigües pluvials. Les cobertes han d’ésser accessibles des dels espais comuns de l’edifici per a la seva reparació, manteniment i neteja.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols, pàgina 138*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 138*
 
 <a id="art-168"></a>
 #### Article 168. Façanes dels edificis
 
 Sens perjudici de les condicions particulars de cada zona, l’acabat exterior de les façanes dels edificis, tant les situades en espais públics com privats, serà com a mínim arrebossat i pintat. Les parets mitgeres, com a mínim, s’han d’arrebossar.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols, pàgina 138*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 138*
 
 <a id="art-169"></a>
 #### Article 169. Elements tècnics d’instal·lació
 
 S’entén per elements tècnics d’instal·lació els aires condicionats, alarmes, plaques solars i altres aparells similars, així com els seus conductes i elements auxiliars. Aquests elements tècnics hauran de situar-se en les cobertes, de manera que no siguin perceptibles des de la via pública.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols, pàgina 138*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 138*
 
 <a id="art-170"></a>
 #### Article 170. Aigües pluvials i neu
 
 És obligatori embrancar les aigües pluvials i de neu a la xarxa general d’aigües pluvials (xarxa separativa). En cas de no existir la xarxa separativa, s’han d’embrancar provisionalment a la xarxa general d’aigües residuals mitjançant un sifó hidràulic, inodor, indessifonable, antimúrid i registrable. El propietari resta obligat a embrancar-se a la xarxa general d’aigües pluvials en un termini màxim de tres mesos des de la data en què el Comú la posi en servei.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols, pàgina 138*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 138*
 
 <a id="art-171"></a>
 #### Article 171. Aigües residuals
 
 Les aigües residuals s’han d’embrancar a la xarxa general d’aigües residuals. En casos excepcionals, convenientment justificats, es podran tractar les aigües residuals mitjançant un sistema de depuració homologat. Abans de l’embrancament i dintre de la propietat, s’ha de posar un sifó hidràulic, inodor, indessifonable, antimúrid i registrable.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols, pàgina 138*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 138*
 
 <a id="art-172"></a>
 #### Article 172. Edificació en alineació amb els camins
 
 Exceptuant la zona d’edificació compacta tradicional, clau 1, l’amplada dels camins és de 6 metres. L’alineació de les edificacions amb els camins és de 3 metres de l’eix.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols, pàgina 138*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 138*
 
 <a id="art-173"></a>
 #### Article 173. Establiments públics
 
 Han de disposar de dipòsits d’aigua per 8 hores.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols, pàgina 138*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 138*
 
 ## Capítol II. Condicions d’habitabilitat
 
@@ -73,7 +73,7 @@ Han de disposar de dipòsits d’aigua per 8 hores.
 
 **3.** Serveis. Hi ha d’haver una cambra independent i ventilada per a cubells d’escombraries que permeti la recollida selectiva i l’emmagatzematge de, com a mínim, les fraccions d’envasos lleugers, del vidre, del paper, del cartró i del rebuig. Aquesta cambra ha de disposar d’instal·lació d’il·luminació elèctrica estanca, d’aigua freda i de desguàs per a la neteja dels espais comunitaris, i ha de tenir accés directe des de l’exterior. El Comú regularà les dimensions d’aquest espai en funció del tipus de recollida de residus que faci i de les previsions d’implantació de la recollida selectiva. Això no obstant, la superfície de la cambra serà com a mínim de 1 x 1 metres, per cada 10 unitats o fracció, ja siguin habitatges o despatxos, i per cada 25 habitacions d’hotel, motel, residència, clínica o similar.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols, pàgina 139*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 139*
 
 <a id="art-175"></a>
 #### Article 175. Condicions de l’habitatge
@@ -90,7 +90,7 @@ Han de disposar de dipòsits d’aigua per 8 hores.
 
 **2.** La superfície útil d’un habitatge s’ha d’expressar necessàriament separant la part de la superfície interior, de la part de la superfície d’espais exteriors d’ús privatiu.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols, pàgina 139* · *Modificat per: M03*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 139* · *Modificat per: M03*
 
 <a id="art-176"></a>
 #### Article 176. Condicions de les peces de l’habitatge
@@ -105,7 +105,7 @@ Han de disposar de dipòsits d’aigua per 8 hores.
 
 **5.** Safareig. Els habitatges han de disposar d’un equip de rentat de roba i d’espai destinat a l’assecat de roba, en concepte de safareig. Superfícies útils: Dependència Superfície útil mínima Safareig 2,00 m2 El safareig pot estar integrat en cuines o cambres higièniques. En aquests cassos, la superfície útil mínima serà la corresponent a la suma de les superfícies útils mínimes de cada dependència.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols, pàgina 139*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 139*
 
 <a id="art-177"></a>
 #### Article 177. Requisits mínims d’habitabilitat en locals destinats a usos diferents d’habitatge
@@ -136,4 +136,4 @@ Han de disposar de dipòsits d’aigua per 8 hores.
 
 **-** La superfície útil mínima de cada unitat d’apartament és de 30 m2. DISPOSICIONS TRANSITÒRIES Disposició Transitòria Primera Les parcel·les o finques qualificades com a zona d’edificació residencial aïllada. Intensitat I. Clau 4a, que, a la data d’aprovació de la revisió del POUP, tenen una superfície compresa entre 300 m2 i 400 m2, continuen sent considerades com a edificables, sempre i quan compleixin amb tota la resta de paràmetres de la clau 4a. Disposició Transitòria Segona Els Plans Parcials i Plans Especials que han rebut l’aprovació provisional per part del Comú abans de la data d’aprovació de la revisió del POUP, i que comtemplen parcel·les resultants qualificades amb clau 4a però amb una superfície compresa entre 300 m2 i 400 m2, podran continuar a ser tramitats i, en el seu cas, definitivament aprovats, sempre i quan compleixin amb tota la resta de paràmetres de la clau 4a. ANNEXOS ANNEXOS ANNEXOS ANNEXOS ANNEXOS ANNEXOS ANNEXOS ANNEXOS ANNEXOS ANNEXOS ANNEXOS
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives III i VIII (articles); I, II i VII pendents d'aplicar a fitxes i plànols, pàgina 140*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 140*

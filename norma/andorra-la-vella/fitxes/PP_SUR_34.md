@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Prada De Molines
+- **Nom**: Prada De Molines
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 149, 150
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 151
+- **Pàgina del plànol**: 151
 - **ubicacio**: Fons de vall
 
 ## Descripció

@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Els Barrers
+- **Nom**: Els Barrers
 - **Classificació (codi)**: SUNC
 - **Pàgines**: 18, 19
 - **apartat**: Unitats d’actuació en sòl urbà no consolidat
-- **pagina_planol**: 20
+- **Pàgina del plànol**: 20
 - **ubicacio**: Fons de vall
 
 ## Descripció

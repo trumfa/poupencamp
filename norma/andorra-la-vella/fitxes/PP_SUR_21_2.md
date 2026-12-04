@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Pasturer De Molines - Espius
+- **Nom**: Pasturer De Molines - Espius
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 107, 108
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 109
+- **Pàgina del plànol**: 109
 - **ubicacio**: Mitja vessant
 
 ## Descripció

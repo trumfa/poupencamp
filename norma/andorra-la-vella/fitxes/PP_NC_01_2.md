@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Carretera De La Margineda
+- **Nom**: Carretera De La Margineda
 - **Classificació (codi)**: SUNC
 - **Pàgines**: 9, 10
 - **apartat**: Unitats d’actuació en sòl urbà no consolidat
-- **pagina_planol**: 11
+- **Pàgina del plànol**: 11
 - **ubicacio**: Mitja vessant
 - **Descripció**: Unitat d’actuació en sòl urbà no consolidat entre la CG-1A i la carretera de La Margineda.
 - **Superfície (m²)**: 5840.38

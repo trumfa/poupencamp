@@ -8,11 +8,11 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 *Pla d'Ordenació i Urbanisme Parroquial d'Andorra la Vella (POUP) · Revisió del POUP: normes urbanístiques (setembre del 2026) i fitxes normatives (juliol del 2026)*
 
-- **titol**: Canals Dels Maians
+- **Nom**: Canals Dels Maians
 - **Classificació (codi)**: SUBLE
 - **Pàgines**: 167, 168
 - **apartat**: Unitats d’actuació en sòl urbanitzable
-- **pagina_planol**: 169
+- **Pàgina del plànol**: 169
 - **ubicacio**: Alta vessant
 
 ## Descripció
