@@ -8,7 +8,7 @@ import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
-import { formesDeGeoJSON } from '../geo.mjs';
+import { aMercator, simplifica, deltes, formesDeGeoJSON } from '../geo.mjs';
 
 const v8 = t => createHash('sha1').update(t).digest('hex').slice(0, 8);
 const esc = t => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -49,7 +49,16 @@ export async function generaEscaldes({ ARREL, DIST, SITE, plantilla, encampData,
     const mods = [...new Set((a.historial || []).map(h => h.per))];
     arts['Article ' + a.n] = { t: a.titol, d: DOC, b: mods.length ? `${FASE} (modificat per ${mods.join(', ')})` : FASE, u: '', p: String(a.pagina || ''), x: a.apartats };
   }
+  const { claus: CLAUS } = await llegeix(N('claus.json'));
+  const claus = {}, valors = {};
+  for (const [c, k] of Object.entries(CLAUS)) {
+    if (!k.valors.length) continue;
+    claus[c] = { n: k.n, f: k.f_planer || k.f, a: k.a, t: k.t, co: '' };
+    valors[c] = k.valors.map(v => ({ p: v.p, pl: v.pl || '', no: v.no, a: v.a, r: '', im: [] }));
+  }
   const params = { ...encampData.params };
+  let ordreP = 100;
+  for (const vs of Object.values(valors)) for (const v of vs) if (!params[v.p]) params[v.p] = { b: 'B4', o: ordreP++, et: v.p, aj: '' };
 
   // ---------------------------------------------------------------- unitats
   const BL = { 'Àmbit': ['B7', 1], 'Objectius': ['B7', 2], 'Condicions d’ordenació, edificació i ús': ['B4', 1],
@@ -77,14 +86,16 @@ export async function generaEscaldes({ ARREL, DIST, SITE, plantilla, encampData,
     const usos = f.usos || [];
     if (usos.length) {
       const q = new Set(usos.map(u => u.quadre || 1));
-      for (const k of q) posa('B5', k, q.size > 1 ? `Usos (quadre ${k})` : 'Usos', usos.filter(u => (u.quadre || 1) === k).map(u => `${u.us}: ${u.regim.toLowerCase()}`).join('; ') + '.');
+      for (const k of q) posa('B2', k, q.size > 1 ? `Usos (quadre ${k})` : 'Usos', usos.filter(u => (u.quadre || 1) === k).map(u => `${u.us}: ${u.regim.toLowerCase()}`).join('; ') + '.');
     }
     for (const h of f.historial || []) posa('B7', 3, `Modificació ${h.per} (${h.data})`, h.nota);
-    const claus = [...new Set(Object.values(f.text || {}).join(' ').match(/clau\s+(\d[a-z](?:\.\d)?)/gi) || [])].map(c => c.replace(/clau\s+/i, ''));
+    const clausF = [...new Set(Object.values(f.text || {}).join(' ').match(/claus?\s+(\d[a-e]?(?:\.\d)?)\b/gi) || [])].map(c => c.replace(/claus?\s+/i, ''));
+    const base = c => [c, c.replace(/\.\d+$/, '')].find(k => claus[k]) || null;
+    const sz = [...new Set(clausF.map(base).filter(Boolean))].map(c => ({ c, n: claus[c].n }));
     const sup = f.superficie_m2;
     const tf = TIPUS[f.cls] || "Unitat d'actuació";
     const res = [`${tf}${sup ? ` de ${fmt(sup)} m²` : ''}${f.titol && !/^\(/.test(f.titol) ? `: ${f.titol}` : ''}.`,
-      claus.length ? `Claus de zona: ${claus.join(', ')}.` : ''].filter(Boolean);
+      clausF.length ? `Claus de zona: ${clausF.join(', ')}.` : ''].filter(Boolean);
     const av = [];
     if (f.estat === 'suprimida') av.push({ to: 'atencio', x: `Unitat suprimida. ${(f.historial || []).slice(-1)[0]?.nota || ''}` });
     if (f.cls === 'SUBLE') av.push({ to: 'atencio', x: 'Sòl urbanitzable: abans de construir-hi cal aprovar un pla parcial i fer la reparcel·lació i la urbanització de la unitat.' });
@@ -95,7 +106,7 @@ export async function generaEscaldes({ ARREL, DIST, SITE, plantilla, encampData,
     ua.push({ id: f.id, n: f.nom, tf,
       fx: [{ idf: f.id, m: 'POUPEE', v: f.vol || '', vig, b: FASE, fase: FASE, pg: (f.pagines || []).join(', '), loc: false, pdf: pdfDe(f) }],
       parts: [{ vol: f.vol || '', idf: f.id, np: f.nom, cls, tf, sup: sup ? fmt(sup) : '', cob: '', edif: '',
-        z: [], sz: [], clau: claus.join(' / '), raw: { o: '', u: '', g: '' }, av, pr, res, um: '', us: [] }] });
+        z: [], sz, clau: clausF.join(' / '), raw: { o: '', u: '', g: '' }, av, pr, res, um: '', us: [] }] });
   }
   ua.sort((a, b) => a.n.localeCompare(b.n, 'ca', { numeric: true }));
 
@@ -114,18 +125,30 @@ export async function generaEscaldes({ ARREL, DIST, SITE, plantilla, encampData,
   const cos = JSON.stringify(formesDeGeoJSON(gj, o, 'limit'));
   await writeFile(join(OUT, 'capes', 'limit.json'), cos);
   const capes = [{ i: 'limit', n: 'Límit parroquial', c: '#3B5B8C', o: 10, p: false, m: 0, a: [], k: false, f: 'Govern d\'Andorra · IDE', e: false, u: `capes/limit.json?v=${v8(cos)}` }];
+  // els perímetres de les unitats (scripts/escaldes/perimetres.py, del plànol O.9 del 2018 georeferenciat amb l'ortofoto)
+  const RC = join(ARREL, 'data', SLUG, 'recintes.geojson');
+  const recintes = existsSync(RC) ? JSON.parse(await readFile(RC, 'utf8')) : { features: [] };
+  const idDe = Object.fromEntries(fitxes.map(f => [f.nom, f.id]));
+  const suprimides = new Set(fitxes.filter(f => f.estat === 'suprimida').map(f => f.id));
+  const mapaUa = {};
+  for (const r of recintes.features) {
+    const id = idDe[r.properties.fitxa];
+    if (!id || suprimides.has(id)) continue;
+    const d = deltes(simplifica(r.geometry.coordinates[0].slice(0, -1).map(c => aMercator(c[0], c[1])), 0.8), o);
+    if (d.length >= 6) (mapaUa[id] ||= []).push(d);
+  }
   const cosCerca = '[]';
   await writeFile(join(OUT, 'capes', 'cerca.json'), cosCerca);
 
   // ---------------------------------------------------------------- textos
   const subt = "Consulta què diu el POUPEE (Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany) sobre cada unitat " +
     "d'actuació, en llenguatge planer: la primera revisió del 2018 amb les modificacions I a IX ja incorporades. " +
-    "Encara no hi ha el cadastre del Comú: busca les unitats pel codi.";
+    "Encara no hi ha el cadastre del Comú: els perímetres de les unitats són orientatius (plànol O.9 del 2018).";
   const T = { ...encampData.T,
     home_titol: "El POUPEE d'Escaldes-Engordany",
     home_subtitol: subt + (AVIS_X ? ' ' + AVIS_X : ''),
     cerca_placeholder: 'Unitat (UA-SUC-, PA-, UA-SUNC-, UA-SUble-)',
-    cerca_ajuda: "Busca la unitat pel codi (per exemple «UA-SUNC-03» o «UA-SUble-21»). Les unitats encara no surten dibuixades al plànol.",
+    cerca_ajuda: "Busca la unitat pel codi (per exemple «UA-SUNC-03» o «UA-SUble-21»), o clica-la al plànol. Els perímetres són els del plànol O.9 del 2018, situats sobre l'ortofoto: són orientatius.",
     peu_credits: "Projecte independent · Dades del POUPEE d'Escaldes-Engordany (primera revisió del 2018 i modificacions I a IX, publicades al BOPA) i límits parroquials de l'IDE del Govern d'Andorra",
     ua_intro: '', avis_bopa: "L'únic text vàlid és el publicat oficialment al BOPA.",
     btn_fitxa_bopa: 'Fitxa original (PDF)',
@@ -142,8 +165,8 @@ export async function generaEscaldes({ ARREL, DIST, SITE, plantilla, encampData,
     ["Índex d'edificabilitat brut", "Els metres quadrats de sostre que es poden construir per cada metre quadrat de l'àmbit."],
   ].map(([t, d]) => ({ t, d }));
   const data = { pool: [], cfg: { site_url: `${SITE}/${SLUG}`, normativa_pdf: 'normes.pdf' }, T,
-    blocs: encampData.blocs, params, claus: {}, variants: {}, valors: {}, arts, ua, convenis: [], glossari,
-    mapa: { o, ua: {}, n: 0, bb, nucli, cerca: `capes/cerca.json?v=${v8(cosCerca)}` }, capes,
+    blocs: encampData.blocs, params, claus, variants: {}, valors, arts, ua, convenis: [], glossari,
+    mapa: { o, ua: mapaUa, n: Object.keys(mapaUa).length, bb, nucli, cerca: `capes/cerca.json?v=${v8(cosCerca)}` }, capes,
     parroquia: { id: SLUG, nom: NOM, de: "d'Escaldes-Engordany", pla: 'POUPEE', informe: null, visor: null, font: null, titol, desc },
     generat: new Date().toISOString() };
   await writeFile(join(OUT, 'data.json'), JSON.stringify(data));
@@ -194,5 +217,5 @@ ${Pp.pr.map(x => `<h2>${esc(x.et)}</h2><p>${esc(x.pl)}</p>`).join('\n')}
 ${[url('/'), url('/explora'), ...ua.map(u => url('/ua/' + encodeURIComponent(u.id)))].join('\n')}
 </urlset>
 `);
-  return { id: SLUG, nom: NOM, unitats: nUA, dibuixades: 0, parcelles: 0 };
+  return { id: SLUG, nom: NOM, unitats: nUA, dibuixades: Object.keys(mapaUa).length, parcelles: 0 };
 }

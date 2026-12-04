@@ -297,7 +297,10 @@ def fitxes(pdf, clau=None, inici=2, pagines=None, codi_defecte=None):
         else:                    # «L'àmbit delimitat per la UA té una superfície de 442 m2.»
             m = re.search(r'superfície (?:conjunta )?(?:de l’àmbit )?(?:és )?de ([\d.]+(?:,\d+)?)\s*m', ' '.join(ls))
             if m:
-                f['superficie_m2'] = num(m.group(1))
+                v = m.group(1)
+                if re.fullmatch(r'\d{1,3}(\.\d{3})+\.\d{2}', v):     # «71.966.57» (errada: decimals amb punt)
+                    v = v[:-3] + ',' + v[-2:]
+                f['superficie_m2'] = num(v)
         dv = desenvolupament(ls)
         if dv:
             f['desenvolupament'] = dv
