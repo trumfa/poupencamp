@@ -67,10 +67,15 @@ async function recorre(dir) {
   }
 }
 await recorre(ENC);
+// Encamp duia les icones velles de public/: les de la marca, com a la resta de la web
+for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png']) await cp(join(MARCA, f), join(ENC, f));
 
 // 3. la portada d'Urbacad
-for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'og.jpg'])
+for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'og.jpg', 'favicon.ico', 'icon-192.png', 'icon-512.png'])
   await cp(join(MARCA, f), join(DIST, f));
+// el manifest: la icona que fan servir Google (resultats de cerca) i els mòbils
+await writeFile(join(DIST, 'site.webmanifest'), JSON.stringify({ name: 'Urbacad', short_name: 'Urbacad', start_url: '/', display: 'browser',
+  icons: [{ src: '/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }] }));
 await cp(join(MARCA, 'simbol.svg'), join(DIST, 'urbacad.svg'));
 // el logo sencer, amb el nom encavalcat al dibuix: els colors del text van per classe, per al mode fosc
 const logo = (await readFile(join(MARCA, 'logo.svg'), 'utf8'))
@@ -376,7 +381,8 @@ addEventListener('popstate',marca);marca();})();</script>`;
 // 3h. l'avís d'entrada a totes les pàgines (no a l'administració): cal acceptar-lo per veure la web. Es recorda amb una
 //     cookie de sessió (urbacad_avis): torna a sortir cada cop que s'obre el navegador, però no en navegar per dins.
 {
-  const AVIS_HEAD = `<script>if(!/(^|; )urbacad_avis=1/.test(document.cookie))document.documentElement.classList.add('avis-pendent')</script>
+  const AVIS_HEAD = `<link rel="manifest" href="/site.webmanifest">
+<script>if(!/(^|; )urbacad_avis=1/.test(document.cookie)&&!/bot|crawl|spider|slurp|Googlebot|Google-InspectionTool|bingpreview|Lighthouse|facebookexternalhit|Twitterbot|LinkedInBot/i.test(navigator.userAgent))document.documentElement.classList.add('avis-pendent')</script>
 <style>.avis-pendent body>*:not(.avis){visibility:hidden}.avis-pendent body{overflow:hidden}
 .avis{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(11,42,87,.55);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .avis-c{background:#fff;color:#1b2430;max-width:620px;width:100%;max-height:calc(100vh - 32px);overflow:auto;border-radius:14px;padding:26px 26px 20px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
@@ -417,7 +423,7 @@ document.body.innerHTML='<p class="avis-buit">No heu acceptat l\u2019avís. Per 
 
 // 4. cercadors: el sitemap de l'arrel apunta al de cada parròquia
 await writeFile(join(DIST, 'sitemap-arrel.xml'), `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE}/</loc><priority>1.0</priority></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE}/</loc><priority>1.0</priority></url><url><loc>${SITE}/contacte/</loc><priority>0.3</priority></url></urlset>
 `);
 await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
