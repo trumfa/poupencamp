@@ -12,7 +12,23 @@ export const PARRS = [
   ['massana', 'La Massana', 'tramit'], ['andorra-la-vella', 'Andorra la Vella', 'poup'],
   ['escaldes', 'Escaldes-Engordany', 'nomespoup'], ['sant-julia', 'Sant Julià de Lòria', 'nomespoup'],
 ];
-const ESTAT = { poup: 'POUP i cadastre', nomespoup: 'POUP', tramit: 'POUP en tràmit i cadastre', cadastre: 'Cadastre', null: 'Properament' };
+const ESTAT = { poup: 'POUP i cadastre', nomespoup: 'POUP', tramit: 'POUP en tràmit i cadastre', tramitsol: 'POUP en tràmit', cadastre: 'Cadastre', null: 'Properament' };
+// què té cada parròquia de base (abans de l'activació): s'apaga des de /admin/parroquies (data/activacio.json)
+const BASE = Object.fromEntries(PARRS.map(p => [p[0], p[2]]));
+export const TE = id => ({ poup: ['poup', 'nomespoup', 'tramit'].includes(BASE[id]), cadastre: ['poup', 'tramit', 'cadastre'].includes(BASE[id]) });
+// aplica data/activacio.json: canvia l'estat de cada parròquia (menú, portada, plànol) i el to del plànol.
+// Torna { id: { poup, cadastre } } amb el que realment es publica.
+export function aplicaActivacio(cfg) {
+  const out = {};
+  for (const p of PARRS) {
+    const t = TE(p[0]), c = (cfg && cfg[p[0]]) || {};
+    const poup = t.poup && c.poup !== false, cadastre = t.cadastre && c.cadastre !== false;
+    out[p[0]] = { poup, cadastre };
+    p[2] = poup && cadastre ? BASE[p[0]] : poup ? (BASE[p[0]] === 'tramit' ? 'tramitsol' : 'nomespoup') : cadastre ? 'cadastre' : null;
+    if (p[2] !== BASE[p[0]]) TONS[p[0]] = p[2] === null ? '#D3E3F5' : p[2] === 'cadastre' ? '#9CC0E8' : '#6FA0DA';
+  }
+  return out;
+}
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
 /* ---------------------------------------------------------------- menú global */

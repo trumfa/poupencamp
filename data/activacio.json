@@ -1,0 +1,12 @@
+{
+ "_nota": "Què es publica de cada parròquia a urbacad.ad. Es canvia des de /admin/parroquies. «poup»: el pla (unitats, fitxes, normes, explora, catàleg); «cadastre»: les parcel·les i els edificis del comú. Una part desactivada no es publica (surt dels menús i dels sitemaps i les seves adreces responen 404 amb noindex) fins que es torna a activar. Si una parròquia no té una de les parts, l'interruptor no fa res.",
+ "parroquies": {
+  "canillo": {"poup": true, "cadastre": true},
+  "encamp": {"poup": true, "cadastre": true},
+  "ordino": {"poup": true, "cadastre": true},
+  "massana": {"poup": true, "cadastre": true},
+  "andorra-la-vella": {"poup": true, "cadastre": true},
+  "escaldes": {"poup": true, "cadastre": true},
+  "sant-julia": {"poup": true, "cadastre": true}
+ }
+}

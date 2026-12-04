@@ -15,7 +15,7 @@ import { generaMassana } from './massana/build.mjs';
 import { generaAndorraLaVella } from './andorra-la-vella/build.mjs';
 import { generaEscaldes } from './escaldes/build.mjs';
 import { generaSantJulia } from './sant-julia/build.mjs';
-import { PARRS, TONS as TONS_LLISTA, navGlobal, NAV_CSS, BAR_CSS, mapaAndorra, MAPA_CSS, MAPA_JS, CONTACTE_HTML, CONTACTE_CSS, CONTACTE_JS } from './portada.mjs';
+import { PARRS, TE, aplicaActivacio, TONS as TONS_LLISTA, navGlobal, NAV_CSS, BAR_CSS, mapaAndorra, MAPA_CSS, MAPA_JS, CONTACTE_HTML, CONTACTE_CSS, CONTACTE_JS } from './portada.mjs';
 
 const ARREL = new URL('..', import.meta.url).pathname;
 const PUB = join(ARREL, 'public'), DIST = join(ARREL, 'dist'), ENC = join(DIST, 'encamp');
@@ -25,6 +25,9 @@ const SITE = 'https://urbacad.ad';
 const BEACON_VELL = '50c212e29eb14acda169a855d994416b', BEACON = '17116da1c55144a0851003045ac1b36f';
 const MAX = 25 * 1024 * 1024;        // Cloudflare no serveix fitxers de més de 25 MiB
 const VELL = 'https://www.poupencamp.site';
+
+// què es publica de cada parròquia (data/activacio.json, es canvia des de /admin/parroquies)
+const ACT = aplicaActivacio(JSON.parse(await readFile(join(ARREL, 'data', 'activacio.json'), 'utf8')).parroquies);
 
 const html = await readFile(join(PUB, 'index.html'), 'utf8');
 if (!html.includes('<base href="/encamp/">'))
@@ -123,6 +126,57 @@ const sjl = await generaSantJulia({ ARREL, DIST, SITE, plantilla, encampData: da
 fets['Sant Julià de Lòria'] = sjl;
 console.log(`  Sant Julià de Lòria: ${sjl.unitats} unitats d'actuació (sense cadastre ni perímetres)`);
 console.log(`  Ordino: ${ord.unitats} unitats d'actuació, ${ord.dibuixades} amb perímetre`);
+// 3d sexies. l'activació: el que s'ha apagat des de /admin/parroquies no es publica. Sense pàgines a dist/, les adreces
+//    responen 404 (404.html, amb noindex) i no surten als menús, a la portada ni als sitemaps: els cercadors les treuen de
+//    l'índex sense que la resta de la web en surti perjudicada (no hi queda cap enllaç trencat).
+const NOMS_PQ = Object.fromEntries(PARRS.map(p => [p[0], p[1]]));
+for (const [pq, a] of Object.entries(ACT)) {
+  const D = join(DIST, pq);
+  try { await stat(D); } catch { continue; }
+  if (!a.poup && !a.cadastre) {
+    await rm(D, { recursive: true, force: true });
+    for (const k of Object.keys(fets)) if (fets[k].id === pq) delete fets[k];
+    console.log(`  ${NOMS_PQ[pq]}: desactivada (no es publica)`);
+    continue;
+  }
+  const dj = join(D, 'data.json');
+  const d = JSON.parse(await readFile(dj, 'utf8'));
+  if (!a.cadastre && (d.capes || []).some(c => /^(parcelles|edificis|codis)$/.test(c.i))) {
+    d.capes = d.capes.filter(c => !/^(parcelles|edificis|codis)$/.test(c.i));
+    await writeFile(join(D, 'capes', 'cerca-buida.json'), '[]');
+    if (d.mapa) d.mapa.cerca = 'capes/cerca-buida.json';
+    if (d.T) d.T.cerca_placeholder = "Unitat d'actuació";
+    console.log(`  ${NOMS_PQ[pq]}: sense el cadastre`);
+  }
+  if (!a.poup && (d.ua || []).length) {
+    // només el cadastre: fora les unitats, les fitxes, les normes i les pàgines que en depenen
+    d.ua = []; d.arts = {}; d.claus = {}; d.valors = {}; d.convenis = [];
+    if (d.mapa) {
+      // sense unitats el plànol s'encaixa amb mapa.bb: es calcula amb les unitats abans de treure-les
+      if (!d.mapa.bb) { let b = [Infinity, Infinity, -Infinity, -Infinity];
+        for (const ps of Object.values(d.mapa.ua || {})) for (const q of ps) { let x = 0, y = 0;
+          for (let i = 0; i < q.length; i += 2) { x += q[i]; y += q[i + 1]; b = [Math.min(b[0], x), Math.min(b[1], y), Math.max(b[2], x), Math.max(b[3], y)]; } }
+        if (isFinite(b[0])) d.mapa.bb = b; }
+      d.mapa.ua = {}; d.mapa.n = 0; }
+    if (d.T) Object.assign(d.T, { home_titol: `El cadastre ${d.parroquia?.de || 'de ' + NOMS_PQ[pq]}`,
+      home_subtitol: 'Consulta les parcel·les i els edificis del cadastre del comú sobre el plànol.',
+      cerca_placeholder: 'Codi de parcel·la, referència cadastral o adreça', cerca_ajuda: 'Busca una parcel·la o un edifici pel codi o la referència cadastral, o clica-la al plànol.' });
+    for (const f of ['ua', 'fitxes', 'planols', 'figures', 'annex04', 'explora.html', 'esquema.html', 'cataleg.html', 'normes.pdf'])
+      await rm(join(D, f), { recursive: true, force: true });
+    const ih = join(D, 'index.html');
+    let h = await readFile(ih, 'utf8');
+    h = h.replace(/<a class="gran" href="(?:explora|esquema\.html|cataleg)">[\s\S]*?<\/a>/g, '')
+      .replace(/<a href="ua\/[^"]*">([^<]*)<\/a>/g, '$1').replace(/<a href="explora[^"]*">[^<]*<\/a>/g, '');
+    await writeFile(ih, h);
+    await writeFile(join(D, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>${SITE}/${pq}/</loc></url>
+</urlset>
+`);
+    console.log(`  ${NOMS_PQ[pq]}: sense el POUP (només el cadastre)`);
+  }
+  await writeFile(dj, JSON.stringify(d));
+}
 const cad = n => fets[n] ? [`/${fets[n].id}/`, `Cadastre · ${fets[n].parcelles.toLocaleString('ca')} parcel·les`] : [];
 // 3e. el plànol d'Andorra de la portada (scripts/portada.mjs, dades de scripts/mapa-andorra.py)
 const svgAndorra = mapaAndorra(JSON.parse(await readFile(join(ARREL, 'data/andorra/mapa.json'), 'utf8')));
@@ -230,9 +284,9 @@ footer .autor{margin-top:18px;line-height:0}
     <p class="intro">El pla urbanístic de cada parròquia (el POUP) i el cadastre, junts i en llenguatge planer.
     Clica una parròquia per veure-la sencera, o el nom d'un poble per anar-hi directament.</p>
     <ul class="lleg">
-      <li><i style="background:${TONS_LLISTA.encamp}"></i>POUP i cadastre</li>
-      <li><i style="background:${TONS_LLISTA.escaldes}"></i>POUP (sense cadastre)</li>
-      <li><i style="background:${TONS_LLISTA.massana}"></i>Cadastre</li>
+${[['poup', 'POUP i cadastre', TONS_LLISTA.encamp], ['nomespoup', 'POUP (sense cadastre)', '#6FA0DA'], ['cadastre', 'Cadastre', '#9CC0E8'], [null, 'Properament', '#D3E3F5']]
+  .filter(([e]) => PARRS.some(p => e === 'poup' ? ['poup', 'tramit'].includes(p[2]) : e === 'nomespoup' ? ['nomespoup', 'tramitsol'].includes(p[2]) : p[2] === e))
+  .map(([, t, c]) => `      <li><i style="background:${c}"></i>${t}</li>`).join('\n')}
     </ul>
   </div>
   <div class="and">${svgAndorra}<div class="and-tip"></div></div>
@@ -271,7 +325,7 @@ await writeFile(join(DIST, '404.html'), `<!doctype html><html lang="ca"><head><m
 <style>body{margin:0;background:#F6F8FA;color:#0D1B33;font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
 main{max-width:640px;margin:0 auto;padding:64px 16px}a{color:#1F71B8}</style></head>
 <body><main><h1>Aquesta pàgina no existeix</h1><p>Potser l'adreça és antiga o té un error.</p>
-<p><a href="/">Urbacad: totes les parròquies</a> · <a href="/encamp/">POUP d'Encamp</a></p></main></body></html>
+<p><a href="/">Urbacad: totes les parròquies</a></p></main></body></html>
 `);
 
 // 3b. administració: les eines internes es mouen a /admin/, que protegeix Cloudflare Access
@@ -289,7 +343,8 @@ const ADMIN = [
 const NOM_PARR = { encamp: 'Encamp', canillo: 'Canillo', ordino: 'Ordino' };
 await mkdir(join(DIST, 'admin'), { recursive: true });
 for (const [orig, par] of ADMIN) {
-  let html = await readFile(join(DIST, orig), 'utf8');
+  let html;
+  try { html = await readFile(join(DIST, orig), 'utf8'); } catch { console.warn(`  admin: ${orig} no hi és (parròquia desactivada?)`); continue; }
   // els enllaços relatius (plànols, fitxes, ua/…) continuen apuntant a la parròquia
   if (!/<base\s/i.test(html)) html = html.replace(/<head>/i, `<head>\n<base href="/${par}/">`);
   html = html.replace(/<meta name="robots"[^>]*>/gi, '').replace(/<head>/i, '<head>\n<meta name="robots" content="noindex,nofollow">');
@@ -323,10 +378,65 @@ h2{font-size:19px;margin:28px 0 10px;display:flex;align-items:baseline;gap:12px}
 .adm-nav a{color:#C9D6E8;text-decoration:none;padding:6px 9px;border-radius:7px}.adm-nav a:hover{background:#22324F;color:#fff}
 .adm-nav a[aria-current]{background:#2E4A75;color:#fff}.adm-nav span{flex:0 0 1px;height:18px;background:#3A4A66;margin:0 6px}</style></head>
 <body><nav class="adm-nav" aria-label="Administració"><a href="/">← Urbacad</a><a href="/admin/" aria-current="page">Administració</a><span></span>${Object.entries(NOM_PARR).map(([p, n]) => `<a href="/${p}/">${n}</a>`).join('')}</nav><main><h1>Administració</h1><p style="color:var(--suau)">Eines internes d'Urbacad. Accés restringit.</p>
+<h2>Tota la web</h2><ul><li><a href="/admin/parroquies/">Parròquies publicades</a><p>Activar o desactivar el POUP i el cadastre de cada parròquia.</p></li></ul>
 ${Object.entries(NOM_PARR).map(([par, nom]) => `<h2>${nom} <a class="web" href="/${par}/">web pública →</a></h2>
 <ul>${ADMIN.filter(e => e[1] === par).map(([orig, , t, d]) => `<li><a href="/admin/${orig.replace(/\.html$/, '')}">${t.split(' · ')[1].replace(/^./, c => c.toUpperCase())}</a><p>${d}</p></li>`).join('')}</ul>`).join('\n')}
 </main></body></html>
 `);
+
+// 3b bis. /admin/parroquies: activar o desactivar el POUP i el cadastre de cada parròquia (desa data/activacio.json al
+//    repositori a través del worker; Cloudflare torna a muntar la web i el canvi es veu en uns minuts)
+{
+  const files = PARRS.map(([id, nom]) => ({ id, nom, te: TE(id) }));
+  await mkdir(join(DIST, 'admin', 'parroquies'), { recursive: true });
+  await writeFile(join(DIST, 'admin', 'parroquies', 'index.html'), `<!doctype html><html lang="ca"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Parròquies publicades · Administració · Urbacad</title>
+<meta name="robots" content="noindex,nofollow"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>:root{--fons:#F6F8FA;--text:#0D1B33;--card:#fff;--vora:#DDE3EA;--link:#1F71B8;--suau:#5B6B80;--ok:#1d7a46}
+@media (prefers-color-scheme:dark){:root{--fons:#0E141B;--text:#E6EDF5;--card:#151D26;--vora:#2A3542;--link:#6CB2F0;--suau:#9AA8B8;--ok:#5fc48c}}
+body{margin:0;background:var(--fons);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}a{color:var(--link)}p.s{color:var(--suau);font-size:14.5px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--vora);border-radius:10px;overflow:hidden;margin:18px 0}
+th,td{padding:12px 14px;border-bottom:1px solid var(--vora);text-align:left}th{font-size:13px;color:var(--suau);font-weight:600}
+td.c{text-align:center;width:120px}.na{color:var(--suau);font-size:13px}
+.sw{position:relative;display:inline-block;width:46px;height:26px}.sw input{opacity:0;width:0;height:0}
+.sw span{position:absolute;inset:0;background:#c5ccd6;border-radius:26px;cursor:pointer;transition:.2s}
+.sw span:before{content:"";position:absolute;width:20px;height:20px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s}
+.sw input:checked+span{background:var(--ok)}.sw input:checked+span:before{transform:translateX(20px)}
+.sw input:focus-visible+span{outline:2px solid var(--link);outline-offset:2px}
+button{font:inherit;font-weight:600;padding:.6em 1.2em;border-radius:9px;border:1px solid #0b2a57;background:#0b2a57;color:#fff;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}#estat{margin-left:12px;font-size:14.5px}
+.adm-nav{height:34px;display:flex;align-items:center;gap:4px;padding:0 10px;overflow-x:auto;white-space:nowrap;background:#0D1B33;font:500 13px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.adm-nav a{color:#C9D6E8;text-decoration:none;padding:6px 9px;border-radius:7px}.adm-nav a:hover{background:#22324F;color:#fff}
+.adm-nav a[aria-current]{background:#2E4A75;color:#fff}</style></head>
+<body><nav class="adm-nav" aria-label="Administració"><a href="/">← Urbacad</a><a href="/admin/">Administració</a><a href="/admin/parroquies/" aria-current="page">Parròquies publicades</a></nav>
+<main><h1>Parròquies publicades</h1>
+<p class="s">Activa o desactiva el POUP i el cadastre de cada parròquia. En desar, el canvi es guarda al repositori i la web es torna a
+publicar sola en uns minuts. El que es desactiva deixa de sortir als menús, a la portada i als sitemaps, i les seves adreces responen
+«no trobat» (404, sense indexar): Google ho treu del cercador sense perjudicar la resta de la web. Quan es torna a activar, torna a sortir.</p>
+<table><thead><tr><th>Parròquia</th><th class="c">POUP</th><th class="c">Cadastre</th></tr></thead><tbody id="cos">
+${files.map(f => `<tr><td>${f.nom} <a href="/${f.id}/" class="na">web →</a></td>${['poup', 'cadastre'].map(k => `<td class="c">${f.te[k]
+  ? `<label class="sw"><input type="checkbox" data-pq="${f.id}" data-k="${k}" aria-label="${k === 'poup' ? 'POUP' : 'Cadastre'} de ${f.nom}" disabled><span></span></label>`
+  : '<span class="na">no n\'hi ha</span>'}</td>`).join('')}</tr>`).join('\n')}
+</tbody></table>
+<p><button id="desa" disabled>Desa i publica</button><span id="estat">Carregant…</span></p>
+</main>
+<script>(function(){const CAMI='data/activacio.json';let dades=null,sha=null;const est=document.getElementById('estat'),bt=document.getElementById('desa');
+const caixes=[...document.querySelectorAll('input[data-pq]')];
+fetch('/admin/api/fitxer?cami='+encodeURIComponent(CAMI),{cache:'no-store'}).then(r=>r.json()).then(j=>{if(j.error)throw new Error(j.error);
+dades=JSON.parse(j.contingut);sha=j.sha;for(const c of caixes){const v=(dades.parroquies[c.dataset.pq]||{})[c.dataset.k];c.checked=v!==false;c.disabled=false;}
+est.textContent='';}).catch(e=>{est.textContent='No s\\'ha pogut carregar: '+e.message;});
+for(const c of caixes)c.addEventListener('change',()=>{bt.disabled=false;est.textContent='Hi ha canvis sense desar.';});
+bt.onclick=async()=>{bt.disabled=true;est.textContent='Desant…';
+for(const c of caixes){(dades.parroquies[c.dataset.pq]||(dades.parroquies[c.dataset.pq]={}))[c.dataset.k]=c.checked;}
+const fora=caixes.filter(c=>!c.checked).map(c=>c.dataset.pq+' ('+c.dataset.k+')');
+try{const r=await fetch('/admin/api/fitxer',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({cami:CAMI,sha,
+contingut:JSON.stringify(dades,null,1)+'\\n',missatge:'Parròquies publicades: '+(fora.length?'desactivat '+fora.join(', '):'tot activat')})});
+const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);sha=j.sha;est.textContent='Desat. La web es tornarà a publicar en uns minuts.';}
+catch(e){bt.disabled=false;est.textContent='Error en desar: '+e.message;}};})();</script>
+</body></html>
+`);
+}
 
 // 3g. una sola web: a les pàgines de cada parròquia, la capçalera és la mateixa barra que a la portada
 //     (logo → portada, Inici · Parròquies · Contacte) i el que hi havia al menú de l'hamburguesa (les
@@ -433,7 +543,7 @@ await writeFile(join(DIST, 'sitemap-arrel.xml'), `<?xml version="1.0" encoding="
 await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <sitemap><loc>${SITE}/sitemap-arrel.xml</loc></sitemap>
-<sitemap><loc>${SITE}/encamp/sitemap.xml</loc></sitemap>
+${ACT.encamp.poup || ACT.encamp.cadastre ? `<sitemap><loc>${SITE}/encamp/sitemap.xml</loc></sitemap>` : ''}
 ${Object.values(fets).map(r => `<sitemap><loc>${SITE}/${r.id}/sitemap.xml</loc></sitemap>`).join('\n')}
 </sitemapindex>
 `);
