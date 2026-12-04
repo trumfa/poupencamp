@@ -1,7 +1,7 @@
 ---
 parroquia: escaldes
 pla: POUPEE
-versio: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents
+versio: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)
 titol: "Títol V. Qualificació del sòl"
 articles: 58-139
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol V. Qualificació del sòl
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)*
 
 ## Capítol I. Disposicions generals
 
@@ -24,7 +24,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4.** En el plànol “Estructura general i orgànica del territori” a escala1/2.500 es determina l’estructura general i orgànica del territori a través de la definició dels sistemes generals. La delimitació concreta de les zones i sistemes s’especifica al plànol “Zonificació del sòl urbà i urbanitzable” a escala 1/2.500.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 36*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 36*
 
 ## Capítol II. Regulació general dels sistemes
 
@@ -35,7 +35,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2.** El Pla d’Ordenació i Urbanisme Parroquial estableix les determinacions generals dels sistemes sense perjudici del que estableixi de forma més específica la legislació vigent en cadascuna de les respectives matèries que afectin cada sistema.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 36*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 36*
 
 <a id="art-60"></a>
 #### Article 60. Tipus de sistemes
@@ -50,7 +50,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5.** En els diferents sectors de desenvolupament delimitats en el sòl urbà i en el sòl urbanitzable s’identifiquen amb la corresponent clau alfanumèrica entre parèntesis (N) aquells sistemes que tenen caràcter indicatiu. Les determinacions corresponents a la posició, mida i destí d’aquests sistemes s’estableixen als articles corresponents a cada unitat d’actuació de desenvolupament.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 36*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 36*
 
 <a id="art-61"></a>
 #### Article 61. Identificació dels sistemes
@@ -77,7 +77,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3.** En aquells casos en què el POUPEE preveu la coincidència de funcions corresponents a dos sistemes diferents en un mateix terreny qualificat com a tal, aquests s’identifiquen amb les dues claus corresponents separades per un guió (N-N).
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 37*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 37*
 
 <a id="art-62"></a>
 #### Article 62. Titularitat i afectació del sòl destinat a sistemes
@@ -92,7 +92,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3.** La titularitat pública no exclou la possibilitat de la gestió privada del domini i ús públic en règim de concessió administrativa, o altre règim equivalent, d’acord amb el que preveu l’article següent, sempre que aquesta forma de gestió sigui compatible amb la naturalesa del bé i amb els objectius urbanístics del Pla.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 37*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 37*
 
 <a id="art-63"></a>
 #### Article 63. Desenvolupament del Pla respecte als sistemes generals
@@ -111,7 +111,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4.** Així mateix, es requerirà la tramitació d’un pla especial d’assignació d’usos per al desenvolupament d’aquells sòls que el Pla d’Ordenació i Urbanisme Parroquial qualifica com a equipaments comunitaris, i d’acord amb el que s’estableix en aquestes Normes.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 37*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 37*
 
 <a id="art-64"></a>
 #### Article 64. Gestió i execució dels sistemes
@@ -128,7 +128,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **6.** Independentment de la tramitació i aprovació d’aquells instruments de planejament i/o execució que es requereixen per al desenvolupament i implantació dels sistemes, les construccions, instal·lacions, edificacions i altres activitats que puguin situar-se, d’acord amb aquest Pla d’Ordenació i Urbanisme Parroquial, en els sòls qualificats de sistema i a les zones adjacents de protecció de sistemes estaran subjectes en tots els casos, i sens perjudici d’altres autoritzacions i/o procediments que es requereixin, a l’obtenció de la corresponent llicència del Comú, la qual se subjectarà al que determinen les presents Normes.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 38*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 38*
 
 <a id="art-65"></a>
 #### Article 65. Valor urbanístic dels sistemes
@@ -137,7 +137,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2.** El valor urbanístic que correspondrà als sistemes generals adscrits a un sector o unitat de planejament parcial es determinarà a partir del coeficient d’edificabilitat mitjà de la unitat, tenint en compte que són sòls desproveïts d’aprofitament urbanístic.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 38*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 38*
 
 <a id="art-66"></a>
 #### Article 66. Protecció dels sistemes
@@ -160,7 +160,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5.** No es podran autoritzar en aquests espais edificacions o instal·lacions que no estiguin directament relacionades amb el respectiu sistema a què es refereix la protecció.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 38*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 38*
 
 ## Capítol III. Sistema viari
 
@@ -171,7 +171,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2.** Als plànols d’ordenació s’identifica amb la clau C.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 40*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 40*
 
 <a id="art-68"></a>
 #### Article 68. Tipus de vies
@@ -188,7 +188,7 @@ De conformitat amb la classificació que estableix el Pla, formen part del siste
 
 **3.** La xarxa viària rural, clau Cr És aquella formada pels camins que tenen com a funció principal la vertebració del territori no urbanitzat i la seva comunicació amb el teixit urbà. Es troba dibuixada al plànol “Zonificacions i divisions del sòl no urbanitzable” a escala 1/10.000.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 40*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 40*
 
 <a id="art-69"></a>
 #### Article 69. Titularitat
@@ -201,7 +201,7 @@ De conformitat amb la classificació que estableix el Pla, formen part del siste
 
 **4.** El sòl qualificat amb la clau C serà de domini públic. El subsòl serà de titularitat pública, per tal d’admetre la construcció d’aparcaments i/o rampes i altres solucions d’accés als aparcaments subterranis situats en zones veïnes o constituir les servituds de pas necessàries per a aquesta finalitat.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 40*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 40*
 
 <a id="art-70"></a>
 #### Article 70. Règim general
@@ -218,7 +218,7 @@ De conformitat amb la classificació que estableix el Pla, formen part del siste
 
 **6.** En sòl no urbanitzable, s’observarà el que s’estableix en aquestes Normes, i concretament el que determinin els plans especials que s’elaborin en desenvolupament del POUPEE.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 40*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 40*
 
 <a id="art-71"></a>
 #### Article 71. Condicions d’ús
@@ -247,7 +247,7 @@ De conformitat amb la classificació que estableix el Pla, formen part del siste
 
 **d)** L’amplada màxima dels camins tradicionals és variable. Els camins tradicionals hauran de tenir la base en bon estat i estar convenientment senyalitzats. Això no obstant, els plans especials que es desenvolupin en el sòl no urbanitzable determinaran i concretaran la jerarquia i les característiques específiques dels camins tradicionals en consideració a la seva funció.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 41*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 41*
 
 <a id="art-72"></a>
 #### Article 72. Protecció del sistema viari
@@ -262,7 +262,7 @@ De conformitat amb la classificació que estableix el Pla, formen part del siste
 
 **3.** Xarxa viària tradicional, Cr: Les separacions mínimes a què hauran de situar-se les construccions respecte de la xarxa viària tradicional s’estableixen en funció del tipus d’edificacions i es regulen detalladament a cada zona de les establertes per aquest Pla d’Ordenació i Urbanisme Parroquial en el sòl no urbanitzable.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 42*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 42*
 
 <a id="art-73"></a>
 #### Article 73. Publicitat
@@ -275,7 +275,7 @@ De conformitat amb la classificació que estableix el Pla, formen part del siste
 
 **4.** En general, no és permesa la col·locació de cartells o altres elements de publicitat o propaganda que, per la seva ubicació o característiques, pugui limitar o pertorbar la visibilitat del patrimoni cultural o natural.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 42*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 42*
 
 <a id="art-74"></a>
 #### Article 74. Estudis d’impacte ambiental
@@ -284,14 +284,14 @@ De conformitat amb la classificació que estableix el Pla, formen part del siste
 
 **2.** Així mateix, qualsevol planejament urbanístic o projecte d’urbanització que afecti el traçat d’una via inclosa dins de la xarxa bàsica territorial haurà d’avaluar les solucions menys lesives a l’entorn ambiental i paisatgístic.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 42*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 42*
 
 <a id="art-75"></a>
 #### Article 75. Ordenació mitjançant plans especials
 
 El POUPEE es desenvoluparà com a mínim amb el Pla Especial d’Infraestructures Viàries i Viari i amb els diferents plans especials determinats per als conjunts arquitectònics referenciats en el Catàleg comunal.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 42*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 42*
 
 ## Capítol IV. Sistema d’espais lliures
 
@@ -312,14 +312,14 @@ El POUPEE es desenvoluparà com a mínim amb el Pla Especial d’Infraestructure
 
 **-** Sistema hidrològic Clau (H)
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 43*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 43*
 
 <a id="art-77"></a>
 #### Article 77. Regulació
 
 El present Pla estableix les determinacions generals del sistema d’espais lliures, sens perjudici del que prescrigui de forma més específica la legislació governamental vigent per a cadascuna de les matèries que afectin aquest sistema.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 43*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 43*
 
 ### Secció 2. Sistema de parcs i jardins urbans. clau p
 
@@ -330,21 +330,21 @@ El present Pla estableix les determinacions generals del sistema d’espais lliu
 
 **2.** Als plànols d’ordenació s’identifica amb la clau P.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 43*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 43*
 
 <a id="art-79"></a>
 #### Article 79. Titularitat
 
 El sòl qualificat com a parc i jardí urbà, clau P, serà de titularitat pública.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 43*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 43*
 
 <a id="art-80"></a>
 #### Article 80. Règim general
 
 En l’obtenció, finançament, ús i conservació dels parcs i jardins urbans s’observaran els preceptes generals establerts en aquestes Normes o, si s’escau, els fixats mitjançant el corresponent pla parcial o pla especial.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 43*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 43*
 
 <a id="art-81"></a>
 #### Article 81. Condicions d’ús
@@ -359,7 +359,7 @@ En l’obtenció, finançament, ús i conservació dels parcs i jardins urbans s
 
 **c)** S’admet l’aprofitament del subsòl qualificat de sistema de parcs i jardins urbans només en aquells casos en què aquest Pla d’Ordenació i Urbanisme Parroquial preveu la coexistència d’aquest ús amb el sistema d’aparcament, d’acord amb el que s’estableix en aquestes normes. Els aparcaments situats en el subsòl de superfícies destinades a sistema d’espais lliures seran de titularitat pública i la seva explotació podrà ser pública o bé privada mitjançant concessió administrativa.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 43*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 43*
 
 <a id="art-82"></a>
 #### Article 82. Condicions d’ordenació i edificació
@@ -378,14 +378,14 @@ En l’obtenció, finançament, ús i conservació dels parcs i jardins urbans s
 
 **5.** Es permet l’accés a les edificacions d’ús privat i a d’altres sistemes a través d’aquests sòls qualificats de parcs i jardins urbans, sempre que es defineixin les zones de pas i d’accés a les edificacions en el corresponent projecte d’urbanització i s’ordenin convenientment per a aquesta utilització.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 44*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 44*
 
 <a id="art-83"></a>
 #### Article 83. Ordenació mitjançant plans especials
 
 Per a l’ordenació més detallada de la xarxa viària i dels espais lliures, i d’acord amb el que s’estableix en aquestes Normes, es podran redactar plans especials per desenvolupar aquelles determinacions específiques que es prevegin per a cada cas.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 44*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 44*
 
 ### Secció 3. Sistema de paisatges culturals. clau vm
 
@@ -404,7 +404,7 @@ Per a l’ordenació més detallada de la xarxa viària i dels espais lliures, i
 
 **4.** Podran també formar part dels espais d’interès paisatgístic aquells sòls forestals que amb el desenvolupament d’aquest POUPEE puguin ser catalogats com a tals, entre els quals es podrien trobar la zona d’Engolasters i la zona de Ensucaranes.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 44*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 44*
 
 <a id="art-85"></a>
 #### Article 85. Titularitat
@@ -413,7 +413,7 @@ Per a l’ordenació més detallada de la xarxa viària i dels espais lliures, i
 
 **2.** En aquells casos en què es mantingui la titularitat privada de la totalitat o de part d’aquests terrenys qualificats com a sistema de parcs territorials, els propietaris d’aquests sòls hauran de complir estrictament l’objecte, les funcions i la regulació urbanística establerts en aquestes Normes, en el planejament derivat de desenvolupament i en la legislació vigent.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 45*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 45*
 
 <a id="art-86"></a>
 #### Article 86. Règim general
@@ -428,7 +428,7 @@ El règim general que concretarà els paràmetres urbanístics del sistema de pa
 
 **4.** En la totalitat de l’àmbit dins la delimitació dels entorns de protecció del paisatge cultural de la vall del Madriu-Perafita-Claror són d’aplicació els criteris arquitectònics i urbanístics fixats en el decret del Govern de data 26 de juliol de 2006 (BOPA, núm.61, de data 2 d’agost de 2006) i aquells que eventualment determini el pla de gestió.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 45*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 45*
 
 <a id="art-87"></a>
 #### Article 87. Condicions d’ús
@@ -439,7 +439,7 @@ El règim general que concretarà els paràmetres urbanístics del sistema de pa
 
 **3.** L’ampliació o la restricció dels usos compatibles i la determinació del règim de la titularitat es regularan segons les determinacions del pla de gestió.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 45*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 45*
 
 <a id="art-88"></a>
 #### Article 88. Ordenació mitjançant pla de gestió
@@ -450,7 +450,7 @@ El règim general que concretarà els paràmetres urbanístics del sistema de pa
 
 **3.** La que es deriva del desenvolupament del pla de gestió de la vall, determinada pel corresponent òrgan de gestió.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 46*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 46*
 
 ### Secció 4. Sistema hidrològic. clau h
 
@@ -463,14 +463,14 @@ El règim general que concretarà els paràmetres urbanístics del sistema de pa
 
 **3.** Als plànols d’ordenació s’identifica amb la clau H.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 46*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 46*
 
 <a id="art-90"></a>
 #### Article 90. Titularitat
 
 El sòl qualificat de sistema hidrològic serà de titularitat pública, sens perjudici d’aquells àmbits que són de domini públic per aplicació de la legislació vigent.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 46*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 46*
 
 <a id="art-91"></a>
 #### Article 91. Règim general
@@ -479,7 +479,7 @@ El sòl qualificat de sistema hidrològic serà de titularitat pública, sens pe
 
 **2.** En l’obtenció, el finançament, la construcció, l’ús i la conservació de les instal·lacions d’ordenació dels rius i torrents s’observarà allò que disposen aquestes Normes, la legislació vigent i les corresponents disposicions urbanístiques que es puguin establir mitjançant planejament especial.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 46*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 46*
 
 <a id="art-92"></a>
 #### Article 92. Condicions d’ús
@@ -488,7 +488,7 @@ El sòl qualificat de sistema hidrològic serà de titularitat pública, sens pe
 
 **2.** Usos compatibles: No es permet cap altre ús, excepte el recreatiu o esportiu amb les degudes llicencies.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 46*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 46*
 
 <a id="art-93"></a>
 #### Article 93. Condicions d’ordenació
@@ -507,7 +507,7 @@ El sòl qualificat de sistema hidrològic serà de titularitat pública, sens pe
 
 **7.** Les rases que es construeixin per a la conducció de l’aigua, vinculades a l’activitat agrícola o forestal, no formaran part del sistema hidrològic. Això no obstant, en la seva execució es garantirà el sistema natural del recorregut de les escorrenties d’aigua, de forma que les actuals conques dels rius i els torrents no es vegin afectades significativament pels possibles canvis en la superfície de recepció.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 46*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 46*
 
 ## Capítol V. Sistema d’equipaments comunitaris i serveis tècnics
 
@@ -524,7 +524,7 @@ El sòl qualificat de sistema hidrològic serà de titularitat pública, sens pe
 
 **-** Sistema d’infraestructures i serveis tècnics Clau (S)
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 47*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 47*
 
 ### Secció 2. Sistema d’equipaments comunitaris. clau e
 
@@ -535,7 +535,7 @@ El sòl qualificat de sistema hidrològic serà de titularitat pública, sens pe
 
 **2.** Als plànols d’ordenació s’identifica amb la clau E.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 47*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 47*
 
 <a id="art-96"></a>
 #### Article 96. Titularitat
@@ -546,14 +546,14 @@ El sòl qualificat de sistema hidrològic serà de titularitat pública, sens pe
 
 **3.** La titularitat pública dels equipaments no exclou la possibilitat de la concessió del domini públic quan aquesta forma de gestió sigui compatible amb la naturalesa de l’equipament i els objectius d’aquest Pla.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 47*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 47*
 
 <a id="art-97"></a>
 #### Article 97. Règim general
 
 En l’obtenció, el finançament, la construcció, l’ús, l’explotació i la conservació dels equipaments s’observarà allò que disposen aquestes Normes, la legislació vigent i les corresponents disposicions urbanístiques que es puguin establir mitjançant planejament especial.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 47*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 47*
 
 <a id="art-98"></a>
 #### Article 98. Condicions d’ús
@@ -570,7 +570,7 @@ En l’obtenció, el finançament, la construcció, l’ús, l’explotació i l
 
 **6.** Aquells sòls que actualment no tenen un ús assignat o en aquells altres ja existents, siguin de titularitat pública o privada, en què es pretengui modificar l’ús actual, es desenvoluparan mitjançant pla especial.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 48*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 48*
 
 <a id="art-99"></a>
 #### Article 99. Condicions d’ordenació i edificació
@@ -581,7 +581,7 @@ En l’obtenció, el finançament, la construcció, l’ús, l’explotació i l
 
 **3.** En els casos en què els usos i l’edificabilitat estiguin definits, es redactarà un pla especial que justifiqui l’edificabilitat i defineixi la volumetria de la implantació, els accessos i aparcaments previstos, l’adequació del tractament de façanes, la coberta respecte a l’entorn i el tractament dels espais lliures d’edificació, que seran enjardinats.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 48*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 48*
 
 <a id="art-100"></a>
 #### Article 100. Ordenació mitjançant plans especials
@@ -596,7 +596,7 @@ En l’obtenció, el finançament, la construcció, l’ús, l’explotació i l
 
 **5.** En el cas que els plans especials no esgotessin la determinació de tipus d’equipaments en tots els sòls qualificats amb aquesta destinació, la determinació podrà fer-se en un altre o uns altres plans especials.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 48*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 48*
 
 ### Secció 3. Sistema d’infraestructures de serveis tècnics. clau s
 
@@ -607,14 +607,14 @@ En l’obtenció, el finançament, la construcció, l’ús, l’explotació i l
 
 **2.** Als plànols d’ordenació s’identifica amb la clau S.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 49*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 49*
 
 <a id="art-102"></a>
 #### Article 102. Titularitat
 
 El sòl destinat a sistema d’infraestructures de serveis tècnics podrà ser de titularitat pública o privada.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 49*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 49*
 
 <a id="art-103"></a>
 #### Article 103. Regim general
@@ -627,7 +627,7 @@ El sòl destinat a sistema d’infraestructures de serveis tècnics podrà ser d
 
 **4.** Quan la implantació i desenvolupament d’algun dels serveis tècnics abans referenciats s’hagi de situar en sòl classificat com a no urbanitzable, caldrà respectar, a més del que s’estableix als apartats anteriors, tot allò previst en aquestes Normes, així com el que determina la disposició addicional primera per al cas de les instal·lacions de telecomunicacions.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 49*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 49*
 
 <a id="art-104"></a>
 #### Article 104. Condicions d’ús
@@ -638,7 +638,7 @@ El sòl destinat a sistema d’infraestructures de serveis tècnics podrà ser d
 
 **3.** S’admet l’ús d’habitatge unifamiliar de manera excepcional i només com a servei de vigilància i manteniment de la instal·lació.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 49*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 49*
 
 <a id="art-105"></a>
 #### Article 105. Condicions d’ordenació i edificació
@@ -657,14 +657,14 @@ El sòl destinat a sistema d’infraestructures de serveis tècnics podrà ser d
 
 **e)** L’espai de protecció de les infraestructures, i en particular de les línies aèries i subterrànies, complirà la legislació sobre la matèria i la normativa particular, així com el que s’especifica en aquestes Normes referent a protecció de sistemes. Aquest espai no serà edificable.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 50*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 50*
 
 <a id="art-106"></a>
 #### Article 106. Ordenació mitjançant plans especials
 
 La modificació d’un ús concret existent dintre d’un sistema d’infraestructures de serveis tècnics requerirà la tramitació d’un pla especial d’assignació d’un nou ús. El pla especial establirà el nou ús i les condicions d’ordenació i edificació dintre dels compatibles en el sistema d’equipaments comunitaris i serveis tècnics.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 50*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 50*
 
 ## Capítol VI. Regulació general de les zones
 
@@ -677,7 +677,7 @@ La modificació d’un ús concret existent dintre d’un sistema d’infraestru
 
 **3.** Les zones se subdivideixen en subzones d’acord amb la regulació paramètrica específica de cada teixit, amb les diferents intensitats i amb els diferents usos dominants i/o compatibles.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 51*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 51*
 
 <a id="art-108"></a>
 #### Article 108. Subzones de protecció a detallar
@@ -690,7 +690,7 @@ La modificació d’un ús concret existent dintre d’un sistema d’infraestru
 
 **4.** El Pla d’Ordenació i Urbanisme Parroquial estableix, en aquells sòls pendents de desenvolupament posterior, les “zones a detallar”. Es poden localitzar en el sòl urbanitzable i en el sòl urbà no consolidat, pendent de la redacció dels plans parcials o especials corresponents.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 51*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 51*
 
 <a id="art-109"></a>
 #### Article 109. Identificació de les zones
@@ -735,7 +735,7 @@ ZONA D’EDIFICACIÓ COMPACTA TRADICIONAL. CLAU 1:
 
 **-** Zona de sòl sense designació específica, clau 8e.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 51*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 51*
 
 <a id="art-110"></a>
 #### Article 110. Condicions dominants de les zones
@@ -758,7 +758,7 @@ ZONA D’EDIFICACIÓ COMPACTA TRADICIONAL. CLAU 1:
 
 **-** Espais lliures: Comprèn aquelles activitats destinades a l’esbarjo, l’esplai o el repòs dels ciutadans a l’aire lliure, en espais no edificats.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 52*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 52*
 
 <a id="art-111"></a>
 #### Article 111. Paràmetres bàsics i complementaris
@@ -791,7 +791,7 @@ ZONA D’EDIFICACIÓ COMPACTA TRADICIONAL. CLAU 1:
 
 **4.** Els paràmetres bàsics s’hauran de modificar mitjançant la modificació puntual de les presents Normes.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 52*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 52*
 
 <a id="art-112"></a>
 #### Article 112. Precisió de les subzones de protecció a detallar
@@ -810,7 +810,7 @@ ZONA D’EDIFICACIÓ COMPACTA TRADICIONAL. CLAU 1:
 
 **5.** A efectes de la coherència del document del Pla i amb vista a documents refosos posteriorment, és tan vàlid (encara que preferent) adaptar-se a subzones establertes per aquest Pla com crear noves subzones en el marc de les zones definides pel Pla.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 53*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 53*
 
 ## Capítol VII. Regulació específica de les zones
 
@@ -831,7 +831,7 @@ ZONA D’EDIFICACIÓ COMPACTA TRADICIONAL. CLAU 1:
 
 **-** Subzona: Entorn de conjunts històrics. Clau 1b.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 54*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 54*
 
 <a id="art-114"></a>
 #### Article 114. Zona del centre històric d’Escaldes-Engordany i conjunts històrics. Clau 1a
@@ -854,7 +854,7 @@ ZONA D’EDIFICACIÓ COMPACTA TRADICIONAL. CLAU 1:
 
 **5.** Condicions d’ús de la zona 1a: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Dominant Compatible Incompatible Compatible Incompatible Condic. (1) Compatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Condic. (2) Incompatible Condic. (3) Compatible Condic. (8) Condic. (4) Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Condic. (5) Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (6) Condic. (7) Incompatible Incompatible Amb caràcter general, els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà al conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Quan l’establiment compleixi la normativa establerta per a aquest tipus d’activitat. (2) Es tindrà cura especialment de la integració arquitectònica d’aquests establiments en el conjunt on estan edificats i les condicions de reserva de places d’aparcament. (3) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència, i a la integració arquitectònica. (4) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que puguin generar aquest tipus d’usos, i a la integració arquitectònica. Es limita a la planta baixa i al primer soterrani. (5) Admeten únicament els centres d’assistència primària, dispensaris i similars, clíniques veterinàries i establiments similars, complint la normativa general establerta per a aquest tipus d’activitats. (6) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. Seran incompatibles en carrers per a vianants. (7) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra i complint la normativa general per a aquest tipus d’activitats. (8) Limitat a activitats que no generin sorolls o altres emissions molestes.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 54*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 54*
 
 <a id="art-115"></a>
 #### Article 115. Zona d’entorn de conjunt històric. Clau 1b
@@ -891,7 +891,7 @@ ZONA D’EDIFICACIÓ COMPACTA TRADICIONAL. CLAU 1:
 
 **f)** Els conjunts arquitectònics inscrits en aquesta clau podran efectuar modificacions o ampliacions en la seva volumetria d’acord amb els criteris establerts al Catàleg comunal i segons del grup en què estiguin classificats, sense necessitat de l’aprovació del corresponent planejament derivat de l’àmbit (pla parcial o pla especial) en el qual estan inscrits, sempre, però, amb l’aprovació prèvia per part del Comú, que haurà de garantir que cap d’aquestes intervencions no afecti el futur desenvolupament de l’àmbit, i complint, per tant, els objectius generals determinats al POUPEE així com els del planejament derivat, i en especial pel que fa a la vialitat i a la seva cessió.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 59*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 59*
 
 ### Secció 2. Zona d’edificació en alineació vial. clau 2
 
@@ -908,7 +908,7 @@ ZONA D’EDIFICACIÓ COMPACTA TRADICIONAL. CLAU 1:
 
 **-** Subzona: Edificació en alineació a vial. Intensitat II. Clau 2c. Els possibles plans derivats que es redactin posteriorment podran establir altres subzones en la mesura que regulin d’una manera més precisa els paràmetres establerts en aquesta zona.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 61*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 61*
 
 <a id="art-117"></a>
 #### Article 117. Zona d’edificació en alineació a vial. Intensitat I. Clau 2a
@@ -931,7 +931,7 @@ ZONA D’EDIFICACIÓ COMPACTA TRADICIONAL. CLAU 1:
 
 **5.** Condicions d’ús de la zona 2a: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Compatible Dominant Incompatible Compatible Incompatible Compatible Compatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Condic. (1) Condic (1) Compatible Compatible Condic. (2) Condic. (3) Industrial Educatiu Assistencial Sanitari Sociocultural Esportiu Incompatible Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegi destinar a l’ús per a vianants. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra i complint la normativa general per a aquest tipus d’activitats.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 61*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 61*
 
 <a id="art-118"></a>
 #### Article 118. Zona d’edificació en illa tancada “Clot d’Emprivat”. Clau 2b
@@ -976,7 +976,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **9.** Condicions d’ús de la zona 2b.2: En planta baixa queda prohibit l’ús d’habitatge en les seves modalitats de unifamiliar i plurifamiliar. I s’ha de variar els usos en un mínim del 15 % del total de plantes. Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Compatible Dominant Incompatible Compatible Incompatible Compatible Compatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Condic. (1) Condic (1) Compatible Compatible Condic. (1) Condic. (3) Industrial Educatiu Assistencial Sanitari Sociocultural Esportiu Incompatible Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegin destinar a l’ús per a vianants. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra i complint a normativa general per a aquest tipus d’activitats
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 65* · *Modificat per: M08*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 65* · *Modificat per: M08*
 
 <a id="art-119"></a>
 #### Article 119. Zona d’edificació en alineació a vial. Intensitat II. Clau 2c
@@ -999,7 +999,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **5.** Condicions d’ús de la zona 2c: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Compatible Dominant Incompatible Compatible Incompatible Compatible Compatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Condic. (1) Condic. (1) Compatible Compatible Condic. (2) Condic. (3) Condic. (3) Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Compatible Compatible Compatible Administrat. Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegi destinar a l’ús per a vianants. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra, i complint la normativa general per a aquest tipus d’activitats.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 70* · *Modificat per: M03*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 70* · *Modificat per: M03*
 
 ### Secció 3. Zona
 
@@ -1014,7 +1014,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **-** Subzona: Plurifamiliar en ordenació oberta. Intensitat II. Clau 3b. Els possibles plans derivats que es redactin posteriorment podran establir altres subzones en la mesura que regulin d’una manera més precisa els paràmetres establerts en aquesta zona.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 75*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 75*
 
 <a id="art-121"></a>
 #### Article 121. Zona d’edificació per definició volumètrica. Intensitat I. Clau 3a
@@ -1037,7 +1037,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **5.** Condicions d’ús de la zona 3a: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Compatible Dominant Incompatible Compatible Incompatible Compatible Compatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Condic. (1) Condic. (1) Compatible Compatible Compatible Condic. (2) Condic. (3) Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Compatible Condic. (4) Compatible Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú i del Govern reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb l’ús residencial i amb l’ordinació del Comú i del Govern per a aquest tipus d’ús. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegi destinar a l’ús per a vianants. Resten condicionats també al compliment de la corresponent ordinació del Comú i del Govern. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 75* · *Modificat per: M03, M08*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 75* · *Modificat per: M03, M08*
 
 <a id="art-122"></a>
 #### Article 122. Zona d’edificació per definició volumètrica. Intensitat II. Clau 3b
@@ -1058,7 +1058,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **5.** Condicions d’ús de la zona 3b: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Compatible Dominant Incompatible Compatible Incompatible Compatible Incompatible Comerç gran i mitjà Comerç al detall Oficines i serveis Restauració Recreatiu Magatzems Industrial Incompatible Incompatible Condic. (1) Condic. (1) Condic. (1) Condic. (2) Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Condic. (3) Condic. (3) Condic. (3) Condic. (3) Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Condic. (3) Incompatible Condic. (4) Compatible Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Es tindrà cura especialment de la integració arquitectònica d’aquestes construccions en el conjunt on estan edificades. (2) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes i en especial les activitats d’aquest tipus que es puguin portar a terme a l’espai lliure de parcel·la, i en tot cas s’ha de complir la normativa que regula aquest tipus d’activitat. (3) Condicionats a no causar distorsions ni efectes molestos en l’entorn en què s’ubiquin. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. SECCIÓ 4 Zona residencial en edificació aïllada. clau 4
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 81*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 81*
 
 <a id="art-123"></a>
 #### Article 123. Definició
@@ -1077,7 +1077,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **-** Subzona: Residencial aïllada. Intensitat II. Clau 4b.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 85*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 85*
 
 <a id="art-124"></a>
 #### Article 124. Zona d’edificació residencial aïllada. Intensitat I. Clau 4a
@@ -1098,7 +1098,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **5.** Condicions d’ús de la zona 4a: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Dominant Compatible Compatible Condic. (1) Condic. (2) Condic. (1) Incompatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Incompatible Incompatible Condic. (5) Condic. (3) Condic. (3) Incompatible Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Condic. (1) Incompatible Condic. (3) Condic. (3) Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Incompatible Incompatible Compatible Condic. (4) Compatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes, i en especial les activitats d’aquest tipus que es puguin realitzar a l’espai lliure de parcel·la. La densitat màxima d’unitats d’allotjament serà de 2 unitats per cada 130 metres quadrats de solar. Les places mínimes d’aparcament seran d’una plaça d’aparcament per cada unitat d’allotjament. (2) Es tindrà especialment cura de la integració arquitectònica d’aquestes construccions en el conjunt en el qual estan edificades. (3) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes, i en especial les activitats d’aquest tipus que es puguin realitzar a l’espai lliure de parcel·la. (4) Condicionats a no causar distorsions ni efectes molestos en l’entorn en què s’ubiquin. (5) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes. La densitat màxima d’unitats de despatx serà d’una unitat per cada 100 metres quadrats de solar. Les places mínimes d’aparcament seran d’una plaça d’aparcament per cada unitat de despatx.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 86*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 86*
 
 <a id="art-125"></a>
 #### Article 125. Zona d’edificació residencial aïllada. Intensitat II. Clau 4b
@@ -1119,7 +1119,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **5.** Condicions d’ús de la zona 4b: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Dominant Incompatible Compatible Condic. (4) Incompatible Incompatible Incompatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Incompatible Incompatible Incompatible Condic. (3) Condic. (3) Incompatible Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Condic. (1-2) Incompatible Incompatible Condic. (1-2) Condic. (1-2) Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Incompatible Incompatible Compatible Condic. (2) Compatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Es tindrà cura especialment de la integració arquitectònica d’aquestes construccions en el conjunt en el qual estan edificades, prèvia aprovació pel Comú de l’avantprojecte. (2) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes, i en especial les activitats d’aquest tipus que es puguin realitzar a l’espai lliure de parcel·la, prèvia aprovació pel Comú de l’avantprojecte. (3) Condicionats a no causar distorsions ni efectes molestos en l’entorn en què s’ubiquin i prèvia aprovació pel Comú de l’avantprojecte. (4) Prèvia presentació de l’avantprojecte i tenint en compte el seu interès, impacte i repercussió específica, el Comú decidirà atorgar o no l’autorització. SECCIÓ 5 Zona d’edificació amb volumetria específica. CLAU 5
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 92*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 92*
 
 <a id="art-126"></a>
 #### Article 126. Definició
@@ -1134,7 +1134,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **-** Subzona: Edificació amb volumetria específica. Zona urbana. Intensitat III. Clau 5c.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 96*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 96*
 
 <a id="art-127"></a>
 #### Article 127. Zona d’edificació amb volumetria específica. Zona urbana Intensitat I. Clau 5a
@@ -1157,7 +1157,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **5.** Condicions d’ús de la zona 5a: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Compatible Dominant Incompatible Compatible Incompatible Compatible Compatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Condic. (1-2) Condic. (3) Condic. (4) Compatible Condic. (5) Condic. (6) Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (7) Condic. (8) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Quan l’establiment compleixi la normativa establerta per a aquest tipus d’activitat. (2) Es tindrà cura especialment de la integració arquitectònica d’aquests establiments en el conjunt on estan edificats i les condicions de reserva de places d’aparcament. (3) En edificis al nucli antic: incompatible. En edificis amb façana a la carretera de l’Obac: condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència i a la integració arquitectònica. (4) En edificis al nucli antic: condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència i a la integració arquitectònica. En edificis amb façana a la carretera de l’Obac: compatible. (5) En edificis al nucli antic: incompatible. En edificis amb façana a la carretera. de l’Obac: resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (6) En edificis al nucli antic: resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos, i a la integració arquitectònica. Es limita a la planta baixa i al primer soterrani. En edificis amb façana a la carretera de l’Obac: resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que puguin generar aquests tipus d’usos. No es permetran en aquells carrers que es prevegi destinar al ús per a vianants. (7) En edificis al nucli antic: els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. Seran incompatibles en carrers per a vianants. En edificis amb façana a la carretera de l’Obac: els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (8) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra, i que compleixin la normativa general per a aquest tipus d’activitats.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 96* · *Modificat per: M03*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 96* · *Modificat per: M03*
 
 <a id="art-128"></a>
 #### Article 128. Zona d’edificació amb volumetria específica. Zona urbana. Intensitat II. Clau 5b
@@ -1180,7 +1180,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **5.** Condicions d’ús de la zona 5b: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Compatible Dominant Incompatible Compatible Incompatible Compatible Compatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Condic. (1) Condic. (1) Compatible Compatible Compatible Condic. (2) Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Condic. (2) Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú i del Govern reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb l’ús residencial i amb l’ordinació del Comú i del Govern per aquest tipus . (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegi destinar a l’ús per a vianants. Resten condicionats també al compliment de la corresponent ordinació del Comú i del Govern. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra i complint la normativa general per a aquest tipus d’activitats.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 102*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 102*
 
 <a id="art-129"></a>
 #### Article 129. Zona d’edificació amb volumetria específica. Zona urbana. Intensitat III. Clau 5c
@@ -1203,7 +1203,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **5.** Condicions d’ús de la zona 5c: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Compatible Dominant Incompatible Compatible Incompatible Compatible Compatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Condic. (1) Condic (1) Compatible Compatible Condic. (2) Condic. (3) Industrial Educatiu Assistencial Sanitari Sociocultural Esportiu Incompatible Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegin destinar a l’ús per a vianants. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra, i complint la normativa general per a aquest tipus d’activitats. SECCIÓ 6 Zona d’edificació amb volumetria específica - zona residencial pla d’engolasters. clau 6
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 106* · *Modificat per: M08*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 106* · *Modificat per: M08*
 
 <a id="art-130"></a>
 #### Article 130. Zona residencial Pla d’Engolasters. clau 6
@@ -1226,7 +1226,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **6.** Condicions d’ús de la zona 6: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Dominant Compatible Compatible Compatible (4) Incompatible Condic. (1) Incompatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Incompatible Incompatible Incompatible Condic. (2) Condic. (2) Incompatible Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Condic. (1-2) Incompatible Incompatible Condic. (1-2) Condic. (1-2) Administrat. Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Incompatible Incompatible Compatible Condic. (3) Compatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Es tindrà cura especialment de la integració arquitectònica d’aquestes construccions en el conjunt en el qual estan edificades. (2) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes i en especial les activitats d’aquest tipus que es puguin realitzar a l’espai lliure de parcel·la. (3) Condicionats a no causar distorsions ni efectes molestos a l’entorn en què s’ubiquin.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 110*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 110*
 
 ### Secció 7. Zona industrial. clau 7
 
@@ -1239,7 +1239,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **3.** L’ús general d’aquest sector és logístic i terciari i industrial. L’ús industrial es considera dominant a les zones en les quals ho estableixi el Pla i ja consolidades per aquest ús.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 114*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 114*
 
 <a id="art-132"></a>
 #### Article 132. Zona d’industrial. Clau 7
@@ -1266,7 +1266,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **5.** Condicions d’ús de la zona 7: A cada parcel·la s’admetrà només un establiment industrial. Te consideració de magatzem tot projecte de construcció d’una sola planta amb alçada màxima de 10,50 metres en el seu punt més alt i que no ocupi més de 1.000 metres quadrats. Té consideració de nau industrial tot projecte de construcció que sobrepassi l’alçada de 10,50 metres mesurats en el seu punt més alt i que ocupi més de 1.000 metres quadrats. Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Condic. (1) Incompatible Incompatible Incompatible Incompatible Incompatible Condic. (2) Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Condic. (2) Compatible Condic. (3) Incompatible Condic. (4) Compatible Dominant Educatiu Assistencial Sanitari Sociocultural Esportiu Condic. (3) Condic. (3) Condic. (3) Condic. (3) Condic. (3) Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Condic. (3) Compatible Compatible Incompatible Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) S’admet tan sols l’ús d’habitatge per al personal de vigilància, conservació o guarda de l’establiment, i es limita a un habitatge per parcel·la. (2) Es consideren compatibles únicament els destinats a la venda al detall de maquinària, elements auxiliars a la indústria i, en general, aquells productes que per les seves dimensions o naturalesa necessiten grans superfícies (automòbils i altres vehicles, mobiliari, piscines, materials de construcció i articles de sanejament, articles de ferreteria i jardineria, bricolatge...). (3) S’admeten únicament aquells usos vinculats al servei de l’activitat industrial pròpia de la parcel·la. (4) Es podrà autoritzar mitjançant un pla especial que resolgui l’ordenació, les infraestructures i els accessos i compleixi els requisits següents: justificar que l’àmbit està situat a una distància mínima de 50 metres de qualsevol zona urbana residencial; preveure un aparcament annex a l’activitat amb una capacitat d’una plaça per a cada tres persones o fracció d’aforament màxim; preveure l’accés i sortida amb un vial de 12 metres d’amplada mínima o bé amb més d’un vial amb una amplada mínima total de 15 metres, sempre que un d’ells tingui una amplada mínima de 5 metres (en aquest darrer cas, també es podran comptabilitzar vials públics o privats reservats per a l’accés i evacuació en els casos d’emergència). SECCIÓ 8 SÒL VERT PRIVAT. CLAU VP (BOPA núm.70 – any21 – 30.9.2009 / 4)
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 114*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 114*
 
 <a id="art-133"></a>
 #### Article 133. Definició i zones
@@ -1275,7 +1275,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **2.** Subzones. En atenció a la diferent regulació d’alguns paràmetres, el POUPEE no identifica subzones. Els possibles plans especials que es redactin amb posterioritat podran establir subzones en la mesura que regulin d’una manera més precisa els paràmetres establerts en aquesta zona.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 117*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 117*
 
 ## Capítol VIII. Regulació general del sòl no urbanitzable. Clau 8
 
@@ -1298,7 +1298,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **-** Zona de sòl sense designació específica, clau 8e. SECCIÓ 2 Zona de sòl protegit de valor agrícola. clau 8a
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 118*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 118*
 
 <a id="art-135"></a>
 #### Article 135. Zona de sòl protegit de valor agrícola. Clau 8a
@@ -1313,7 +1313,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **5.** Condicions d’ús de la zona 8a: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Incompatible Incompatible Compatible Condic. (2) Condic. (3) Incompatible Incompatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Incompatible Incompatible Incompatible Condic. (2) Incompatible Incompatible Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Condic. (1) Incompatible Incompatible Condic. (1) Condic. (2) Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Condic. (1-2) Incompatible Dominant Compatible Compatible Els diferents usos condicionats respectaran les condicions paisatgístiques i formals de l’entorn i en especial seran considerats compatibles els que suposin una recuperació del patrimoni històric de les construccions existents, sempre que mantinguin el caràcter significatiu de l’edificació i de l’entorn. (1) L’ús educatiu i sociocultural estarà condicionat al desenvolupament d’activitats que no entrin en contradicció amb l’ús dominant definit per a aquesta zona. (2) S’admet l’ús residencial especial (únicament les cases de colònies i els allotjaments de turisme rural), el de restauració i l’esportiu, condicionats a la rehabilitació de les edificacions existents i al pla especial corresponent que reguli els usos i els serveis necessaris i que prevegi la dignificació de totes les edificacions agropecuàries existents. (3) S’admet l’ús residencial mòbil, condicionat a la justificació de no afectar negativament el paisatge, els elements naturals i l’activitat agrícola i ramadera, mitjançant la tramitació d’un pla especial que prevegi els seus accessos. A la zona 8a, l’ús extractiu resta condicionat al que s’estableix en aquestes Normes. Els usos atribuïts a aquesta zona (clau 8a) sobre els terrenys situats a la zona de protecció Madriu-Perafita-Claror, delimitada en aquest Pla (a la llum del Decret dels Delegats Permanents de data 14 de juny de 1978, del conveni bilateral de data 14 de juny de 1988 i del conveni trilateral de data 22 de desembre de 1987), seran determinats en el pla especial d’aquesta zona. BOPA núm. 49 – Any 25 – 16.10.2013 SECCIÓ 3 Zona de sòl protegit de valor forestal. CLAU 8b
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 119*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 119*
 
 <a id="art-136"></a>
 #### Article 136. Zona de sòl protegit de valor forestal. Clau 8b
@@ -1340,7 +1340,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **6.** Condicions d’ús de la zona 8b: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Incompatible Incompatible Compatible Incompatible Incompatible Incompatible Incompatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Indústria Incompatible Incompatible Incompatible Incompatible Incompatible Incompatible Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Incompatible Incompatible Incompatible Incompatible Incompatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Incompatible Incompatible Condic. (1) Condic. (1) Dominant Els diferents usos condicionats respectaran les condicions paisatgístiques i formals de l’entorn i en especial seran considerats compatibles els que suposin una recuperació del patrimoni històric de les construccions existents i que mantinguin sempre el caràcter significatiu de l’edificació i l’entorn. (1) L’ús agrícola només s’admet limitat als conreus dins de la zona forestal en aquelles superfícies destinades a aquest ús en la data d’executivitat del Pla, sense que aquestes superfícies puguin ser augmentades en perjudici de les masses arbòries actualment existents. A la zona 8b, l’ús extractiu resta condicionat a allò que s’estableix als articles d’aquestes Normes i a la normativa general. Els usos atribuïts a aquesta zona sobre els terrenys situats a la zona de protecció MadriuPerafita-Claror, delimitada en aquest Pla (a la llum del Decret dels Delegats Permanents de data 14 de juny de 1978, del conveni bilateral de data 14 de juny de 1988 i del conveni trilateral de data 22 de desembre de 1987), seran determinats en el pla especial d’aquesta zona. BOPA núm. 49 – Any 25 – 16.10.2013 SECCIÓ 4 Zona d’entorn fluvial. clau 8c
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 121*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 121*
 
 <a id="art-137"></a>
 #### Article 137. Zona d’entorn fluvial. Clau 8c
@@ -1355,7 +1355,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **5.** Condicions d’ús de la zona 8c: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Incompatible Incompatible Incompatible Incompatible Incompatible Incompatible Incompatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Incompatible Incompatible Incompatible Incompatible Incompatible Incompatible Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Incompatible Incompatible Incompatible Incompatible Incompatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Incompatible Incompatible Incompatible Incompatible Incompatible A la zona 8c, l’ús extractiu restà condicionat a la normativa general. SECCIÓ 5 Zona d’enclavament paisatgístic. clau 8d
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 123*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 123*
 
 <a id="art-138"></a>
 #### Article 138. Zona d’enclavament paisatgístic. Clau 8d
@@ -1370,7 +1370,7 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **5.** Condicions d’ús de la zona 8d: Habitatge unifamiliar Habitatge plurifamiliar Habitatge rural Residencial especial Residencial mòbil Hoteler Comerç petit Incompatible Incompatible Incompatible Incompatible Incompatible Incompatible Incompatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Incompatible Incompatible Incompatible Incompatible Incompatible Incompatible Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Incompatible Incompatible Incompatible Incompatible Incompatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Incompatible Incompatible Compatible Condic. (1) Compatible Els diferents usos condicionats respectaran les condicions paisatgístiques i formals de l’entorn i en especial seran considerats compatibles els que suposin una recuperació del patrimoni històric de les construccions existents i que mantinguin sempre el caràcter significatiu de l’edificació i l’entorn. (1) Les edificacions hauran de situar-se a una cota tal que no es produeixi la condició d’inundació greu amb Q500. A la zona 8d, l’ús extractiu es considera incompatible. SECCIÓ 6 Sòl sense designació específica. clau 8e
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 124*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 124*
 
 <a id="art-139"></a>
 #### Article 139. Sòl sense designació específica. Clau 8e
@@ -1383,4 +1383,4 @@ Descripció. Comprèn l’àmbit delimitat en la documentació de zonificació i
 
 **4.** Els paràmetres d’ordenació es definiran mitjançant el planejament derivat corresponent que desenvolupi el sector.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 126*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 126*

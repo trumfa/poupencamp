@@ -14,8 +14,8 @@ Llegenda:
 | Mod. | Data i estat | Què canvia | Documents a la carpeta | Estat |
 |---|---|---|---|---|
 | **I** | Decret 26-2-2019 (definitiva; acord provisional BOPA 66 del 7-11-2018) | Fitxa UA-SUble-11 Étang Salé (dades físiques i de desenvolupament) | Decret (txt) i annexos 1 i 2 (PDF) | ✅ fitxa |
-| **II** | Acord del 4-2-2019 (publicació de fitxes modificades per resolucions fermes de la CTU sobre recursos contra el POUPEE) | Fitxes UA-SUC-01, UA-SUble-10, UA-SUble-45 (plànol) i UA-SUble-04.2 (el fitxer «Suble02» és la UA-SUble-04.2); clau 5a de l'Hotel Panorama (plànol) | Acord (PDF) i fitxes (PDF) | ✅ fitxes · ⏳ plànol |
-| **III** | Decret 19-8-2019 (definitiva; acord provisional BOPA 13 del 13-2-2019; Govern 10-4-2019, **excepte la modificació «quinzena»**, que cal tornar a aprovar) | Fitxes UA-SUble-21, PA-14, UA-SUNC-08, UA-SUNC-09, UA-SUble-25, UA-SUble-30, UA-SUble-13 i UA-SUble-08; art. 18 (croquis 10 bis), art. 24.2, art. 175, art. 119, 121 i 127; croquis 19, 23 i 24; plànols O4.a, O4.b, O4.c i O.10 (UA-SUC-1.3, 1.5, 1.13, 1.15; fora d'ordenació Hortalets de Ribot 6 i 8) | Decret (txt) i 19 annexos (PDF) | ✅ articles i fitxes · ⏳ plànols i croquis 19, 23, 24 |
+| **II** | Acord del 4-2-2019 (publicació de fitxes modificades per resolucions fermes de la CTU sobre recursos contra el POUPEE) | Fitxes UA-SUC-01, UA-SUble-10, UA-SUble-45 (plànol) i UA-SUble-04.2 (el fitxer «Suble02» és la UA-SUble-04.2); clau 5a de l'Hotel Panorama (plànol) | Acord (PDF) i fitxes (PDF) | ✅ fitxes · ⚠️ comprovar que el full O4 de la III recull la clau 5a |
+| **III** | Decret 19-8-2019 (definitiva; acord provisional BOPA 13 del 13-2-2019; Govern 10-4-2019, **excepte la modificació «quinzena»**, que cal tornar a aprovar) | Fitxes UA-SUble-21, PA-14, UA-SUNC-08, UA-SUNC-09, UA-SUble-25, UA-SUble-30, UA-SUble-13 i UA-SUble-08; art. 18 (croquis 10 bis), art. 24.2, art. 175, art. 119, 121 i 127; croquis 19, 23 i 24; plànols O4.a, O4.b, O4.c i O.10 (UA-SUC-1.3, 1.5, 1.13, 1.15; fora d'ordenació Hortalets de Ribot 6 i 8) | Decret (txt) i 19 annexos (PDF) | ✅ articles, fitxes i plànols (O4.a, O4.b, O4.c, O.10) · ⏳ croquis 19, 23, 24 |
 | **IV** | **Acord provisional** del 19-8-2019 | Art. 172: amplada dels camins (6 m; 3,25 m en sòl urbà consolidat i clau 1a) | Només l'acord provisional (txt) | ⚠️ falta l'aprovació definitiva |
 | **V** | **Acord provisional** del 19-8-2019 | PA-06 (exclusió d'una parcel·la → UA-SUC-1.5); límits UA-SUC-1.11; art. 117.4.2 (fondària); art. 118.8.1 i 8.4; art. 174.3 (contenidors soterrats Clot d'Emprivat); límits a Can Diumenge; art. 19.2 (alçades 7 plantes) i 117.4.1, 119.4.1, 127.4.3; elimina el PA-14 (→ UA-SUC-1.3) | Acord provisional (txt) i annexos 1a, 1b i 2 (PDF) | ⚠️ falta l'aprovació definitiva |
 | **VI** | **Acord provisional** | Art. 124: parcel·la mínima, densitat i superfície màxima edificable | Acord provisional (PDF, 13 pàgines) | ⚠️ falta l'aprovació definitiva |
@@ -33,6 +33,11 @@ Llegenda:
    O.10, O.12) i es fa el plànol consolidat superposant les zones modificades sobre el del 2018. Cada canvi es
    revisa visualment abans de donar-lo per bo.
 5. No es copien noms de particulars que surten als acords (recursos, al·legacions).
+
+## Plànols
+El joc consolidat és a `planols.md` / `planols.json`. Els annexos de plànols són fulls sencers: el vigent és el de la darrera
+modificació definitiva. Els fulls O4.a, O4.b i O4.c de la III s'han comparat automàticament amb els del 2018 i se n'han
+revisat les zones canviades; l'O.10 s'ha de revisar a mà (està redibuixat sencer).
 
 ## Pendent de l'usuari
 - Aprovació definitiva (BOPA) de les modificacions IV, V i VI, o confirmació que no es van aprovar.

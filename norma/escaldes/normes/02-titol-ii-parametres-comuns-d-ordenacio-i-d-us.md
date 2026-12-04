@@ -1,7 +1,7 @@
 ---
 parroquia: escaldes
 pla: POUPEE
-versio: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents
+versio: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)
 titol: "Títol II. Paràmetres comuns d’ordenació i d’ús"
 articles: 16-38
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol II. Paràmetres comuns d’ordenació i d’ús
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)*
 
 ## Capítol I. Definició dels paràmetres que regulen l’edificació
 
@@ -24,7 +24,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3.** Els propietaris hauran de sol·licitar al Comú l’assenyalament sobre plànol de les alineacions oficials dels vials i dels límits d’edificació en els marges dels rius i torrents que corresponen a una finca determinada.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 11*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 11*
 
 <a id="art-17"></a>
 #### Article 17. Alçada reguladora referida al carrer
@@ -41,7 +41,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **6.** A la zona d’edificació entre mitgeres, es tindrà en compte, en relació amb l’alçada màxima, allò que es preveuen aquestes Normes respecte als elements tècnics de les instal·lacions en els seus aspectes bàsics, i d’altres que comunament tinguin aquest valor de l’element tècnic i que no constitueixin una part de l’edifici que es pugui comercialitzar independentment.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 11*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 11*
 
 <a id="art-18"></a>
 #### Article 18. Punt de l’aplicació de l’alçada reguladora referida al carrer
@@ -66,7 +66,7 @@ Annex 1, croquis 10 bis. (BOPA núm. 2 –any 21 – 7.1.2009 / art.3) El punt d
 
 **3.** Edificis amb front a un carrer situats sobre parcel·les amb fort desnivell: Si estan situats entre un carrer al qual donen front i un espai lliure (propi o veí), es procedirà de manera similar a l’establerta al punt anterior, aplicant l’alçada reguladora màxima també des de la rasant d’aquest espai lliure com si fos un carrer més, per tal que l’alçada aparent de l’edifici des del sòl lliure veí o propi no sigui superior a la que té a la seva façana principal (vegeu gràfics annexos: croquis 9 i 10).
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 11*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 11*
 
 <a id="art-19"></a>
 #### Article 19. Nombre de plantes referit al carrer
@@ -77,7 +77,7 @@ Annex 1, croquis 10 bis. (BOPA núm. 2 –any 21 – 7.1.2009 / art.3) El punt d
 
 **3.** S’exclou del compliment del punt anterior aquelles claus que específicament tenen una altura màxima superior a 7 plantes i en els casos d’edificis d’us exclusiu d’aparcaments i amb un màxim d’un habitatge.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 12* · *Modificat per: M08*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 12* · *Modificat per: M08*
 
 <a id="art-20"></a>
 #### Article 20. Planta baixa referida al carrer
@@ -86,7 +86,7 @@ Annex 1, croquis 10 bis. (BOPA núm. 2 –any 21 – 7.1.2009 / art.3) El punt d
 
 **2.** En els casos de parcel·les que facin front simultàniament a dos vials oposats, la cota de planta baixa es referirà a cada front, com si es tractés de dues parcel·les de fondària fins al punt mitjà de l’illa. Si l’edificació és compacta i fa front a dos carrers, només es determinarà una única planta baixa que serà la situada a la cota més baixa, evitant la reculada de l’edifici en sentit longitudinal als dos vials oposats.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 12*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 12*
 
 <a id="art-21"></a>
 #### Article 21. Planta sota coberta o cap de casa
@@ -95,7 +95,7 @@ Annex 1, croquis 10 bis. (BOPA núm. 2 –any 21 – 7.1.2009 / art.3) El punt d
 
 **2.** En cap cas la distància entre el terra de la planta sota coberta o darrer pis i el pla superior de la coberta no sobrepassarà 4,50 metres, excepte en zona residencial en edificació aïllada, Clau 4 (BOPA núm. 32 – any 24 – 11.7.2012 / art.5).
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 12*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 12*
 
 <a id="art-22"></a>
 #### Article 22. Coberta
@@ -110,7 +110,7 @@ Annex 1, croquis 10 bis. (BOPA núm. 2 –any 21 – 7.1.2009 / art.3) El punt d
 
 **5.** Són obligatoris els ferros trencaneus i les canals de secció adequada per evitar la caiguda d’aigua al carrer o als espais públics.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 13*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 13*
 
 <a id="art-23"></a>
 #### Article 23. Tanques
@@ -141,7 +141,7 @@ Mentre la normativa específica de cada zona no estableixi el contrari, les tanq
 
 **c)** Aquesta alçada màxima quedarà restringida als punts que siguin visibles des del carrer, en què prevaldrà l’adaptació a la composició de la façana. En general per a totes les tanques, s’evitarà, en espais de connectors ecològics, tancaments impermeables per la micro i mesofauna emprant malla amb pas superior de 100 mm i garantir un mínim d’espai permeable entre edificis, construït per enjardinament sense tanques infranquejables.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 14*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 14*
 
 <a id="art-24"></a>
 #### Article 24. Adaptació topogràfica del terreny
@@ -152,7 +152,7 @@ Mentre la normativa específica de cada zona no estableixi el contrari, les tanq
 
 **a)** En general, el màxim desnivell entre el terreny transformat i el que pugui entendre’s com a natural serà de 9 metres per sobre. Aquests límits màxims de variació topogràfica s’aplicaran de manera esglaonada. Cap mur podrà superar l’alçada màxima de 3 metres, excepte el primer mur, que podrà tenir una alçada màxima de 4 metres. (BOPA núm. 2 – any 21 – 7.1.2009 / art.5) Es podran construir talussos enjardinats d’un màxim de 45º de pendent i per sobre d’aquests talussos només es podrà fer un mur que estigui separat tres metres com a mínim del primer i sense superar els nou metres d’alçada màxima total, determinats en el Reglament de construcció (vegeu gràfics annexos: croquis 13).
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 14* · *Modificat per: M03*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 14* · *Modificat per: M03*
 
 <a id="art-25"></a>
 #### Article 25. Cossos volats (BOPA núm. 32 – any 24 – 11.7.2012 / art.6)
@@ -185,7 +185,7 @@ Mentre la normativa específica de cada zona no estableixi el contrari, les tanq
 
 **-** En places existents o noves d’amplada mínima superior a 12 metres, s’autoritzen cossos sortints de màxim 1,50 metres.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 15* · *Modificat per: M08, M08*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 15* · *Modificat per: M08, M08*
 
 <a id="art-26"></a>
 #### Article 26. Elements sortints
@@ -210,7 +210,7 @@ Mentre la normativa específica de cada zona no estableixi el contrari, les tanq
 
 **4.** Els ràfecs de les cobertes no es consideren cossos volats i poden sobresortir una distància de 0,50 m des de pla de la façana.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 15*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 15*
 
 ## Capítol II. Paràmetres reguladors d’usos i activitats
 
@@ -229,7 +229,7 @@ Mentre la normativa específica de cada zona no estableixi el contrari, les tanq
 
 **e)** Segons el domini. El Pla, segons aquest criteri, diferencia entre usos públics, privats i col·lectius.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 17*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 17*
 
 <a id="art-28"></a>
 #### Article 28. Classificació segons la funció urbanística: usos generals
@@ -248,7 +248,7 @@ Mentre la normativa específica de cada zona no estableixi el contrari, les tanq
 
 **7.** Espais lliures: Comprèn aquelles activitats destinades a l’esbarjo, l’esplai o el repòs dels ciutadans a l’aire lliure, en espais no edificats.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 17*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 17*
 
 <a id="art-29"></a>
 #### Article 29. Classificació segons la funció urbanística: usos específics
@@ -309,7 +309,7 @@ Mentre la normativa específica de cada zona no estableixi el contrari, les tanq
 
 **2.** Quan una activitat es pugui englobar en dos o més usos específics, haurà de complir allò que es disposi per a cada un.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 17*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 17*
 
 <a id="art-30"></a>
 #### Article 30. Classificació d’usos segons la permissibilitat
@@ -324,7 +324,7 @@ D’acord amb el grau de permissibilitat dels usos, el Pla d’Ordenació i Urba
 
 **d)** Usos incompatibles. S’entén per ús incompatible aquell ús general o específic l’emplaçament del qual es prohibeix explícitament en una zona, subzona o sistema en ser contradictori amb l’ús dominant.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 19*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 19*
 
 <a id="art-31"></a>
 #### Article 31. Classificació dels usos segons l’activitat
@@ -335,7 +335,7 @@ D’acord amb el grau de permissibilitat dels usos, el Pla d’Ordenació i Urba
 
 **3.** La regulació més detallada dels usos segons l’activitat es fa a la secció tercera d’aquest mateix capítol.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 19*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 19*
 
 <a id="art-32"></a>
 #### Article 32. Classificació dels usos segons el domini
@@ -348,7 +348,7 @@ D’acord amb el grau de permissibilitat dels usos, el Pla d’Ordenació i Urba
 
 **4.** Són usos col·lectius els usos privats destinats al públic: es caracteritzen per pertànyer a una associació, agrupació, societat, club o organització similar, per l’abonament d’una quota o d’un preu o per alguna altra contraprestació.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 20*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 20*
 
 ### Secció 2. Regulació específica dels usos i activitats
 
@@ -361,7 +361,7 @@ D’acord amb el grau de permissibilitat dels usos, el Pla d’Ordenació i Urba
 
 **3.** La concreció de cadascuna de les activitats i la seva classificació es regularà a la corresponent ordinació del Comú.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 21*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 21*
 
 <a id="art-34"></a>
 #### Article 34. Situacions relatives
@@ -372,7 +372,7 @@ D’acord amb el grau de permissibilitat dels usos, el Pla d’Ordenació i Urba
 
 **3.** La classificació de les diferents situacions relatives de les activitats i el seu grau de compatibilitat o permissibilitat s’estableix a la corresponent ordinació del Comú.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 21*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 21*
 
 <a id="art-35"></a>
 #### Article 35. Nivell d’incidència dels usos sobre l’entorn i el medi ambient
@@ -411,7 +411,7 @@ D’acord amb el grau de permissibilitat dels usos, el Pla d’Ordenació i Urba
 
 **3.** Els paràmetres anteriors es regularan d’acord amb la redacció de l’ordinació del Comú corresponent, valorant-ne el nivell d’incidència sobre l’entorn i el medi ambient i d’acord amb la legislació governamental vigent.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 21*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 21*
 
 ### Secció 3. Regulació particular de l’ús d’aparcament
 
@@ -420,7 +420,7 @@ D’acord amb el grau de permissibilitat dels usos, el Pla d’Ordenació i Urba
 
 **4.** La superfície i les condicions dels espais destinats a estacionament, a aparcament i a operacions de càrrega i descàrrega que s’hagin de reservar en les unitats d’actuació objecte de plans parcials o plans especials, edificacions de nova planta, reforma o ampliacions d’edificis existents, o de canvi d´’us per altres amb exigències d’aparcament més grans, s’estableixen en el Reglament de construcció i en els articles següents
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 22*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 22*
 
 <a id="art-37"></a>
 #### Article 37. Nombre mínim de places d’aparcament en els edificis
@@ -487,7 +487,7 @@ D’acord amb el grau de permissibilitat dels usos, el Pla d’Ordenació i Urba
 
 **-** Una plaça per cada 300 m2 de superfície construïda, amb una plaça com a mínim.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 22*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 22*
 
 <a id="art-38"></a>
 #### Article 38. Condicions de l’aparcament
@@ -498,4 +498,4 @@ D’acord amb el grau de permissibilitat dels usos, el Pla d’Ordenació i Urba
 
 **-** La dimensió mínima d’una plaça d’aparcament en edificis ha de ser de 2,50 x 5,00 metres. Un 25% del nombre total de places pot tenir dimensions reduïdes, amb una dimensió mínima de 2,30 x 4,50 metres. La ubicació de pilars pot reduir la dimensió de la plaça quan es mantingui un pas mínim de 2,30 metres.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents, pàgina 23*
+*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 23*

@@ -6,7 +6,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # UA-SUC-01
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles i fitxes); plànols pendents*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)*
 
 > **Modificació en tràmit (M05):** V modificació (acord provisional del 19-8-2019): canvis de límits (UA-SUC-1.3, 1.5 i 1.11). No aplicada: falta l'aprovació definitiva.
 

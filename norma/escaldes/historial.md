@@ -19,3 +19,12 @@ El seguiment detallat de cada modificació (què canvia, estat, documents) és a
     UA-SUNC-09, UA-SUble-25, UA-SUble-13 i UA-SUble-08.
 - Marcades «en tràmit» per la V modificació (acord provisional): PA-06, PA-14 i UA-SUC-01.
 - Pendent: plànols (1–12, modificacions II —clau 5a de l'Hotel Panorama—, III i VII), catàleg (VIII).
+
+## 2026-12-04 · Plànols d'ordenació
+- 43 fulls (O.1 a O.12, amb els subfulls O3.x, O4.a–d, O7.x i O8.x): `planols.json` i `planols.md`; imatges reduïdes dels
+  fulls d'ordenació a `static/escaldes/planols/` (els PDF originals no es copien).
+- La III modificació torna a publicar els fulls sencers O4.a, O4.b, O4.c i O.10: són els vigents. Cada full nou s'ha
+  alineat amb el del 2018 i se n'han localitzat i revisat les zones canviades (O4.a, O4.b i O4.c). L'O.10 està
+  redibuixat sencer: cal revisar-lo a mà.
+- Pendent: annexos de la VII modificació (O.5, O.12 i O.10); comprovar si el full O4.c de la III ja recull la clau 5a de
+  l'Hotel Panorama (II modificació); catàleg (VIII).
