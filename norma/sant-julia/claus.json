@@ -1,0 +1,561 @@
+{
+ "_nota": "Claus de zona i de sistema del POUPSJL, generades per scripts/sant-julia/claus.py a partir dels articles consolidats. «no» és el text literal de l'article; la versió planera («pl») encara no s'ha fet.",
+ "claus": {
+  "CE": {
+   "n": "Zona de conservació de l'estructura urbana",
+   "t": "zona",
+   "a": "Article 102",
+   "f": "1. Aquesta zona correspon als cascs antics, generalment dispersos en el terme de Sant Julià de Lòria, i per als quals el Pla d’ordenació i urbanisme parroquial proposa la seva conservació, tant pel que fa al tipus d’edificació actual com a l’estructura urbana, tot preveient els mecanismes per a la substitució i creixement acotat en aquests nuclis. També inclou els terrenys al voltant de la trama urbana (clau CE2) existent que les ordinacions anteriors al POUP classificava com a casc antic. 2. Les edificacions de nova planta i obres d’ampliació i reforma s’hauran d’ajustar a les condicions d’edificació, a les condicions estètiques i a l’estructura urbana i edificatòria del nucli urbà existent.",
+   "valors": [
+    {
+     "p": "Definició",
+     "a": "Article 102",
+     "no": "1. Aquesta zona correspon als cascs antics, generalment dispersos en el terme de Sant Julià de Lòria, i per als quals el Pla d’ordenació i urbanisme parroquial proposa la seva conservació, tant pel que fa al tipus d’edificació actual com a l’estructura urbana, tot preveient els mecanismes per a la substitució i creixement acotat en aquests nuclis. També inclou els terrenys al voltant de la trama urbana (clau CE2) existent que les ordinacions anteriors al POUP classificava com a casc antic.\n2. Les edificacions de nova planta i obres d’ampliació i reforma s’hauran d’ajustar a les condicions d’edificació, a les condicions estètiques i a l’estructura urbana i edificatòria del nucli urbà existent.",
+     "t_article": "Definició"
+    },
+    {
+     "p": "Subzones",
+     "a": "Article 103",
+     "no": "S’estableixen les següents subzones: a. Zona de Conservació de l’Estructura Urbana Intensitat 1 (clau CE1) b. Zona de Conservació de l’Estructura Urbana Intensitat 2 (clau CE2) c. Zona de Conservació de l’Estructura Urbana Intensitat 2.2 (clau CE2.2). Inclosa dins de la clau CE2 per a usos exclusivament hotelers.",
+     "t_article": "Subzones"
+    },
+    {
+     "p": "Sistema d’ordenació",
+     "a": "Article 104",
+     "no": "a. Subzona CE1: Aquesta subzona es desenvoluparà segons el sistema d’ordenació per alineacions de carrer. b. Subzona CE2: Aquesta subzona es desenvoluparà segons el sistema d’ordenació per edificació aïllada segons parcel·lació. c. Subzona CE2.2: Aquesta subzona es desenvoluparà segons el sistema d’ordenació per edificació aïllada segons parcel·lació.",
+     "t_article": "Sistema d’ordenació"
+    },
+    {
+     "p": "Edificabilitat",
+     "a": "Article 105",
+     "no": "a. Subzona CE1: L’edificabilitat en aquesta zona es definirà pel volum màxim que resulti de l’aplicació de les condicions d’edificació establertes en aquesta normativa. b. Subzona CE2: Edificabilitat neta de parcel·la 0,8 m2st/m2s. c. Subzona CE2.2: Edificabilitat neta de parcel·la 0,8 m2st/m2s. El coeficient serà computat per la totalitat de la zona CE2.",
+     "t_article": "Edificabilitat"
+    },
+    {
+     "p": "Alçada màxima (AM) i nombre de plantes",
+     "a": "Article 106",
+     "no": "CE1 · Alçada màxima (AM): 13,00 m. · Nombre màxim de plantes: 4 plantes\nCE2 · Alçada màxima (AM): 11,00 m. · Nombre màxim de plantes: 3 plantes\nCE2.2 · Alçada màxima (AM): 14,50 m. · Nombre màxim de plantes: 4 plantes\nEn la Subzona CE2.2, en planta baixa, aquella que es troba directament per sobre de la rasant del vial d’accés peatonal i/o rodat o del terreny natural no modificat, es podran realitzar obertures d’il·luminació i/o ventilació.\nL’AM s’aplicarà en la subzona CE1 segons les figures núm. 6, 7 i 8 mentre que en la subzona CE2 i CE2.2 s’aplicarà les figures núm. 13a, 13b, 14a, 14b, 15a, 15b i 16.",
+     "t_article": "Alçada màxima (AM) i nombre de plantes"
+    },
+    {
+     "p": "Condicions de la parcel·la",
+     "a": "Article 107",
+     "no": "1. Subzona CE1:\n- L’edificació: l’edificació ha de ser contigua a una altra existent.\n- Alineacions: l’edificació ha de poder ajustar-se a una alineació consolidada.\n- Fondària edificable: com a màxim ha de ser de 22 m.\n- Alçada: només aplicarà l’AM i és prendrà sempre des del punt més baix del terreny natural o vial (veure figures núm. 6, 7 i 8).\n- Front mínim: el front mínim de les parcel·les serà de 6,00 m., s’exceptuen les parcel·les amb edificació existent a les dues parcel·les veïnes (a banda i banda) amb una alçada superior a PB o els derivades de la parcel·lació històrica dels cascos antics.\n2. Subzones CE2:\nUnihabitatge, restauració, allotjament rural, agrícola, ramader · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: 3.000,00 m2\nPlurihabitatge · Cota terreny <1.200 m: 2.000,00 m2 · Cota terreny <1.400 m: 3.000,00 m2 · Cota terreny <1.600 m: --- · Cota terreny >1.600 m: ---\nHoteler, aparthotel o similar · Cota terreny <1.200 m: 2.000,00 m2 · Cota terreny <1.400 m: 3.000,00 m2 · Cota terreny <1.600 m: --- · Cota terreny >1.600 m: ---\nAltres usos (*) · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: ---\nAquelles parcel·les que tinguin una superfície inferior a la esmentada, es consideraran edificables, sempre que es justifiqui de manera fefaent l’adquisició de la finca en data anterior al dia 30 de desembre de 1992.\n3. Subzona CE2.2:\nHoteler · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: 3.000,00 m2",
+     "t_article": "Condicions de la parcel·la"
+    },
+    {
+     "p": "Condicions d’ús",
+     "a": "Article 108",
+     "no": "1. Subzones CE1 i CE2: Usos autoritzats: Habitatge, residencial, hoteler, comercial, oficines, industrial compatible, magatzems, sanitari, socio-sanitari, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu, aparcament, esportiu – recreatiu. Usos autoritzats a les plantes soterrani: Aparcament, comercial, magatzems, esportiu i recreatiu.\n2. Subzona CE2.2: Usos autoritzats: Hoteler. S’exlouen els usos d’aparthotel i residencial. Usos autoritzats a les plantes soterrani: Aparcament, comercial, magatzems, esportiu i recreatiu.",
+     "t_article": "Condicions d’ús"
+    },
+    {
+     "p": "Separacions a límits",
+     "a": "Article 109",
+     "no": "CE1 · A vial d’accés: --- · Altres límits: --- · Entre edificis a la mateixa parcel·la: ---\nCE2.2 · --- · 3.00 m · 6,00 m: 3.00 m",
+     "t_article": "Separacions a límits"
+    },
+    {
+     "p": "Ocupació de la parcel·la, dimensió màxima dels edificis i densitat màxima",
+     "a": "Article 110",
+     "no": "a) Ocupació de la parcel·la:\nCE1 · Ocupació en plantes exteriors: 100% · Ocupació en plantes soterrani: 100%\nCE2 · Ocupació en plantes exteriors: 33% · Ocupació en plantes soterrani: 100%\nCE2.2 · Ocupació en plantes exteriors: 33% · Ocupació en plantes soterrani: 100%\nb) Dimensió màxima dels edificis:\n- Subzona CE1: No s’estableix.\n- Subzona CE2:\nUnihabitatge · Dimensió màxima: ---\nPlurihabitatge, hoteler, aparthotel o similar · Dimensió màxima: 30 x 16 m.\nAltres usos admesos · Dimensió màxima: 30 x 16 m.\n- Subzona CE2.2:\nHoteler · Dimensió màxima en planta baixa: 60 x 16\nS’entén per planta baixa, aquella que es troba directament per sobre de la rasant del vial d’accés peatonal i/o rodat o del terreny natural no modificat.\nc) Densitat màxima\nUnihabitatge · Densitat màxima: 1 unitat / parcel·la\nPlurihabitatge, aparthotel o similar · Densitat màxima: 1 unitat cada 200 m2 o 300 m2 de parcel·la si es troba per sota de 1.200 m, 1.400 m. alçada altimètrica\nAltres usos (*) · Densitat màxima: No s’estableix",
+     "t_article": "Ocupació de la parcel·la, dimensió màxima dels edificis i densitat màxima"
+    },
+    {
+     "p": "Paràmetres estètics i compositius",
+     "a": "Article 111",
+     "no": "1. Tant les façanes com les parets que per qualsevol condicionant puguin quedar vistes s’hauran de tractar amb pedra natural no tractada en un 75% com a mínim i la resta amb arrebossats i pintats i fusta. Els murs emprats en la modificació del terreny i els murs emprats en el sosteniment d’excavacions han d’estar aplacats totalment amb pedra del país, podent-se revestir amb altres materials, amb criteris d’integració al paisatge, sempre que siguin parts no visible des de l’espai públic. El primer mur, en proximitat a la via pública, haurà d’ésser amb pedra natural no tractada.\n2. Les façanes s’hauran de composar conjuntament amb les edificacions colindants, per la qual cosa els projectes hauran de contenir la documentació gràfica corresponent.\n3. Les cobertes seran de llosa i ferrades, amb dos o més vessants de pendent mínim del 30% i sempre cap a l’exterior (façanes). Es permet la coberta plana en un màxima del 10% del llosat.\n4. En la zona CE2.2 es permetrà ocupar un 40 % del llosat amb coberta plana. Aquest percentatge haurà de ser del 10% com a màxim de la totalitat dels edificis que formen part de la subclau CE2.",
+     "t_article": "Paràmetres estètics i compositius"
+    },
+    {
+     "p": "Cossos volats",
+     "a": "Article 112",
+     "no": "1. No es permeten cossos volats de cap tipus ocupant els patis d’illa ni els de parcel·la. S’exceptuen, en el cas de patis d’illa, els ràfecs de coberta, que poden sobresortir una distància màxima de 100 cm. des del pla que assenyala la profunditat edificable.\n2. La longitud màxima de vol dels cossos volats ha de ser inferior a 1/10 de l’amplada del carrer i com a màxim de 1,50 metres de longitud; així mateix, els cossos volats s’han de separar 1 m. del límit exterior de les voreres i de la mitgera. L’alçada mínima dels cossos volats sobre la rasant en qualsevol punt és de 3,50 metres.",
+     "t_article": "Cossos volats"
+    },
+    {
+     "p": "Tanques",
+     "a": "Article 113",
+     "no": "L’alçada de les tanques de separació a espai públic o a d’altres parcel·les serà com a màxim de 2,00 m. La part opaca serà obligatòriament revestida en pedra. Les xarxes o altres elements verticals d’instal·lacions esportives (tenis o altres), hauran de separar-se del límit del solar a una distància igual a la seva alçada màxima.",
+     "t_article": "Tanques"
+    }
+   ]
+  },
+  "UC": {
+   "n": "Zona urbana contínua",
+   "t": "zona",
+   "a": "Article 114",
+   "f": "Aquesta zona comprèn les àrees de sòl urbà producte de l’expansió urbana a partir del nucli vell de Sant Julià de Lòria, en forma de fronts continus sobre el carrer i caracteritzat per l’edificació entre mitgeres.",
+   "valors": [
+    {
+     "p": "Definició",
+     "a": "Article 114",
+     "no": "Aquesta zona comprèn les àrees de sòl urbà producte de l’expansió urbana a partir del nucli vell de Sant Julià de Lòria, en forma de fronts continus sobre el carrer i caracteritzat per l’edificació entre mitgeres.",
+     "t_article": "Definició"
+    },
+    {
+     "p": "Subzones",
+     "a": "Article 115",
+     "no": "S’estableixen les següents subzones: a. Zona Urbana Contínua Intensitat 1 (Clau UC1) b. Zona Urbana Contínua Intensitat 2 (Clau UC2) c. Zona Urbana Contínua Intensitat 3 (Clau UC3)",
+     "t_article": "Subzones"
+    },
+    {
+     "p": "Sistema d’ordenació",
+     "a": "Article 116",
+     "no": "Aquesta zona es desenvoluparà segons el sistema d’ordenació per alineacions de carrer.",
+     "t_article": "Sistema d’ordenació"
+    },
+    {
+     "p": "Edificabilitat",
+     "a": "Article 117",
+     "no": "L’edificabilitat en aquesta zona es definirà pel volum màxim que resulti de l’aplicació de les condicions d’edificació establertes en aquesta normativa. En la subzona UC1 (carrers d’amplada >7,50m.) s’aplicarà l’AR i l’AM segons les figures núm. 9, 10, 11 i 12; en la subzona UC1 (carrer d’amplada <7,50m) i en la subzona UC2 s’aplicarà l’AR i l’AM segons les figures núm. 9, 10 i 11.",
+     "t_article": "Edificabilitat"
+    },
+    {
+     "p": "Alçada reguladora (AR), alçada màxima (AM) i nombre de plantes",
+     "a": "Article 118",
+     "no": "UC1 (c>7,5m) · AR: 19,50 m · Nombre màxim de plantes: PB+6P · AM: 23,50 m · Nombre màxim de plantes: 7 plantes\nUC1 (c<7,5m) · AR: 13,30 m · Nombre màxim de plantes: PB+4P · AM: 17,30 m · Nombre màxim de plantes: 5 plantes\nUC2 · AR: 13,30 m · Nombre màxim de plantes: PB+4P · AM: 17,30 m · Nombre màxim de plantes: 5 plantes\nUC3 · AR: 19,50 m · Nombre màxim de plantes: PB+6P · AM: 23,50 m · Nombre màxim de plantes: 7 plantes",
+     "t_article": "Alçada reguladora (AR), alçada màxima (AM) i nombre de plantes"
+    },
+    {
+     "p": "Condicions de la parcel·la",
+     "a": "Article 119",
+     "no": "1. Front mínim de parcel·la. El front mínim de les parcel·les serà de 6,00 m. S’exceptuen les parcel·les amb edificació existent a les dues parcel·les colindants (a banda i banda) amb una alçada superior a PB.\n2. Ocupació de la parcel·la. Son d’aplicació les condicions generals del sistema d’ordenació per alineacions de carrer.\n3. Edificacions al pati d’illa. En ús residencial és permet ocupar la totalitat de la parcel·la en planta baixa, sempre que no es destini a habitatge i amb les limitacions que s’expressen en els articles que regulen l’alçada de les edificacions. En ús hoteler, aparcament, comercial i oficines es permet ocupar la totalitat de la parcel·la amb les limitacions que s’expressen en els articles que regulen l’alçada de les edificacions i la necessitat de ventilació de les peces",
+     "t_article": "Condicions de la parcel·la"
+    },
+    {
+     "p": "Separacions a límits",
+     "a": "Article 120",
+     "no": "UC1 (c>7,5m) · A vial d’accés interior: --- · Altres límits: --- · Entre edificis a la mateixa parcel·la: ---\nUC2 · --- · --- · ---\nUC3 · ---: 1,50 m · --- · ---\nEn la subzona UC3 existirà una separació mínima de 3,00 m del límit de parcel·la en aquells punts on llindi amb equipaments.",
+     "t_article": "Separacions a límits"
+    },
+    {
+     "p": "Paràmetres estètics i compositius",
+     "a": "Article 121",
+     "no": "1. Les cobertes o llosats dels edificis hauran de ser de llosa i ferrades, però es permet ocupat fins un 40% (inclòs el cap de casa o àtic quan sigui el cas) amb coberta plana, repartida entre un 30% a nivell del cap de casa o àtic i un 10% en el llosat.\n2. Pel que fa als paraments exteriors, es permeten els materials naturals i els acabats amb colors de la gamma dels terrossos, prohibint-se expressament els colors llampants.",
+     "t_article": "Paràmetres estètics i compositius"
+    },
+    {
+     "p": "Condicions d’ús",
+     "a": "Article 122",
+     "no": "Usos autoritzats: Habitatge, residencial, hoteler, comercial, industrial compatible, magatzems, oficines, sanitari, soci–sanitari, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu, aparcament, tallers de reparació de vehicles i estació de servei (excepte que hi hagi una regulació sectorial que ho impedeixi).\nUsos autoritzats a les plantes soterrani: Aparcament, comercial, magatzems, esportiu i recreatiu.",
+     "t_article": "Condicions d’ús"
+    },
+    {
+     "p": "Cossos volats",
+     "a": "Article 123",
+     "no": "1. No es permeten cossos volats de cap tipus ocupant els patis d’illa ni els de parcel·la. S’exceptuen, en el cas de patis d’illa, els ràfecs de coberta, que poden sobresortir una distància màxima de 100 cm. des del pla que assenyala la profunditat edificable.\n2. La longitud màxima de vol dels cossos volats ha de ser inferior a 1/10 de l’amplada del carrer i com a màxim de 1,50 metres de longitud; així mateix, els cossos volats s’han de separar 1 m. del límit exterior de les voreres i de la mitgera. L’alçada mínima dels cossos volats sobre la rasant en qualsevol punt és de 3,50 metres.\n3. En la zona UC3 no es permetran els cossos volats sobre la via pública en aquells casos en que es vulguin realitzar sobre les noves alineacions previstes en el present Pla d’ordenació.",
+     "t_article": "Cossos volats"
+    },
+    {
+     "p": "Tanques",
+     "a": "Article 124",
+     "no": "L’alçada de les tanques de separació a espai públic o a d’altres parcel·les serà com a màxim de 2,00 m. La part opaca serà obligatòriament revestida en pedra. Les xarxes o altres elements verticals d’instal·lacions esportives (tenis o altres), hauran de separar-se del límit del solar a una distància igual a la seva alçada màxima.",
+     "t_article": "Tanques"
+    }
+   ]
+  },
+  "UA": {
+   "n": "Zona urbana aïllada",
+   "t": "zona",
+   "a": "Article 125",
+   "f": "Correspon a les àrees del sòl urbà que s’han consolidat a través de processos de parcel·lació i edificació aïllada, en alguns casos de caràcter unifamiliar, encara que en d’altres casos també és pròpia d’algunes implantacions de caràcter dens i amb zones consolidades per activitats d’emmagatzematge i similars, per les quals es proposa la seva continuïtat.",
+   "valors": [
+    {
+     "p": "Definició",
+     "a": "Article 125",
+     "no": "Correspon a les àrees del sòl urbà que s’han consolidat a través de processos de parcel·lació i edificació aïllada, en alguns casos de caràcter unifamiliar, encara que en d’altres casos també és pròpia d’algunes implantacions de caràcter dens i amb zones consolidades per activitats d’emmagatzematge i similars, per les quals es proposa la seva continuïtat.",
+     "t_article": "Definició"
+    },
+    {
+     "p": "Subzones",
+     "a": "Article 126",
+     "no": "S’estableixen les següents subzones: a. Zona Urbana Aïllada Intensitat 1 (Clau UA1) b. Zona Urbana Aïllada Intensitat 2 (Clau UA2)",
+     "t_article": "Subzones"
+    },
+    {
+     "p": "Sistema d’ordenació",
+     "a": "Article 127",
+     "no": "Aquesta zona es desenvoluparà pel sistema d’ordenació per edificació aïllada segons parcel·lació.",
+     "t_article": "Sistema d’ordenació"
+    },
+    {
+     "p": "Edificabilitat",
+     "a": "Article 128",
+     "no": "Zona Urbana Aïllada Intensitat 1 (Clau UA1) · Edificabilitat màxima de parcel·la: 0,8 m2st/m2s\nZona Urbana Intensitat 1 (clau UA1) cota > 1.600 m · Edificabilitat màxima de parcel·la: 900,00 m2\nZona Urbana Aïllada Intensitat 2 (Clau UA2) · Edificabilitat màxima de parcel·la: 2,5 m2st/m2s",
+     "t_article": "Edificabilitat"
+    },
+    {
+     "p": "Alçada màxima i nombre de plantes",
+     "a": "Article 129",
+     "no": "a. Subzona regulada per alçada màxima (AM).\nUrbana aïllada Intensitat 1 (Clau UA1) · Alçada màxima (AM): 11,00 m · Nombre màxim de plantes: 3 plantes\nUrbana aïllada Intensitat 1 (Clau UA1) per sobre de la cota de terreny 1.600,00 m · Alçada màxima (AM): 8,00 m · Nombre màxim de plantes: 2 plantes\nb. Subzona regulada per alçada reguladora (AR)\nSubzona Edificació Aïllada Intensitat 2 (Clau UA2) · Usos: Habitatge, hoteler, residencial, oficines · AR: 19,50 m · Nombre màxim de plantes: PB+6P · AM: 23,50 m · Nombre màxim de plantes: 7 plantes\nUsos: Altres usos admesos · AR: --- · Nombre màxim de plantes: --- · AM: 13,00 m · Nombre màxim de plantes: ---\nL’AM s’aplicarà en la subzona UA1 segons les figures núm. 13a, 13b, 14a, 14b, 15a, 15b i 16 mentre que en la subzona UA2 s’aplicarà les figures núm. 17a, 17b, 18a, 18b, 19a i 19b.\nEn usos comercials, magatzems o industrials, excepcionalment i de forma justificada per la tipología de l’edificació, un cop exhaurida l’AM s’auroritzarà elevar 3,00 l’edificació sempre que s’executi una reculada de 3,00 m.\nEl punt d’aplicació de l’AM es prendrà sempre perpendicularment al terreny.",
+     "t_article": "Alçada màxima i nombre de plantes"
+    },
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 130",
+     "no": "a. Subzona UA1\nUnihabitatge, restauració, allotjament rural, agrícola, ramader · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: 3.000,00 m2\nPlurihabitatge · Cota terreny <1.200 m: 2.000,00 m2 · Cota terreny <1.400 m: 3.000,00 m2 · Cota terreny <1.600 m: --- · Cota terreny >1.600 m: ---\nHoteler, aparthotel o similar · Cota terreny <1.200 m: 2.000,00 m2 · Cota terreny <1.400 m: 3.000,00 m2 · Cota terreny <1.600 m: --- · Cota terreny >1.600 m: ---\nAltres usos (*) · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: ---\n(*) Degut a l’altimetria de les unitats d’actuació, els usos autoritzats en les fitxes de les mateixes s’ajustaran sempre a les indicades en aquest quadre, que preval sobre la descripció de la fitxa.\nb. Subzona UA2:\nUnihabitatge, restauració, allotjament rural · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2\nPlurihabitatge · Cota terreny <1.200 m: 2.000,00 m2 · Cota terreny <1.400 m: 3.000,00 m2\nHoteler, aparthotel o similar · Cota terreny <1.200 m: 2.000,00 m2 · Cota terreny <1.400 m: 3.000,00 m2\nAltres usos (*) · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2\nEn ambdós casos, aquelles parcel·les que no formant part de cap urbanització legalment aprovada, tinguin una superfície inferior a la esmentada, es consideraran edificables, sempre que es justifiqui de manera fefaent l’adquisició de la finca en data anterior al dia 30 de desembre de 1992.",
+     "t_article": "Parcel·la mínima"
+    },
+    {
+     "p": "Densitat màxima",
+     "a": "Article 131",
+     "no": "a) Subzona UA1:\nUnihabitatge · Densitat màxima: 1 unitat / parcel·la\nPlurihabitatge, aparthotel o similar · Densitat màxima: 1 unitat cada 200 m2 o 300 m2 de parcel·la si es troba per sota de 1.200 m, 1.400 m. alçada altimètrica\nAltres usos (*) · Densitat màxima: No s’estableix\n(*) Degut a l’altimetria de les unitats d’actuació, els usos autoritzats en les fitxes de les mateixes s’ajustaran sempre a les indicades en aquest quadre, que preval sobre la descripció de la fitxa.\nb) Subzona UA2:\nUnihabitatge · Densitat màxima: 1 unitat / parcel·la\nAltres (*) · Densitat màxima: No s’estableix",
+     "t_article": "Densitat màxima"
+    },
+    {
+     "p": "Dimensió màxima en planta de les edificacions",
+     "a": "Article 132",
+     "no": "a. Subzona UA1:\nUnihabitatge · Dimensió màxima: ---\nPlurihabitatge, hoteler, aparthotel o similar · Dimensió màxima: 30 x 16 m.\nAltres usos admesos · Dimensió màxima: 30. x 16 m.\nb. Subzona UA2:\nUnihabitatge · Dimensió màxima: ---\nPlurihabitatge, hoteler, aparthotel o similar · Dimensió màxima: 40 (façana a vial) x 25 m\nAltres usos admesos · Dimensió màxima: 100 m longitud màxima de façana",
+     "t_article": "Dimensió màxima en planta de les edificacions"
+    },
+    {
+     "p": "Condicions d’ús",
+     "a": "Article 133",
+     "no": "1. A la subzona UA1: Usos autoritzats: Habitatge, residencial, hoteler, comercial, industrial compatible, magatzems, sanitari, soci–sanitari, social, educatiu, cultural, religiós, restauració, recreatiu i esportiu.\nUsos autoritzats a les plantes soterrani: Aparcament, comercial, magatzems, esportiu i recreatiu.\n2. A la subzona UA2: Usos autoritzats: Habitatge, residencial, hoteler, comercial, oficines, industrial urbana, magatzems, tallers de reparació de vehicles, sanitari, soci–sanitari, social, educatiu, cultural, religió, restauració, recreatiu, esportiu, aparcament, esportiu–recreatiu i estació de servei (excepte que hi hagi una regulació sectorial que ho impedeixi). Les naus industrials, ateses les característiques tipològiques i funcionals de les seves construccions, no estaran sotmeses a les limitacions referents a materials de coberta i façanes. En particular s’autoritzen les cobertes lleugeres metàl·liques seguint els que disposa l’article 175. En tots els casos, caldrà garantir la seva adequació estètica a l’entorn.\nUsos autoritzats a les plantes soterrani: Aparcament, comercial, magatzem, esportiu i recreatiu.",
+     "t_article": "Condicions d’ús"
+    },
+    {
+     "p": "Separacions a límits",
+     "a": "Article 134",
+     "no": "Subzona urbana aïllada Intensitat 1 (Clau UA1) · Usos: Tots els usos admesos · A vial d’accés: --- · Altres límits: 3,00 m · Entre edificis a la mateixa parcel·la: 6,00 m\nSubzona Urbana Aïllada Intensitat 2 (Clau UA2) · Usos: Habitatge · A vial d’accés: 3,00 m · Altres límits: 3,00 m · Entre edificis a la mateixa parcel·la: 6,00 m\nUsos: Altres usos admesos · A vial d’accés: 3,00 m · Altres límits: 3,00 m · Entre edificis a la mateixa parcel·la: 6,00 m\nSubzona Urbana Aïllada Intensitat 3 (Clau UA3) · Usos: Tots els usos admesos · A vial d’accés: --- · Altres límits: 3,00 m · Entre edificis a la mateixa parcel·la: 6,00 m",
+     "t_article": "Separacions a límits"
+    },
+    {
+     "p": "Ocupació de la parcel·la",
+     "a": "Article 135",
+     "no": "a. Subzona UA1\nUnihabitatge, restauració, allotjament rural, agrícola, ramader · Cota terreny <1.200 m: 33 % · Cota terreny <1.400 m: 33 % · Cota terreny <1.600 m: 33 % · Cota terreny >1.600 m: 450,00 m2\nPlurihabitatge · Cota terreny <1.200 m: 33 % · Cota terreny <1.400 m: 33 % · Cota terreny <1.600 m: --- · Cota terreny >1.600 m: ---\nHoteler, aparthotel o similar · Cota terreny <1.200 m: 33 % · Cota terreny <1.400 m: 33 %\nAltres usos (*) · Cota terreny <1.200 m: 33 % · Cota terreny <1.400 m: 33 % · Cota terreny <1.600 m: 33 % · Cota terreny >1.600 m: ---\nLa resta de l’article (subzona UA2) no canvia: Subzona Urbana Aïllada Intensitat 2 (Clau UA2) · Ocupació residencial: 50% · Ocupació altres usos: 70% · Ocupació en plantes soterrani: 100%.",
+     "t_article": "Ocupació de la parcel·la"
+    },
+    {
+     "p": "Construccions auxiliars",
+     "a": "Article 136",
+     "no": "No es permeten construccions auxiliars als espais de separació de límits. Les construccions auxiliars per damunt de les plataformes d’anivellació computen als efectes d’edificabilitat i d’ocupació.",
+     "t_article": "Construccions auxiliars"
+    },
+    {
+     "p": "Paràmetres estètics i compositius",
+     "a": "Article 137",
+     "no": "1. A la subzona UA1: a. Les cobertes seran de llosa i ferrades amb dos o més vessants de pendent mínim del 30% i sempre cap a l’exterior (façanes). Es permet la coberta plana en un màxim del 10% del llosat. b. Pel que fa als paraments exteriors, es permeten els materials naturals i els acabats amb colors de la gamma dels terrosos, prohibint-se expressament els colors llampants.\n2. A la subzona UA2: a. Les cobertes o llosat dels edificis hauran de ser de llosa i ferrades, però es permet ocupar fins un 40% (inclòs el cap de casa o àtic quan sigui el cas) amb coberta plana repartida entre un 30% a nivell del cap de casa o àtic i un 10% en el llosat. b. Pel que fa als paraments exteriors, es permeten els materials naturals i els acabats amb colors de la gamma dels terrosos, prohibint-se expressament els colors llampants.",
+     "t_article": "Paràmetres estètics i compositius"
+    },
+    {
+     "p": "Adaptació topogràfica del terreny",
+     "a": "Article 138",
+     "no": "En el cas que es realitzi l’anivellació del sòl en terrasses, aquestes es disposaran de tal manera que la cota de cadascuna compleixi les següents condicions:\n1. En el cas de modificacions de terreny per edificar, els murs situats dins dels límits de la parcel·la han de tenir en compte els criteris de regulació següents:\na. El conjunt de murs no poden superar l’alçada de 11,00 metres. A partir d’aquest punt es podran realitzar talussos fins a arribar al 150% de l’alçada màxima (presa des del punt d’aplicació de la mateixa) en la part posterior de l’edifici i a una distància mínima de 3,00 m d’aquest. És obligatori l’esgotament dels murs de modificació del terreny fins a una alçada de 11,00 m abans de realitzar els talussos en la part posterior de l’edificació entesa com la darrera modificació del terreny. b. El primer mur frontal, cara amunt, emprat en la modificació del terreny, situat a partir de la rasant del vial o del terreny natural, no podrà excedir de 4 m d’alçada sobre la cota del vial o 3,50 m sobre el terreny. La resta de murs emprats en la modificació del terreny, no poden excedir 3,00 m d’alçada sobre la cota natural del terreny modificat en què se situïn. c. La distància mínima entre murs emprats en la modificació del terreny ha de ser de 3,00 m, o l’alçada del mur situat en la cota inferior, si aquest mur és d’una alçada inferior a 3,00 m. El pendent del terreny entre murs verticals no pot excedir el 5%, mesurats des del coronament del mur situat a cota inferior. d. La distància mínima entre l’últim mur emprat en la modificació del terreny i les edificacions situades per sobre de la modificació del terreny ha de ser com a mínim de 3,00 m. e. No es pot utilitzar terres o pedres contaminades per als reomplerts. f. Els murs emprats en la modificació del terreny i els murs emprats en el sosteniment d’excavacions han d’estar aplacats totalment amb pedra del país, podent-se revestir amb altres materials, amb criteris d’integració al paisatge, sempre que siguin parts no visible des de l’espai públic. El primer mur en proximitat a la via pública haurà d’ésser amb pedra natural no tractada. g. Els talussos resultants a les parts posteriors i laterals de l’excavació han integrar- se paisatgísticament en l’entorn i, si escau, amb tècniques de restauració ambiental. h. En la franja de separació mínima entre murs en la modificació del terreny, no es permetrà cap tipus d’edificació auxiliar, com ara escales, baixadors, coberts, etc. i. No es podran realitzar nous murs de modificació del terreny, com a continuació de murs existents. Els nous murs hauran d’estar a una distància mínima de 3,00 m del mur existent. En cas d’enderroc del mur existent es seguirà l’establert en el punt b. j. És obligatori la realització dels murs de modificació del terreny (d’acord amb els punts anteriors) en els laterals de l’edificació. k. Les modificacions de terreny per accessos i/o rampes hauran d’estar dins dels mateixos criteris que els punts anteriors. l. En la subzona UA1 l’AR i l’AM s’aplicarà des de la feixa on es trobi d’accés a l’edifici més baix o del terreny natural o modificat. m. En la subzona UA2 l’AR i l’AM s’aplicarà des de la cota de vial o terreny natural o modificat.\n2. En el cas de modificacions de terreny per a ús agrícola o de pastura, els paraments verticals de contenció han de tenir en compte els criteris de regulació següents: a. En cas d’aterrassament mitjançant murs, l’alçada vista de cada mur ha de ser de 2,00 metres com a màxim",
+     "t_article": "Adaptació topogràfica del terreny"
+    },
+    {
+     "p": "Cossos volats",
+     "a": "Article 139",
+     "no": "S’entén per cos volat tota edificació sortint del plans de façana sense recolzament vertical fins al sòl. 1. Qualsevol tipus de cos volat no computarà com a superfície d’ocupació però si com a sostre edificable.\n2. No es permeten cossos volats en aquells plans de façana que coincideixin amb límits d’edificació o límits de regulació, a excepció dels ràfecs de coberta que podran sobresortir un màxim de 1,00 m.",
+     "t_article": "Cossos volats"
+    },
+    {
+     "p": "Tanques",
+     "a": "Article 140",
+     "no": "L’alçada de les tanques de separació a espai públic o a d’altres parcel·les serà com a màxim de 2,00 m. La part opaca serà obligatòriament construïda en pedra. Les xarxes o altres elements verticals d’instal·lacions esportives (tenis o altres), hauran de separar-se del límit del solar a una distància igual a la seva alçada màxima.",
+     "t_article": "Tanques"
+    }
+   ]
+  },
+  "OA": {
+   "n": "Zona d'ordenació anterior",
+   "t": "zona",
+   "a": "Article 141",
+   "f": "Correspon a les àrees del sòl urbà que formen part de l’àmbit d’una urbanització aprovada o tenen un projecte executat o una llicència de permís d’obra concedida amb anterioritat a la present revisió Pla d’ordenació i urbanisme parroquial.",
+   "valors": [
+    {
+     "p": "Definició",
+     "a": "Article 141",
+     "no": "Correspon a les àrees del sòl urbà que formen part de l’àmbit d’una urbanització aprovada o tenen un projecte executat o una llicència de permís d’obra concedida amb anterioritat a la present revisió Pla d’ordenació i urbanisme parroquial.",
+     "t_article": "Definició"
+    },
+    {
+     "p": "Subzones",
+     "a": "Article 142",
+     "no": "S’estableixen les següents subzones: a. Zona d’Ordenació Anterior 1 (OA1) b. Zona d’Ordenació Anterior 2 (OA2).",
+     "t_article": "Subzones"
+    },
+    {
+     "p": "Zona d’Ordenació Anterior 1 (Clau OA1)",
+     "a": "Article 143",
+     "no": "Correspon aquesta subzona a sòls que pertanyen a l’àmbit d’urbanitzacions aprovades amb anterioritat al present Pla d’ordenació i urbanisme parroquial i que disposen d’un règim urbanístic especial definit pel Reglament urbanístic.\nPer a aquests sòls regiran les condicions establertes al projecte d’urbanització corresponent pel que fa als següents paràmetres: Parcel·la mínima, edificabilitat, separació a límits i usos de l’edificació. Subsidiàriament s’aplicaran els paràmetres de la zona UA1. Per a la resta de paràmetres serà d’aplicació el règim general establert a la present Normativa.",
+     "t_article": "Zona d’Ordenació Anterior 1 (Clau OA1)"
+    },
+    {
+     "p": "Zona d’Ordenació Anterior 2 (Clau OA2)",
+     "a": "Article 144",
+     "no": "Correspon aquesta subzona a determinats sòls no inclosos a un àmbit d’una urbanització aprovada i que tenen una llicència de permís d’obra concedida amb anterioritat a la present modificació de les normes del Pla d’ordenació i urbanisme parroquial i dintre dels terminis d’execució establerts legalment.",
+     "t_article": "Zona d’Ordenació Anterior 2 (Clau OA2)"
+    }
+   ]
+  },
+  "EA": {
+   "n": "Edificació aïllada segons parcel·lació (sòl urbanitzable)",
+   "t": "zona",
+   "a": "Article 51",
+   "f": "En el sistema d’ordenació per edificació aïllada segons parcel·lació, els edificis se separen del carrer en uns casos, i dels altres límits de la parcel·la en tots els casos, de forma que per damunt de la rasant del terreny tot el seu perímetre estaria constituït per façanes. S’aplicarà a les subzones EA1, EA2, EA3, CE2, CE2.2, A1 i UA2.",
+   "valors": [
+    {
+     "p": "Definició",
+     "a": "Article 51",
+     "no": "En el sistema d’ordenació per edificació aïllada segons parcel·lació, els edificis se separen del carrer en uns casos, i dels altres límits de la parcel·la en tots els casos, de forma que per damunt de la rasant del terreny tot el seu perímetre estaria constituït per façanes. S’aplicarà a les subzones EA1, EA2, EA3, CE2, CE2.2, A1 i UA2.",
+     "t_article": "Definició"
+    },
+    {
+     "p": "Subzones",
+     "a": "Article 52",
+     "no": "S’estableixen les següents subzones: a. Subzona Edificació Aïllada Intensitat 1 (Clau EA1). b. Subzona Edificació Aïllada Intensitat 2 (Clau EA2). c. Subzona Edificació Aïllada Intensitat 3 (Clau EA3). d. Subzona Conservació de l’Estructura Urbana Intensitat 2 (Clau CE2). e. Subzona Conservació de l’Estructura Urbana Intensitat 2.2 (Clau CE2.2). f. Subzona Urbana Aïllada Intensitat 1 (Clau UA1). g. Subzona Urbana Aïllada Intensitat 2 (Clau UA2).",
+     "t_article": "Subzones"
+    },
+    {
+     "p": "Índex d’edificabilitat neta",
+     "a": "Article 53",
+     "no": "1. L’índex d’edificabilitat neta de la parcel·la en metres quadrats de sostre/metres quadrats de sòl, multiplicat per la superfície neta de la parcel·la, dóna la quantitat màxima de sostre construïble en la parcel·la. El present Pla d’ordenació i urbanisme parroquial no estableix l’índex d’edificabilitat neta de parcel·la per a cadascuna de les zones en sòl urbà consolidat, que quedarà establert a partir dels paràmetres de cada zona. Els plans parcials o especials hauran de respectar l’edificabilitat resultant podent, però, disminuir-la.\n2. Per a la comptabilització del sostre construït a la parcel·la es tindrà en compte el corresponent a les plantes sobre la rasant del terreny i el de les plantes semisoterrani, d’acord amb els criteris establerts pel Reglament de construcció.\nSubzona Edificació Aïllada Intensitat 1 (Clau EA1) · Edificabilitat màxima de parcel·la: Segons càlcul corresponent\nSubzona Edificació Aïllada Intensitat 3 (Clau EA3) · Segons càlcul corresponent\nZona Conservació de Estructura Urbana Intensitat 2 (Clau CE2) · Edificabilitat màxima de parcel·la: 0,8 m2st/m2s\nZona Conservació de Estructura Urbana Intensitat 2.2 (Clau CE2.2) · Edificabilitat màxima de parcel·la: 0,8 m2st/m2s\nZona Urbana Aïllada Intensitat 1 (Clau UA1) · Edificabilitat màxima de parcel·la: 0,8 m2st/m2s\nZona Urbana Aïllada Intensitat 2 (Clau UA2) · Edificabilitat màxima de parcel·la: 2,5 m2st/m2s",
+     "t_article": "Índex d’edificabilitat neta"
+    },
+    {
+     "p": "Forma i grandària de la parcel·la",
+     "a": "Article 54",
+     "no": "a. Subzona EA1 i EA3:\nUnihabitatge · Cota terreny <1.200 m: 300,00 m2 · Cota terreny <1.400 m: 300,00 m2 · Cota terreny <1.600 m: 450,00 m2 · Cota terreny >1.600 m: 3.000,00 m2\nPlurihabitatge · Cota terreny <1.200 m: 1.000,00 m2 · Cota terreny <1.400 m: 2.000,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: ---\nhoteler, aparthotel o similar,. · Cota terreny <1.200 m: 1.000,00 m2 · Cota terreny <1.400 m: 2.000,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: 4.000,00 m2\nresidencial, socio- sanitari, educatiu, cultural, esportiu, religiós, restauració, allotjament rural Altres usos (*) · Cota terreny <1.200 m: 300,00 m2 · Cota terreny <1.400 m: 450,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: 4.000,00 m2\n(*) Degut a l’altimetria de les unitats d’actuació, els usos autoritzats en les fitxes de les mateixes s’ajustaran sempre a les indicades en aquest quadre, que preval sobre la descripció de la fitxa b. Subzona EA2:\nUnihabitatge · Cota terreny <1.200 m: 300,00 m2 · Cota terreny <1.400 m: 300,00 m2 · Cota terreny <1.600 m: 450,00 m2 · Cota terreny >1.600 m: 3.000,00 m2\nPlurihabitatge, hoteler, aparthotel o similar,. · Cota terreny <1.200 m: 1.000,00 m2 · Cota terreny <1.400 m: 2.000,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: ---\nAltres usos · Cota terreny <1.200 m: 300,00 m2 · Cota terreny <1.400 m: 450,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: ---\nc. Subzona CE2:\nUnihabitatge · Cota terreny <1.200 m: 300,00 m2 · Cota terreny <1.400 m: 300,00 m2 · Cota terreny <1.600 m: 450,00 m2 · Cota terreny >1.600 m: 3.000,00 m2\nPlurihabitatge, hoteler, aparthotel o similar · Cota terreny <1.200 m: 1.000,00 m2 · Cota terreny <1.400 m: 2.000,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: ---\nAltres usos · Cota terreny <1.200 m: 300,00 m2 · Cota terreny <1.400 m: 450,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: ---\nd. Subzona CE2.2:\nHoteler · Cota terreny <1.200 m: 1.000,00 m2 · Cota terreny <1.400 m: 2.000,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: ---\ne. Subzona UA1\nUnihabitatge · Cota terreny <1.200 m: 300,00 m2 · Cota terreny <1.400 m: 300,00 m2 · Cota terreny <1.600 m: 450,00 m2 · Cota terreny >1.600 m: 3.000,00 m2\nPlurihabitatge · Cota terreny <1.200 m: 1.000,00 m2 · Cota terreny <1.400 m: 2.000,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: ---\nhoteler, aparthotel o similar. · Cota terreny <1.200 m: 1.000,00 m2 · Cota terreny <1.400 m: 2.000,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: 4.000,00 m2\nresidencial, socio- sanitari, educatiu, cultural, esportiu, religiós, restauració, allotjament rural Altres usos (*)\n300,00 m2 450,00 m2 3.000,00 m2 4.000,00 m2\n(*) Degut a l’altimetria de les unitats d’actuació, els usos autoritzats en les fitxes de les mateixes s’ajustaran sempre a les indicades en aquest quadre, que preval sobre la descripció de la fitxa.\ne. Subzona UA2:\nUnihabitatge · Cota terreny <1.200 m: 300 m2 · Cota terreny <1.400 m: 300,00 m2 · Cota terreny <1.600 m: 450,00 m2 · Cota terreny >1.600 m: 3.000,00 m2\nPlurihabitatge, hoteler, aparthotel o similar · Cota terreny <1.200 m: 1.000 m2 · Cota terreny <1.400 m: 2.000,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: ---\nAltres usos · Cota terreny <1.200 m: 300 m2 · Cota terreny <1.400 m: 450,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.",
+     "t_article": "Forma i grandària de la parcel·la"
+    },
+    {
+     "p": "Separacions",
+     "a": "Article 55",
+     "no": "1. A la regulació de les zones es defineixen les distàncies mínimes que han de mantenir les edificacions respecte dels límits de parcel·la, excepte pel que fa al límit amb el vial, que únicament estarà limitat per la distància mínima a l’eix de vial, que s’estableix en 5,00 metres. Aquestes distàncies solament podran ser transgredides pels ràfecs de cobertes que no excedeixin de 1,00 metre.\n2. Els plans parcials o especials que desenvolupin el sòl urbanitzable o el sòl urbà no consolidat establiran aquestes distàncies mínimes, que no seran en cap cas inferiors a 3,00 m. en el cas dels límits laterals o posteriors. També hauran de regular les condicions per a construir habitatges aparellats (amb mitgera comú). Finalment, poden definir zones en què l’edificació s’hagi de construir alineada al carrer, si bé mantenint les distàncies als altres límits de la parcel·la. En aquest cas, en la determinació de l’alçada màxima i del nombre màxim de plantes i de les condicions de la planta baixa s’aplicaran els criteris establerts per al sistema d’alineacions de carrer.\nSubzona · Usos · A vial d’accés · Altres límits · Entre edificis a la mateixa parcel·la\nSubzona Edificació Aïllada Intensitat 2 (Clau EA2) · Tots els usos admesos: Habitatge · ---: 3,00 m · 3,00 m · 6,00 m\nTots els usos admesos: Altres usos admesos · ---: 3,00 m · 3,00 m · 6,00 m\nSubzona Edificació aïllada Intensitat 3 (Clau EA3 ) · Tots els usos admesos · --- · 3,00 m · 6,00 m\nCE2 · A vial d’accés: --- · Altres límits: 3.00 m · Entre edificis a la mateixa parcel·la: 6,00 m\nCE2.2 · A vial d’accés: --- · Altres límits: 3.00 m · Entre edificis a la mateixa parcel·la: 3.00 m\nSubzona urbana aïllada Intensitat 1 (Clau UA1) · Usos: Tots els usos admesos · A vial d’accés: --- · Altres límits: 3,00 m · Entre edificis a la mateixa parcel·la: 6,00 m\nSubzona Urbana Aïllada Intensitat 2 (Clau UA2) · Usos: Habitatge · A vial d’accés: 3,00 m · Altres límits: 3,00 m · Entre edificis a la mateixa parcel·la: 6,00 m\nUsos: Altres usos admesos · A vial d’accés: 3,00 m · Altres límits: 3,00 m · Entre edificis a la mateixa parcel·la: 6,00 m",
+     "t_article": "Separacions"
+    },
+    {
+     "p": "Ocupació i edificabilitat de la parcel·la",
+     "a": "Article 56",
+     "no": "Els plans parcials o especials que desenvolupin el sòl urbanitzable o el sòl urbà no consolidat establiran les condicions d’ocupació de les parcel·les, especificant l’ocupació sobre rasant, en soterrani i l’ocupació per edificacions auxiliars com piscines, pistes esportives, rampes i altres elements que impedeixin la plantació d’arbrat. En el sòl urbà aquests paràmetres es regulen específicament per a cada zona. En qualsevol cas s’haurà de verificar que, com a mínim, un 30% de la superfície de la parcel·la estigui destinada a aparcament, plantació d’arbrat i/o jardineria.",
+     "t_article": "Ocupació i edificabilitat de la parcel·la"
+    },
+    {
+     "p": "Edificacions auxiliars",
+     "a": "Article 57",
+     "no": "1. Les edificacions auxiliars, és a dir, edificacions destinades a usos complementaris i auxiliars als de l’edificació principal, tal com garatges exempt, dipòsits de material de jardineria, piscines cobertes o anàlegs, vestuaris, quadres, safareigs, rebosts, hivernacles i altres anàlegs, s’ajustaran a l’establert en la regulació de cada zona, i en el seu cas, a allò disposat al present Pla d’ordenació i urbanisme parroquial o al pla parcial o especial quant a sostre edificable, ocupació en planta, alçada màxima i separacions mínimes als límits de parcel·la. Les piscines descobertes que no sobresurtin de les plataformes d’anivellació autoritzades en la present Normativa, tindran que respectar els límits de parcel·la.\n2. Les barraques agrícoles es regulen en els articles corresponents a les construccions provisionals en el sòl urbanitzable.\n3. Els establiments agrícoles i ramaders tindran unes dimensions màximes que en planta no podran superar els 25 x 50 metres.",
+     "t_article": "Edificacions auxiliars"
+    },
+    {
+     "p": "Alçada reguladora (AR), alçada màxima (AM) i nombre de plantes",
+     "a": "Article 58",
+     "no": "L’AR i l’AM són les mesures verticals, en qualsevol punt del pla exterior de les façanes, que fixa les alçades límits de l’edifici des de la cota del paviment de la planta baixa. L’AR fixa el pla horitzontal des d’on arranquen els plans de 45º on es situarà el cap de casa amb una sola planta o tipus dúplex que constitueixen gàlibs de la coberta i que no passaran de l’alçada màxima.\nPer damunt de l’AR es permet la coberta de l’edifici on es situarà el cap de casa amb una sola planta, o tipus dúplex (sempre que es compleixi les condicions d’habitabilitat establertes pel Reglament de construcció) i no superi els plans de 45º comentats. Per damunt de l’AR es permet les baranes de protecció, d’alçada màxima de 1,10 metres, en el cas de coberta plana; els elements de separació entre terrats en cobertes planes d’alçada màxima 1,80 metres, o per a sectorització d’incendis en tots els casos; els remats ornamentals de façana, d’un metre màxim d’alçada; els badalots d’ascensor i els elements de producció d’energia renovable i/o assimilada.\nCap element, menys la línea de vida i els fumerals de les xemeneies i les plaques de producció d’energia, superarà l’alçada màxima, que és la cota més elevada de l’edifici. Les xemeneies s’allunyaran de les façanes públiques.\nEn els casos en que, per raó del pendent del terreny, l’edificació es desenvolupi esglaonadament, els volums d’edificació se subjectaran a l’AR i l’AM que correspongui per raó de cadascuna de dites parts i l’edificabilitat total no superarà la que resultaria d’edificar en terreny horitzontal. 2. L’AR, l’AM i en nombre de plantes es regularan segons els següents quadres:\na. Subzona regulada per alçada màxima (AM).\nSubzona Alçada màxima (AM)\nNombre màxim de plantes\nSubzona edificació aïllada Intensitat 1 (Clau EA1) per sobre de la cota de terreny 1.600,00 m · 11,00 m: 8,00 m · 3 plantes: 2 plantes\nSubzona edificació aïllada Intensitat (Clau EA3) · 11,00 m: 13,00 m · 3 plantes: 4 plantes\nSubzona Conservació de l’Estructura Urbana Intensitat 2 (Clau CE2) · Alçada màxima (AM): 11,00 m. · Nombre màxim de plantes: 3 plantes\nSubzona Conservació de l’Estructura Urbana Intensitat 2.2 (Clau CE2.2) · Alçada màxima (AM): 14,50 m. · Nombre màxim de plantes: 4 plantes\nSubzona Urbana aïllada Intensitat 1 (Clau UA1) · Alçada màxima (AM): 11,00 m · Nombre màxim de plantes: 3 plantes\nSubzona Urbana aïllada Intensitat 1 (Clau UA1) per sobre de la cota de terreny 1.600,00 m · Alçada màxima (AM): 8,00 m · Nombre màxim de plantes: 2 plantes\nb. Subzona regulada per alçada reguladora (AR)\nSubzona Edificació Aïllada Intensitat 2 (Clau EA2) · Usos: Habitatge, hoteler, residencial, oficines · AR: 19,50 m · Nombre màxim de plantes: PB+6P · AM: 23,50 m · Nombre màxim de plantes: 7 plantes\nUsos: Altres usos admesos · AR: --- · Nombre màxim de plantes: --- · AM: 13,00 m · Nombre màxim de plantes: ---\n38\nSubzona Urbana Aïllada Intensitat 2 (Clau UA2) · Usos: Habitatge, hoteler, residencial, oficines · AR: 19,50 m · Nombre màxim de plantes: PB+6P · AM: 23,50 m · Nombre màxim de plantes: 7 plantes\nUsos: Altres usos admesos · AR: --- · Nombre màxim de plantes: --- · AM: 13,00 m · Nombre màxim de plantes: ---\nL’AM s’aplicarà en la subzona EA1 i EA3 segons les figures núm. 13a, 13b, 14a, 14b, 15a, 15b i 16, mentre que en la subzona EA2 s’aplicarà les figures núm. 17a, 17b, 18a, 18b, 19a i 19b.\n3. El punt de referència de l’AR i l’AM es prendrà sempre perpendicularment al terreny.",
+     "t_article": "Alçada reguladora (AR), alçada màxima (AM) i nombre de plantes"
+    },
+    {
+     "p": "Adaptació topogràfica del terreny",
+     "a": "Article 59",
+     "no": "1. En el cas que es realitzi l’anivellació del sòl en terrasses, aquestes es disposaran de tal manera que la cota de cadascuna compleixi les següents condicions:\n- En el cas de modificacions de terreny per edificar, els murs situats dins dels límits de la parcel·la han de tenir en compte els criteris de regulació següents:\na. La part interior del terreny es modificarà a través de feixes. El conjunt d’aquestes no poden superar l’alçada de 11,00 metres. A partir d’aquest punt es podran realitzar talussos fins a arribar al 150% de l’alçada reguladora (presa des del punt d’aplicació de la mateixa) en la part posterior de l’edifici i a una distància mínima de 3,00 m. d’aquest. És obligatori l’esgotament dels murs de modificació del terreny fins a una alçada de 11,00 m abans de realitzar els talussos en la part posterior de l’edificació entesa com la darrera modificació del terreny. b. El primer mur frontal, cara amunt, emprat en la modificació del terreny, situat a partir de la rasant del vial o del terreny natural, no podrà excedir de 4,00 metres d’alçada sobre la cota del vial quan hi hagi qualsevol tipus d’accés a l’habitatge o 3,50 m. sobre el terreny o vial sense accés a l’habitatge. La resta de murs emprats en la modificació del terreny, no poden excedir 3,00 metres d’alçada sobre la cota natural del terreny modificat en què es situïn. c. La distància mínima entre murs emprats en la modificació del terreny ha de ser de 3,00 metres, o l’alçada del mur situat en la cota inferior, si aquest mur és d’una alçada inferior a 3,00 m. El pendent del terreny entre murs verticals no pot excedir el 5%, mesurats des del coronament del mur situat a cota inferior. d. La distància mínima entre l’últim mur emprat en la modificació del terreny d’aplicació de l’alçada reguladora o màxima i les edificacions situades per sobre de la modificació del terreny ha de ser com a mínim de 3,00 m. e. No es pot utilitzar terres o pedres contaminades per als reomplerts.\nf. Els murs emprats en la modificació del terreny i els murs emprats en el sosteniment d’excavacions han d’estar aplacats totalment amb pedra del país, podent-se revestir amb altres materials, amb criteris d’integració al paisatge, sempre que siguin parts no visible des de l’espai públic. El primer mur en proximitat a la via pública haurà d’ésser revestits amb pedra natural no tractada. g. Els talussos resultants a les parts posteriors i laterals de l’excavació han d’estar integrats paisatgísticament en l’entorn amb tècniques de restauració ambiental, si s’escau. h. En la franja de separació mínima entre murs en la modificació del terreny, no es permetrà cap tipus d’edificació auxiliar, com ara escales, baixadors, coberts, etc. i. No es podran realitzar nous murs de modificació del terreny, com a continuació de murs existents. Els nous murs hauran d’estar a una distància mínima de 3,00 m del mur existent. En cas d’enderroc del mur existent, el primer de la nova modificació del terreny no podrà excedir els 3,50 m d’alçada des del terreny natural. j. És obligatori la realització dels murs de modificació del terreny (d’acord amb els punts anteriors) en els laterals de l’edificació. k. Les modificacions de terreny per accessos i/o rampes hauran d’estar dins dels mateixos criteris que els punts anteriors. l. En les subzones EA1, UA1, CE2 i EA3 l’AR i l’AM s’aplicarà des de la cota de vial o terreny natural o modificat. m. En les subzones EA1, EA2, UA1, UA2, CE2, CE2.2 i EA3 l’AR i l’AM es pendrà des de l’a",
+     "t_article": "Adaptació topogràfica del terreny"
+    },
+    {
+     "p": "Cossos volats",
+     "a": "Article 60",
+     "no": "S’entén per cos volat tota edificació sortint del plans de façana sense recolzament vertical fins al sòl.\n1. Es consideren cossos volats tancats els miradors, tribunes i altres similars que sobresurten dels plans de façana amb els seus contorns volats tancats amb tancaments rígids i fixes. La seva superfície computarà com a superfície de sostre edificable i com a ocupació.\n2. Es consideren cossos volats semitancats els que tenen algun dels costats que sobresurten de la línea de façana tancat. La seva superfície computarà com a superfície de sostre edificable i com a ocupació.\n3. Es consideren cossos volats oberts les terrasses o balcons formats per plataformes volades des dels plans de façana i que no tenen cap dels contorns volats tancats amb tancaments rígids o fixes. La seva superfície no computarà com a superfície de sostre edificable, però si a efectes d’ocupació.\n4. No es permeten cossos volats en aquells plans de façana que coincideixin amb límits d’edificació, a excepció dels que es permetin sobre els vials i els ràfecs de coberta que podran sobresortir un màxim de 1,00 m.",
+     "t_article": "Cossos volats"
+    },
+    {
+     "p": "Patis interiors",
+     "a": "Article 61",
+     "no": "1. En el cas que en els edificis regulats pel sistema d’edificació aïllada segons parcel·lació s’hagin de preveure patis interiors de llums o de ventilació, les dimensions mínimes d’aquestes s’han de regir pels mateixos criteris que en el sistema d’alineacions de carrer establerts a l’article 44 d’aquesta Normativa.\n2. La superfície de patis interiors no computa com a sostre edificable. La superfície de patis interiors compta com a ocupació de parcel·la.",
+     "t_article": "Patis interiors"
+    },
+    {
+     "p": "Tanques",
+     "a": "Article 62",
+     "no": "Els plans parcials i especials hauran de preveure la regulació de les característiques que les tanques han de complir pel que fa a alçades, materials i demés condicions.\nEn cap cas, les tanques de separació de parcel·les o jardins de vivendes unifamiliars o plurifamiliars tindran una alçada igual o superior a 2,00 metres. La part de tanca opaca, haurà d’ésser obligatòriament revestida amb pedra. Les xarxes o altres elements verticals d’instal·lacions esportives (tenis o altres), hauran de separar-se del límit del solar a una distancia igual a la seva alçada màxima.",
+     "t_article": "Tanques"
+    },
+    {
+     "p": "Dimensió màxima en planta de les edificacions",
+     "a": "Article 63",
+     "no": "a. Subzona EA1:\nUnihabitatge · Dimensió màxima: ---\nPlurihabitatge, hoteler, aparthotel o similar · Dimensió màxima: 30 x 16 m.\nAltres usos admesos · Dimensió màxima: 30 x 16 m.\nb. Subzona EA2:\nUnihabitatge · Dimensió màxima: ---\nPlurihabitatge, hoteler, aparthotel o similar · Dimensió màxima: 40 (façana a vial) x 25 m\nAltres usos admesos · Dimensió màxima: 100 longitud màxima de façana\nc. Subzona EA3:\nUnihabitatge · Dimensió màxima: ---\nPlurihabitatge, hoteler, aparthotel o similar · Dimensió màxima: ---\nAltres usos admesos · Dimensió màxima: ---\nd. Subzona CE2:\nUnihabitatge · Dimensió màxima: ---\nPlurihabitatge, hoteler, aparthotel o similar · Dimensió màxima: 30 x 16 m\nAltres usos admesos · Dimensió màxima: 30 x 16 m\ne. Subzona CE2.2:\nUsos Dimensió màxima en planta baixa\nHoteler\n60 x 16 m\nS’entén per planta baixa, aquella que es troba directament per sobre de la rasant del vial d’accés peatonal i/o rodat o del terreny natural no modificat.\nHoteler · Dimensió màxima altres plantes: 30 x 16 m\nf. Subzona UA1:\nUnihabitatge · Dimensió màxima: ---\nPlurihabitatge, hoteler, aparthotel o similar · Dimensió màxima: 30 x 16 m.\nAltres usos admesos · Dimensió màxima: 30 x 16 m.\nf. Subzona UA2:\nUnihabitatge · Dimensió màxima: ---\nPlurihabitatge, hoteler, aparthotel o similar · Dimensió màxima: 40m (façana a vial) x 25 m\nAltres usos admesos · Dimensió màxima: 100 m longitud màxima de façana",
+     "t_article": "Dimensió màxima en planta de les edificacions"
+    },
+    {
+     "p": "Ocupació de la parcel·la",
+     "a": "Article 64",
+     "no": "Subzona Edificació Aïllada Intensitat 1 (Clau EA1) · Ocupació residencial: 33% · Ocupació altres usos: 33% · Ocupació en plantes soterrani: 100%\nSubzona Edificació Aïllada Intensitat 2 (Clau EA2) · Ocupació residencial: 50% · Ocupació altres usos: 70% · Ocupació en plantes soterrani: 100%\nSubzona Edificació Aïllada Intensitat 3 (Clau EA3) · 33% · 33% · 100%\nCE2 · Ocupació en plantes exteriors: 33% · Ocupació en plantes soterrani: 100%\nCE2.2 · Ocupació en plantes exteriors: 33% · Ocupació en plantes soterrani: 100%\nSubzona Urbana Aïllada Intensitat 1 (Clau UA1) · Ocupació residencial: 33% · Ocupació altres usos: 33% · Ocupació en plantes soterrani: 100%\nSubzona Urbana Aïllada Intensitat 2 (Clau UA2) · Ocupació residencial: 50% · Ocupació altres usos: 70% · Ocupació en plantes soterrani: 100%",
+     "t_article": "Ocupació de la parcel·la"
+    },
+    {
+     "p": "Densitat màxima",
+     "a": "Article 65",
+     "no": "a. Subzona EA1, EA3, CE2 i UA1:\nUnihabitatge · Densitat màxima: 1 habitatge / parcel·la\nPlurihabitatge, aparthotel o similar · Densitat màxima: 1 apartament cada 100 m2, 200 m2, 300 m2 o 400 m2 de parcel·la si es troba per sota de 1.200 m, 1.400 m, 1.600 m o per sobre de 1.600 m d’alçada altimètrica.\nb. Subzona EA2 i UA2:\nUnihabitatge · Densitat màxima: 1 habitatge / parcel·la\nAltres usos · Densitat màxima: No s’estableix\nc. Subzona CE2.2:\nHoteler · Densitat màxima: No s’estableix",
+     "t_article": "Densitat màxima"
+    },
+    {
+     "p": "Paràmetres estètics i compositius",
+     "a": "Article 66",
+     "no": "1. A la subzona EA1, EA3 i UA1: a. Les cobertes seran de llosa, ferrades amb dos o més vessants de pendent mínim del 30% i sempre cap a l’exterior (façanes). Es permet la coberta plana en un màxim del 10% del llosat. b. Pel que fa als paraments exteriors, es permeten els materials naturals i els acabats amb colors de la gamma dels terrosos, prohibint-se expressament els colors llampants.\n2. A la subzona CE2 i CE2.2: a. Tant les façanes com les parets que per qualsevol condicionant puguin quedar vistes s’hauran de tractar amb pedra natural no tractada en un 75% com a mínim i la resta amb arrebossats i pintats i fusta. Els murs emprats en la modificació del terreny i els murs emprats en el sosteniment d’excavacions han d’estar aplacats totalment amb pedra del país, podent-se revestir amb altres materials, amb criteris d’integració al paisatge, sempre que siguin parts no visible des de l’espai públic. El primer mur, en proximitat a la via pública, haurà d’ésser amb pedra natural no tractada. b. Les façanes s’hauran de composar conjuntament amb les edificacions colindants, per la qual cosa els projectes hauran de contenir la documentació gràfica corresponent.\nc. Les cobertes seran de llosa i ferrades, amb dos o més vessants de pendent mínim del 30% i sempre cap a l’exterior (façanes). Es permet la coberta plana en un màxima del 10% del llosat.\n3. A la subzona EA2 i UA2: a. Les cobertes o llosat dels edificis hauran de ser de llosa i ferrades, però es permet ocupar fins un 40% (inclòs el cap de casa o àtic quan sigui el cas) amb coberta plana repartida entre un 30% a nivell del cap de casa o àtic i un 10% en el llosat. b. Pel que fa als paraments exteriors, es permeten els materials naturals i els acabats amb colors de la gamma dels terrosos, prohibint-se expressament els colors llampants.",
+     "t_article": "Paràmetres estètics i compositius"
+    }
+   ]
+  },
+  "C": {
+   "n": "Sistema de comunicació i zones de protecció",
+   "t": "sistema",
+   "a": "Article 79",
+   "f": "Són els sòls destinats al traçat de la xarxa viària i exclusivament dedicats a l’ús de vialitat i aparcament, amb l’objectiu de mantenir nivells suficients de mobilitat i accessibilitat entre els diversos sectors i àrees del territori ordenat.",
+   "valors": [
+    {
+     "p": "Definició",
+     "a": "Article 79",
+     "no": "Són els sòls destinats al traçat de la xarxa viària i exclusivament dedicats a l’ús de vialitat i aparcament, amb l’objectiu de mantenir nivells suficients de mobilitat i accessibilitat entre els diversos sectors i àrees del territori ordenat.",
+     "t_article": "Definició"
+    },
+    {
+     "p": "Tipus de vies",
+     "a": "Article 80",
+     "no": "Tots els vials de nova planta i transformacions d’accessos existents (pistes forestals, camins comunals, etc...) en vials tindran una amplada mínima de 10 metres amb 7 metres de calçada i 1,5 metres de voravia. Per la resta de vials es seguiran les alineacions marcades per POUP i pel Reglament d’urbanització.",
+     "t_article": "Tipus de vies"
+    },
+    {
+     "p": "Règim de les vies públiques i el seu entorn",
+     "a": "Article 81",
+     "no": "1. Els terrenys destinats a sistema viari i les seves franges de protecció no són edificables ni amb caràcter provisional.\n2. Les determinacions del Pla d’ordenació i urbanisme parroquial, pel que fa a la xarxa viària es podran completar mitjançant la redacció dels plans parcials o especials, segons correspongui, i s’ajustaran mitjançant ordinacions de detall d’alineacions i rasants en el sòl urbà.\n3. Les distàncies de protecció dels camins rurals, comunals o veïnals o callisses, seran aquelles que estableix el Reglament d’urbanització i la demés legislació sectorial vigent en la matèria. A manca de norma més restrictiva, tot edifici o nova tanca de solar (límit de parcel.la) haurà de quedar situada a una distància de 1,50 metres de la vora dels camins rurals, comunals o veïnals, callisses i similars.",
+     "t_article": "Règim de les vies públiques i el seu entorn"
+    },
+    {
+     "p": "Reserva mínima per a vialitat i aparcament",
+     "a": "Article 82",
+     "no": "Els plans parcials o especials que desenvolupin el Pla d’ordenació i urbanisme parroquial hauran de comptabilitzar sòl destinat a vialitat i aparcament, incloent-hi els vials existents, en una superfície mínima del 20% del total de l’àmbit de la unitat d’actuació.",
+     "t_article": "Reserva mínima per a vialitat i aparcament"
+    },
+    {
+     "p": "Àrees suplementàries de protecció d’encreuaments",
+     "a": "Article 83",
+     "no": "1. El radi mínim del traçat de la vorada (radi exterior de voravia) en les cruïlles de carrers de nova planta amb carrer existent d’amplada igual o superior a 7,50 m. ha de ser de 10,00 m.\nEn els encreuaments entre vies de la xarxa viària d’amplada actual de menys de 7,50 m., el radi de la circumferència serà de 5 metres com a mínim. Així mateix, es pot permetre l’ús del radi de 5 metres en les cruïlles en què la topografia ho faci necessari (figura 4). No obstant això, el terreny dins del radi de 10,00 m. teòric queda afectat com a “non edificandi” i de titularitat pública (no compensable ni indemnitzable), sempre que no existeixin edificacions preexistents que el planejament parroquial no consideri necessari expropiar/modificar/afectar/enderrocar; en aquest cas preval el criteri propi de l’instrument de planejament quant al disseny i les afectacions de terreny que passa a titularitat pública (del vial) segons el cas particular de què es tracti.\nEn el cas que el planejament parroquial i el seu pla de mobilitat considerin una cruïlla amb sentits de circulació definits i no reversibles es pot tractar específicament cada cantonada per tal de no preveure radis de gir en llocs on no hi hagin de girar vehicles, sempre que l’accesibilitat dels vehicles dels cossos de seguretat tinguin accés garantit en cas d’emergència des d’un altre vial, (bombers, policia, ambulància, etc.)\n2. Allò disposat al punt anterior s’entén sense perjudici de la major reserva de sòl que pugui derivar-se de les determinacions gràfiques establertes en aquest Pla d’Ordenació i Urbanisme Parroquial, o de les determinacions dels plans parcials o especials que el desenvolupin.",
+     "t_article": "Àrees suplementàries de protecció d’encreuaments"
+    }
+   ]
+  },
+  "E": {
+   "n": "Sistema d'equipaments comunitaris",
+   "t": "sistema",
+   "a": "Article 84",
+   "f": "Són els sòls destinats a usos públics o col·lectius al servei directe dels ciutadans, tant si són públics com privats. El sòl previst per a nous equipaments, excepte els adscrits per a ampliacions dels equipaments privats existents, serà de titularitat pública, si bé la gestió pot atribuir-se al sector privat. Mitjançant la modificació del POUP, el Comú podrà modificar l’ús inicialment previst per a un equipament comunitari, en virtut d’allò que disposen els articles de la LGOTU. En la modalitat de cessió en matèria, els particulars hauran de cedir, obligatòriament i de forma gratuïta, al Comú, el 10% de la superfície del sector objecte de l’actuació urbanística un cop descomptats els vials, que es destinarà a aparcaments, equipaments col·lectius, habitatges de protecció pública i serveis públics quan estigui determinat el POUP. En cas contrari, els terrenys cedits al Comú s’integraran d",
+   "valors": [
+    {
+     "p": "Definició",
+     "a": "Article 84",
+     "no": "Són els sòls destinats a usos públics o col·lectius al servei directe dels ciutadans, tant si són públics com privats.\nEl sòl previst per a nous equipaments, excepte els adscrits per a ampliacions dels equipaments privats existents, serà de titularitat pública, si bé la gestió pot atribuir-se al sector privat.\nMitjançant la modificació del POUP, el Comú podrà modificar l’ús inicialment previst per a un equipament comunitari, en virtut d’allò que disposen els articles de la LGOTU. En la modalitat de cessió en matèria, els particulars hauran de cedir, obligatòriament i de forma gratuïta, al Comú, el 10% de la superfície del sector objecte de l’actuació urbanística un cop descomptats els vials, que es destinarà a aparcaments, equipaments col·lectius, habitatges de protecció pública i serveis públics quan estigui determinat el POUP. En cas contrari, els terrenys cedits al Comú s’integraran dins dels béns patrimonials de la corporació Clau BP.",
+     "t_article": "Definició"
+    },
+    {
+     "p": "Tipus d’equipaments comunitaris",
+     "a": "Article 85",
+     "no": "S’estableixen els següents tipus d’equipaments comunitaris: a. Sanitari-assistencial: centres sanitari-assistencials i geriàtrics, de interès públic, social o comunitari així com cementiris. b. Docent: centres docents i els seus annexos esportius. c. Socio-cultural i religiós: temples, centres religiosos o culturals, sales de reunions d’interès públic, social o comunitari, així com els seus annexos esportius. d. Esportiu i recreatiu: centres esportius, d’esbarjo o expansió, balnearis i banys, i els seus annexos de serveis. e. Abastament i subministres: escorxadors, mercats i centres d’abastament.\nf. Cívic-administratius i de seguretat: centres o edificis al servei de l’administració pública, de seguretat i altres d’interès públic.",
+     "t_article": "Tipus d’equipaments comunitaris"
+    },
+    {
+     "p": "Equipaments existents amb anterioritat al Pla d’Ordenació i Urbanisme Parroquial",
+     "a": "Article 86",
+     "no": "Els equipaments qualificats com a tal i ja existents o que estan en execució, queden afectats al mateix tipus d’equipament existent o previst. Per al canvi de tipus d’equipament serà necessària la modificació del POUP.",
+     "t_article": "Equipaments existents amb anterioritat al Pla d’Ordenació i Urbanisme Parroquial"
+    },
+    {
+     "p": "Condicions de l’edificació",
+     "a": "Article 87",
+     "no": "1. Les edificacions s’ajustaran a les necessitats funcionals dels diferents equipaments, al paisatge, al respecte a les condicions ambientals i a la integració en el sector en el qual siguin ubicats.\n2. Les edificacions respectaran en qualsevol cas els paràmetres d’edificabilitat màxima, separacions a límits i alçada màxima que siguin d’aplicació segons la qualificació urbanística de l’entorn si el POUP no especifica uns paràmetres específics i diferents per l’equipament.",
+     "t_article": "Condicions de l’edificació"
+    },
+    {
+     "p": "Condicions dels terrenys de cessió amb destí a equipaments",
+     "a": "Article 88",
+     "no": "1. Els terrenys que els plans parcials o especials destinin al compliment de les obligacions de cessió de sòl per equipaments establertes pel Pla d’ordenació i urbanisme parroquial, hauran de verificar les següents condicions mínimes: - Superfície mínima de cada unitat de zona: La superfície de la parcel·la mínima segons cota altimètrica. - Diàmetre mínim inscrit: 15 m. - Pendent màxima en qualsevol secció del terreny: Com a màxim la mitja de la unitat d’actuació. - Nivell de concentració: com a mínim del 60% de la superfície a cedir. En el cas d’unitats d’actuació en el sòl urbà no consolidat, s’hauria de complir les següents condicions mínimes: - Superfície mínima de cada unitat de zona: La superfície de la parcel·la mínima segons cota altimètrica. - Diàmetre mínim inscrit: 15 m. - Nivell de concentració: en una sola peça.\n2. Quan la superfície o característiques de la unitat d’actuació facin que el sòl de cessió no compleixi les condicions mínimes anteriorment establertes, caldrà executar la cessió en terrenys en una unitat d’actuació distinta o la cessió de béns immobles altres que terrenys situats en la mateixa unitat d’actuació o en una altra unitat d’actuació distinta, sempre que tinguin un valor equivalent al de terreny objecte de cessió obligatòria, en sòl urbà no consolidat i en sòl urbanitzable.\nEn tot cas, la possibilitat de cessió de la totalitat dels terrenys en una unitat d’actuació distinta o la cessió de béns immobles altres que terrenys situats en la mateixa unitat d’actuació o en una altra unitat d’actuació distinta, sempre que tinguin un valor equivalent al del terreny objecte de cessió obligatòria, en sòl urbà no consolidat i en sòl urbanitzable només serà admesa si és de interès comunal. En sòl urbà consolidat la cessió serà sempre econòmica, menys que sigui d’interès comunal la cessió en terrenys.\n3. Aquelles unitats d’actuació que es vulguin subdividir en sectors a l’empara del que disposen la LGOTU i el Reglament urbanístic, hauran de verificar, per tal que siguin subdivisibles, que cadascun dels sectors pot complir, a més, les condicions del punt primer del present article.",
+     "t_article": "Condicions dels terrenys de cessió amb destí a equipaments"
+    }
+   ]
+  },
+  "P": {
+   "n": "Sistema de parcs i zones verdes",
+   "t": "sistema",
+   "a": "Article 89",
+   "f": "Són els espais lliures destinats a parcs i zones verdes de caràcter públic, existents o previstos en qualsevol classe de sòl. La cessió obligatòria i gratuïta del 10% serà preferentment per a parcs i jardins (clau P) en aquelles unitats d’actuació que limiten amb nuclis urbans densament edificats. Mitjançant la modificació del POUP, el Comú podrà modificar l’ús inicialment previst per a parcs i zones verdes, en virtut d’allò que disposen els articles de la LGOTU. En la modalitat de cessió dels sistemes, els particulars hauran de cedir, obligatòriament i de forma gratuïta, al Comú, el 10% de la superfície del sector objecte de l’actuació urbanística un cop descomptats els vials, que es destinarà a aparcaments, equipaments col·lectius, habitatges de protecció pública i serveis públics quan estigui determinat en el POUP. En cas contrari, els terrenys cedits al Comú s’integraran dins dels bé",
+   "valors": [
+    {
+     "p": "Definició",
+     "a": "Article 89",
+     "no": "Són els espais lliures destinats a parcs i zones verdes de caràcter públic, existents o previstos en qualsevol classe de sòl.\nLa cessió obligatòria i gratuïta del 10% serà preferentment per a parcs i jardins (clau P) en aquelles unitats d’actuació que limiten amb nuclis urbans densament edificats.\nMitjançant la modificació del POUP, el Comú podrà modificar l’ús inicialment previst per a parcs i zones verdes, en virtut d’allò que disposen els articles de la LGOTU. En la modalitat de cessió dels sistemes, els particulars hauran de cedir, obligatòriament i de forma gratuïta, al Comú, el 10% de la superfície del sector objecte de l’actuació urbanística un cop descomptats els vials, que es destinarà a aparcaments, equipaments col·lectius, habitatges de protecció pública i serveis públics quan estigui determinat en el POUP. En cas contrari, els terrenys cedits al Comú s’integraran dins dels béns patrimonials de la corporació Clau BP.",
+     "t_article": "Definició"
+    },
+    {
+     "p": "Titularitat i usos",
+     "a": "Article 90",
+     "no": "1. El destí a parcs i zones verdes implica titularitat i domini públic del sòl, que s’obtindrà pels medis previstos en l’ordenament general i, específicament, en l’urbanístic.\n2. Només s’admeten els usos públics. 3. Aquestes àrees disposaran d’enjardinament, arbrat i elements accessoris com jocs infantils i mobiliari urbà. Quan, per la seva extensió, tinguessin la consideració de parc, s’admetran edificacions que ocupin menys del 5% de la superfície total del parc i amb una alçada màxima de 7,00 metres, d’ús i domini públics i amb destí exclusiu a usos culturals vinculats al parc.\n4. Les superfícies de sòl destinat a aparcaments i accessos rodats per a vehicles, necessaris per a la funcionalitat dels parcs i zones verdes, no superaran en cap cas un 10% de la superfície total d’aquests espais.",
+     "t_article": "Titularitat i usos"
+    },
+    {
+     "p": "Condicions dels terrenys de cessió amb destí a parcs i zones verdes",
+     "a": "Article 91",
+     "no": "1. Els terrenys que els plans parcials o especials destinin al compliment de les obligacions de cessió de sòl per a parcs i zones verdes establertes pel Pla d’ordenació i urbanisme parroquial, hauran de verificar les següents condicions mínimes:\n- Superfície mínima de cada unitat de zona: La superfície de la parcel·la mínima segons cota altimètrica. - Diàmetre mínim inscrit: 15,00 m. - Pendent màxima en qualsevol secció del terreny: com a màxim la mitja de la unitat d’actuació. - Nivell de concentració: com a mínim del 60% de la superfície a cedir.\nEn el cas d’unitats d’actuació en el sòl urbà no consolidat, les condicions mínimes seran les següents: - Superfície mínima de cada unitat de zona: La superfície de la parcel·la mínima segons cota altimètrica. - Diàmetre mínim inscrit: 15,00 m. - Nivell de concentració: en una sola peça.\n2. Quan la superfície o característiques de la unitat d’actuació facin que el sòl de cessió no compleixi les condicions mínimes anteriorment establertes, caldrà executar la cessió en terrenys en una unitat d’actuació distinta o la cessió de béns immobles altres que terrenys situats en la mateixa unitat d’actuació o en una altra unitat d’actuació distinta, sempre que tinguin un valor equivalent al de terreny objecte de cessió obligatòria, en sòl urbà no consolidat i en sòl urbanitzable. En sòl urbà consolidat la cessió serà sempre econòmic menys que sigui d’interès comunal la cessió en terrenys.\n3. Aquelles unitats d’actuació que es vulguin subdividir en sectors a l’empara del que disposen la LGOTU i el Reglament urbanístic, hauran de verificar, per tal que siguin subdivisible, que cadascun dels sectors pot complir les condicions del punt primer del present article.\n4. Serà obligatori restaurar els hàbitats naturals o seminaturals característic de la zona amb l’ús d’espècies autòctones de procedència pirinenca, així com el manteniment de la major superfície possible de sòl no impermeable.",
+     "t_article": "Condicions dels terrenys de cessió amb destí a parcs i zones verdes"
+    }
+   ]
+  },
+  "S": {
+   "n": "Sistema de serveis tècnics",
+   "t": "sistema",
+   "a": "Article 92",
+   "f": "1. El sistema de serveis tècnics comprèn els sòls afectats per a la localització de tota classe de serveis tècnics per a dotar al territori de la infraestructura necessària per a generar la seva activitat. 2. Es consideren com a serveis tècnics l’abastament d’aigua, l’evacuació i depuració d’aigües residuals, els abocadors de residus i plantes de transformació o eliminació, el subministrament d’electricitat i telefonia i les instal·lacions similars. En aquest sistema queden incloses les instal·lacions complementàries del servei. 3. L’EDAR sud, les xarxes de col·lectors, la deixalleria comunal i l’antic abocador de cendres de Juberri es considera com a part del sistema de serveis tècnics. Mitjançant la modificació del POUP, el Comú podrà modificar l’ús inicialment previst per a serveis tècnics, en virtut d’allò que disposen els articles de la LGOTU. En la modalitat de cessió dels sistemes",
+   "valors": [
+    {
+     "p": "Definició",
+     "a": "Article 92",
+     "no": "1. El sistema de serveis tècnics comprèn els sòls afectats per a la localització de tota classe de serveis tècnics per a dotar al territori de la infraestructura necessària per a generar la seva activitat.\n2. Es consideren com a serveis tècnics l’abastament d’aigua, l’evacuació i depuració d’aigües residuals, els abocadors de residus i plantes de transformació o eliminació, el subministrament d’electricitat i telefonia i les instal·lacions similars. En aquest sistema queden incloses les instal·lacions complementàries del servei.\n3. L’EDAR sud, les xarxes de col·lectors, la deixalleria comunal i l’antic abocador de cendres de Juberri es considera com a part del sistema de serveis tècnics.\nMitjançant la modificació del POUP, el Comú podrà modificar l’ús inicialment previst per a serveis tècnics, en virtut d’allò que disposen els articles de la LGOTU.\nEn la modalitat de cessió dels sistemes en matèria, els particulars hauran de cedir, obligatòriament i de forma gratuïta, al Comú, el 10% de la superfície del sector objecte de l’actuació urbanística un cop descomptats els vials, que es destinarà a aparcaments, equipaments col·lectius, habitatges de protecció pública i serveis públics quan estigui determinat el POUP. En cas contrari, els terrenys cedits al Comú s’integraran dins dels béns patrimonials de la corporació Clau BP.",
+     "t_article": "Definició"
+    },
+    {
+     "p": "Condicions d’ús",
+     "a": "Article 93",
+     "no": "En terrenys destinats a sistemes de serveis tècnics solament es permetran els usos propis o directament vinculats amb la instal·lació o servei de què es tracti. Pel que fa a l’ús d’habitatge, s’admetrà excepcionalment i únicament quan es tracti d’habitatge vinculat a la vigilància de la instal·lació.",
+     "t_article": "Condicions d’ús"
+    },
+    {
+     "p": "Condicions d’edificació",
+     "a": "Article 94",
+     "no": "La construcció en terrenys destinats a serveis tècnics s’ajustarà a la necessitat funcional de les diferents instal·lacions, respectant el paisatge i les condicions mediambientals i havent-se d’integrar en la unitat d’actuació on s’emplacin. Els espais lliures d’edificacions o instal·lacions que constitueixen l’entorn d’aquests serveis rebran el tractament de zona verda privada, però de titularitat pública.\nTant en els edificis públics com en els privats es potenciarà els elements d’eficàcia energètica i ambiental, d’aïllament acústic, espais per la recollida selectiva i l’ús d’energies renovables.",
+     "t_article": "Condicions d’edificació"
+    }
+   ]
+  },
+  "H": {
+   "n": "Sistema hidrològic",
+   "t": "sistema",
+   "a": "Article 95",
+   "f": "Són els sòls que corresponen als entorns immediats de les lleres de rius i torrents que, pel fet de trobar-se en un àmbit urbà, necessiten una protecció específica. Es consideren torrents, canals i barrancs els registrats com a tal tant pel Govern com pel la documentació comunal (delimitacions, cadastre històric, etc.). Es considera que forma part del sistema hidrològic la franja de protecció no construïble per la iniciativa privada de 5 metres d’amplada en cada un dels marges dels rius, a partir del límit extern de la llera definida pels límits oficials d’edificació en sòl urbà no consolidat i en sòl urbanitzable.",
+   "valors": [
+    {
+     "p": "Definició",
+     "a": "Article 95",
+     "no": "Són els sòls que corresponen als entorns immediats de les lleres de rius i torrents que, pel fet de trobar-se en un àmbit urbà, necessiten una protecció específica.\nEs consideren torrents, canals i barrancs els registrats com a tal tant pel Govern com pel la documentació comunal (delimitacions, cadastre històric, etc.).\nEs considera que forma part del sistema hidrològic la franja de protecció no construïble per la iniciativa privada de 5 metres d’amplada en cada un dels marges dels rius, a partir del límit extern de la llera definida pels límits oficials d’edificació en sòl urbà no consolidat i en sòl urbanitzable.",
+     "t_article": "Definició"
+    },
+    {
+     "p": "Règim del sistema hidrològic",
+     "a": "Article 96",
+     "no": "El règim del sistema hidrològic (Claus H i H/P), serà a tots els efectes el mateix que el de sistema de parcs i zones verdes (Clau P), regulat a la Secció quarta de les presents Normes Urbanístiques.",
+     "t_article": "Règim del sistema hidrològic"
+    }
+   ]
+  },
+  "TA": {
+   "n": "Traçat aeri",
+   "t": "sistema",
+   "a": "Article 97",
+   "f": "Correspon a aquells espais aeris en els quals discorre una instal·lació destinada a sistema de comunicació, constituït una servitud sobre els terrenys sobrevolats.",
+   "valors": [
+    {
+     "p": "Definició",
+     "a": "Article 97",
+     "no": "Correspon a aquells espais aeris en els quals discorre una instal·lació destinada a sistema de comunicació, constituït una servitud sobre els terrenys sobrevolats.",
+     "t_article": "Definició"
+    }
+   ]
+  }
+ }
+}

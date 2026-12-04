@@ -14,6 +14,7 @@ import { generaOrdino } from './ordino/build.mjs';
 import { generaMassana } from './massana/build.mjs';
 import { generaAndorraLaVella } from './andorra-la-vella/build.mjs';
 import { generaEscaldes } from './escaldes/build.mjs';
+import { generaSantJulia } from './sant-julia/build.mjs';
 import { PARRS, TONS as TONS_LLISTA, navGlobal, NAV_CSS, BAR_CSS, mapaAndorra, MAPA_CSS, MAPA_JS, CONTACTE_HTML, CONTACTE_CSS, CONTACTE_JS } from './portada.mjs';
 
 const ARREL = new URL('..', import.meta.url).pathname;
@@ -116,6 +117,11 @@ const esc_ = await generaEscaldes({ ARREL, DIST, SITE, plantilla, encampData: da
   appFitxers: [join(PUB, 'app.js'), join(PUB, 'app.css'), ...['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'].map(f => join(MARCA, f))] });
 fets['Escaldes-Engordany'] = esc_;
 console.log(`  Escaldes-Engordany: ${esc_.unitats} unitats d'actuació, ${esc_.dibuixades} amb perímetre (sense cadastre)`);
+// 3d quinquies. Sant Julià de Lòria: el POUPSJL consolidat (text refós del 2021 i modificacions fins al 2025), sense cadastre
+const sjl = await generaSantJulia({ ARREL, DIST, SITE, plantilla, encampData: dades,
+  appFitxers: [join(PUB, 'app.js'), join(PUB, 'app.css'), ...['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'].map(f => join(MARCA, f))] });
+fets['Sant Julià de Lòria'] = sjl;
+console.log(`  Sant Julià de Lòria: ${sjl.unitats} unitats d'actuació (sense cadastre ni perímetres)`);
 console.log(`  Ordino: ${ord.unitats} unitats d'actuació, ${ord.dibuixades} amb perímetre`);
 const cad = n => fets[n] ? [`/${fets[n].id}/`, `Cadastre · ${fets[n].parcelles.toLocaleString('ca')} parcel·les`] : [];
 // 3e. el plànol d'Andorra de la portada (scripts/portada.mjs, dades de scripts/mapa-andorra.py)
@@ -124,7 +130,7 @@ const marcaNav = `<a class="gn-marca" href="/">${simbol.replace('class="logo-u"'
 const PARR = [
   ['Canillo', '/canillo/', `POUPC (text refós 2026) · ${can.unitats} unitats d'actuació`], ['Encamp', '/encamp/', `POUPE 2019 · ${nUA} unitats d'actuació`], ['Ordino', '/ordino/', `POUP 2025 · ${ord.unitats} unitats d'actuació`],
   ['La Massana', '/massana/', `POUP en tràmit (2a revisió) · ${mas.unitats} unitats d'actuació`], ['Andorra la Vella', '/andorra-la-vella/', `POUP · ${alv.unitats} unitats d'actuació`],
-  ['Escaldes-Engordany', '/escaldes/', `POUPEE · ${esc_.unitats} unitats d'actuació`], ['Sant Julià de Lòria']];
+  ['Escaldes-Engordany', '/escaldes/', `POUPEE · ${esc_.unitats} unitats d'actuació`], ['Sant Julià de Lòria', '/sant-julia/', `POUPSJL · ${sjl.unitats} unitats d'actuació`]];
 const PEU = `<footer>
   <p><strong>Web independent, feta a títol particular. No és una web oficial ni té cap valor administratiu: no substitueix
   cap certificat urbanístic ni cap consulta oficial. Pot contenir errors i no s'assumeix cap responsabilitat per l'ús que se'n faci.</strong></p>
@@ -227,7 +233,6 @@ footer .autor{margin-top:18px;line-height:0}
       <li><i style="background:${TONS_LLISTA.encamp}"></i>POUP i cadastre</li>
       <li><i style="background:${TONS_LLISTA.escaldes}"></i>POUP (sense cadastre)</li>
       <li><i style="background:${TONS_LLISTA.massana}"></i>Cadastre</li>
-      <li><i style="background:${TONS_LLISTA['sant-julia']}"></i>Properament</li>
     </ul>
   </div>
   <div class="and">${svgAndorra}<div class="and-tip"></div></div>
