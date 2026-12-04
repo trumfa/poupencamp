@@ -1,0 +1,528 @@
+{
+ "_nota": "Catàleg comunal del POUPSJL (document e del POUP del 2015, BOPA núm. 83) amb l'ampliació del 2025. Generat per scripts/sant-julia/cataleg.py (OCR). Els codis D-1 i D-2 són interns: el decret no en dona.",
+ "elements": [
+  {
+   "codi": "A-1",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Monument",
+   "denominacio": "Església de Sant Julià o Sant Germà de Lòria",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum.",
+   "fitxa": {
+    "adreca": "Av. Verge de Canòlich",
+    "lloc": "Sant Julià de Lòria",
+    "acces": "Fàcil",
+    "epoca": "Edat mitjana s. XI-XVII-XX",
+    "estil": "Romànic - barroc - arquitectura religiosa contemporània",
+    "pagina": 510
+   }
+  },
+  {
+   "codi": "A-2",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Monument",
+   "denominacio": "Església de Sant Esteve de Bixessarri",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum.",
+   "fitxa": {
+    "adreca": "Ctra General núm 6",
+    "lloc": "Bixessarri",
+    "epoca": "Segle XVII (any 1701)",
+    "estil": "Arquitectura religiosa d'època barroca",
+    "pagina": 511
+   }
+  },
+  {
+   "codi": "A-3",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Monument",
+   "denominacio": "Santuari de la Mare de Déu de Canòlich",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum.",
+   "fitxa": {
+    "adreca": "Ctra. Secundària",
+    "lloc": "Canòlich",
+    "acces": "Fàcil",
+    "epoca": "S. XVII-XX",
+    "estil": "Arquitectura religiosa d'època barroca",
+    "pagina": 512
+   }
+  },
+  {
+   "codi": "A-4",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Monument",
+   "denominacio": "Església de Sant Cerni de Nagol",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum.",
+   "fitxa": {
+    "adreca": "Ctra. Secundària núm. 120",
+    "lloc": "Nagol",
+    "acces": "Fàcil",
+    "epoca": "S. XI (acta de consagració any 1055)",
+    "estil": "Romànic",
+    "pagina": 513
+   }
+  },
+  {
+   "codi": "A-5",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Monument",
+   "denominacio": "Església de Sant Martí de Nagol",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum.",
+   "fitxa": {
+    "adreca": "Camí de Sant Martí de Nagol",
+    "lloc": "Nagol",
+    "acces": "Difícil. 20 min. a peu des de nagol",
+    "epoca": "S.XI",
+    "estil": "Romànic i neoromànic",
+    "pagina": 514
+   }
+  },
+  {
+   "codi": "A-6",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Monument",
+   "denominacio": "Església de Sant Miquel de Fontaneda",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum.",
+   "fitxa": {
+    "adreca": "Casc Urbà de Fontaneda",
+    "lloc": "Fontaneda",
+    "acces": "Fàcil",
+    "epoca": "S. XI, s.XII",
+    "estil": "Romànic",
+    "pagina": 515
+   }
+  },
+  {
+   "codi": "A-7",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Monument",
+   "denominacio": "Església de Sant Romà d'Auvinyà",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum.",
+   "fitxa": {
+    "lloc": "Auvinyà/ la Serra",
+    "acces": "Fàcil",
+    "epoca": "S. XVII",
+    "estil": "Arquitectura d'època barroca",
+    "pagina": 516
+   }
+  },
+  {
+   "codi": "A-8",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Monument",
+   "denominacio": "Església de Sant Pere d'Aixirivall",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "A-9",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Monument",
+   "denominacio": "Balma de la Margineda",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "A-10",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Paisatge",
+   "denominacio": "Vall del Madriu-Perafita-Claror",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "B-1",
+   "grup": "Béns amb entorn de prohibició",
+   "tipus": "Monument",
+   "denominacio": "Església de Sant Esteve del Mas d'Alins",
+   "proteccio": "Es manté l'entorn de prohibició de qualsevol edificació a la zona grafiada a la fitxa. Les edificacions afectades conserven el volum actual i qualsevol obra requereix informe previ favorable del Ministeri de Cultura; els solars afectats no poden tenir edificació nova.",
+   "fitxa": {
+    "adreca": "Ctra Secundària núm 142",
+    "lloc": "Mas d'Alins",
+    "acces": "Fàcil",
+    "epoca": "Primera meitat s XII",
+    "estil": "Arquitectura tradicional de muntanya",
+    "pagina": 520
+   }
+  },
+  {
+   "codi": "B-2",
+   "grup": "Béns amb entorn de prohibició",
+   "tipus": "Monument",
+   "denominacio": "Església de Sant Mateu del Pui d'Olivesa",
+   "proteccio": "Es manté l'entorn de prohibició de qualsevol edificació a la zona grafiada a la fitxa. Les edificacions afectades conserven el volum actual i qualsevol obra requereix informe previ favorable del Ministeri de Cultura; els solars afectats no poden tenir edificació nova.",
+   "fitxa": {
+    "adreca": "Ctra Secundària núm 140",
+    "lloc": "Pui d'Olivesa",
+    "acces": "Fàcil",
+    "epoca": "S.X",
+    "estil": "Arquitectura tradicional de muntanya",
+    "estat": "Mitjà",
+    "pagina": 521
+   }
+  },
+  {
+   "codi": "B-3",
+   "grup": "Béns amb entorn de prohibició",
+   "tipus": "Monument",
+   "denominacio": "Església de Sant Esteve de Juberri",
+   "proteccio": "Es manté l'entorn de prohibició de qualsevol edificació a la zona grafiada a la fitxa. Les edificacions afectades conserven el volum actual i qualsevol obra requereix informe previ favorable del Ministeri de Cultura; els solars afectats no poden tenir edificació nova.",
+   "fitxa": {
+    "adreca": "Ctra Secundària Núm.130",
+    "lloc": "Juberri",
+    "acces": "Fàcil",
+    "epoca": "S. XI s. XI",
+    "estil": "Romànic i arquitectura tradicional de muntanya",
+    "pagina": 522
+   }
+  },
+  {
+   "codi": "B-4",
+   "grup": "Béns amb entorn de prohibició",
+   "tipus": "Monument",
+   "denominacio": "Pont de Fontaneda",
+   "proteccio": "Es manté l'entorn de prohibició de qualsevol edificació a la zona grafiada a la fitxa. Les edificacions afectades conserven el volum actual i qualsevol obra requereix informe previ favorable del Ministeri de Cultura; els solars afectats no poden tenir edificació nova.",
+   "fitxa": {
+    "acces": "Fàcil",
+    "pagina": 523
+   }
+  },
+  {
+   "codi": "B-5",
+   "grup": "Béns amb entorn de prohibició",
+   "tipus": "Monument",
+   "denominacio": "Colomer de Roca Corba",
+   "proteccio": "Es manté l'entorn de prohibició de qualsevol edificació a la zona grafiada a la fitxa. Les edificacions afectades conserven el volum actual i qualsevol obra requereix informe previ favorable del Ministeri de Cultura; els solars afectats no poden tenir edificació nova."
+  },
+  {
+   "codi": "B-6",
+   "grup": "Béns amb entorn de prohibició",
+   "tipus": "Monument",
+   "denominacio": "Pont de la Margineda",
+   "proteccio": "Es manté l'entorn de prohibició de qualsevol edificació a la zona grafiada a la fitxa. Les edificacions afectades conserven el volum actual i qualsevol obra requereix informe previ favorable del Ministeri de Cultura; els solars afectats no poden tenir edificació nova."
+  },
+  {
+   "codi": "C-1",
+   "grup": "Béns amb entorn d'avís",
+   "tipus": "Edifici",
+   "denominacio": "Casa del Comú",
+   "proteccio": "Han de conservar l'aparença exterior, però es poden rehabilitar per dins. Els edificis del voltant s'han de compondre tenint en compte les façanes del bé, i els projectes de l'entorn necessiten un informe favorable del Ministeri de Cultura.",
+   "fitxa": {
+    "adreca": "Av. Verge de Canòlich, núm 46",
+    "lloc": "Sant Julià de Lòria",
+    "acces": "Fàcil",
+    "epoca": "S. XX (any 1927)",
+    "estil": "Arquitectura tradicional . de muntanya",
+    "pagina": 526
+   }
+  },
+  {
+   "codi": "C-2",
+   "grup": "Béns amb entorn d'avís",
+   "tipus": "Edifici",
+   "denominacio": "Escoles de Sant Julià de Lòria",
+   "proteccio": "Han de conservar l'aparença exterior, però es poden rehabilitar per dins. Els edificis del voltant s'han de compondre tenint en compte les façanes del bé, i els projectes de l'entorn necessiten un informe favorable del Ministeri de Cultura.",
+   "fitxa": {
+    "lloc": "Sant Julià de Lòria",
+    "epoca": "S. xx",
+    "pagina": 527
+   }
+  },
+  {
+   "codi": "C-3",
+   "grup": "Béns amb entorn d'avís",
+   "tipus": "Edifici",
+   "denominacio": "Casa Bonet",
+   "proteccio": "Han de conservar l'aparença exterior, però es poden rehabilitar per dins. Els edificis del voltant s'han de compondre tenint en compte les façanes del bé, i els projectes de l'entorn necessiten un informe favorable del Ministeri de Cultura.",
+   "fitxa": {
+    "adreca": "Av. Verge de Canòlich, núm. 80",
+    "acces": "Fàcil",
+    "epoca": "S. XX (any 1948)",
+    "pagina": 528
+   }
+  },
+  {
+   "codi": "C-4",
+   "grup": "Béns amb entorn d'avís",
+   "tipus": "Edifici",
+   "denominacio": "Casa Balletbó",
+   "proteccio": "Han de conservar l'aparença exterior, però es poden rehabilitar per dins. Els edificis del voltant s'han de compondre tenint en compte les façanes del bé, i els projectes de l'entorn necessiten un informe favorable del Ministeri de Cultura."
+  },
+  {
+   "codi": "C-5",
+   "grup": "Béns amb entorn d'avís",
+   "tipus": "Edifici",
+   "denominacio": "Casa Ivo",
+   "proteccio": "Han de conservar l'aparença exterior, però es poden rehabilitar per dins. Els edificis del voltant s'han de compondre tenint en compte les façanes del bé, i els projectes de l'entorn necessiten un informe favorable del Ministeri de Cultura.",
+   "fitxa": {
+    "acces": "Fàcil",
+    "pagina": 530
+   }
+  },
+  {
+   "codi": "C-6",
+   "grup": "Béns amb entorn d'avís",
+   "tipus": "Element urbà",
+   "denominacio": "Oratori de Canòlich",
+   "proteccio": "Han de conservar l'aparença exterior, però es poden rehabilitar per dins. Els edificis del voltant s'han de compondre tenint en compte les façanes del bé, i els projectes de l'entorn necessiten un informe favorable del Ministeri de Cultura.",
+   "fitxa": {
+    "adreca": "Ctra Secundària núm. 110",
+    "lloc": "Sant Julià de Lòria",
+    "acces": "Fàcil",
+    "epoca": "S. XIX - XX",
+    "estil": "Arquitectura tradicional de muntanya",
+    "pagina": 531
+   }
+  },
+  {
+   "codi": "C-7",
+   "grup": "Béns amb entorn d'avís",
+   "tipus": "Element urbà",
+   "denominacio": "Oratori del Pont d'Aixovall",
+   "proteccio": "Han de conservar l'aparença exterior, però es poden rehabilitar per dins. Els edificis del voltant s'han de compondre tenint en compte les façanes del bé, i els projectes de l'entorn necessiten un informe favorable del Ministeri de Cultura.",
+   "fitxa": {
+    "adreca": "Ctra. General",
+    "lloc": "Sant Julià de Lòria",
+    "acces": "Fàcil",
+    "epoca": "S.XX",
+    "estil": "Arquitectura tradicional de muntanya",
+    "pagina": 532
+   }
+  },
+  {
+   "codi": "C-8",
+   "grup": "Béns amb entorn d'avís",
+   "tipus": "Element urbà",
+   "denominacio": "Font dels Coms",
+   "proteccio": "Han de conservar l'aparença exterior, però es poden rehabilitar per dins. Els edificis del voltant s'han de compondre tenint en compte les façanes del bé, i els projectes de l'entorn necessiten un informe favorable del Ministeri de Cultura.",
+   "fitxa": {
+    "lloc": "Sant Julià de Lòria",
+    "acces": "Fàcil",
+    "epoca": "S. XIX (any 1866)",
+    "estil": "Arquitectura tradicional de muntanya",
+    "pagina": 533
+   }
+  },
+  {
+   "codi": "C-9",
+   "grup": "Béns amb entorn d'avís",
+   "tipus": "Element urbà",
+   "denominacio": "Oratori Sagrat Cor",
+   "proteccio": "Han de conservar l'aparença exterior, però es poden rehabilitar per dins. Els edificis del voltant s'han de compondre tenint en compte les façanes del bé, i els projectes de l'entorn necessiten un informe favorable del Ministeri de Cultura.",
+   "fitxa": {
+    "adreca": "Carretera General, núm 1",
+    "lloc": "Sant Julià de Lòria",
+    "epoca": "S. XX",
+    "pagina": 534
+   }
+  },
+  {
+   "codi": "ZA-1",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Juberri (Nucli de Juberri, església de Sant Esteve de Juberri i jaciments del Camp del Colomer, carrer Llinàs 28 i Feixa del Moro)",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-2",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Església de Sant Julià i Sant Germà (Sant Julià de Lòria)",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-3",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Nucli de Sant Julià de Lòria",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-4",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Nucli de Nagol",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-5",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Nucli de Certers",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-6",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Nucli de Llumeneres",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-7",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Església de Sant Cerni de Nagol",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-8",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Església de Sant Martí de Nagol",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-9",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Nucli de Bixessarri",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-10",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Església de Sant Esteve de Bixessarri",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-11",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Castell de la Moixella",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-12",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Nucli de la Moixella",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-13",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Castell del Roc de l'Àliga",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-14",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Balma de la Margineda",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-15",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Bòvila Riberola",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-16",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Balma de Fontaneda",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-17",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Ruines de l'església de Bixessarri",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-18",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Cova Fora de l'Hort",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-19",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Cova de la Margineda",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-20",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Església de Sant Miquel de Fontaneda",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-21",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Nucli de Fontaneda",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-22",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Església de Sant Miquel del Pui d'Olivesa",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-23",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Nucli del Pui d'Olivesa",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-24",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Església de Sant Pere d'Aixirivall",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "ZA-25",
+   "grup": "Béns d'interès cultural (Llei del patrimoni cultural)",
+   "tipus": "Zona arqueològica",
+   "denominacio": "Nucli d'Aixirivall",
+   "proteccio": "Entorn de protecció: mentre no es delimiti expressament, un radi de 20 m des del perímetre exterior del monument; mentre no es dictin els decrets de delimitació, no s'hi pot fer cap construcció nova ni cap ampliació de volum."
+  },
+  {
+   "codi": "D-1",
+   "grup": "Ampliació del catàleg (2025)",
+   "tipus": "Edifici industrial",
+   "denominacio": "Conjunt de l'antiga fàbrica de cal Rafeló i de la nova fàbrica de Tabacs Reig",
+   "proteccio": "Cal conservar-ne la volumetria i les façanes.",
+   "fitxa": {
+    "adreca": "Plaça del Comú i avinguda Verge de Canòlic, 38",
+    "epoca": "1909-1911 i 1957"
+   },
+   "historial": [
+    {
+     "per": "M2025A",
+     "data": "2025-07-02",
+     "tipus": "afegit",
+     "nota": "Afegit al catàleg per la modificació del 25-6-2025 (BOPA núm. 80): patrimoni de la indústria del tabac."
+    }
+   ]
+  },
+  {
+   "codi": "D-2",
+   "grup": "Ampliació del catàleg (2025)",
+   "tipus": "Edifici industrial",
+   "denominacio": "Fàbrica de tabacs de la Cooperativa Andorrana de Tabacs (CATSA)",
+   "proteccio": "Cal conservar-ne la volumetria i les façanes, i l'espai diàfan de la planta baixa de la nau.",
+   "fitxa": {
+    "adreca": "Avinguda Rocafort, 39",
+    "epoca": "1962"
+   },
+   "historial": [
+    {
+     "per": "M2025A",
+     "data": "2025-07-02",
+     "tipus": "afegit",
+     "nota": "Afegit al catàleg per la modificació del 25-6-2025 (BOPA núm. 80): patrimoni de la indústria del tabac."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "_nota": "Versió planera (feta a mà) de les claus del POUPSJL. «f»: què és la zona; «pl»: paràmetre → explicació. No substitueix el text literal de l'article.",
+ "f": {
+  "CE": "Els cascos antics (CE1) i els terrenys del seu voltant (CE2). Es vol conservar el tipus d'edificació i la trama del poble, amb creixement limitat. La CE2.2 és una part de la CE2 només per a hotels.",
+  "UC": "Els carrers de l'eixample de Sant Julià: edificis entre mitgeres, alineats al carrer, en fronts continus.",
+  "UA": "Barris d'edificis aïllats dins de la seva parcel·la: habitatges unifamiliars (UA1) o edificis més densos i naus (UA2).",
+  "OA": "Zones amb una urbanització, un projecte o una llicència aprovats abans del pla: es regeixen pel que es va aprovar llavors.",
+  "EA": "Les normes de l'edificació aïllada (edificis separats del carrer i dels veïns), que s'apliquen sobretot al sòl urbanitzable (EA1, EA2, EA3) i també a les zones CE2, CE2.2, UA1 i UA2.",
+  "C": "Carrers, carreteres i aparcaments públics, i les franges que els protegeixen.",
+  "E": "Sòl per a equipaments públics o col·lectius: escoles, centres sanitaris, esportius, culturals, administratius…",
+  "P": "Parcs, places i zones verdes públiques.",
+  "S": "Sòl per a serveis tècnics: aigua, depuració, residus, electricitat, telecomunicacions.",
+  "H": "Rius i torrents i la franja de protecció del costat (5 m a cada marge, com a mínim), on no es pot construir.",
+  "TA": "Espai per on passa una línia aèria (telefèric, línia elèctrica…): els terrenys de sota tenen una servitud."
+ },
+ "pl": {
+  "CE|Edificabilitat": "CE1: el que surti de les alçades i la fondària permeses (no hi ha coeficient). CE2 i CE2.2: 0,8 m² de sostre per cada m² de parcel·la neta.",
+  "CE|Alçada màxima (AM) i nombre de plantes": "CE1: fins a 13 m i 4 plantes. CE2: fins a 11 m i 3 plantes. CE2.2 (hotels): fins a 14,50 m i 4 plantes.",
+  "CE|Condicions de la parcel·la": "CE1: l'edifici ha d'anar adossat a un altre i alineat al carrer, amb una fondària màxima de 22 m i un front mínim de 6 m. CE2 (des del 2025): la parcel·la mínima depèn de l'ús i de l'altitud; per a una casa és de 450 m² per sota de 1.200 m, 600 m² fins a 1.400 m i 3.000 m² més amunt; per a pisos o hotels, 2.000 m² o 3.000 m², i per sobre de 1.400 m no se'n poden fer.",
+  "CE|Condicions d’ús": "Habitatge, hotel, comerç, oficines, petita indústria, magatzems, serveis, restauració, esport i aparcament. Als soterranis: aparcament, comerç, magatzem, esport i lleure. A la CE2.2 només hotel.",
+  "UC|Alçada reguladora (AR), alçada màxima (AM) i nombre de plantes": "UC1 en carrers de més de 7,5 m i UC3: planta baixa + 6 (19,50 m fins al ràfec, 23,50 m en total). UC1 en carrers estrets i UC2: planta baixa + 4 (13,30 m fins al ràfec, 17,30 m en total).",
+  "UC|Condicions de la parcel·la": "Front mínim de 6 m. En habitatge es pot ocupar tota la parcel·la a la planta baixa si no és habitatge; en hotel, comerç, oficines i aparcament, tota la parcel·la amb les limitacions d'alçada.",
+  "UC|Condicions d’ús": "Habitatge, hotel, comerç, oficines, petita indústria, magatzems, serveis, restauració, esport, aparcament, tallers i benzineres. Als soterranis: aparcament, comerç, magatzem, esport i lleure.",
+  "UA|Edificabilitat": "UA1: 0,8 m² de sostre per m² de parcel·la (per sobre de 1.600 m, com a màxim 900 m² de sostre). UA2: 2,5 m² de sostre per m² de parcel·la.",
+  "UA|Alçada màxima i nombre de plantes": "UA1: fins a 11 m i 3 plantes (per sobre de 1.600 m, 8 m i 2 plantes). UA2: habitatge, hotel i oficines fins a planta baixa + 6 (19,50 m al ràfec, 23,50 m en total); altres usos, 13 m.",
+  "UA|Parcel·la mínima": "Des del 2025, depèn de l'ús i de l'altitud. Una casa: 450 m² per sota de 1.200 m, 600 m² fins a 1.400 m i 3.000 m² més amunt. Pisos o hotel: 2.000 m² per sota de 1.200 m i 3.000 m² fins a 1.400 m; més amunt no se'n poden fer. Les parcel·les més petites comprades abans del 30-12-1992 són edificables.",
+  "UA|Densitat màxima": "Una casa per parcel·la. En pisos, a la UA1, un habitatge per cada 200 m² de parcel·la (per sota de 1.200 m) o per cada 300 m² (fins a 1.400 m).",
+  "UA|Condicions d’ús": "UA1: habitatge, hotel, comerç, petita indústria, magatzems, serveis, restauració i esport. UA2: a més, oficines, indústria urbana, tallers, aparcament i benzineres.",
+  "UA|Ocupació de la parcel·la": "UA1: l'edifici pot ocupar el 33 % de la parcel·la (per sobre de 1.600 m, com a màxim 450 m²). UA2: 50 % en habitatge i 70 % en altres usos. Els soterranis poden ocupar-la tota.",
+  "EA|Forma i grandària de la parcel·la": "La parcel·la mínima depèn de l'ús i de l'altitud del terreny (per sota de 1.200 m, de 1.400 m, de 1.600 m o més amunt): com més alt, més gran ha de ser. La taula de l'article dona les xifres de cada cas.",
+  "EA|Densitat màxima": "Una casa per parcel·la. En pisos (EA1, EA3, CE2 i UA1), un habitatge per cada 100, 200, 300 o 400 m² de parcel·la segons l'altitud (per sota de 1.200 m, de 1.400 m, de 1.600 m o més amunt)."
+ }
+}

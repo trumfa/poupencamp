@@ -29,6 +29,13 @@ for c, nom, t, rng in CLAUS:
     defi = next((a for a in arts if re.match(r'^Definici', a['titol'])), None)
     out[c] = {'n': nom, 't': t, 'a': f'Article {arts[0]["n"]}', 'f': re.sub(r'\s+', ' ', defi['text'])[:900] if defi else '',
               'valors': [{'p': a['titol'], 'a': f'Article {a["n"]}', 'no': a['text'][:3500], 't_article': a['titol']} for a in arts]}
+PL = json.load(open('norma/sant-julia/claus-planer.json', encoding='utf-8'))
+for c, k in out.items():
+    if PL['f'].get(c):
+        k['f_planer'] = PL['f'][c]
+    for v in k['valors']:
+        if PL['pl'].get(f"{c}|{v['p']}"):
+            v['pl'] = PL['pl'][f"{c}|{v['p']}"]
 json.dump({'_nota': "Claus de zona i de sistema del POUPSJL, generades per scripts/sant-julia/claus.py a partir dels articles consolidats. "
                     "«no» és el text literal de l'article; la versió planera («pl») encara no s'ha fet.", 'claus': out},
           open('norma/sant-julia/claus.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

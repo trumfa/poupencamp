@@ -33,3 +33,13 @@ El seguiment detallat de cada modificació (què canvia, estat i documents) és 
 
 - Plans parcials i actes de gestió de cada unitat: `planejament.json`.
 - Suspensió de llicències (2025, prorrogada el 2026 i ampliada el 23-7-2026): avís a la web.
+
+## 2026-12-04 · Catàleg i claus planeres
+
+- **Catàleg comunal del 2015** (document e del POUP, pàgines 504-534 del BOPA núm. 83), llegit per OCR (`scripts/sant-julia/cataleg.py`):
+  - els grups A (béns d'interès cultural), B (béns amb entorn de prohibició) i C (béns amb entorn d'avís), amb la protecció de cada grup;
+  - les 25 zones arqueològiques;
+  - les dades de cada fitxa (adreça, lloc, accés, època, estil i estat).
+- **Ampliació del catàleg** (M2025A): les fàbriques de tabac Reig (cal Rafeló) i CATSA.
+- **Claus:** versió planera de les 11 claus i de 15 paràmetres principals (`claus-planer.json`).
+- **Web:** pàgina `cataleg` de Sant Julià.
