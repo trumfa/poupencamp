@@ -6,7 +6,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Hotel Restaurant a Grau Roig
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE) · POUPE 2021 consolidat amb les modificacions fins a la M05*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE) · POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06*
 
 - **ua**: HOTEL_RESTAURANT_A_GRAU_ROIG
 - **volum**: VII

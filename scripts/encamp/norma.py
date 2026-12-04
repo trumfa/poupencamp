@@ -17,14 +17,15 @@ num = lambda s: int(m.group(1)) if (m := re.match(r'^Article\s+(\d+)$', s or '')
 
 # ---- document: les modificacions, de la taula de documents
 fonts = OrderedDict()
-for d in L('documents'):
+# el títol, de la primera fila de la modificació que en diu la fase (algunes files la deixen buida)
+for d in sorted(L('documents'), key=lambda d: not d.get('fase_aprovacio')):
     m = d.get('modificacio')
     if m and m not in fonts:
-        fonts[m] = {'id': m, 'titol': (d.get('fase_aprovacio') or 'POUPE 2021 — Aprovació definitiva').replace('M00', ''),
+        fonts[m] = {'id': m, 'titol': 'POUPE (revisió 2019) — Aprovació definitiva' if m == 'M00' else (d.get('fase_aprovacio') or f'Modificació {m[1:]}'),
                     'tipus': 'normes' if m == 'M00' else 'modificació', 'bopa': {'num': d.get('bopa_num'), 'data': d.get('bopa_data')}}
 fonts = sorted(fonts.values(), key=lambda f: f['id'])
 doc = {'parroquia': 'Encamp', 'nom': "Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE)", 'pla': 'POUPE',
-       'versio': f"POUPE 2021 consolidat amb les modificacions fins a la {fonts[-1]['id']}",
+       'versio': f"POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la {fonts[-1]['id']}",
        'vigent_des_de': '2021-06-02', 'normes_pdf': None, 'desfasament_pagines': 0,
        'dades': {'font': "taules/ i web/ (abans, el full de càlcul de Google): les llegeix scripts/build-data.mjs",
                  'vistes': 'articles.json, claus.json, fitxes.json i document.json: generats per scripts/encamp/norma.py'},

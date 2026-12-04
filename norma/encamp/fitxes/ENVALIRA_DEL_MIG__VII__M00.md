@@ -6,7 +6,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Envalira del Mig
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE) · POUPE 2021 consolidat amb les modificacions fins a la M05*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE) · POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06*
 
 - **ua**: ENVALIRA_DEL_MIG
 - **volum**: VII
