@@ -1,191 +1,5 @@
 [
  {
-  "id": "M2022_2",
-  "nom": "?M2022:2",
-  "cls": null,
-  "classe": "Sòl Urbà no consolidat (SUNC)",
-  "font": "M2022",
-  "pagines": [
-   2
-  ],
-  "pdf": "2022-11-02_mod_definitiva_puntual.pdf",
-  "imatges": [
-   "M2022_2.webp"
-  ],
-  "classificacio": "Sòl urbà no consolidat",
-  "superficie_m2": 39558.0,
-  "coeficient": "1,549",
-  "sostre_m2": 61275.0,
-  "observacions": "",
-  "ordinacions": {
-   "usos": "Plantes exteriors: Habitatges, (unihabitatge i plurihabitatge), residencial, hoteler"
-  },
-  "altres": "— Execució: Pla parcial o pla especial a) Sistema d'Ordenació: Edificació per definició volumètrica ad comercial, oficines, industrial compatible, magatzem, sanitari — socio—sanitari, social, educatiu, cultural, religios, restauració —— recreatiu, esportiu, aparcament, estació de servei, taller de - reparació de vehicles — Usos provisionals: Veure les Normes Urbanístiques del POUP — parcel·la mínima: Tots els usos admesos 300 m² va Façana mínima: Tots els usos admesos 16 m² L Separació a límits: Tots els usos admesos A vial d'accés: 0,00 / Altres límits 3,00 m Va) Separació entre edificis: 6,00 m a partir de la planta 3 No s'estableix separació en PB, P1 i P2 LLI ——————l—l—É—l—É—É—É—É—ÉéÉéÉéÉ—É—é a) d'ordenació",
-  "historial": [
-   {
-    "per": "M2022",
-    "data": "2022-11-09",
-    "tipus": "nova",
-    "nota": "Fitxa nova de la modificació puntual del 2-11-2022 (BOPA núm. 132)."
-   }
-  ]
- },
- {
-  "id": "M2022_3",
-  "nom": "?M2022:3",
-  "cls": null,
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2022",
-  "pagines": [
-   3
-  ],
-  "pdf": "2022-11-02_mod_definitiva_puntual.pdf",
-  "imatges": [
-   "M2022_3.webp"
-  ],
-  "classificacio": "Sàl urbanitzable",
-  "superficie_m2": 253516.0,
-  "coeficient": "0,64",
-  "sostre_m2": 162250.0,
-  "observacions": "i—i— a La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
-  "ordinacions": {
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1"
-  },
-  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. R- Emplaçament SS ve ni SS o) VP Qe LI o) xd — — ee AÍ 4 (ECA 27/77/7777 200 7 A — — (po ///4/4 o es Sol P a LE / DO XS J CN, Ó LE RT I (( /O) Up —i NS ÚS (ES (HI Ni BM AS J DM — Ús (SR ( Il PN log LL y ( / as / —— Ll j NO CIS Ale NR 7 NN DA i NN / — . SA C— LL, 7) CU) (Ç / o d el 7 Ve 77 9n et (/ / ad Salvat 7 77) / 90 / / 7 I / / - 13 Y VI — / ( Ç , Ve V) My / / ul 481 i - sl 4) I ese — CU Va jj A / j Dn // De) /ej JI) re /////7777/4 / LL. ) / ss Dn ee 7// AA, (arte / / li EC —yY un Ec vn 1 L un A l (Comp / I ee Es els lèl ( el / IC Ú Dt — m7) //) a i ED) I astre I l REIS — Ve a d Du vu ls eL DI DS U 77 77 o —— i L —t/ ID RE// x i AN lo LS ae // DV — O DA mates am Un 1800 cer ta rao ts P ES a) El Zones de risc (OA1) Zona d'ordenació anterior 1 LLJ Ordinacions de normativa subsidiària a) Execució: Pla parcial o pla especial ad Usos autoritzats: Plantes exteriors: Habitatges, residencial, hoteler, comercial (comerç petit), oficines, 1 social, educatiu, cultural, religiós, restauració, recreatiu, esportiu - esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, — rural. Lu Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. Z H percentatge de cessió obligatòria per a espdic públics, equipaments i sermeis collectiue, apical d'E El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la L superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. vn Es permet la possibilitat de subdividir la unitat d'actuació en sectors. LL ,",
-  "historial": [
-   {
-    "per": "M2022",
-    "data": "2022-11-09",
-    "tipus": "nova",
-    "nota": "Fitxa nova de la modificació puntual del 2-11-2022 (BOPA núm. 132)."
-   }
-  ]
- },
- {
-  "id": "M2022_4",
-  "nom": "?M2022:4",
-  "cls": null,
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2022",
-  "pagines": [
-   4
-  ],
-  "pdf": "2022-11-02_mod_definitiva_puntual.pdf",
-  "imatges": [
-   "M2022_4.webp"
-  ],
-  "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 26317.0,
-  "coeficient": "0,64",
-  "sostre_m2": 16843.0,
-  "observacions": "",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial"
-  },
-  "altres": "O Sistema d'Ordenació: Edificació aillada segons parcel·lació— Clau: Zona EA1 ad Usos autoritzats: Plantes exteriors: Habitatges, residencial, hoteler, comercial (comerç petit), oficines, 1 social, educatiu, cultural, religiós, restauració, recreatiu, esportiu 2 rural. esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, Lu Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. — El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. vn Es permet la possibilitat de subdividir la unitat d'actuació en sectors. LL ,",
-  "historial": [
-   {
-    "per": "M2022",
-    "data": "2022-11-09",
-    "tipus": "nova",
-    "nota": "Fitxa nova de la modificació puntual del 2-11-2022 (BOPA núm. 132)."
-   }
-  ]
- },
- {
-  "id": "M2022_5",
-  "nom": "?M2022:5",
-  "cls": null,
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2022",
-  "pagines": [
-   5
-  ],
-  "pdf": "2022-11-02_mod_definitiva_puntual.pdf",
-  "imatges": [
-   "M2022_5.webp"
-  ],
-  "classificacio": "Sàl urbanitzable",
-  "superficie_m2": 39797.0,
-  "coeficient": "0,64",
-  "sostre_m2": 25470.0,
-  "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
-  "ordinacions": {
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1"
-  },
-  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. R- Emplaçament PR / / 7 es — /3astene / j I Ed u ll / del I A i / Ei ( (lla) — an es I astre I ( 0 I C—— - RO AN 7 z (ol LL CN RN PN EX TI Va 0 email a pl i ss 0 — LAN, I LS —í— : I recel (/ LL ee I s LL IN 1 Nu ae as ter N ji NN vol / LL LL, IVAN lli 6 —— i X I / I IS) I I / / — VA I i Jj j I A) EE A X qn 1 I i ç I í / ps i i oi i i I i i i N ( Ll — AA EIX LE / —l i I I N DE me N— ó N i 4 y j I N hI - SS LS EE s Ir SS Ne pt Gaboteu ç I I / le I i I / I o I I I LO DI mat se mg 1 1n 180, Ge de mt a tem Es EN a) El Zones de risc (OA1) Zona d'ordenació anterior 1 LLJ Ordinacions de normativa subsidiària a) Execució: Pla parcial o pla especial ad Usos autoritzats: Plantes exteriors: Habitatges, residencial, hoteler, comercial (comerç petit), oficines, —— social, educatiu, cultural, religiós, restauració, recreatiu, esportiu - esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, — rural. - Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la L superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. vn Es permet la possibilitat de subdividir la unitat d'actuació en sectors. LL ,",
-  "historial": [
-   {
-    "per": "M2022",
-    "data": "2022-11-09",
-    "tipus": "nova",
-    "nota": "Fitxa nova de la modificació puntual del 2-11-2022 (BOPA núm. 132)."
-   }
-  ]
- },
- {
-  "id": "M2022_6",
-  "nom": "?M2022:6",
-  "cls": null,
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2022",
-  "pagines": [
-   6
-  ],
-  "pdf": "2022-11-02_mod_definitiva_puntual.pdf",
-  "imatges": [
-   "M2022_6.webp"
-  ],
-  "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 22866.0,
-  "coeficient": "0,64",
-  "sostre_m2": 14634.0,
-  "observacions": "EE La regulació d'aquesta unitat d'actuació es completa amb els articles mtroductoris de es presents Ordinacions de manmiliva subsidiària.",
-  "ordinacions": {
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1"
-  },
-  "altres": "de presents Ordinacions de R- Emplaçament (CIA (JE (UN (EE DUN SDR LCR LL — EL ( I l astre I i / ) o N FA EERETRA È 7 NN - I I EA o) 4 N De NX DN L 777 um : DL VS —— LL) a — ET É Ve NS En - VU Da ies I LU NN Il Ds 77/70) (P d, Le I TR AN UE $ (/ Ce Xa IN Ni LI. ns : o Dn I i h Ú / — - o IN dv Ni / j En IA 4 4) I es RN AU (IE) — EE / — N 1 PB) i (li ( I I I NN 7/ l (LL —InI NN Na, I i X I N N X Lo f ( NE N V VV i X i ———— a X—— S SN j I x Loj Da Q VI Le I LS Desa IN j va h P lt lu / Es - DS: nt de Cobosteu -J I I ) a I I tol Et - REP PELL — o N— — Pl ll lli vol Is DI mat se mg 1 1n 180, Ge de mt a tem Es EN a) El Zones de risc (OA1) Zona d'ordenació anterior 1 LLJ Ordinacions de normativa subsidiària a) Execució: Pla parcial o pla especial LL Usos autoritzats: Plantes exteriors: Habitatges, residencial, hoteler, comercial (comerç petit), oficines, — social, educatiu, cultural, religiós, restauració, recreatiu, esportiu 2 rural esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, — . Lu Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. Z El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la L superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. vn Es permet la possibilitat de subdividir la unitat d'actuació en sectors. a d'ordenació",
-  "historial": [
-   {
-    "per": "M2022",
-    "data": "2022-11-09",
-    "tipus": "nova",
-    "nota": "Fitxa nova de la modificació puntual del 2-11-2022 (BOPA núm. 132)."
-   }
-  ]
- },
- {
-  "id": "M2022_7",
-  "nom": "?M2022:7",
-  "cls": null,
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2022",
-  "pagines": [
-   7
-  ],
-  "pdf": "2022-11-02_mod_definitiva_puntual.pdf",
-  "imatges": [
-   "M2022_7.webp"
-  ],
-  "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 149500.0,
-  "coeficient": "0,64",
-  "sostre_m2": 95680.0,
-  "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
-  "ordinacions": {
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1"
-  },
-  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. R- Emplaçament XL —— ——— CA SOL un : i V NR N i —Y / — LL —— N— Í I XX Nu - N —N, Na y Ne ES En / hi N NS — l 1 — DR RL el S N AMA i —— DOS o NN I o 1 o L Torret de Í I X i I N —Éy NS un\"—s os iii —— NN , i i NC —— em SL ( ( y i I v ————e NI 33/88 SS Y//// Mn AN dd ////// À ú Ll L—— aa 0 ss (0) vn X SNU L — LA l / ( 3 us X X 1 —l— / SON Po — / I ) V 73) VU), DL — Sor X Ne AN 9/) ss), XX, L 6697 VU 6 I NS el Ve X X us: Va Ús (/ f I ON a are VV VU) a) 11 VV 1) UV 6 SNU I — —Y SS VA IX Pel, qu) 7) É / Ú I as ON DITA ///////VP Pre VV, 4 — —— AR XX ue) 4 / 4 X US SURB—45 Ms N- NN uy3) al vi (4 j —— e : Ne es j ) 1 Í O—— DA o — — L el FOnt é, Sorgdi / / 4 — Da —y (OO (NU / / / - : o , o DI / ( De OX NJ HL (j NO eo Dl —Xe I ( / I) l PR (OS NS IA j P / e———X LI VC (i l NIU IE) jq ne / II Vi — ag, 1 I X I N e/ / — QR I i xa Ll 41 Da el SN l h L Q Il i ç / — i s J/ Me) / El É — - — - Cd LAN 1 LO — LL) Ho i Ds 24 ) Ambit del polígon 1.200m — 1.400m —1.600m — Corbes de nivell de referència a les LL) 100 150 ES EI VO —— ——— ——. ordinacions de normativa subsidiària E.1/7000 j El Zones de risc (OA1) Zona d'ordenació anterior 1 LLJ Ordinacions de normativa subsidiària a) Execució: Pla parcial o pla especial ad Usos autoritzats: Plantes exteriors: Habitatges, residencial, hoteler, comercial (comerç petit), oficines, ) social, educatiu, cultural, religiós, restauració, recreatiu, esportiu - esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, — rural. Z Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la L superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. vn Es permet la possibilitat de subdividir la unitat d'actuació en sectors. LL ,",
-  "historial": [
-   {
-    "per": "M2022",
-    "data": "2022-11-09",
-    "tipus": "nova",
-    "nota": "Fitxa nova de la modificació puntual del 2-11-2022 (BOPA núm. 132)."
-   }
-  ]
- },
- {
   "id": "SUCS_N_01",
   "nom": "SUCS-N-01",
   "cls": "SUCS-N",
@@ -208,18 +22,18 @@
   "id": "SUCS_N_02",
   "nom": "SUCS-N-02",
   "cls": "SUCS-N",
-  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS-N)",
+  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS—N)",
   "font": "M2021",
   "pagines": [
-   124
+   114
   ],
   "pdf": "2021-07-07_mod_definitiva.pdf",
   "imatges": [
    "SUCS_N_02.webp"
   ],
-  "nucli": "Juberri",
-  "superficie_m2": 10846.0,
-  "observacions": "Les zones i sistemes d'aquesta unitat d'actuació es regularan segons els paràmetres de les Normes Urbonístiques del POUP.",
+  "nucli": "Certers",
+  "superficie_m2": 2905.0,
+  "observacions": "",
   "ordinacions": {},
   "altres": ""
  },
@@ -227,18 +41,18 @@
   "id": "SUCS_N_03",
   "nom": "SUCS-N-03",
   "cls": "SUCS-N",
-  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS-N)",
+  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS—N)",
   "font": "M2021",
   "pagines": [
-   125
+   115
   ],
   "pdf": "2021-07-07_mod_definitiva.pdf",
   "imatges": [
    "SUCS_N_03.webp"
   ],
-  "nucli": "Borda Cosp a i -",
-  "superficie_m2": 4349.0,
-  "observacions": "",
+  "nucli": "Llumeneres",
+  "superficie_m2": 10605.0,
+  "observacions": "————————éÉéééíé—————— Les zones l sistemes d'aquesta unitat d'actuació es reguloran segons els paràmetres de les Normes Urbonístiques del POUP. mant — Dan / dl Cs ll ls ll SN Ve ec / 7 CNN ç / Cd es 7 , (le Ce o 4 P NN, PA N A DR CI NN Ll AN I DDAA AN SB X21 pr RE J a PET ( L, D IN , 24 ha rr VA Ambit de lo unitat d'actuació — (CEI) Zona de conservació de l'Estructura Urbona - Rlso geològic (CE2) Zona de conservació de l'Estructura Urbona Pla d'ordenació i urbanisme parroquial de Sant ———————————————————————————————————éééé———ééÉ—ieie—éééé—é—é",
   "ordinacions": {},
   "altres": ""
  },
@@ -258,6 +72,25 @@
   "nucli": "Fontaneda",
   "superficie_m2": 13765.0,
   "observacions": "Les zones l sistemés d'aquesta unitat d'actuació es regularan segons els paròmetres de les Normes Urbanístiques del POUP.",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_N_05",
+  "nom": "SUCS-N-05",
+  "cls": "SUCS-N",
+  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS—N)",
+  "font": "M2021",
+  "pagines": [
+   117
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_N_05.webp"
+  ],
+  "nucli": "Tolse",
+  "superficie_m2": 4618.0,
+  "observacions": "ls Les zones l sistemes d'aquesta unitat d'actuació es regularan segons els paràmetres de les Normes Urbanístiques del POUP.",
   "ordinacions": {},
   "altres": ""
  },
@@ -372,6 +205,44 @@
   "nucli": "Aubinyà",
   "superficie_m2": 23827.0,
   "observacions": "hd ó a Lara IES Les zones i sistemes d'aquesta unitat d'actuació es regularan segons els paràmetres de les Normes Urbanístiques del POUP.",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_N_12",
+  "nom": "SUCS-N-12",
+  "cls": "SUCS-N",
+  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS-N)",
+  "font": "M2021",
+  "pagines": [
+   124
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_N_12.webp"
+  ],
+  "nucli": "Juberri",
+  "superficie_m2": 10846.0,
+  "observacions": "Les zones i sistemes d'aquesta unitat d'actuació es regularan segons els paràmetres de les Normes Urbonístiques del POUP.",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_N_13",
+  "nom": "SUCS-N-13",
+  "cls": "SUCS-N",
+  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS-N)",
+  "font": "M2021",
+  "pagines": [
+   125
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_N_13.webp"
+  ],
+  "nucli": "Borda Cosp a i -",
+  "superficie_m2": 4349.0,
+  "observacions": "",
   "ordinacions": {},
   "altres": ""
  },
@@ -508,6 +379,25 @@
   "altres": ""
  },
  {
+  "id": "SUCS_N_21",
+  "nom": "SUCS-N-21",
+  "cls": "SUCS-N",
+  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS-N)",
+  "font": "M2021",
+  "pagines": [
+   133
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_N_21.webp"
+  ],
+  "nucli": "Cortal del Gat",
+  "superficie_m2": 6888.0,
+  "observacions": ": Les zones l sistemes d'aquesta unitat d'actuació es regularan segons els poràmetres de les Normes Urbanístiques del POUP,",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
   "id": "SUCS_N_22",
   "nom": "SUCS-N-22",
   "cls": "SUCS-N",
@@ -523,6 +413,25 @@
   "nucli": "Classificació del Sòl: Sòl urbà consolidat de",
   "superficie_m2": 9.0,
   "observacions": "Ot Les zones i sistemes d'aquesta unitat d'actuació es regularan segons els poràmetres de les Normes Urbanístiques del POUP.",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_N_23",
+  "nom": "SUCS-N-23",
+  "cls": "SUCS-N",
+  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS—N)",
+  "font": "M2021",
+  "pagines": [
+   135
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_N_23.webp"
+  ],
+  "nucli": "Classificació del Sòl: Sòl urbà consolidat de",
+  "superficie_m2": 1941.0,
+  "observacions": "A Em) Les zones Í sistemes d'aquesta unitat d'actuació es regularan segons els paràmetres de les Normes Urbonístiques del POUP.",
   "ordinacions": {},
   "altres": ""
  },
@@ -552,15 +461,15 @@
   "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS—N)",
   "font": "M2021",
   "pagines": [
-   135
+   137
   ],
   "pdf": "2021-07-07_mod_definitiva.pdf",
   "imatges": [
    "SUCS_N_25.webp"
   ],
-  "nucli": "Classificació del Sòl: Sòl urbà consolidat de",
-  "superficie_m2": 1941.0,
-  "observacions": "A Em) Les zones Í sistemes d'aquesta unitat d'actuació es regularan segons els paràmetres de les Normes Urbonístiques del POUP.",
+  "nucli": "Cortal Llumeneres",
+  "superficie_m2": 3420.0,
+  "observacions": "ee Les zones l sistemes d'aquesta unitat d'actuació es regularan segons els paràmetres de les Normes Urbanístiques del POUP.",
   "ordinacions": {},
   "altres": ""
  },
@@ -659,118 +568,23 @@
   "altres": ""
  },
  {
-  "id": "SUCS_N_71",
-  "nom": "SUCS-N-71",
-  "cls": "SUCS-N",
-  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS-N)",
-  "font": "M2021",
-  "pagines": [
-   133
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_N_71.webp"
-  ],
-  "nucli": "Cortal del Gat",
-  "superficie_m2": 6888.0,
-  "observacions": ": Les zones l sistemes d'aquesta unitat d'actuació es regularan segons els poràmetres de les Normes Urbanístiques del POUP,",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_N02",
-  "nom": "SUCS-N02?",
-  "cls": "SUCS-N",
-  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS—N)",
-  "font": "M2021",
-  "pagines": [
-   114
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_N02.webp"
-  ],
-  "nucli": "Certers",
-  "superficie_m2": 2905.0,
-  "observacions": "",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_N05",
-  "nom": "SUCS-N05?",
-  "cls": "SUCS-N",
-  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS—N)",
-  "font": "M2021",
-  "pagines": [
-   117
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_N05.webp"
-  ],
-  "nucli": "Tolse",
-  "superficie_m2": 4618.0,
-  "observacions": "ls Les zones l sistemes d'aquesta unitat d'actuació es regularan segons els paràmetres de les Normes Urbanístiques del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_N0S5",
-  "nom": "SUCS-N0S5?",
-  "cls": "SUCS-N",
-  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS—N)",
-  "font": "M2021",
-  "pagines": [
-   115
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_N0S5.webp"
-  ],
-  "nucli": "Llumeneres",
-  "superficie_m2": 10605.0,
-  "observacions": "————————éÉéééíé—————— Les zones l sistemes d'aquesta unitat d'actuació es reguloran segons els paràmetres de les Normes Urbonístiques del POUP. mant — Dan / dl Cs ll ls ll SN Ve ec / 7 CNN ç / Cd es 7 , (le Ce o 4 P NN, PA N A DR CI NN Ll AN I DDAA AN SB X21 pr RE J a PET ( L, D IN , 24 ha rr VA Ambit de lo unitat d'actuació — (CEI) Zona de conservació de l'Estructura Urbona - Rlso geològic (CE2) Zona de conservació de l'Estructura Urbona Pla d'ordenació i urbanisme parroquial de Sant ———————————————————————————————————éééé———ééÉ—ieie—éééé—é—é",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_N20",
-  "nom": "SUCS-N20?",
-  "cls": "SUCS-N",
-  "classe": "Sòl Urbà consolidat de substitució — Nucli (SUCS—N)",
-  "font": "M2021",
-  "pagines": [
-   137
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_N20.webp"
-  ],
-  "nucli": "Cortal Llumeneres",
-  "superficie_m2": 3420.0,
-  "observacions": "ee Les zones l sistemes d'aquesta unitat d'actuació es regularan segons els paràmetres de les Normes Urbanístiques del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_U_006_01",
-  "nom": "SUCS-U-006-01?",
+  "id": "SUCS_U_01",
+  "nom": "SUCS-U-01",
   "cls": "SUCS-U",
   "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS-U)",
   "font": "M2021",
   "pagines": [
-   164
+   152
   ],
   "pdf": "2021-07-07_mod_definitiva.pdf",
   "imatges": [
-   "SUCS_U_006_01.webp"
+   "SUCS_U_01.webp"
   ],
-  "urbanitzacio": "Roc de les Esquiroles",
-  "resolucio": "MEV",
+  "urbanitzacio": "Camp Beneit",
+  "resolucio": "44/11",
   "decret": "17/07/12",
   "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els poràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP,",
+  "observacions": "En aquest polígon s'aplicaran els paròmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativo del POUP.",
   "ordinacions": {},
   "altres": ""
  },
@@ -795,6 +609,48 @@
   "altres": ""
  },
  {
+  "id": "SUCS_U_03A",
+  "nom": "SUCS-U-03A",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   154
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_03A.webp"
+  ],
+  "urbanitzacio": "Les Caubelles",
+  "resolucio": "60/72 i 92/78",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaran els poròmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_U_03B",
+  "nom": "SUCS-U-03B",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   155
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_03B.webp"
+  ],
+  "urbanitzacio": "Les Caubelles",
+  "resolucio": "60/72 i 92/78",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaron els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP,",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
   "id": "SUCS_U_03C",
   "nom": "SUCS-U-03C",
   "cls": "SUCS-U",
@@ -812,27 +668,6 @@
   "decret": "17/07/12",
   "bopa": "25/07/12",
   "observacions": "En aquest polígon s'aplicaran els paràmetres estoblerts al document deia piden po deri aeris amb les limitacions definides a la normativa del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_U_04",
-  "nom": "SUCS-U-04",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   161
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U_04.webp"
-  ],
-  "urbanitzacio": "Juberri",
-  "resolucio": "39/73 i 307/81",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "————-/-( En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
   "ordinacions": {},
   "altres": ""
  },
@@ -900,6 +735,48 @@
   "altres": ""
  },
  {
+  "id": "SUCS_U_04D",
+  "nom": "SUCS-U-04D",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   160
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_04D.webp"
+  ],
+  "urbanitzacio": "duberri",
+  "resolucio": "39/73 i 307/81",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_U_04F",
+  "nom": "SUCS-U-04F",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   161
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_04F.webp"
+  ],
+  "urbanitzacio": "Juberri",
+  "resolucio": "39/73 i 307/81",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "————-/-( En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
   "id": "SUCS_U_05",
   "nom": "SUCS-U-05",
   "cls": "SUCS-U",
@@ -921,27 +798,6 @@
   "altres": ""
  },
  {
-  "id": "SUCS_U_05A",
-  "nom": "SUCS-U-05A",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   154
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U_05A.webp"
-  ],
-  "urbanitzacio": "Les Caubelles",
-  "resolucio": "60/72 i 92/78",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els poròmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
   "id": "SUCS_U_06C",
   "nom": "SUCS-U-06C",
   "cls": "SUCS-U",
@@ -959,6 +815,27 @@
   "decret": "17/07/12",
   "bopa": "25/07/12",
   "observacions": "erieiaftçatmdanymnmriaoriaab a la normativa del POUP,",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_U_06D1",
+  "nom": "SUCS-U-06D1",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS-U)",
+  "font": "M2021",
+  "pagines": [
+   164
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_06D1.webp"
+  ],
+  "urbanitzacio": "Roc de les Esquiroles",
+  "resolucio": "MEV",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaran els poràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP,",
   "ordinacions": {},
   "altres": ""
  },
@@ -1068,48 +945,6 @@
   "altres": ""
  },
  {
-  "id": "SUCS_U_09E",
-  "nom": "SUCS-U-09E",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   183
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U_09E.webp"
-  ],
-  "urbanitzacio": "Marge i Terres Tarteres del Mig",
-  "resolucio": "M1.C.G. 397/R",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts ol document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_U_0S5B",
-  "nom": "SUCS-U-0S5B?",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   155
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U_0S5B.webp"
-  ],
-  "urbanitzacio": "Les Caubelles",
-  "resolucio": "60/72 i 92/78",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaron els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP,",
-  "ordinacions": {},
-  "altres": ""
- },
- {
   "id": "SUCS_U_10",
   "nom": "SUCS-U-10",
   "cls": "SUCS-U",
@@ -1149,7 +984,7 @@
  },
  {
   "id": "SUCS_U_12",
-  "nom": "SUCS-U-12?",
+  "nom": "SUCS-U-12",
   "cls": "SUCS-U",
   "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
   "font": "M2021",
@@ -1165,6 +1000,27 @@
   "decret": "17/07/12",
   "bopa": "25/07/12",
   "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_U_13",
+  "nom": "SUCS-U-13",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   173
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_13.webp"
+  ],
+  "urbanitzacio": "Bessets de Baix",
+  "resolucio": "526/95",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaran els poràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
   "ordinacions": {},
   "altres": ""
  },
@@ -1253,48 +1109,6 @@
   "altres": ""
  },
  {
-  "id": "SUCS_U_1901",
-  "nom": "SUCS-U-1901",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   181
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U_1901.webp"
-  ],
-  "urbanitzacio": "Marge i Terres Tarteres del Mig",
-  "resolucio": "M.C.G. 397/4",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els poràmetres establerts al document tècnic objecte del decret corresponent, omb les limitacions definides a la normativa del POUP,",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_U_1902",
-  "nom": "SUCS-U-1902",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   182
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U_1902.webp"
-  ],
-  "urbanitzacio": "Marge i Terres Tarteres del Mig",
-  "resolucio": "M..C.G, 397/X",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts ol document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
   "id": "SUCS_U_19A",
   "nom": "SUCS-U-19A",
   "cls": "SUCS-U",
@@ -1316,8 +1130,8 @@
   "altres": ""
  },
  {
-  "id": "SUCS_U_19B8",
-  "nom": "SUCS-U-19B8",
+  "id": "SUCS_U_19B",
+  "nom": "SUCS-U-19B",
   "cls": "SUCS-U",
   "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
   "font": "M2021",
@@ -1326,7 +1140,7 @@
   ],
   "pdf": "2021-07-07_mod_definitiva.pdf",
   "imatges": [
-   "SUCS_U_19B8.webp"
+   "SUCS_U_19B.webp"
   ],
   "urbanitzacio": "Marge i Terres Tarteres del Mig",
   "resolucio": "M.I.C.G. 397/",
@@ -1354,6 +1168,69 @@
   "decret": "17/07/12",
   "bopa": "25/07/12",
   "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_U_19D1",
+  "nom": "SUCS-U-19D1",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   181
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_19D1.webp"
+  ],
+  "urbanitzacio": "Marge i Terres Tarteres del Mig",
+  "resolucio": "M.C.G. 397/4",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaran els poràmetres establerts al document tècnic objecte del decret corresponent, omb les limitacions definides a la normativa del POUP,",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_U_19D2",
+  "nom": "SUCS-U-19D2",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   182
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_19D2.webp"
+  ],
+  "urbanitzacio": "Marge i Terres Tarteres del Mig",
+  "resolucio": "M..C.G, 397/X",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts ol document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_U_19E",
+  "nom": "SUCS-U-19E",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   183
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_19E.webp"
+  ],
+  "urbanitzacio": "Marge i Terres Tarteres del Mig",
+  "resolucio": "M1.C.G. 397/R",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts ol document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
   "ordinacions": {},
   "altres": ""
  },
@@ -1421,6 +1298,48 @@
   "altres": ""
  },
  {
+  "id": "SUCS_U_21C",
+  "nom": "SUCS-U-21C",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   187
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_21C.webp"
+  ],
+  "urbanitzacio": "Pont i les Extremes",
+  "resolucio": "22/92 i 312/97",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En t polígon s'aplicaron els àmetres establerts al document teente objecte del dem ora Sr les Esc A Gofiiden a la normativa del POUP.",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_U_22",
+  "nom": "SUCS-U-22",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   188
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_22.webp"
+  ],
+  "urbanitzacio": "Prat de la Jaia",
+  "resolucio": "58/71",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP. DI",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
   "id": "SUCS_U_23A1",
   "nom": "SUCS-U-23A1",
   "cls": "SUCS-U",
@@ -1436,6 +1355,48 @@
   "decret": "17/07/12",
   "bopa": "25/07/12",
   "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP,",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_U_23A2",
+  "nom": "SUCS-U-23A2",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   190
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_23A2.webp"
+  ],
+  "urbanitzacio": "Certés",
+  "resolucio": "80/72 i 8/77",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP. DE",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_U_23B",
+  "nom": "SUCS-U-23B",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   191
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_23B.webp"
+  ],
+  "urbanitzacio": "Certés",
+  "resolucio": "80/72 i 8/77",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
   "ordinacions": {},
   "altres": ""
  },
@@ -1476,48 +1437,6 @@
   "decret": "17/07/12",
   "bopa": "25/07/12",
   "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_U_26",
-  "nom": "SUCS-U-26",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   200
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U_26.webp"
-  ],
-  "urbanitzacio": "Juberri",
-  "resolucio": "39/73 i 307/81",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_U_260",
-  "nom": "SUCS-U-260",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   199
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U_260.webp"
-  ],
-  "urbanitzacio": "Font de la Vall",
-  "resolucio": "M.I.C.G. 100/69",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "Em ptes deter a prat mat d dema a la normativa del POUP. Empl t EE Y 7 SNU re Aixirjdg É VU 77 VV 0 ST o moro Sert, US: 0) (a VAN s— CNL 177 NZ ss ó 7 P —XN ss QUÈ -— A SS, Q I SOCS— EQ hogitzacs UV Vu RN dd — a ne.\" — ul i VII) der Po: va dl pa a a La a am Risc geològic (OA1) Zona d'ordenació onterior 1 En oquest polígon s'oplicoron els poràmetres estableris ol document tècnic objecta del decret Es permet la divisió del Polígon d'Actuació, Pla d'ordenació i urbanisme parroquial de Sant",
   "ordinacions": {},
   "altres": ""
  },
@@ -1563,6 +1482,26 @@
   "altres": ""
  },
  {
+  "id": "SUCS_U_26B2",
+  "nom": "SUCS-U-26B2",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   196
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_26B2.webp"
+  ],
+  "urbanitzacio": "Font de la Vall",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaran els poròmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
   "id": "SUCS_U_26B3",
   "nom": "SUCS-U-26B3",
   "cls": "SUCS-U",
@@ -1578,26 +1517,6 @@
   "decret": "17/07/12",
   "bopa": "25/07/12",
   "observacions": "Dent alta dl deci ereamaret qi ha Ballada deter a la normativa del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_U_26B7",
-  "nom": "SUCS-U-26B7",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   196
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U_26B7.webp"
-  ],
-  "urbanitzacio": "Font de la Vall",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els poròmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
   "ordinacions": {},
   "altres": ""
  },
@@ -1621,23 +1540,44 @@
   "altres": ""
  },
  {
-  "id": "SUCS_U_27",
-  "nom": "SUCS-U-27",
+  "id": "SUCS_U_26D",
+  "nom": "SUCS-U-26D",
   "cls": "SUCS-U",
   "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
   "font": "M2021",
   "pagines": [
-   188
+   199
   ],
   "pdf": "2021-07-07_mod_definitiva.pdf",
   "imatges": [
-   "SUCS_U_27.webp"
+   "SUCS_U_26D.webp"
   ],
-  "urbanitzacio": "Prat de la Jaia",
-  "resolucio": "58/71",
+  "urbanitzacio": "Font de la Vall",
+  "resolucio": "M.I.C.G. 100/69",
   "decret": "17/07/12",
   "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP. DI",
+  "observacions": "Em ptes deter a prat mat d dema a la normativa del POUP. Empl t EE Y 7 SNU re Aixirjdg É VU 77 VV 0 ST o moro Sert, US: 0) (a VAN s— CNL 177 NZ ss ó 7 P —XN ss QUÈ -— A SS, Q I SOCS— EQ hogitzacs UV Vu RN dd — a ne.\" — ul i VII) der Po: va dl pa a a La a am Risc geològic (OA1) Zona d'ordenació onterior 1 En oquest polígon s'oplicoron els poràmetres estableris ol document tècnic objecta del decret Es permet la divisió del Polígon d'Actuació, Pla d'ordenació i urbanisme parroquial de Sant",
+  "ordinacions": {},
+  "altres": ""
+ },
+ {
+  "id": "SUCS_U_28",
+  "nom": "SUCS-U-28",
+  "cls": "SUCS-U",
+  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
+  "font": "M2021",
+  "pagines": [
+   200
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUCS_U_28.webp"
+  ],
+  "urbanitzacio": "Juberri",
+  "resolucio": "39/73 i 307/81",
+  "decret": "17/07/12",
+  "bopa": "25/07/12",
+  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
   "ordinacions": {},
   "altres": ""
  },
@@ -1705,165 +1645,88 @@
   "altres": ""
  },
  {
-  "id": "SUCS_U_40",
-  "nom": "SUCS-U-40",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   160
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U_40.webp"
-  ],
-  "urbanitzacio": "duberri",
-  "resolucio": "39/73 i 307/81",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_U01",
-  "nom": "SUCS-U01?",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS-U)",
-  "font": "M2021",
-  "pagines": [
-   152
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U01.webp"
-  ],
-  "urbanitzacio": "Camp Beneit",
-  "resolucio": "44/11",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els paròmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativo del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_U13",
-  "nom": "SUCS-U13?",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   173
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U13.webp"
-  ],
-  "urbanitzacio": "Bessets de Baix",
-  "resolucio": "526/95",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els poràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_U21C",
-  "nom": "SUCS-U21C?",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   187
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U21C.webp"
-  ],
-  "urbanitzacio": "Pont i les Extremes",
-  "resolucio": "22/92 i 312/97",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En t polígon s'aplicaron els àmetres establerts al document teente objecte del dem ora Sr les Esc A Gofiiden a la normativa del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_U25A2",
-  "nom": "SUCS-U25A2?",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   190
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U25A2.webp"
-  ],
-  "urbanitzacio": "Certés",
-  "resolucio": "80/72 i 8/77",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP. DE",
-  "ordinacions": {},
-  "altres": ""
- },
- {
-  "id": "SUCS_U25B",
-  "nom": "SUCS-U25B?",
-  "cls": "SUCS-U",
-  "classe": "Sòl Urbà consolidat de substitució — Urbanització (SUCS—U)",
-  "font": "M2021",
-  "pagines": [
-   191
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUCS_U25B.webp"
-  ],
-  "urbanitzacio": "Certés",
-  "resolucio": "80/72 i 8/77",
-  "decret": "17/07/12",
-  "bopa": "25/07/12",
-  "observacions": "En aquest polígon s'aplicaran els paràmetres establerts al document tècnic objecte del decret corresponent, amb les limitacions definides a la normativa del POUP.",
-  "ordinacions": {},
-  "altres": ""
- },
- {
   "id": "SUNC_01",
   "nom": "SUNC-01",
   "cls": "SUNC",
-  "classe": null,
-  "font": "M2021",
+  "classe": "Sòl Urbà no consolidat (SUNC)",
+  "font": "M2022",
   "pagines": [
-   143,
-   144
+   2
   ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "pdf": "2022-11-02_mod_definitiva_puntual.pdf",
   "imatges": [
-   "SUNC_01.webp",
-   "SUNC_01-2.webp"
+   "SUNC_01.webp"
   ],
   "classificacio": "Sòl urbà no consolidat",
   "superficie_m2": 39558.0,
   "coeficient": "1,549",
   "sostre_m2": 61275.0,
-  "observacions": "EA Unitat d'actuació amb pla parcial aprovat amb núm. de resolució 5772/20147395/2018. Urbanització finalitzada. La fitxa es reprodueix com en el POUP 2006",
+  "observacions": "",
+  "ordinacions": {
+   "usos": "Plantes exteriors: Habitatges, (unihabitatge i plurihabitatge), residencial, hoteler"
+  },
+  "altres": "— Execució: Pla parcial o pla especial a) Sistema d'Ordenació: Edificació per definició volumètrica ad comercial, oficines, industrial compatible, magatzem, sanitari — socio—sanitari, social, educatiu, cultural, religios, restauració —— recreatiu, esportiu, aparcament, estació de servei, taller de - reparació de vehicles — Usos provisionals: Veure les Normes Urbanístiques del POUP — parcel·la mínima: Tots els usos admesos 300 m² va Façana mínima: Tots els usos admesos 16 m² L Separació a límits: Tots els usos admesos A vial d'accés: 0,00 / Altres límits 3,00 m Va) Separació entre edificis: 6,00 m a partir de la planta 3 No s'estableix separació en PB, P1 i P2 LLI ——————l—l—É—l—É—É—É—É—ÉéÉéÉéÉ—É—é a) d'ordenació",
+  "historial": [
+   {
+    "per": "M2022",
+    "data": "2022-11-09",
+    "tipus": "substituïda",
+    "nota": "Fitxa substituïda per la modificació puntual del 2-11-2022 (BOPA núm. 132)."
+   }
+  ],
+  "abans": [
+   {
+    "font": "M2021",
+    "pagines": [
+     143,
+     144
+    ],
+    "superficie_m2": 39558.0,
+    "coeficient": "1,549",
+    "sostre_m2": 61275.0,
+    "ordinacions": {
+     "execucio": "Pla parcial o pla especial",
+     "sistema": "Edificació per definició volumètrica",
+     "usos": "Plantes exteriors: Habitatges, (unihabitatge i plurihabitatge), residencial, hoteler I comercial, oficines, industrial compatible, magatzem, sanitari socio—sanitari, social, educatiu, cultural, religios, restauració I recreatiu, esportiu, aparcament",
+     "usos_provisionals": "Veure les Normes Urbanístiques del POUP",
+     "parcela_minima": "Tots els usos admesos 300 m²",
+     "facana_minima": "Tots els usos admesos 16 m² :",
+     "separacions": "Tots els usos admesos A vial d'accés: 0,00 / Altres límits 3,00 m I Separació entre edificis: 6,00 m a partir de la planta 3 No s'estableix separació en PB, P1 i P2",
+     "densitat": "Tots els usos admesos No s'estableix",
+     "ocupacio": "Tots els usos admesos 603",
+     "dimensio_maxima": "en",
+     "alcada": "Nombre màxim de plantes: PB 4 9P - Cap de Casa 31,90 4 4,00 — 34,90 m"
+    },
+    "altres": "d'ordenació ———— rr a aa a a a planta de les edificacions: Tots els usos admesos No s'estableix El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 % i serà obligatòriament en forma de franja verda paral.lela al Riu Valira i d'amplada homogènia No es permet la possibilitat de subdividir la unitat d'actuació en sectors Pla d'ordenació 2",
+    "observacions": "EA Unitat d'actuació amb pla parcial aprovat amb núm. de resolució 5772/20147395/2018. Urbanització finalitzada. La fitxa es reprodueix com en el POUP 2006"
+   }
+  ]
+ },
+ {
+  "id": "SUNC_02",
+  "nom": "SUNC-02",
+  "cls": "SUNC",
+  "classe": "Sòl Urbà no consolidat (SUNC)",
+  "font": "M2021",
+  "pagines": [
+   145
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SUNC_02.webp"
+  ],
+  "classificacio": "Sòl urbà no consolidat",
+  "superficie_m2": 69358.0,
+  "coeficient": "1,089",
+  "sostre_m2": 75531.0,
+  "observacions": "I La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació per definició volumètrica",
-   "usos": "Plantes exteriors: Habitatges, (unihabitatge i plurihabitatge), residencial, hoteler I comercial, oficines, industrial compatible, magatzem, sanitari socio—sanitari, social, educatiu, cultural, religios, restauració I recreatiu, esportiu, aparcament",
-   "usos_provisionals": "Veure les Normes Urbanístiques del POUP",
-   "parcela_minima": "Tots els usos admesos 300 m²",
-   "facana_minima": "Tots els usos admesos 16 m² :",
-   "separacions": "Tots els usos admesos A vial d'accés: 0,00 / Altres límits 3,00 m I Separació entre edificis: 6,00 m a partir de la planta 3 No s'estableix separació en PB, P1 i P2",
-   "densitat": "Tots els usos admesos No s'estableix",
-   "ocupacio": "Tots els usos admesos 603",
-   "dimensio_maxima": "en",
-   "alcada": "Nombre màxim de plantes: PB 4 9P - Cap de Casa 31,90 4 4,00 — 34,90 m"
+   "sistema": "Edificació segons parcel·lació Subàmbit A: Zona EA2—Subàmbit B: Zona EA1",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem,",
+   "usos_provisionals": "Veure les Normes Urbanístiques del POUP /"
   },
-  "altres": "d'ordenació ———— rr a aa a a a planta de les edificacions: Tots els usos admesos No s'estableix El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 % i serà obligatòriament en forma de franja verda paral.lela al Riu Valira i d'amplada homogènia No es permet la possibilitat de subdividir la unitat d'actuació en sectors Pla d'ordenació 2"
+  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. q xa fe h Emplaçament Ne (3 a 11) CS V/77 709) / Z777 NA 1/7 A o NP VO era 7 7 7 NR I) 77777 Ú 7) A ú ee) VI) 1) 347 7 A VI VT 0 7 7 7 7 VU) UNS (79 7 7 7 VT CC) J) i ales N du Í13 Ve I a) J) gene) — LU CN De Pe SE P mer os es I —— a AE h LL, MS rr i en Pg ES Pe, fl dd: MN GIA Gi a ee OI ca EN Z XI Rel 1/ s—NNI hi sra Res NE qu) AI 47 4 hrte AN È VS Em /// Ha ) VC / SN 4: È GL i NS AN $ ax 4 77) : er RT P PS X9 / Te —— ) JM EES Z 1 GR DN da y op Mn I i a AR —U) ea I) TAS y MESA 4 )) fl I preero U CAN 493 3 EC VV P dE EN LA LLA, L 1 VV PN OM DN 7 07 7 7 77 FS NC RS IA 4 VU UN SS SS Àmbit de la unitat d'actuació Risc geològic EE S—n ie 48) uo. E. 1/0000 Subàmbit A social, educatiu, cultural, religiós, restauració, recreatiu, esportiu, esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrail compatible, estació de servei i taller de reparació de vehicles. I Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. Subàmbit B social, educatiu, cultural, religiós, restauració, recreatiu, esportiu, esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrail I compatible, estació de servei i taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. / El percentatge de cessió obligatòria en cada subàmbit per a espais públics, equipaments i serveis I col·lectius, aplicat a la superfície de cada subàmbit de la unitat d'actuació una vegada exclosos els vials es del 10 %. En el cas de que es traslladi edificabilitat d'un subàmbit a l'altre, també es traslladarà la cessió corresponent. Es permet subdividir la UA en sectors d'ordenació 1"
  },
  {
   "id": "SUNC_04",
@@ -1925,32 +1788,6 @@
    "usos_provisionals": "Veure les Normes Urbanístiques del POUP"
   },
   "altres": "Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la I superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. No es permet la possibilitat de subdividir la unitat d'actuació en sectors. Pla d'ordenació urbanisme 1 1"
- },
- {
-  "id": "SUNC_72",
-  "nom": "SUNC-72",
-  "cls": "SUNC",
-  "classe": "Sòl Urbà no consolidat (SUNC)",
-  "font": "M2021",
-  "pagines": [
-   145
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SUNC_72.webp"
-  ],
-  "classificacio": "Sòl urbà no consolidat",
-  "superficie_m2": 69358.0,
-  "coeficient": "1,089",
-  "sostre_m2": 75531.0,
-  "observacions": "I La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació segons parcel·lació Subàmbit A: Zona EA2—Subàmbit B: Zona EA1",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem,",
-   "usos_provisionals": "Veure les Normes Urbanístiques del POUP /"
-  },
-  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. q xa fe h Emplaçament Ne (3 a 11) CS V/77 709) / Z777 NA 1/7 A o NP VO era 7 7 7 NR I) 77777 Ú 7) A ú ee) VI) 1) 347 7 A VI VT 0 7 7 7 7 VU) UNS (79 7 7 7 VT CC) J) i ales N du Í13 Ve I a) J) gene) — LU CN De Pe SE P mer os es I —— a AE h LL, MS rr i en Pg ES Pe, fl dd: MN GIA Gi a ee OI ca EN Z XI Rel 1/ s—NNI hi sra Res NE qu) AI 47 4 hrte AN È VS Em /// Ha ) VC / SN 4: È GL i NS AN $ ax 4 77) : er RT P PS X9 / Te —— ) JM EES Z 1 GR DN da y op Mn I i a AR —U) ea I) TAS y MESA 4 )) fl I preero U CAN 493 3 EC VV P dE EN LA LLA, L 1 VV PN OM DN 7 07 7 7 77 FS NC RS IA 4 VU UN SS SS Àmbit de la unitat d'actuació Risc geològic EE S—n ie 48) uo. E. 1/0000 Subàmbit A social, educatiu, cultural, religiós, restauració, recreatiu, esportiu, esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrail compatible, estació de servei i taller de reparació de vehicles. I Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. Subàmbit B social, educatiu, cultural, religiós, restauració, recreatiu, esportiu, esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrail I compatible, estació de servei i taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. / El percentatge de cessió obligatòria en cada subàmbit per a espais públics, equipaments i serveis I col·lectius, aplicat a la superfície de cada subàmbit de la unitat d'actuació una vegada exclosos els vials es del 10 %. En el cas de que es traslladi edificabilitat d'un subàmbit a l'altre, també es traslladarà la cessió corresponent. Es permet subdividir la UA en sectors d'ordenació 1"
  },
  {
   "id": "SUNC_N_02",
@@ -2140,49 +1977,23 @@
   "classe": "Sòl Urbanitzable (SURB)",
   "font": "M2021",
   "pagines": [
-   210
+   209
   ],
   "pdf": "2021-07-07_mod_definitiva.pdf",
   "imatges": [
    "SURB_007.webp"
   ],
-  "classificacio": "Sòl urbonitzable",
+  "classificacio": "Sòl urbanitzable",
   "superficie_m2": 21298.0,
   "coeficient": "0,64",
   "sostre_m2": 13631.0,
-  "observacions": "rr La regulació d'aquesta unitat d'actuació es completa amb els orticles Introductoris de les presents Ordinacions de normativa subsidiària,",
+  "observacions": "La regulació d' ta unitat d'actuació es completa amb els articles Prèrodotara de aspalimers Ordinacions ds pe sl subsidiària.",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitori, allotjaments rurals, industrial compatible, estació de servel i taller de reparació de vehicles."
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EAi",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religlós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles."
   },
-  "altres": "presents Ordinacions de normativa subsidiària, Rx Emplaçament re IA ESE ——n SU Y ni: v VAL, N/ , —a Y—— SUB SIG AL es AM Ed i Va Es —a LE LA—ÉLLL V P / Es I a A CX (8 J 1 NS E),9) Ge SN J (1 n () sa // 0 I x ú — I a dE ( Ò Es 0 vl 17a es R FJ 53 PS 1/4 dES UV) Vs El ed OO OO. SU RDA a CNN Ra 79/77/66 NN S À amar Ç/ Ú VLAN PL IA DN he (sóc sl CAN, LL l b hr Sanydua g / 4 4 171) LA ) LO P) I a 4 4 ll LL ON, o bb ML 27 da 4, MI L'as La temors — a Us tè id Tal P Zones de risc (OA1) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1",
-  "historial": [
-   {
-    "per": "M2021",
-    "data": "2021-08-04",
-    "tipus": "substituïda",
-    "nota": "Fitxa substituïda per la M2021."
-   }
-  ],
-  "abans": [
-   {
-    "font": "M2021",
-    "pagines": [
-     209
-    ],
-    "superficie_m2": 21298.0,
-    "coeficient": "0,64",
-    "sostre_m2": 13631.0,
-    "ordinacions": {
-     "execucio": "Pla parcial o pla especial",
-     "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EAi",
-     "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religlós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles."
-    },
-    "altres": "Ordinacions subsidiària. As Emplaçament Ll i Ne —— Z s v I CD A () El E dd —b DERTgo 0 247494, (a sos JÀ qe EX RL Ll C , i L JM/ PES Ve , (3 DI) Le s E 1 Dl VO Pr É 4 SUR CI QLA FS BR oa AS L UN Ui) 7) , a LO MX UV je 3 Ll LS ) RV 7/7 lollvgey CE) 4 4 lo dació Cortgueta de et da / NP P CP, My Ne A ee 4 /) ra . V4 QU 6 TL esa 6 Ll 1a Ph, Es RS Ll RC sió — EE la ME anà 3 dE, EES EN — zones de so (OM) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments I serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1",
-    "observacions": "La regulació d' ta unitat d'actuació es completa amb els articles Prèrodotara de aspalimers Ordinacions ds pe sl subsidiària."
-   }
-  ]
+  "altres": "Ordinacions subsidiària. As Emplaçament Ll i Ne —— Z s v I CD A () El E dd —b DERTgo 0 247494, (a sos JÀ qe EX RL Ll C , i L JM/ PES Ve , (3 DI) Le s E 1 Dl VO Pr É 4 SUR CI QLA FS BR oa AS L UN Ui) 7) , a LO MX UV je 3 Ll LS ) RV 7/7 lollvgey CE) 4 4 lo dació Cortgueta de et da / NP P CP, My Ne A ee 4 /) ra . V4 QU 6 TL esa 6 Ll 1a Ph, Es RS Ll RC sió — EE la ME anà 3 dE, EES EN — zones de so (OM) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments I serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1"
  },
  {
   "id": "SURB_008",
@@ -2549,6 +2360,31 @@
   "altres": "introductoris de les presents Ordinacions de normativa subsidiària. R a Emplaçament eL : - —ny/ / RB — 20//B 7 77/7707 a/e rep SURBM A / Ú — UR. Nus AN UURB-s I SP OO i dis Ma P NEN CO) 4) SURB 211 Va OO És 1) o 1) L I) I RB—17 V// gp) RD VV VV773) el ( I ) /Ó A, /1 Manu — En sem tn Gi dc ETS 77) Zones de risc (OA1) Zona d'ordenació anterior 4 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem, El percentatge de cessió obligatòria per a espals públics, equipaments I serveis col·lectius, aplicat a la. superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1 1"
  },
  {
+  "id": "SURB_022",
+  "nom": "SURB-022",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2021",
+  "pagines": [
+   224
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_022.webp"
+  ],
+  "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 92802.0,
+  "coeficient": "0,64",
+  "sostre_m2": 59393.0,
+  "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introduetoris de les presents Ordinacions de normativa subsidiària.",
+  "ordinacions": {
+   "execucio": "Pla parcial o pla especial",
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, Industrial compatible, estació de servel 1 taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem,"
+  },
+  "altres": "introduetoris de les presents Ordinacions de normativa subsidiària. A Emplaçament ee / cat DS ml SON \"a mm. — je) 0 te l PPP 47 les dj pa 7 VV) EL aa . nn 9) 7 LL P If LAN d el J) 41 AT //A - 77 Pe i ( nn o, Cu) JP Mr ML ee) 4 í Des S MN A EN up) (PC Í 4 - OA LT atm ss, NM RA SI / EE i sl 3 )/ 2 / i 2 4 DS Re tg RNR I ea , (7 LS D za) — LL Z) , SN 9, A TO RA, 1 AJ) Cs - V/ / SuRB-2 xo/ I see el b pa Os As 4 / 4 Vora Go b), la es ef o ge o /Ly Vi Es ae —II A M4 al matar — ms Us me ena anam ab Zones de risc (OA1) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %, Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1"
+ },
+ {
   "id": "SURB_023",
   "nom": "SURB-023",
   "cls": "SURB",
@@ -2645,31 +2481,6 @@
    "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles."
   },
   "altres": "introductoris de les presents Ordinacions de normativa subsidiària. A Emplaçament i Na A Ni D I yY P VI 7 XV 72 I ca ua / P 4 AA CURA j ls ME Val / 2) Cs ere CIA Ve Val atre, I a NS AV 1) NI GO /ç dl Mn pl 9 I (37 é CAS a V/ SU RN (1 JUGSX V/) N ran ES 3 AS, NU DA NE SA SA NS Pos / /A L 4 te, 7 LA ed ( Va NC l p/ V AD) 0 /99s I, V/) GN) 10 u VU, 77 Bsle P ae) is 1) P, Mel uo / SP P) / (sl a Ú XL, a) ó— Mi // 4 // 44 he, N 5 Torjera a JI Va NJ i SUR8—31 se, ft R6 NN / (re pú Ò DP FE, És Ds N La MU (P EL / Zones de risc (OA1) Zona d'ordenació onterlor 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1"
- },
- {
-  "id": "SURB_027",
-  "nom": "SURB-027",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2021",
-  "pagines": [
-   224
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_027.webp"
-  ],
-  "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 92802.0,
-  "coeficient": "0,64",
-  "sostre_m2": 59393.0,
-  "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introduetoris de les presents Ordinacions de normativa subsidiària.",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, Industrial compatible, estació de servel 1 taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem,"
-  },
-  "altres": "introduetoris de les presents Ordinacions de normativa subsidiària. A Emplaçament ee / cat DS ml SON \"a mm. — je) 0 te l PPP 47 les dj pa 7 VV) EL aa . nn 9) 7 LL P If LAN d el J) 41 AT //A - 77 Pe i ( nn o, Cu) JP Mr ML ee) 4 í Des S MN A EN up) (PC Í 4 - OA LT atm ss, NM RA SI / EE i sl 3 )/ 2 / i 2 4 DS Re tg RNR I ea , (7 LS D za) — LL Z) , SN 9, A TO RA, 1 AJ) Cs - V/ / SuRB-2 xo/ I see el b pa Os As 4 / 4 Vora Go b), la es ef o ge o /Ly Vi Es ae —II A M4 al matar — ms Us me ena anam ab Zones de risc (OA1) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %, Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1"
  },
  {
   "id": "SURB_027B",
@@ -2792,6 +2603,31 @@
   "altres": "Introductoris de les presents Ordinacions de normativa subsidiàrio. Rx Emplaçament A NSUSBS I TONT CN VS NIT NE S y 7 US ó 83 S ( By / vet EES \" - x I ( : . ci dl UES—U— 'e d L ee / P 4 e , , £ D Ò SURB-3// É $ VA La 4 : 7. I SURB— OO armes . N é 4 / Sl / Q 8 // ci (P) 4 7 de dd ó 4/3 2233 NORB 0) Ms 7 ES 07 REI 0 MR - / )) 1) l A V////) V) P / I /)) I 133 X 4) d l ls om OCI Y CH us DS a DT DE amat alta a Lam Ma Gaia mit a P Zones de risc (OA1) Zona d'ordenació onterlor 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %, Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1 1"
  },
  {
+  "id": "SURB_033",
+  "nom": "SURB-033",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2021",
+  "pagines": [
+   234
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_033.webp"
+  ],
+  "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 76932.0,
+  "coeficient": "0,64",
+  "sostre_m2": 49236.0,
+  "observacions": "m—— l'aquesta unitat d'actua: let: b el tel lira et de - lació Firal de mata ii -",
+  "ordinacions": {
+   "execucio": "Pla parcial o pla especial",
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servel i taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
+  },
+  "altres": "Ordinacions El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %, Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1"
+ },
+ {
   "id": "SURB_034",
   "nom": "SURB-034",
   "cls": "SURB",
@@ -2817,6 +2653,31 @@
   "altres": "Introductoris de les presents Ordinacions R. Emplaçament xa RA Ad RAL PEL Ú i NB—115 / j A P sy ) S J a sc, po— 6 I Les. QUE a en des, IN li A l ED ES ON / VvV/////7 en) Le N l Mat // VV) DES al TD. l h ú ) Pe NR LS x d LLA CV) Ç US ) VI ó BS ESA 9/4 I a XX VE VV) (0/7 1) de LA SR ps ze ) 18 I Va a 1060. VP. Àmbit del polígon 1.200m — 1.400m — 1.600m — Corbes de nivell de referència a les Fada da 5) as ———— — —e— — ordinacions de normativa subsidiòria E 1/5000 7) Zones de risc (OAL) Zona d'ordenació onterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació"
  },
  {
+  "id": "SURB_035",
+  "nom": "SURB-035",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2021",
+  "pagines": [
+   236
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_035.webp"
+  ],
+  "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 26412.0,
+  "coeficient": "0,64",
+  "sostre_m2": 16904.0,
+  "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
+  "ordinacions": {
+   "execucio": "Pla parcial o pla especial",
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu I esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles."
+  },
+  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. 4 AM Emplaçament 7 P TO I LM IN vu RES A, COCA ,/ CCA se Y/ /////7 NS B GN) AS L Se MAL N BE VA, : y Mn 7 A Z Ve (24 06 JI 3 A ea VD SU DA SS Eres IJ op 8 Òp Em RE) JA, ON a ç / CS ON ere JI), / RNR NI) , ió o oa I P 4 4 ) é (4 ú ls —— A /.. Va Jn: / a, CA / / ds Y LA I S Ia ss gu / UCS-U— (ES : 3 NU Vs LS / 7 Va DS SURB-33// É (9 j 4 ,s a SP n Q) 4 / - (CL, SL A, fre ena eo I NJ I ADA N Va SS, CN l NN os LL FA LA, I dat dl pg HOm 140 1800, Caba dl de reac als Pa EP Zones de tsc (OM) Zona d'ordenació ontertor 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. Pla d'ordenació 1"
+ },
+ {
   "id": "SURB_036A",
   "nom": "SURB-036A",
   "cls": "SURB",
@@ -2840,6 +2701,30 @@
    "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servel i taller de reparació de vehicles."
   },
   "altres": "presents Ordinacions de normativa subsidiària. es A Emplaçament SR x no — Te 7 Se NN) OI —— Ra si Im mé N va ) 7 / SUGS—J/4 i ss ae ES / RE er) NGPR8-105 : EV, URB 95 DN Ll LS ND) — Lo A / Va CN 7 Us / L uu) P (VI VS m/s em l ss 4) / À RV 36-B U/) 4 rea SNU en I FS , / 7 LG 7 lNy Pet des 7 VR SS cap dg cel Ec RS ) P uo / RB—59 I ties SE h I Ve d'E Àmbit del polígon 1.200m — 1.400m — 1.600m — Corbes de nivell de referència a les CR — és) De ——— ——e—e — ordinacions de normativa subsidiòria E. t/5000 Zones de rlsc (OA1) Zona d'ordenació onterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espals públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1"
+ },
+ {
+  "id": "SURB_036B",
+  "nom": "SURB-036B",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2021",
+  "pagines": [
+   238
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_036B.webp"
+  ],
+  "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 2005.0,
+  "coeficient": "0,64",
+  "sostre_m2": 1283.0,
+  "observacions": "i La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
+  "ordinacions": {
+   "execucio": "Pla parcial o pla especial",
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1"
+  },
+  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. sp de Emplaçament RR\" pes I 7 a a NS a NÒ sum-9s si - NN - / so 7 SUGS— J/4 P EN / 89:74 a SN men VO) A le PA NJ, ea 9/8) pe NR— RSpR8—106 4 I 4 LA RB 93 V/ SNU P LA pr de , ED 0 é VAN OC, el 9 / / —nl i / I ( X ds AN (GR TV), 7 Da SURB- 36///AJJ0R MB / NA 4 / -s I , / L LL) LS /. dd: l —Regfe:s6-8 A Ra RX P, / nn CER fi 8 TR, / RB—39 ds / / LI Í Vi re, -l ( A i EN a a Mite ae MO da Ge aa CE P Zones de risc (OA1) Zona d'ordenació anterior 1 I Usos autoritzats: Plontes exteriors: Habitotges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, soclo—sanitari, allotjaments rurals, industrial compatible, estació de servei 1 taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments l serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1 de 1"
  },
  {
   "id": "SURB_037",
@@ -2886,6 +2771,31 @@
    "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, soclal, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servel i taller de reparació de vehicles."
   },
   "altres": "Introductoris de les Ordinacions de normativa subsidiària. fum, Emplaçament : — en, Tl AG, Up 7 3 os 7 as 7 I 477) I (,,/, (6 3 l 7 VU 7777 (s DJ) SURB—38 VV es es I / CA , i pa di I a ) Pejant de Dofige 7/7 Que) GG AV l CLOSA 1 NLM PS za Zones de risc (OM) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espals públics, equipaments 1 servels col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació"
+ },
+ {
+  "id": "SURB_039",
+  "nom": "SURB-039",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2021",
+  "pagines": [
+   241
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_039.webp"
+  ],
+  "classificacio": "Sal urbanitzable",
+  "superficie_m2": 31123.0,
+  "coeficient": "0,64",
+  "sostre_m2": 19919.0,
+  "observacions": "ea La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
+  "ordinacions": {
+   "execucio": "Pla parcial o pla especial",
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EAl",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei l taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
+  },
+  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. A Emplaçament ON, N et A 4 : (NR VU No LU Jo . 4 VV, a es, CN LI í / SNU a a (d dd RO / era nel — /4 Ra /i 7) /f HI VV) / V/) f VP CN / I) / Ca Vs S (4 J)) ó , DA CU) Le : (/ (4 4 JJ J) ( o J / 7 ON El us Crit EE amat data pa Ma Mn, Ge cl mada CE É , . Cori I Zones de risc (OA1) Zona d'ordenació anterior 1 . El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors."
  },
  {
   "id": "SURB_040",
@@ -2988,6 +2898,12 @@
   "altres": "de les presents Ordinacions de normativa subsidiària. R Emplaçament DR IA a TS, q:0:4 CS \"EIX ACA ERO SS NS NA tr 770 0 3 NN Us led sl NR ESP RIU ds —— ON RA ME SP N Es NS (rs MS 33 Í L at NN ,s s ge LXSNS NM ef IU UU) MN 7 Suglae NO — NOS pd —l— MN ON EI NN Le et J ) is qu ac — EN LE gla mels Pe, — ae Es PN VP es I SS) SN LL De rr que RN EL 8 RN) IN i CE — P AL cf i 4 ss a Ó P) Vs OO URG AS quee-se, \"tes / A H P), AR, ties Dr Se al NN l / / J Í I ee VR A ors \"m6s du) dei, Gargdle aa XI: Me Re f/ a NS ge ss 7 pa 4 els dan A / / RA NS 4 ECA I 6 Pe rer S sud / CO MP, EQ GUIA ds es (i 4 nn . ee P / / 7 P aa —m pe, N (NS (C-— 2 SCIC IA fi o 8 X CNT N ON —— / / 1 IA Os : V X Í 0 Ps dd) VS. 4 j ya pb // 157, et DI ( / i. dt Pd Ne Va dan 7 XI Pa / (AN) — 000007 77 Le feu // / DZ / lo, LC, 4 Ra / / / / / (Vs ML / / AL MAL lE IS EG Ale, Ba a / 77 J j Da IC í 4 17/7741 2 V4 / Moto o ND / (VV SURB AS, NI NU As 4 CU dl NU rics BN 7 (i i Ed Ç om v- QS ) b, À es RB246 sl Me — Z UV) y eL NN j / / . LL IN EE IA, I i ( RE / (Comp I Ga DO mtRE A ni Ú 1 del — A TER SN AP ls en us NJ SI — N RB-146 Nestre LL és Ve a MS al corn Ag/ / ON BN Ne IN Sap 3 cn TN han 49 ae /// //7// 7 DS ES retre tn 1400 1800 Cat de al de tada ah da EEES CIT El Zones de risc (OA1) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. I d'ordenació 1",
   "historial": [
    {
+    "per": "M2022",
+    "data": "2022-11-09",
+    "tipus": "substituïda",
+    "nota": "Fitxa substituïda per la modificació del 22-11-2023 (BOPA núm. 146)."
+   },
+   {
     "per": "M2023B",
     "data": "2023-11-29",
     "tipus": "substituïda",
@@ -3010,6 +2926,20 @@
     },
     "altres": "Introductoris de les presents Ordinacions Es A A Emplaçament SN Te uyy NS er x— 7 ss LD (47/67 LL Là 197/4/9/0094///07/77 1 a t VV) 0) tn, A - SA VV VP El P, CRP ON 0400/7773 NE lle re) CC Nre o ee 4 VV) VU ò NI r—r 4 VV) 11 da 8 / o, / 4 : l b 6) V/, - 7 PU) V))) 4 era í À A sc 4 , P 0) 14) al / Va Z VA) I 4) MM 1 7 j y P, CC À Ms UV, 7) NN (1 I uv, 4) 0077 vv) Je AA 4 ls QS IS Ya SuRb-46 RI as a. J omp , i Un de ( 4, do\" VU) OI UV VV) SS CI Zones de risc (OA1) Zona d'ordenació anterior 1 l Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. ( Es permet la possibilitat de subdividir la unitat d'actuació en sectors.",
     "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles Introductoris de les presents Ordinacions de normativa subsidiàrio."
+   },
+   {
+    "font": "M2022",
+    "pagines": [
+     3
+    ],
+    "superficie_m2": 253516.0,
+    "coeficient": "0,64",
+    "sostre_m2": 162250.0,
+    "ordinacions": {
+     "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1"
+    },
+    "altres": "introductoris de les presents Ordinacions de normativa subsidiària. R- Emplaçament SS ve ni SS o) VP Qe LI o) xd — — ee AÍ 4 (ECA 27/77/7777 200 7 A — — (po ///4/4 o es Sol P a LE / DO XS J CN, Ó LE RT I (( /O) Up —i NS ÚS (ES (HI Ni BM AS J DM — Ús (SR ( Il PN log LL y ( / as / —— Ll j NO CIS Ale NR 7 NN DA i NN / — . SA C— LL, 7) CU) (Ç / o d el 7 Ve 77 9n et (/ / ad Salvat 7 77) / 90 / / 7 I / / - 13 Y VI — / ( Ç , Ve V) My / / ul 481 i - sl 4) I ese — CU Va jj A / j Dn // De) /ej JI) re /////7777/4 / LL. ) / ss Dn ee 7// AA, (arte / / li EC —yY un Ec vn 1 L un A l (Comp / I ee Es els lèl ( el / IC Ú Dt — m7) //) a i ED) I astre I l REIS — Ve a d Du vu ls eL DI DS U 77 77 o —— i L —t/ ID RE// x i AN lo LS ae // DV — O DA mates am Un 1800 cer ta rao ts P ES a) El Zones de risc (OA1) Zona d'ordenació anterior 1 LLJ Ordinacions de normativa subsidiària a) Execució: Pla parcial o pla especial ad Usos autoritzats: Plantes exteriors: Habitatges, residencial, hoteler, comercial (comerç petit), oficines, 1 social, educatiu, cultural, religiós, restauració, recreatiu, esportiu - esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, — rural. Lu Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. Z H percentatge de cessió obligatòria per a espdic públics, equipaments i sermeis collectiue, apical d'E El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la L superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. vn Es permet la possibilitat de subdividir la unitat d'actuació en sectors. LL ,",
+    "observacions": "i—i— a La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària."
    }
   ]
  },
@@ -3089,6 +3019,29 @@
   "altres": "de presents Ordinacions de subsidiària. - (3 a Emplaçament ——nll LL OE S SS NX TENS - Ya eis) —— a ep NI 3—C a et LE Le) N Ó SURB—20 A EL 2 I metes gana SS Ú CN RS NN RS ren, X Òs P 3 4 I ———É Y NE GS RX, N N dE) A rs / P C/Ó LE SS Q ND Ds NE CI i mà RS, 5 / Dins — 9/7, YH y —EIS NN GN Ú y led N S a ae RÉ— 20//8 VV, I Dix a, //// DU, re Ve P LES 7 AN y Vi NN 6 SS /are en NY —— a N I 7 A —l Ets LAN SS) EI 9/ MA — sig DI SRA, (Ne A — 9 DECat LT Es f l'e ( $ Ç É a Va RO hr N i Se P4 ja d )y NI N all RNA SM Ale) ll JO es A P danys — am Me 2n Dinar ones DES Zones de risc (OA1) Zona d'ordenació onterlor 4 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %, Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació"
  },
  {
+  "id": "SURB_045",
+  "nom": "SURB-045",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2021",
+  "pagines": [
+   249
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_045.webp"
+  ],
+  "coeficient": "0,64",
+  "sostre_m2": 9516.0,
+  "observacions": "",
+  "ordinacions": {
+   "execucio": "Pla parcial o pla especial",
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, Industrial compatible, estació de servei i taller de reparació de vehicles."
+  },
+  "altres": "introductoris de les presents Ordinacions de normativa subsidiària, Emplaçament CO CCIOCC RS 7/0 a, qu) P / Cu) UN A 4 CR pb. 4/7 Ja ó i 1) / : J) L (è/ I Bosc — de ter 1 SN la — Salvgta i 17 Spa alinó I dba g as) É Ò pe // í 7) DN 4 4 ga a ma //////7//4/) Ambit del polígon 12006 1400m 1800m— Corbes de nia de referència ale Pd Em Zones de risc (OA1) Zona d'ordenació onterior 1 D Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espals públics, equipaments i servels col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors."
+ },
+ {
   "id": "SURB_046",
   "nom": "SURB-046",
   "cls": "SURB",
@@ -3114,6 +3067,12 @@
   "altres": "de les presents Ordinacions de normativa subsidiària. - Emplaçament I LL SRBaÇ s — Val Pd $ Y / : pr 4 4 Va / SNU 6 / 1 4 LP al / / Pl dl pd VA J ) // Da / / MP Ll / pd / — / — el LL é€ l / i mia ss 4 / / 0 C/ NT A, : È / et 4 j / / NN, X ( 7 Na / / Ú / GN / i / / VA / NU / . N N N — Ll / ú / / N A I Ps, EC 6 / / XY N ONOLes LR SURB 46 // I , o a / / l 49/ ó a //) / y l / ó a / / L, - eds 4 / (As l 4 ul El LISURB- 46 b CN / x 4 A / Os LL Ne Br (CC i 4 Ne CX 7 Le XX Ra Sl IS Es ) 3 el h NR i Cs X 7 Ves Nos PL Es A - N LL ag, ELL CA, NA NS — xa OR, en De PX o Ç Se NN Se I, xa - ha RI Dt V XX Xe As DS NS N I 1/7 31) DS h — duel È— pere Pe Fo Va N : — ae - ——— tas Ah Es Ne s DC, SN U rs Up, N Da FS. AS, Poe Va N EE sem. — Es 8 D. rit e EE im P CI El Zones de risc (OA1) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. Pla d'ordenació i urbanisme 1",
   "historial": [
    {
+    "per": "M2022",
+    "data": "2022-11-09",
+    "tipus": "substituïda",
+    "nota": "Fitxa substituïda per la modificació del 22-11-2023 (BOPA núm. 146)."
+   },
+   {
     "per": "M2023B",
     "data": "2023-11-29",
     "tipus": "substituïda",
@@ -3136,32 +3095,22 @@
     },
     "altres": "Introductoris de les Ordinacions de normativa R- o, Emplaçament LE un ,'Amsss Y 4 4 LA DA 3 Ú cj. / : 3 só V/. Da d ú P) b 7 Li 6/1 í ID / I vv a 97/77 NN, VU, IN UD N l o, a er /////7/ a ND A Àmbit del polígon 1.200m — 1.400m —1.600m — Corbes de nivell de referència a les P da EP Is ——n— —n nn. — Odinoclons de normativa subsidiòria E 15000 za Zones de risc (OM) Zono d'ordenació onterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espals públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació",
     "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles Introductoris de les presents Ordinacions de normativa subsidiària."
+   },
+   {
+    "font": "M2022",
+    "pagines": [
+     4
+    ],
+    "superficie_m2": 26317.0,
+    "coeficient": "0,64",
+    "sostre_m2": 16843.0,
+    "ordinacions": {
+     "execucio": "Pla parcial o pla especial"
+    },
+    "altres": "O Sistema d'Ordenació: Edificació aillada segons parcel·lació— Clau: Zona EA1 ad Usos autoritzats: Plantes exteriors: Habitatges, residencial, hoteler, comercial (comerç petit), oficines, 1 social, educatiu, cultural, religiós, restauració, recreatiu, esportiu 2 rural. esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, Lu Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. — El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. vn Es permet la possibilitat de subdividir la unitat d'actuació en sectors. LL ,",
+    "observacions": ""
    }
   ]
- },
- {
-  "id": "SURB_046B",
-  "nom": "SURB-046B",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2021",
-  "pagines": [
-   238
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_046B.webp"
-  ],
-  "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 2005.0,
-  "coeficient": "0,64",
-  "sostre_m2": 1283.0,
-  "observacions": "i La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1"
-  },
-  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. sp de Emplaçament RR\" pes I 7 a a NS a NÒ sum-9s si - NN - / so 7 SUGS— J/4 P EN / 89:74 a SN men VO) A le PA NJ, ea 9/8) pe NR— RSpR8—106 4 I 4 LA RB 93 V/ SNU P LA pr de , ED 0 é VAN OC, el 9 / / —nl i / I ( X ds AN (GR TV), 7 Da SURB- 36///AJJ0R MB / NA 4 / -s I , / L LL) LS /. dd: l —Regfe:s6-8 A Ra RX P, / nn CER fi 8 TR, / RB—39 ds / / LI Í Vi re, -l ( A i EN a a Mite ae MO da Ge aa CE P Zones de risc (OA1) Zona d'ordenació anterior 1 I Usos autoritzats: Plontes exteriors: Habitotges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, soclo—sanitari, allotjaments rurals, industrial compatible, estació de servei 1 taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments l serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1 de 1"
  },
  {
   "id": "SURB_047",
@@ -3189,6 +3138,12 @@
   "altres": "introductoris de les presents Ordinacions de normativa subsidiària. . Emplaçament 3 14 - 4 EE TDT 0 FP ll EOI T ra 7 RA, SURB-46 / / / / / / // f / ME nó À / / Camp OU / Cl ) JA / / / só da / oo A ee Le ( - NA EL i URB-—46 li Sostre v N CC se ) 4 l N X ON ua ( i N N — AN I CNN) VU, nN S Da a das ss ND A a L es SL Em N N I I V mo Ds : ba R —- N a N es X ur RO a ——— NN SURB—27 NS, u OR LL 0 US XX RES Vs, A SN Di UPS ) N X NE / LV em PO MECR TL i EA ap RA VR, Na IV (A NN Nat RA CCA es ( XV ——ma es er A o em LLOR NN b: NR rel FR cj / Dra i Ll RO RN N él A Me OO Lee NN N I ia Ra, ue, Em Na h sé EE - É h a N pe — i 4 / ó o vé — a VO Die, El 4 Qi sNy 4 / É CO Le Sastèliere, i — AI S/N i Mes / / et eu N — S 8 38 N AN i ( pe DT, x J CN L J / et N X ) NN / dl Eres L— A X I LO ÇÈAX ,ò N N GN ) / / a a N NN j / I — i UV NA //// / / LS NI Of fa — N N I ISURB—48. 1 I dera I, —N NN N / us, BR NN NN ei ae ament) RES AV / hi Zi / NN SA gr Gotes O 4n EI EH maça 1200 14000 1000m, Ob dent de letra al tn P El Zones de risc (OA1) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. I Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1",
   "historial": [
    {
+    "per": "M2022",
+    "data": "2022-11-09",
+    "tipus": "substituïda",
+    "nota": "Fitxa substituïda per la modificació del 22-11-2023 (BOPA núm. 146)."
+   },
+   {
     "per": "M2023B",
     "data": "2023-11-29",
     "tipus": "substituïda",
@@ -3211,6 +3166,20 @@
     },
     "altres": "de les presents Ordinacions de normativa subsidiària. RSU Emplaçament RC my LL j PSG) l UA. / Lotp del 7 SA astre (s SS, 77 FN LS GD COS a MON AN Va eere ss La a, i ( Q À I / N ES 1 IN N d NN) I N i RQ N I SQL l N SN 3. DN 4 es de ni la o d—i 1 Q Man data am Ma Mn retat De P Ú 77) Zones de risc (OA1) Zona d'ordenació onterlor 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espals públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació",
     "observacions": "EE El a pe La regulació d'aquesta unitat d'actuació es completa amb els articles introduetoris de les presents Ordinacions de normativa subsidiària."
+   },
+   {
+    "font": "M2022",
+    "pagines": [
+     5
+    ],
+    "superficie_m2": 39797.0,
+    "coeficient": "0,64",
+    "sostre_m2": 25470.0,
+    "ordinacions": {
+     "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1"
+    },
+    "altres": "introductoris de les presents Ordinacions de normativa subsidiària. R- Emplaçament PR / / 7 es — /3astene / j I Ed u ll / del I A i / Ei ( (lla) — an es I astre I ( 0 I C—— - RO AN 7 z (ol LL CN RN PN EX TI Va 0 email a pl i ss 0 — LAN, I LS —í— : I recel (/ LL ee I s LL IN 1 Nu ae as ter N ji NN vol / LL LL, IVAN lli 6 —— i X I / I IS) I I / / — VA I i Jj j I A) EE A X qn 1 I i ç I í / ps i i oi i i I i i i N ( Ll — AA EIX LE / —l i I I N DE me N— ó N i 4 y j I N hI - SS LS EE s Ir SS Ne pt Gaboteu ç I I / le I i I / I o I I I LO DI mat se mg 1 1n 180, Ge de mt a tem Es EN a) El Zones de risc (OA1) Zona d'ordenació anterior 1 LLJ Ordinacions de normativa subsidiària a) Execució: Pla parcial o pla especial ad Usos autoritzats: Plantes exteriors: Habitatges, residencial, hoteler, comercial (comerç petit), oficines, —— social, educatiu, cultural, religiós, restauració, recreatiu, esportiu - esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, — rural. - Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la L superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. vn Es permet la possibilitat de subdividir la unitat d'actuació en sectors. LL ,",
+    "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària."
    }
   ]
  },
@@ -3240,6 +3209,12 @@
   "altres": "introductoris de les presents Ordinacions de normativa subsidiària. A 4 L Emplaçament I VO LL—S MN AU ( JI Pam OO I I Vs AL / Camp / / i Ç 004 ( del - 1 N Ès a ung 46 Sastre es DA RS Ú N i Ce aa / 4 NN L N RX EC E—— NN PR, Fa, N 7) i Sa EL NA i PR XX Se La a an ò URB NN RN lu NN NO ——-I x ERC) (NN NA GV BN AN SA S u i Ne R-— Que ee) eh NN Nu — 7 i 0 RO 7 QR TRIA A 77 / I La a Re DNA SN AND LR (ol NN OE as Vals RN i EL // Vet LAN N N hi De DES LS / Es ES N Ç IN Z ses s— QR da es IX SNU/ 3 / dl Va Es àrea. i as X È s N / / / leted, : RT ES GE // — Res Ll a N ) NU ( / Le - La B—4: X A N a pe Dra all LC N CAN / NE, N / i A h ) / / - VS Ll as: N N NE // ea N t vv) ha o M4/ dj is 4 ON NE // H / Ó XXI (da meres NN N/I) SURÈ—4 i ——— N AM VA N j o PS DN NI (IN — AO A VI QN ND JI 1) çó se XÇ NN i N SAM nt ge Caborteu d o, rea — — ai ta / SS de a ——N NO — a — DE da mena — te Me a aa ama mn P El —ozones de rse (OA) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació",
   "historial": [
    {
+    "per": "M2022",
+    "data": "2022-11-09",
+    "tipus": "substituïda",
+    "nota": "Fitxa substituïda per la modificació del 22-11-2023 (BOPA núm. 146)."
+   },
+   {
     "per": "M2023B",
     "data": "2023-11-29",
     "tipus": "substituïda",
@@ -3262,6 +3237,20 @@
     },
     "altres": "de les presents Ordinacions Ad Emplaçament 1 / VA. JJ Ga 7) del hi h /J L ostre SS VU) ay) P) VV VU OS N i US N UV , a/e RS dl SUR 8 4 re pe 6 ss Ni UP) ò N NA . Un — . , V ase) o 8/7 I NN Ú A y/) vn I — AN a) A NN i DA NN MX I 77) Zones de risc (OA1) Zona d'ordenació anterior 1 I El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. I Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1 1",
     "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària."
+   },
+   {
+    "font": "M2022",
+    "pagines": [
+     6
+    ],
+    "superficie_m2": 22866.0,
+    "coeficient": "0,64",
+    "sostre_m2": 14634.0,
+    "ordinacions": {
+     "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1"
+    },
+    "altres": "de presents Ordinacions de R- Emplaçament (CIA (JE (UN (EE DUN SDR LCR LL — EL ( I l astre I i / ) o N FA EERETRA È 7 NN - I I EA o) 4 N De NX DN L 777 um : DL VS —— LL) a — ET É Ve NS En - VU Da ies I LU NN Il Ds 77/70) (P d, Le I TR AN UE $ (/ Ce Xa IN Ni LI. ns : o Dn I i h Ú / — - o IN dv Ni / j En IA 4 4) I es RN AU (IE) — EE / — N 1 PB) i (li ( I I I NN 7/ l (LL —InI NN Na, I i X I N N X Lo f ( NE N V VV i X i ———— a X—— S SN j I x Loj Da Q VI Le I LS Desa IN j va h P lt lu / Es - DS: nt de Cobosteu -J I I ) a I I tol Et - REP PELL — o N— — Pl ll lli vol Is DI mat se mg 1 1n 180, Ge de mt a tem Es EN a) El Zones de risc (OA1) Zona d'ordenació anterior 1 LLJ Ordinacions de normativa subsidiària a) Execució: Pla parcial o pla especial LL Usos autoritzats: Plantes exteriors: Habitatges, residencial, hoteler, comercial (comerç petit), oficines, — social, educatiu, cultural, religiós, restauració, recreatiu, esportiu 2 rural esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, — . Lu Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. Z El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la L superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. vn Es permet la possibilitat de subdividir la unitat d'actuació en sectors. a d'ordenació",
+    "observacions": "EE La regulació d'aquesta unitat d'actuació es completa amb els articles mtroductoris de es presents Ordinacions de manmiliva subsidiària."
    }
   ]
  },
@@ -3461,6 +3450,30 @@
   "altres": "Introductoris de les presents Ordinacions de normativa subsidiària. l da Emplaçament TS ls TS a — NR ma N s NANRN VV el DS l ) a CU) up) AA QQU qQ : Ú se 4 ARA 0 l OX 7 Na rn N RE 7) (1 (N N qQ 27) 4 AL Q Q a Ve i 1 i o / ss or DD BS 7 N N a VI SU3— 128 suhg-129 I Va CAN Ú fa 3 un I ) (SORR 24 Q A l )) hos ó x Red, / /j Un OC J X x LAS li (/ V I Q 4 N 14 es A LL rel id NI OO a NL— EO Leer IP Per i I po (OX LL rs VC) ea 4/7 7 4) CJ I es ea RN) ls PS I 4 ed LA SNU LL Pi Àmbit del polígon 1200 1400m 1600 Corbes de nbal de referència a ea a ES a ———L- —n—é E U5000 Zones de risc (OA1) Zona d'ordenació anterior 4 El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %, Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1"
  },
  {
+  "id": "SURB_058",
+  "nom": "SURB-058",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2021",
+  "pagines": [
+   261
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_058.webp"
+  ],
+  "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 72826.0,
+  "sostre_m2": 134000.0,
+  "observacions": "EE TE EE La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
+  "ordinacions": {
+   "execucio": "Pla parcial o pla especial",
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu I esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, I industrial compatible, estació de servei i taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
+  },
+  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. , SR 4\" Emplaçament - es NARERI Si TUBS (XX NN Es SN . //) NI so i NO NN H ) di l Li 7/7 SD Sun IX) i NA — EA GAL, Spf8pso / 17) 3 LAN I I / 7 AE A 4 RX ///) 1/7 ae Pes / NN QS La 57, 7 VV (6 7 VU ) 7 4 d 4 p/777 ue P £ pl // / GG a À h DA AO CS Ú L VC Ms V d I Ma I LL a EE EN za Zones de risc (OA1) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espals públics, equipaments i servels col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1"
+ },
+ {
   "id": "SURB_059",
   "nom": "SURB-059",
   "cls": "SURB",
@@ -3609,8 +3622,8 @@
   "altres": "Introductoris de les presents Ordinacions de normativa subsidiària. a Emplaçament es Lu es VV, LI T CIA DI pep ra BP7 L 4 VU), up 1) VU Pd (EX / a a dé U/) Q es ( 4 8 ds de Jo 4/7 VU) / I Ó D / / /) igíelo I Al i J e a dret RE / È ) i 1 N ei /) RA / URB768) ela RV NN OSSSSSTFN NNSS) NY DD SS Ó ea SN NN pà de / 4 EL CR NN NN V / fe EV / PIN V), CNN CCN NOIA NS): — DA OO (dl AC 7 CN A UV DN ON CO CN VU Ves RO J/ N L A UI. /, VV ( pe Jeí 3 LS GGU 7 MV: à ls 1/0007 07/77 IL Ll ss / N CI—II ad dm — ee VO Ga Ca dei a P Zones de risc (OA1) Zona d'ordenació onterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació uno vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors, d'ordenació"
  },
  {
-  "id": "SURB_065A7",
-  "nom": "SURB-065A7",
+  "id": "SURB_065A",
+  "nom": "SURB-065A",
   "cls": "SURB",
   "classe": "Sòl Urbanitzable (SURB)",
   "font": "M2021",
@@ -3619,7 +3632,7 @@
   ],
   "pdf": "2021-07-07_mod_definitiva.pdf",
   "imatges": [
-   "SURB_065A7.webp"
+   "SURB_065A.webp"
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 34408.0,
@@ -3906,6 +3919,39 @@
   ]
  },
  {
+  "id": "SURB_071D",
+  "nom": "SURB-071D",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2023B",
+  "pagines": [
+   29
+  ],
+  "pdf": "2023-11-22_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_071D.webp"
+  ],
+  "classificacio": "Sal urbanitzable",
+  "superficie_m2": 23660.0,
+  "coeficient": "0,76",
+  "sostre_m2": 17981.0,
+  "observacions": "La present unitat d'actuació aportarà 135,00 m2 ade terreny de cessió mancant a la SURB—71D",
+  "ordinacions": {
+   "execucio": "Pla parcial o pla especial",
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EAl",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, I social, educatiu, cultural, religiós, restauració, recreatiu, esportiu J esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació J de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
+  },
+  "altres": "El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació",
+  "historial": [
+   {
+    "per": "M2023B",
+    "data": "2023-11-29",
+    "tipus": "nova",
+    "nota": "Fitxa nova de la modificació del 22-11-2023 (BOPA núm. 146)."
+   }
+  ]
+ },
+ {
   "id": "SURB_072",
   "nom": "SURB-072",
   "cls": "SURB",
@@ -4031,31 +4077,6 @@
   "altres": "introduetoris de les presents Ordinacions de normativa subsidiària. ú Un I Emplaçament A a VA ES ST / o RX SS /j Ú —y— sn 7) ps I — OX de I h 1) I L 7 SURB—124 É i hi ) P (j / / I V//30y Ne 3 Àt 77 0) 7727 NN No) I (17/07) Os EV/ j 7/7777 VV, ON, a UV L/'N 4/7) RO LL, RB 17 Ds 73 SS — I 16679 IN CA, I VR ON MON PV I I, nt Ms 4 Ar R 7 VV OO Vox na NC) GN 1) voy, 3 CCN NN NN ls Q VV Va VV ( XL Y up a, Ç vuy Un) $ ef (7 GR) P IN RN dl / A NE neces — a ve Le, lin Malva EE) za Zones de risc (OA1) Zona d'ordenació anterior 1 I / El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1"
  },
  {
-  "id": "SURB_076C",
-  "nom": "SURB-076C",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2021",
-  "pagines": [
-   284
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_076C.webp"
-  ],
-  "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 8973.0,
-  "coeficient": "0,76",
-  "sostre_m2": 6819.0,
-  "observacions": "OE La regulació d'aquesta unitat d'actuació es completa amb els articles Introductoris de les presents Ordinacions de normativa subsidiàrio.",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EAl",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles. Plontes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
-  },
-  "altres": "Introductoris de les presents Ordinacions Emplaçament , US gp MS ls 7 DS 14 SURB- 78 ERC NO) i XV) UB: SI N I Ll (a i Q 3 z SS ICP NA de NS I), qi N Ds VC DD, 7 PY à A0C//7///0779270nn 0 N/// VAL NC /// VC a, Qu dl NN (CNN AN Nans Ò J N y Que VV CD h i A Qixosgarri, I lb Lo) v 4 1 É (Roma somia Í 1 1 (7 I AL NS I A Ç EE) h NN l 4 IX P. 4 /j (8 o x h a ////Jò TS VI RB J pe (AN, a I VU P , Ò ds SURB RO ANA LA La RS /77 NS a AN 7 3 Des EN 3 — a NA NX//// o n ss ET I—r Ti ma ara a a a a EO RP 77) Zones de risc (OA1) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espals públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %, Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1—"
- },
- {
   "id": "SURB_077",
   "nom": "SURB-077",
   "cls": "SURB",
@@ -4125,6 +4146,31 @@
    "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servel i taller de reparació de vehicles."
   },
   "altres": "de les presents Ordinacions de subsidiària, Et i ça Emplaçament a 7 TP VV ls —— Sl RIU 9) I ls ROS ll LO (CA RN N QU) sl TRAÇA, XSLA Ni , LL ON RSS NS A QU) ) RP Ú — ll NS I En NT À 4 I (TA asma i) Xa OA NAS NAS l I, Z 4 NS DE DATES d La D S fl AN ISU RB Q P Sj ( I NY Dl ques i AN Na Ú loer A ds j P N Vg N El AQuees3a ( P N N 2) P J i jà 9 L erem de oral Í N / l An N N ) 2) nn , a : sa. 3 RS NH QS PN V (9 h - ds es h) V (3 3 SURB Ng NA VA LE N I xes EC— 2 NN NN l 0, Q 4 Q NN LA NA NA ÀZ SS Zones de rhse (OA) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments I serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació"
+ },
+ {
+  "id": "SURB_078C",
+  "nom": "SURB-078C",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2021",
+  "pagines": [
+   284
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_078C.webp"
+  ],
+  "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 8973.0,
+  "coeficient": "0,76",
+  "sostre_m2": 6819.0,
+  "observacions": "OE La regulació d'aquesta unitat d'actuació es completa amb els articles Introductoris de les presents Ordinacions de normativa subsidiàrio.",
+  "ordinacions": {
+   "execucio": "Pla parcial o pla especial",
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EAl",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles. Plontes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
+  },
+  "altres": "Introductoris de les presents Ordinacions Emplaçament , US gp MS ls 7 DS 14 SURB- 78 ERC NO) i XV) UB: SI N I Ll (a i Q 3 z SS ICP NA de NS I), qi N Ds VC DD, 7 PY à A0C//7///0779270nn 0 N/// VAL NC /// VC a, Qu dl NN (CNN AN Nans Ò J N y Que VV CD h i A Qixosgarri, I lb Lo) v 4 1 É (Roma somia Í 1 1 (7 I AL NS I A Ç EE) h NN l 4 IX P. 4 /j (8 o x h a ////Jò TS VI RB J pe (AN, a I VU P , Ò ds SURB RO ANA LA La RS /77 NS a AN 7 3 Des EN 3 — a NA NX//// o n ss ET I—r Ti ma ara a a a a EO RP 77) Zones de risc (OA1) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espals públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %, Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1—"
  },
  {
   "id": "SURB_079",
@@ -4300,6 +4346,12 @@
   "altres": "introductoris de les presents Ordinacions de normativa subsidiària. R Emplaçament un FP— ES) i És ES Te R———— Ç ee EE a iu RR RR RM N NN NN NN Pheeg. Nu, Ç N N N xD N N Se Lena) CSMA AN AL Ri, eL — NA N N N N Ni N N N HR ha el es ju NS XÇ u N sp NN I : N —— (ES ns : Va N i N N N Ò N i N LI Res, h N 1 A I al Lu os N EST Ú EO Re OB , No a ll sn OO mu reg b' 1 N ò NC U ls es SO NC Torre L de i NS / el j TO y hi I —— SURB-86 — È 3 RN / P í Ç A 4 ee, - Ll DA a o laméres — / AN i i a RE— NN A Re ( VP RN UN AO OI RNN II, ) Ç 2 rr era h N — Ng ay i 4 A — A L SAN NN I N ——-í— 4 i Re, Da Dama. RJ 3 7 LS X Fe ena x SURB386 X XY Qi : Os /j Z N CSS RE ARN NT LL qui j Se) A/e N — Mies ag EE / cn DS Y/ I í MO NS / —. ag, dE IN 11// ps f / j El a, SS SS SURB- 86 SS ) J Ç 4 A / / — Pag SURB—43 — ul DS gras / / / /4 7. 8—43 a de \"S A, h a — / / Té PT. 4 patges SE TA El ço dlet / / // / i / LV 07 Les $ è AN Jf j / / ( 7 — DA, / / x 3 ll un X h j / J RE (fs (— ( ( / b IE 4 Fai Ds Xa I / Ada NN i // A pq ho ge Vols, I : I dj / EN A i 1 Ah )/) / Pel j Sr - xat VA DN / JR / ( / / Í aa fa 7 s / SÍ 44) N / A ( 6. 74 ú le 4 a a, ah FE Àmbit del polígon 1.200m — 1.400m —1.600m — Corbes de nivell de referència a les o 0 100 180 ED a ——— —e—ee ordinacions de normativa subsidiària E/roco El Zones de risc (OA1) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1 1",
   "historial": [
    {
+    "per": "M2022",
+    "data": "2022-11-09",
+    "tipus": "substituïda",
+    "nota": "Fitxa substituïda per la modificació del 22-11-2023 (BOPA núm. 146)."
+   },
+   {
     "per": "M2023B",
     "data": "2023-11-29",
     "tipus": "substituïda",
@@ -4322,6 +4374,20 @@
     },
     "altres": ". sia 4 Emplaçament ss ama DE TE ES ES EE VE NA SE L—— sos) : ge es . er ES ú — NS 7 —Ve/ xo Na CG a 3 es ra — —e— SIS SAD $ RN DD 7 NN 4 XD (00477 017 h o, ——— XY s ee MA A ra NN DE CO ya UP Ce DI OX ACR CI a I SN, Ne s / 4 7 VT I a a RO OR sp Va del I mn UV ID RS VV) lies RO 4/7 9 9, AN, URB-43 dP / al VINS RT, LL, UNS Es — ) EE si Sor llet / 54 à, Í SP 4 / / I /) Po) I / ds / J à .200m.— 1.400m — 1.500m — Corbes de nivell de referència a li I EE Man ima a a a, a as ms P Zones de risc (OA1) Zona d'ordenació anterlor 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espals públics, equipaments i servels col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1 1",
     "observacions": "i La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària."
+   },
+   {
+    "font": "M2022",
+    "pagines": [
+     7
+    ],
+    "superficie_m2": 149500.0,
+    "coeficient": "0,64",
+    "sostre_m2": 95680.0,
+    "ordinacions": {
+     "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1"
+    },
+    "altres": "introductoris de les presents Ordinacions de normativa subsidiària. R- Emplaçament XL —— ——— CA SOL un : i V NR N i —Y / — LL —— N— Í I XX Nu - N —N, Na y Ne ES En / hi N NS — l 1 — DR RL el S N AMA i —— DOS o NN I o 1 o L Torret de Í I X i I N —Éy NS un\"—s os iii —— NN , i i NC —— em SL ( ( y i I v ————e NI 33/88 SS Y//// Mn AN dd ////// À ú Ll L—— aa 0 ss (0) vn X SNU L — LA l / ( 3 us X X 1 —l— / SON Po — / I ) V 73) VU), DL — Sor X Ne AN 9/) ss), XX, L 6697 VU 6 I NS el Ve X X us: Va Ús (/ f I ON a are VV VU) a) 11 VV 1) UV 6 SNU I — —Y SS VA IX Pel, qu) 7) É / Ú I as ON DITA ///////VP Pre VV, 4 — —— AR XX ue) 4 / 4 X US SURB—45 Ms N- NN uy3) al vi (4 j —— e : Ne es j ) 1 Í O—— DA o — — L el FOnt é, Sorgdi / / 4 — Da —y (OO (NU / / / - : o , o DI / ( De OX NJ HL (j NO eo Dl —Xe I ( / I) l PR (OS NS IA j P / e———X LI VC (i l NIU IE) jq ne / II Vi — ag, 1 I X I N e/ / — QR I i xa Ll 41 Da el SN l h L Q Il i ç / — i s J/ Me) / El É — - — - Cd LAN 1 LO — LL) Ho i Ds 24 ) Ambit del polígon 1.200m — 1.400m —1.600m — Corbes de nivell de referència a les LL) 100 150 ES EI VO —— ——— ——. ordinacions de normativa subsidiària E.1/7000 j El Zones de risc (OA1) Zona d'ordenació anterior 1 LLJ Ordinacions de normativa subsidiària a) Execució: Pla parcial o pla especial ad Usos autoritzats: Plantes exteriors: Habitatges, residencial, hoteler, comercial (comerç petit), oficines, ) social, educatiu, cultural, religiós, restauració, recreatiu, esportiu - esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, — rural. Z Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la L superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. vn Es permet la possibilitat de subdividir la unitat d'actuació en sectors. LL ,",
+    "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària."
    }
   ]
  },
@@ -4727,6 +4793,39 @@
   ]
  },
  {
+  "id": "SURB_098D",
+  "nom": "SURB-098D",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2023B",
+  "pagines": [
+   33
+  ],
+  "pdf": "2023-11-22_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_098D.webp"
+  ],
+  "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 14032.0,
+  "coeficient": "1,41",
+  "sostre_m2": 19785.0,
+  "observacions": "eis La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
+  "ordinacions": {
+   "execucio": "Pla parcial o pla especial",
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EAi",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles."
+  },
+  "altres": "de les presents Ordinacions de normativa subsidiària. s Emplaçament I I RA RC —————TT XV SP NN —- a RX UR LE NS RGC SE Des L 4 Vs ts S L' Ses 5 S Cl teló dl rs A es — lt p— 4/7 Da, a — ) EN Les sr Ra i N NN — dm. / ) ) aa gal\" SUCS—N—4 Fe ——— ea ES DE / sur Cs - ec armes j TE PE P4 / DO a Ermrem ció SR Y j LAN ss // a NI Ds p ON 2 5 R—/ OC CSS OC LS Ó X P. Va OR tes in rar —b Si, N Ma Pe $ CG, —, Mas: rs D ae s Ll LO(((e((( 9 4 eL RB-103: — pes P, a ú (4 N el CCA MAISIEES I YÍ IX A a all XL De I ya — I Ll TE I ens El SS AN (re La A SUR, LL, No SN Ser ss ss a ss z—l o dacTes N E/4 ET Rx RR Ro RS —— SAN 1030 / 8 HS Le a LE R— aj SS $ ) $ 241/ / // AS ml NO SSL A LS 4 SUR BON ALL LA $x—ÉLx—L N Na, SR) Sa dE NN 2 El Os Le a, Be fs Ç SS Vs al a BS. i RE OR ja N i M SR LL N P È £ a AS P DS pm a a y N t as er ll SL er Fa NN N / N, NN, D/ SURB-67—A ha LV SNU — A SURBSTOSA— ag, . Pa NN ee N or 4 - eL el I. j / Li . o nera Ll Gome SR / Ll Va : xi 4 — P ——É—ÇYy L XY f— Sa a P4 / aa ES LA, I 3 —N SURB—67—B RQ d 4 (SN NN, 2 B SS i DE N at ——— a, l N pd de NA FS Àmbit del polígon 1200m — 1.400m — 1.600m — Corbes de nivell de referència a les o 5 80 75 10 db) CI a ——— —e—e ordinacions de normativa subsidiària E. 15000 El zones de risc (OA) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació",
+  "historial": [
+   {
+    "per": "M2023B",
+    "data": "2023-11-29",
+    "tipus": "nova",
+    "nota": "Fitxa nova de la modificació del 22-11-2023 (BOPA núm. 146)."
+   }
+  ]
+ },
+ {
   "id": "SURB_099",
   "nom": "SURB-099",
   "cls": "SURB",
@@ -4850,72 +4949,6 @@
   "altres": "introductoris de les presents Ordinacions X h Emplaçament un i o —y - — 27) N A OO FES ASS l/s VO OX Su —Ç BA 7 ls AA IU) CC CR / LE) — (CL ee ra a NS er I PS le VS SE NN ON IC (3 es RA Vespres ee ae ONU, Va er qu ) es o o a, DR mo, a ea) ee : SN D77161 ler es 1 DE RB: 988 OO Rs/ 4 UV PC a ll VV) ) as /////174 , Ei 7 N al Boscarró — dE Ps 7 CL RS —e— — Des OR AC URB NOS /, En EE CU fe ea Ó LL 4 a / UN RA Os a EX OO SURB-67-B ( /) IN CI x ————— — RA —— ad, j due NN SR af sed/ ) / l — AC o 0, — , AN dm 7 Da DES, Us AO Ll I UOC, EE amar — Be Dl 0, ri iaia DES ED NN CNI i i .600m — Corbes de nivell de ref 77) Zones de risc (OM) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espais públics, equipaments I serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1 1"
  },
  {
-  "id": "SURB_1030",
-  "nom": "SURB-1030",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2023B",
-  "pagines": [
-   37
-  ],
-  "pdf": "2023-11-22_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_1030.webp"
-  ],
-  "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 33950.0,
-  "coeficient": "1,11",
-  "sostre_m2": 37684.0,
-  "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
-  },
-  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. . Emplaçament h o CURS OO // Des F URB-98D/ —MRAIR - 7 CAS ES — — AS DIR RR LL h DN tea ——ít et EE RI 7 05 7 Cl DS DN es ll ee, Ll a SURBe OD Q SS Sa N pe em AV mem al N 7/7777 Vs dl Do Elm Perea o Ra UV o 8 Sl o Dr SEO dl sl 3 OLI dl NI Ra us se o pe mer TT ROAS db LA XX SURB—98C re Ro 7 ERO) ss TE ls GRES dl RS LL Ne / ns ne P) ses 9 SS RG LO ela ay, (FE ee pe: st LU, TIL, N S—— a) se 4 SS NN a —. e—— RE RMI Bloc OO ET — d SURB RNR AE NY AND RSD) ES UR — SS a, so j RR L I RX\" ori EI N —Y SA) Boscarró — de —NS MN DS EE El Du AN, Ne J SURB-67—A Fores, ss SNU On SURBSIOSA— Fons Ll AN, xa De —N gp h au ef —e— pr hà ig sNy ET pe — Va ns ) ni ASS ——— I -X RN: i / aa SURB-67-B 3 Ru ————— AN RN. — NL— RS ( É D) Ll — I N— 2 AN 7 i sen i -, a R Sl N 44 NN SR Res / ag 4 Y dj N rra: 'etSeal 7 a S a, x ) Gual 0t a y NO o A h DD XI DS 7777776 NN —l a, Í OD Ll 7) 7 , No (IS Cl AA . ri SL 4, (LCR A P) ll — LL xa — —— — LLOCS LL Ll el dd LL l El — ambit del polígon 1200m — 1400m —1600m — Corbes de nivell de referència a les NE a 25) CI —€——-——— —e—e — ordinacions de normativa subsidiària E 15000 El Zones de risc (OA1) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1",
-  "historial": [
-   {
-    "per": "M2023B",
-    "data": "2023-11-29",
-    "tipus": "nova",
-    "nota": "Fitxa nova de la modificació del 22-11-2023 (BOPA núm. 146)."
-   }
-  ]
- },
- {
-  "id": "SURB_1035B",
-  "nom": "SURB-1035B",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2023B",
-  "pagines": [
-   35
-  ],
-  "pdf": "2023-11-22_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_1035B.webp"
-  ],
-  "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 19812.0,
-  "coeficient": "1,11",
-  "sostre_m2": 21991.0,
-  "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles."
-  },
-  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. Emplaçament I RC d / J URB RR LS b ss JJ A 4 A) ——n a eL CL, ————— el —él TORRAS RN RN, J / Ç vs EE jJ SN N NR OO d ——n SURB-1030: IN N — Es a TO TN ES YYY e—LlÈN MN, ////7// 0 EE GS GD a SN — RN FN NY—s Cl Me ES ee — A mes Ne. (ó/ 8 li, ere ms — R XI El pe CI Nre ep SIN OR, NO ML Es IL ll NU LLA SA AE ea AN, X RI DL Ed A SURB—98C L. RI ESC P d) La VS , ls Sl a SB SE IR del — a (Sr / LL A DI —él ÉS 3 DS AA Le N RR Ri esser ia RS RN P Rastosc SE o SURB-68I ES PER Pr, NN a A Na sa a : IR, N CR do —í— Ro P ea Renmyé i RR N a Boscarró — de ee RN CORS el Res ea ———N un Lu pres QUE / SURR-67—A reg o un SNU — A SURBS IO — da A 4 NN Ses Es a au - Er a mú H—— a ee Fa, a NN — Í xi SAN — I h da STS ue, — j ——n SURB-—67—B —— / RS RX 2 Ex JS RR — AM — / Fa ns No RNR: , Os pe SR le Res, /, En ls S un gp er ( X) Aj. CCC MI Ne FJ Nu à ss 7 Dn (FF CH 3 Re — a PS P Pre 3 í di Nu (IS j 4 Les ase ix (SRA Mel, / - ad, LAN dl dd i Ll (CS ss, EI dl FN Ambit del polígon 1.200m —1.400m — 1.600m — Corbes de nivell de referència a les 0 5 DD 5 10 EN a ——— ——..— ordinacions de normativa subsidiària E 15000 El Zones de risc (OA1) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1",
-  "historial": [
-   {
-    "per": "M2023B",
-    "data": "2023-11-29",
-    "tipus": "nova",
-    "nota": "Fitxa nova de la modificació del 22-11-2023 (BOPA núm. 146)."
-   }
-  ]
- },
- {
   "id": "SURB_103A",
   "nom": "SURB-103A",
   "cls": "SURB",
@@ -4949,6 +4982,39 @@
   ]
  },
  {
+  "id": "SURB_103B",
+  "nom": "SURB-103B",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2023B",
+  "pagines": [
+   35
+  ],
+  "pdf": "2023-11-22_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_103B.webp"
+  ],
+  "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 19812.0,
+  "coeficient": "1,11",
+  "sostre_m2": 21991.0,
+  "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
+  "ordinacions": {
+   "execucio": "Pla parcial o pla especial",
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles."
+  },
+  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. Emplaçament I RC d / J URB RR LS b ss JJ A 4 A) ——n a eL CL, ————— el —él TORRAS RN RN, J / Ç vs EE jJ SN N NR OO d ——n SURB-1030: IN N — Es a TO TN ES YYY e—LlÈN MN, ////7// 0 EE GS GD a SN — RN FN NY—s Cl Me ES ee — A mes Ne. (ó/ 8 li, ere ms — R XI El pe CI Nre ep SIN OR, NO ML Es IL ll NU LLA SA AE ea AN, X RI DL Ed A SURB—98C L. RI ESC P d) La VS , ls Sl a SB SE IR del — a (Sr / LL A DI —él ÉS 3 DS AA Le N RR Ri esser ia RS RN P Rastosc SE o SURB-68I ES PER Pr, NN a A Na sa a : IR, N CR do —í— Ro P ea Renmyé i RR N a Boscarró — de ee RN CORS el Res ea ———N un Lu pres QUE / SURR-67—A reg o un SNU — A SURBS IO — da A 4 NN Ses Es a au - Er a mú H—— a ee Fa, a NN — Í xi SAN — I h da STS ue, — j ——n SURB-—67—B —— / RS RX 2 Ex JS RR — AM — / Fa ns No RNR: , Os pe SR le Res, /, En ls S un gp er ( X) Aj. CCC MI Ne FJ Nu à ss 7 Dn (FF CH 3 Re — a PS P Pre 3 í di Nu (IS j 4 Les ase ix (SRA Mel, / - ad, LAN dl dd i Ll (CS ss, EI dl FN Ambit del polígon 1.200m —1.400m — 1.600m — Corbes de nivell de referència a les 0 5 DD 5 10 EN a ——— ——..— ordinacions de normativa subsidiària E 15000 El Zones de risc (OA1) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1",
+  "historial": [
+   {
+    "per": "M2023B",
+    "data": "2023-11-29",
+    "tipus": "nova",
+    "nota": "Fitxa nova de la modificació del 22-11-2023 (BOPA núm. 146)."
+   }
+  ]
+ },
+ {
   "id": "SURB_103C",
   "nom": "SURB-103C",
   "cls": "SURB",
@@ -4972,6 +5038,39 @@
    "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, I social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, I industrial compatible, estació de servei i taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
   },
   "altres": "introductoris de les presents Ordinacions de normativa subsidiària. \" Emplaçament o CAT Ro NEE vv: D T SURB-08D RS mm 3 Us) h x / dé ls ES —— i QSSSRN SS i CD A, SS 4 D fe Sí LE e——í—éélsSE NR OT — Os OR a SS a / sl OO y()// EC Ra NN N tt CA RIERA N ) NY—// Ve dl Re qm Les —— o NY ss Ll Il Es RES RSS XX era a — al sua -s80 - Ll Pe Fo NY LF) ro IS o 7 SR) ON a me, emeses - ss 4 PL Le SL Ò a SURRA OC el ay ———ÀnNS LL CD ss, Mo DISC NI DI Le: a EL R NS ES Ves RN Da ell i b sus RSS 9 SR GE F— DIES CX RS SN Pr P FR Ll\" S LD) xa —— SURB-1938.. —e DD es —, ss ———— as i EQ, N EI SE Boscarró — de e—NI MA RR a —— SE xa ee IS d NR Re No I SURB-67—A Fra, Lu ns SN MA SURBSIO3A — a n / Da N prem, ès TE N eL eu No SNU — Des Dent Q— o —— o, N ot BD RN i LS NI a ) - : ESA dE Lu ol P DN SURB-67-B NM ——————— / És NI NN, L/ BS Duma RES, a 4, — — SN IR I / ec SS er Y L i P SP Re // En VA L is D Da, es —ey es A TN Cl XX, Y Fe X Tea es , PNL NN I, j ds Cel) Ce ,, La ll ve Bea PCP ae . Ú 3 (QR ls Cs PN ll L (CR Ei A ES Ambit del polígon 1.200m — 1.400m — 1.600m — Corbes de nivell de referència a les 0 5 BD 15 100 és) a a — me — ordinacions de normativa subsidiària E. 15000 El Zones de risc (OA1) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1",
+  "historial": [
+   {
+    "per": "M2023B",
+    "data": "2023-11-29",
+    "tipus": "nova",
+    "nota": "Fitxa nova de la modificació del 22-11-2023 (BOPA núm. 146)."
+   }
+  ]
+ },
+ {
+  "id": "SURB_103D",
+  "nom": "SURB-103D",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2023B",
+  "pagines": [
+   37
+  ],
+  "pdf": "2023-11-22_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_103D.webp"
+  ],
+  "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 33950.0,
+  "coeficient": "1,11",
+  "sostre_m2": 37684.0,
+  "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
+  "ordinacions": {
+   "execucio": "Pla parcial o pla especial",
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
+  },
+  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. . Emplaçament h o CURS OO // Des F URB-98D/ —MRAIR - 7 CAS ES — — AS DIR RR LL h DN tea ——ít et EE RI 7 05 7 Cl DS DN es ll ee, Ll a SURBe OD Q SS Sa N pe em AV mem al N 7/7777 Vs dl Do Elm Perea o Ra UV o 8 Sl o Dr SEO dl sl 3 OLI dl NI Ra us se o pe mer TT ROAS db LA XX SURB—98C re Ro 7 ERO) ss TE ls GRES dl RS LL Ne / ns ne P) ses 9 SS RG LO ela ay, (FE ee pe: st LU, TIL, N S—— a) se 4 SS NN a —. e—— RE RMI Bloc OO ET — d SURB RNR AE NY AND RSD) ES UR — SS a, so j RR L I RX\" ori EI N —Y SA) Boscarró — de —NS MN DS EE El Du AN, Ne J SURB-67—A Fores, ss SNU On SURBSIOSA— Fons Ll AN, xa De —N gp h au ef —e— pr hà ig sNy ET pe — Va ns ) ni ASS ——— I -X RN: i / aa SURB-67-B 3 Ru ————— AN RN. — NL— RS ( É D) Ll — I N— 2 AN 7 i sen i -, a R Sl N 44 NN SR Res / ag 4 Y dj N rra: 'etSeal 7 a S a, x ) Gual 0t a y NO o A h DD XI DS 7777776 NN —l a, Í OD Ll 7) 7 , No (IS Cl AA . ri SL 4, (LCR A P) ll — LL xa — —— — LLOCS LL Ll el dd LL l El — ambit del polígon 1200m — 1400m —1600m — Corbes de nivell de referència a les NE a 25) CI —€——-——— —e—e — ordinacions de normativa subsidiària E 15000 El Zones de risc (OA1) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1",
   "historial": [
    {
     "per": "M2023B",
@@ -5411,7 +5510,7 @@
   "classe": "Sòl Urbanitzable (SURB)",
   "font": "M2021",
   "pagines": [
-   329
+   328
   ],
   "pdf": "2021-07-07_mod_definitiva.pdf",
   "imatges": [
@@ -5421,43 +5520,17 @@
   "superficie_m2": 16875.0,
   "coeficient": "0,64",
   "sostre_m2": 10800.0,
-  "observacions": "a La regulació d'aquesta unitat d'actuació es completa omb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
+  "observacions": "———---t———————————— La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
+   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EAl",
+   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sonitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servel i taller de reparació de vehicles."
   },
-  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. v xd Emplaçament h AR LT ll QQ,QQ,€QQDLN , era si—3y RR IT x Q Q a 3 Q QQÓ N ADON XL es NN Q A Q pp) A 4 Cs 1 7, / I I FQF(: UP (LAN QR f 7/7 RE Ge) ò Q —n NN ea P: Q és, vu i 5 SURB—129/N Ú /D CL ETA Q 1 j/ I) // Ui Q N 7 ll j ll art ons NN 8 My Drer: NN d mes) P — LL I N BURB-57 UA, (7 X Q LL, (ope im — i /4 i A Us , ay / I / rn JA Ú amena — Pa pe em, duet PS OO 77) Zones de risc (OAI) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espais públics, equipaments I serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %, Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1",
-  "historial": [
-   {
-    "per": "M2021",
-    "data": "2021-08-04",
-    "tipus": "substituïda",
-    "nota": "Fitxa substituïda per la M2021."
-   }
-  ],
-  "abans": [
-   {
-    "font": "M2021",
-    "pagines": [
-     328
-    ],
-    "superficie_m2": 16875.0,
-    "coeficient": "0,64",
-    "sostre_m2": 10800.0,
-    "ordinacions": {
-     "execucio": "Pla parcial o pla especial",
-     "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EAl",
-     "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sonitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servel i taller de reparació de vehicles."
-    },
-    "altres": "introductoris de les presents Ordinacions q qu Emplaçament ms LS SS SISll poe ————— - RN INE NN Q EX FR RF RF FAF£Í£Í£Í£ 1 LA AQ QQQ QQC, l a) MOOC VV MI NN Q I I, 7 al Q I s 7 ) 7 Es N I GS MM NI Q l XI Vi i Op: Q I EET OI Va BUljg— 128 SURB—129À, l IN RQ I a Ii // ul N I (Vs et Q / al 4 h jS Na LU I 3 VV MM) — NS N d URBZor JL A 77 XX LL HN / 52 SNU LS 4 (// es Ve 4 / : es Pd / — I — ial es h — A ts — a a Ma. trada de dd a esa RED 7) Zones de risc (OA1) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espals públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1",
-    "observacions": "———---t———————————— La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària."
-   }
-  ]
+  "altres": "introductoris de les presents Ordinacions q qu Emplaçament ms LS SS SISll poe ————— - RN INE NN Q EX FR RF RF FAF£Í£Í£Í£ 1 LA AQ QQQ QQC, l a) MOOC VV MI NN Q I I, 7 al Q I s 7 ) 7 Es N I GS MM NI Q l XI Vi i Op: Q I EET OI Va BUljg— 128 SURB—129À, l IN RQ I a Ii // ul N I (Vs et Q / al 4 h jS Na LU I 3 VV MM) — NS N d URBZor JL A 77 XX LL HN / 52 SNU LS 4 (// es Ve 4 / : es Pd / — I — ial es h — A ts — a a Ma. trada de dd a esa RED 7) Zones de risc (OA1) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espals públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació 1"
  },
  {
-  "id": "SURB_1235A",
-  "nom": "SURB-1235A",
+  "id": "SURB_123A",
+  "nom": "SURB-123A",
   "cls": "SURB",
   "classe": "Sòl Urbanitzable (SURB)",
   "font": "M2021",
@@ -5466,7 +5539,7 @@
   ],
   "pdf": "2021-07-07_mod_definitiva.pdf",
   "imatges": [
-   "SURB_1235A.webp"
+   "SURB_123A.webp"
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 1766.0,
@@ -5481,8 +5554,8 @@
   "altres": "introductoris de les presents Ordinacions TS i 4 Emplaçament un En EN I, SURB—25 as 7 VV XV RP Us —í— OR (/4(66/1 ee, qu SS ET u Re es RE raars é es Ger P Un 7 — —y . du UG . g /// ara LD ——— 4 CS Es SURB 12324 ee à VU) Ter Je CV) (ren CS I OI a ) 4 Ç— Ds AV / P Y per a, Z /7 5 7 ee Ja Ra 9, — BUS AN a ps / NN pe UR8//453-B N Mi) a free 2 j NO Li CL CRA 113 dj SURB NS I IV y ya ny CM a AN MN) P) / PR SUB87 06 7/4) NN 93) / A Mat 07/ NI NE P) \"a MV EG // Ga ls Des 7/4 (l svés SD SIS I ( i es 1 a / / RS RB— 34 09/ X xa 7 GS El eo SL dl ae — r , A , ge ESó SNU 4 LA í es ll —lS ea De EE dençam — ee Un De Gelida a P CIT 4 Zones de risc (OA) Zona d'ordenació anterior 1 I El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1"
  },
  {
-  "id": "SURB_1235B",
-  "nom": "SURB-1235B",
+  "id": "SURB_123B",
+  "nom": "SURB-123B",
   "cls": "SURB",
   "classe": "Sòl Urbanitzable (SURB)",
   "font": "M2021",
@@ -5491,7 +5564,7 @@
   ],
   "pdf": "2021-07-07_mod_definitiva.pdf",
   "imatges": [
-   "SURB_1235B.webp"
+   "SURB_123B.webp"
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 3554.0,
@@ -5813,8 +5886,27 @@
   "altres": "introductoris de les presents Ordinacions Als Emplaçament o VOLS P, Ri NI REL AAI PORC he RN (RJ 7 (Í, lo Bogé de Ig-hibErrussa ) J 4 / a / fa P j / id IBERRUGSA/ / ') (EL DN 4) ç CON JJ (SA CC hè / LM (ples fei Sè I A DV), I) N OI fe SN. da re, ( dit SS / JESI: x / ( i: JET rea 46 NN, LA: j / UI ana i // A y rr dl / A I sdd /./ Ú Ni ( URB a /i/ —s CCN , i ) de ASUN (if suRB 7 a) No I NNSS I d MN PR S N I RN j AV 1 ((/ Y / (NT NN No i MV, dl NA vl. Del oa SE y 4 VV El pa S 7 SN N 3 5) Aodeceeiós 7 rX Via. S)/ Ver Ju) VV 4 4 / 4 4 LAN se CN) // P / GS NY es ee 7) I ( D el / j) í er, 7) VO 4 I Y RC GI ts 4) 4 d / Ex ////7/////7/7//9/7/7/77/7020 ee) NN CO e— ri I DE ini EE la Mn, a ag DE i . i Corbes de nivell EN — zones de ne (OA) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espals públics, equipaments 1 serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %, Es permet la possibilitat de subdividir la unitat d'actuació en sectors, 1 1"
  },
  {
-  "id": "SURB_1355",
-  "nom": "SURB-1355",
+  "id": "SURB_134",
+  "nom": "SURB-134",
+  "cls": "SURB",
+  "classe": "Sòl Urbanitzable (SURB)",
+  "font": "M2021",
+  "pagines": [
+   342
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_134.webp"
+  ],
+  "coeficient": "0,64",
+  "sostre_m2": 6709.0,
+  "observacions": "",
+  "ordinacions": {},
+  "altres": "eds de presents Ordinacions de subsidiària. Emplaçament NN NA en P LM i A N4 (/ ADN AN RS 0/7 0 7 Ni 7/7 Nen VV) 4 í UV UU, Is P SUR, 130 7)) UV), UV) DR P ge) 77 VU) Q EN a 3 I 4 t es b A o J da es 24 7/0 NY La dan ajaya 10 10a Lam arti vemeri RE ED Zones de ns (OM) Zona d'ordenació anterior 1 Garreta res i 1"
+ },
+ {
+  "id": "SURB_135",
+  "nom": "SURB-135",
   "cls": "SURB",
   "classe": "Sòl Urbanitzable (SURB)",
   "font": "M2021",
@@ -5823,7 +5915,7 @@
   ],
   "pdf": "2021-07-07_mod_definitiva.pdf",
   "imatges": [
-   "SURB_1355.webp"
+   "SURB_135.webp"
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 10038.0,
@@ -5835,6 +5927,24 @@
    "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1"
   },
   "altres": "Introductoris de les presents Ordinacions L/ Emplaçament V un OE J - - IE rs I AR — Un db: Bogt de lg-dubérrusso Vós ea Ja - ff j LL 1h . oa () aun / Ll Ad BERRUSSA / /) é 7 4 GT I / mvr I V El È VS La / È NY) Lu At I Na BC: : (LAN s das LI IN A N ( IN AN , 4 da tral / j Ú NA zxl El el AP Z LE Ra É i LL aa N / pa) A Ti A EH 8 h À I (l'ESS 4 dE / l (a) Mg Es N x di EA NU I MI per EA de o er Mt 4 N-II ) PERI N li xii lo SUGR X ) Et ( N AN ML. i 5 El - - j SURB RV ah NS Eina IS elcitalàd A L Na y N (A Ds Dora / 4 N í / CA 7 I j y P 3 NS) A i i i dj frente) PEN 3 den 5 JJ N AE) ha VISA No VI Va AD. / , As UA h MM, CAN NI CA) RA) d/ La: LL, MM (P A $ 6, / LS El suGgU- JO o Co Ger / / JESS Lean L// LA LL EE, I / do ès, fe LO), / í cf) GO RSANS) Ph, CI EE amar sàpiga Om La a acta mita CES P Zones de risc (OM) Zona d'ordenació anterior 1 . Usos autoritzats: Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, Industrial compatible, estació de servei i taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1"
+ },
+ {
+  "id": "SURB_136",
+  "nom": "SURB-136",
+  "cls": "SURB",
+  "classe": null,
+  "font": "M2021",
+  "pagines": [
+   344
+  ],
+  "pdf": "2021-07-07_mod_definitiva.pdf",
+  "imatges": [
+   "SURB_136.webp"
+  ],
+  "coeficient": "0,64",
+  "observacions": "",
+  "ordinacions": {},
+  "altres": "introductoris de les presents Ordinacions $ I Emplaçament rs . un i OD NS UG SURR— SURB À ú VV Pe N// od LO. UN NA 977) Dl 9/7 ee ////////77 NN A JP 7) 4 4 Ni EI 7 VU NY o u)) VI VU) VV Se UC) CIM Val 1) z2 Zones de risc juan ay 1 D I pet pc dr pere ir diri ir —ÉÉ ll 1 1"
  },
  {
   "id": "SURB_137",
@@ -5986,231 +6096,6 @@
     "data": "2024-06-26",
     "tipus": "nova",
     "nota": "Fitxa nova de la adaptació del 20-6-2024 (BOPA núm. 72)."
-   }
-  ]
- },
- {
-  "id": "SURB_154",
-  "nom": "SURB-154",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2021",
-  "pagines": [
-   342
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_154.webp"
-  ],
-  "coeficient": "0,64",
-  "sostre_m2": 6709.0,
-  "observacions": "",
-  "ordinacions": {},
-  "altres": "eds de presents Ordinacions de subsidiària. Emplaçament NN NA en P LM i A N4 (/ ADN AN RS 0/7 0 7 Ni 7/7 Nen VV) 4 í UV UU, Is P SUR, 130 7)) UV), UV) DR P ge) 77 VU) Q EN a 3 I 4 t es b A o J da es 24 7/0 NY La dan ajaya 10 10a Lam arti vemeri RE ED Zones de ns (OM) Zona d'ordenació anterior 1 Garreta res i 1"
- },
- {
-  "id": "SURB_156",
-  "nom": "SURB-156",
-  "cls": "SURB",
-  "classe": null,
-  "font": "M2021",
-  "pagines": [
-   344
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_156.webp"
-  ],
-  "coeficient": "0,64",
-  "observacions": "",
-  "ordinacions": {},
-  "altres": "introductoris de les presents Ordinacions $ I Emplaçament rs . un i OD NS UG SURR— SURB À ú VV Pe N// od LO. UN NA 977) Dl 9/7 ee ////////77 NN A JP 7) 4 4 Ni EI 7 VU NY o u)) VI VU) VV Se UC) CIM Val 1) z2 Zones de risc juan ay 1 D I pet pc dr pere ir diri ir —ÉÉ ll 1 1"
- },
- {
-  "id": "SURB_353",
-  "nom": "SURB-353",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2021",
-  "pagines": [
-   234
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_353.webp"
-  ],
-  "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 76932.0,
-  "coeficient": "0,64",
-  "sostre_m2": 49236.0,
-  "observacions": "m—— l'aquesta unitat d'actua: let: b el tel lira et de - lació Firal de mata ii -",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servel i taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
-  },
-  "altres": "Ordinacions El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %, Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1"
- },
- {
-  "id": "SURB_355",
-  "nom": "SURB-355",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2021",
-  "pagines": [
-   236
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_355.webp"
-  ],
-  "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 26412.0,
-  "coeficient": "0,64",
-  "sostre_m2": 16904.0,
-  "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu I esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles."
-  },
-  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. 4 AM Emplaçament 7 P TO I LM IN vu RES A, COCA ,/ CCA se Y/ /////7 NS B GN) AS L Se MAL N BE VA, : y Mn 7 A Z Ve (24 06 JI 3 A ea VD SU DA SS Eres IJ op 8 Òp Em RE) JA, ON a ç / CS ON ere JI), / RNR NI) , ió o oa I P 4 4 ) é (4 ú ls —— A /.. Va Jn: / a, CA / / ds Y LA I S Ia ss gu / UCS-U— (ES : 3 NU Vs LS / 7 Va DS SURB-33// É (9 j 4 ,s a SP n Q) 4 / - (CL, SL A, fre ena eo I NJ I ADA N Va SS, CN l NN os LL FA LA, I dat dl pg HOm 140 1800, Caba dl de reac als Pa EP Zones de tsc (OM) Zona d'ordenació ontertor 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. Pla d'ordenació 1"
- },
- {
-  "id": "SURB_359",
-  "nom": "SURB-359",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2021",
-  "pagines": [
-   241
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_359.webp"
-  ],
-  "classificacio": "Sal urbanitzable",
-  "superficie_m2": 31123.0,
-  "coeficient": "0,64",
-  "sostre_m2": 19919.0,
-  "observacions": "ea La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EAl",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei l taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
-  },
-  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. A Emplaçament ON, N et A 4 : (NR VU No LU Jo . 4 VV, a es, CN LI í / SNU a a (d dd RO / era nel — /4 Ra /i 7) /f HI VV) / V/) f VP CN / I) / Ca Vs S (4 J)) ó , DA CU) Le : (/ (4 4 JJ J) ( o J / 7 ON El us Crit EE amat data pa Ma Mn, Ge cl mada CE É , . Cori I Zones de risc (OA1) Zona d'ordenació anterior 1 . El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors."
- },
- {
-  "id": "SURB_495",
-  "nom": "SURB-495",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2021",
-  "pagines": [
-   249
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_495.webp"
-  ],
-  "coeficient": "0,64",
-  "sostre_m2": 9516.0,
-  "observacions": "",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, Industrial compatible, estació de servei i taller de reparació de vehicles."
-  },
-  "altres": "introductoris de les presents Ordinacions de normativa subsidiària, Emplaçament CO CCIOCC RS 7/0 a, qu) P / Cu) UN A 4 CR pb. 4/7 Ja ó i 1) / : J) L (è/ I Bosc — de ter 1 SN la — Salvgta i 17 Spa alinó I dba g as) É Ò pe // í 7) DN 4 4 ga a ma //////7//4/) Ambit del polígon 12006 1400m 1800m— Corbes de nia de referència ale Pd Em Zones de risc (OA1) Zona d'ordenació onterior 1 D Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espals públics, equipaments i servels col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors."
- },
- {
-  "id": "SURB_587",
-  "nom": "SURB-587",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2021",
-  "pagines": [
-   261
-  ],
-  "pdf": "2021-07-07_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_587.webp"
-  ],
-  "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 72826.0,
-  "sostre_m2": 134000.0,
-  "observacions": "EE TE EE La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EA1",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu I esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, I industrial compatible, estació de servei i taller de reparació de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
-  },
-  "altres": "introductoris de les presents Ordinacions de normativa subsidiària. , SR 4\" Emplaçament - es NARERI Si TUBS (XX NN Es SN . //) NI so i NO NN H ) di l Li 7/7 SD Sun IX) i NA — EA GAL, Spf8pso / 17) 3 LAN I I / 7 AE A 4 RX ///) 1/7 ae Pes / NN QS La 57, 7 VV (6 7 VU ) 7 4 d 4 p/777 ue P £ pl // / GG a À h DA AO CS Ú L VC Ms V d I Ma I LL a EE EN za Zones de risc (OA1) Zona d'ordenació anterior 1 El percentatge de cessió obligatòria per a espals públics, equipaments i servels col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. 1"
- },
- {
-  "id": "SURB_710",
-  "nom": "SURB-710",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2023B",
-  "pagines": [
-   29
-  ],
-  "pdf": "2023-11-22_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_710.webp"
-  ],
-  "classificacio": "Sal urbanitzable",
-  "superficie_m2": 23660.0,
-  "coeficient": "0,76",
-  "sostre_m2": 17981.0,
-  "observacions": "La present unitat d'actuació aportarà 135,00 m2 ade terreny de cessió mancant a la SURB—71D",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EAl",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, I social, educatiu, cultural, religiós, restauració, recreatiu, esportiu J esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació J de vehicles. Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem."
-  },
-  "altres": "El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació",
-  "historial": [
-   {
-    "per": "M2023B",
-    "data": "2023-11-29",
-    "tipus": "nova",
-    "nota": "Fitxa nova de la modificació del 22-11-2023 (BOPA núm. 146)."
-   }
-  ]
- },
- {
-  "id": "SURB_980",
-  "nom": "SURB-980",
-  "cls": "SURB",
-  "classe": "Sòl Urbanitzable (SURB)",
-  "font": "M2023B",
-  "pagines": [
-   33
-  ],
-  "pdf": "2023-11-22_mod_definitiva.pdf",
-  "imatges": [
-   "SURB_980.webp"
-  ],
-  "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 14032.0,
-  "coeficient": "1,41",
-  "sostre_m2": 19785.0,
-  "observacions": "eis La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
-  "ordinacions": {
-   "execucio": "Pla parcial o pla especial",
-   "sistema": "Edificació aillada segons parcel·lació— Clau: Zona EAi",
-   "usos": "Plantes exteriors: Habitatges, residencial, hoteler, comercial, oficines, magatzem, social, educatiu, cultural, religiós, restauració, recreatiu, esportiu esportivorecreatiu, sanitari, socio—sanitari, allotjaments rurals, industrial compatible, estació de servei i taller de reparació de vehicles."
-  },
-  "altres": "de les presents Ordinacions de normativa subsidiària. s Emplaçament I I RA RC —————TT XV SP NN —- a RX UR LE NS RGC SE Des L 4 Vs ts S L' Ses 5 S Cl teló dl rs A es — lt p— 4/7 Da, a — ) EN Les sr Ra i N NN — dm. / ) ) aa gal\" SUCS—N—4 Fe ——— ea ES DE / sur Cs - ec armes j TE PE P4 / DO a Ermrem ció SR Y j LAN ss // a NI Ds p ON 2 5 R—/ OC CSS OC LS Ó X P. Va OR tes in rar —b Si, N Ma Pe $ CG, —, Mas: rs D ae s Ll LO(((e((( 9 4 eL RB-103: — pes P, a ú (4 N el CCA MAISIEES I YÍ IX A a all XL De I ya — I Ll TE I ens El SS AN (re La A SUR, LL, No SN Ser ss ss a ss z—l o dacTes N E/4 ET Rx RR Ro RS —— SAN 1030 / 8 HS Le a LE R— aj SS $ ) $ 241/ / // AS ml NO SSL A LS 4 SUR BON ALL LA $x—ÉLx—L N Na, SR) Sa dE NN 2 El Os Le a, Be fs Ç SS Vs al a BS. i RE OR ja N i M SR LL N P È £ a AS P DS pm a a y N t as er ll SL er Fa NN N / N, NN, D/ SURB-67—A ha LV SNU — A SURBSTOSA— ag, . Pa NN ee N or 4 - eL el I. j / Li . o nera Ll Gome SR / Ll Va : xi 4 — P ——É—ÇYy L XY f— Sa a P4 / aa ES LA, I 3 —N SURB—67—B RQ d 4 (SN NN, 2 B SS i DE N at ——— a, l N pd de NA FS Àmbit del polígon 1200m — 1.400m — 1.600m — Corbes de nivell de referència a les o 5 80 75 10 db) CI a ——— —e—e ordinacions de normativa subsidiària E. 15000 El zones de risc (OA) Zona d'ordenació anterior 1 Plantes soterrani: Comercial, recreatiu, esportiu, aparcament, magatzem. El percentatge de cessió obligatòria per a espais públics, equipaments i serveis col·lectius, aplicat a la superfície de la unitat d'actuació una vegada exclosos els vials és del 10 %. Es permet la possibilitat de subdividir la unitat d'actuació en sectors. d'ordenació",
-  "historial": [
-   {
-    "per": "M2023B",
-    "data": "2023-11-29",
-    "tipus": "nova",
-    "nota": "Fitxa nova de la modificació del 22-11-2023 (BOPA núm. 146)."
    }
   ]
  }
