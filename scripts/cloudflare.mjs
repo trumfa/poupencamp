@@ -327,6 +327,9 @@ ${Object.entries(NOM_PARR).map(([par, nom]) => `<h2>${nom} <a class="web" href="
 :root{--gn-paper:var(--paper);--gn-line:var(--line);--gn-ink:var(--ink);--gn-ink3:var(--ink-3);--gn-hover:var(--surface);--gn-blau:var(--accent)}
 header.top .topline{gap:10px}header.top .ubar-nom,header.top .chips{display:none!important}
 @media print{.pqnav{display:none!important}}
+.pqnav-bopa{margin-left:auto;align-self:center;font-size:.78rem;color:#6b7480;white-space:nowrap;padding-left:1em}
+.pqnav-bopa-m{display:none}@media(max-width:760px){.pqnav .pqnav-bopa{display:none}.pqnav-bopa-m{display:block;padding:4px 16px;border-bottom:1px solid #e6e9ee;background:#fafbfc}.pqnav-bopa-m .pqnav-bopa{padding:0;margin:0;white-space:normal}}
+@media print{.pqnav-bopa-m{display:none}}
 @view-transition{navigation:auto}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.32s}</style>`;
   const marcaPq = `<a class="gn-marca" href="/">${simbol.replace('class="logo-u"', 'class="gn-logo"')}<span>Urbacad</span></a>`;
@@ -336,6 +339,12 @@ function marca(){const p=location.pathname.replace(/^\\/[^/]+\\//,'');for(const 
 const on=v==='inici'?p===''||p==='index.html':p.startsWith(v);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}}
 for(const f of ['pushState','replaceState']){const o=history[f];history[f]=function(){const r=o.apply(this,arguments);marca();return r;};}
 addEventListener('popstate',marca);marca();})();</script>`;
+  // «Última actualització: DD-MM-AAAA (BOPA núm. N)» de cada parròquia (norma/ultim-bopa.json)
+  const UB = JSON.parse(await readFile(join(ARREL, 'norma', 'ultim-bopa.json'), 'utf8')).parroquies;
+  const actualitzacio = pq => { const u = UB[pq] || {};
+    if (!u.data) return '<span class="pqnav-bopa">Última actualització: pendent de registrar el BOPA</span>';
+    const [a, m, d] = u.data.split('-');
+    return `<span class="pqnav-bopa" title="${(u.que || '').replace(/"/g, '&quot;')}">Última actualització: ${d}-${m}-${a}${u.num ? ` (BOPA núm. ${u.num})` : ''}</span>`; };
   let n = 0;
   async function posaMenu(dir, pq, nom) {
     for (const e of await readdir(dir, { withFileTypes: true })) {
@@ -354,7 +363,7 @@ addEventListener('popstate',marca);marca();})();</script>`;
         .replace(/<header class="top">[\s\S]*?<\/header>/, `<header class="top"><div class="wrap topline">${navGlobal(pq, { marca: marcaPq })}
     <b class="ubar-nom" id="ubar-nom" hidden></b><span class="chips" id="ubar-claus"></span></div></header>`)
         .replace(/<div class="menuwrap" id="menuwrap" hidden>[\s\S]*?(<main id="app")/,
-          `<nav class="pqnav" id="pqnav" aria-label="${nom}"><div class="wrap"><span class="pqnav-n">${nom}</span>${pestanyes}</div></nav>\n\n$1`)
+          `<nav class="pqnav" id="pqnav" aria-label="${nom}"><div class="wrap"><span class="pqnav-n">${nom}</span>${pestanyes}${actualitzacio(pq)}</div></nav><div class="pqnav-bopa-m">${actualitzacio(pq)}</div>\n\n$1`)
         .replace('</head>', css + '\n</head>')
         .replace('</body>', jsPq + '\n</body>');
       await writeFile(p, m); n++;
@@ -362,6 +371,48 @@ addEventListener('popstate',marca);marca();})();</script>`;
   }
   for (const [pq, nom] of PARRS) { try { await stat(join(DIST, pq)); } catch { continue; } await posaMenu(join(DIST, pq), pq, nom); }
   console.log(`  Capçalera comuna a ${n} pàgines de les parròquies`);
+}
+
+// 3h. l'avís d'entrada a totes les pàgines (no a l'administració): cal acceptar-lo per veure la web. Es recorda amb una
+//     cookie de sessió (urbacad_avis): torna a sortir cada cop que s'obre el navegador, però no en navegar per dins.
+{
+  const AVIS_HEAD = `<script>if(!/(^|; )urbacad_avis=1/.test(document.cookie))document.documentElement.classList.add('avis-pendent')</script>
+<style>.avis-pendent body>*:not(.avis){visibility:hidden}.avis-pendent body{overflow:hidden}
+.avis{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(11,42,87,.55);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.avis-c{background:#fff;color:#1b2430;max-width:620px;width:100%;max-height:calc(100vh - 32px);overflow:auto;border-radius:14px;padding:26px 26px 20px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.avis-c h2{margin:0 0 .6em;font-size:1.3rem;color:#0b2a57}.avis-c p{margin:0 0 .8em}
+.avis-b{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;margin-top:1.2em}
+.avis-b button{font:inherit;font-weight:600;border-radius:9px;padding:.65em 1.1em;cursor:pointer;border:1px solid #0b2a57}
+.avis-ok{background:#0b2a57;color:#fff}.avis-no{background:#fff;color:#0b2a57}
+.avis-buit{padding:3em 1.5em;text-align:center;color:#444;font:16px/1.5 system-ui,sans-serif}</style>`;
+  const AVIS_BODY = `<script>(function(){if(!document.documentElement.classList.contains('avis-pendent'))return;
+var d=document.createElement('div');d.className='avis';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-labelledby','avis-t');
+d.innerHTML='<div class="avis-c"><h2 id="avis-t">Avís abans d\u2019entrar</h2>'+
+'<p>Urbacad és un projecte personal i independent. No és una web oficial i no té cap relació amb el Govern d\u2019Andorra ni amb cap comú.</p>'+
+'<p>La informació d\u2019aquesta web s\u2019ha elaborat a partir de documents públics: els publicats al Butlletí Oficial del Principat d\u2019Andorra (BOPA) i a les webs dels comuns. S\u2019ha reorganitzat i resumit en llenguatge planer, i en aquest procés hi pot haver errors, omissions o textos que ja no estiguin vigents.</p>'+
+'<p>Per això, aquesta web <strong>no s\u2019ha de considerar en cap cas una font d\u2019informació fiable ni actualitzada</strong>. No té valor jurídic ni administratiu, no substitueix el text oficial publicat al BOPA, ni els certificats, informes o consultes del comú corresponent. Abans de prendre cap decisió, consulteu sempre les fonts oficials.</p>'+
+'<p>En continuar, declareu que ho heu llegit i que ho accepteu.</p>'+
+'<div class="avis-b"><button type="button" class="avis-no">Tancar</button><button type="button" class="avis-ok">He llegit l\u2019avís i l\u2019accepto</button></div></div>';
+document.body.appendChild(d);var ok=d.querySelector('.avis-ok');ok.focus();
+ok.onclick=function(){document.cookie='urbacad_avis=1; path=/; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'');
+document.documentElement.classList.remove('avis-pendent');d.remove();};
+d.querySelector('.avis-no').onclick=function(){document.documentElement.classList.remove('avis-pendent');
+document.body.innerHTML='<p class="avis-buit">No heu acceptat l\u2019avís. Per consultar la web, torneu a carregar la pàgina i accepteu-lo.</p>';};
+})();</script>`;
+  let nAvis = 0;
+  async function posaAvis(dir) {
+    for (const e of await readdir(dir, { withFileTypes: true })) {
+      const p = join(dir, e.name);
+      if (e.isDirectory()) { if (!/^(admin|fitxes|planols|capes|figures|colors|annex04|static)$/.test(e.name)) await posaAvis(p); continue; }
+      if (!e.name.endsWith('.html')) continue;
+      let h = await readFile(p, 'utf8');
+      if (h.includes('urbacad_avis') || !h.includes('</head>') || !h.includes('</body>')) continue;
+      h = h.replace('</head>', AVIS_HEAD + '\n</head>').replace(/<\/body>(?![\s\S]*<\/body>)/, AVIS_BODY + '\n</body>');
+      await writeFile(p, h); nAvis++;
+    }
+  }
+  await posaAvis(DIST);
+  console.log(`  Avís d'entrada a ${nAvis} pàgines`);
 }
 
 // 4. cercadors: el sitemap de l'arrel apunta al de cada parròquia
