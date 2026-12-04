@@ -12,7 +12,7 @@ export const PARRS = [
   ['massana', 'La Massana', 'tramit'], ['andorra-la-vella', 'Andorra la Vella', 'poup'],
   ['escaldes', 'Escaldes-Engordany', 'nomespoup'], ['sant-julia', 'Sant Julià de Lòria', 'nomespoup'],
 ];
-const ESTAT = { poup: 'POUP i cadastre', nomespoup: 'POUP', tramit: 'POUP en tràmit i cadastre', tramitsol: 'POUP en tràmit', cadastre: 'Cadastre', null: 'Properament' };
+const ESTAT = { poup: 'POUP i cadastre', nomespoup: 'POUP', tramit: 'POUP en tràmit i cadastre', tramitsol: 'POUP en tràmit', cadastre: 'Cadastre', null: 'Pròximament' };
 // què té cada parròquia de base (abans de l'activació): s'apaga des de /admin/parroquies (data/activacio.json)
 const BASE = Object.fromEntries(PARRS.map(p => [p[0], p[2]]));
 export const TE = id => ({ poup: ['poup', 'nomespoup', 'tramit'].includes(BASE[id]), cadastre: ['poup', 'tramit', 'cadastre'].includes(BASE[id]) });
@@ -36,7 +36,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 export function navGlobal(actual, { marca = '' } = {}) {
   const pq = PARRS.map(([id, nom, e]) => e
     ? `<a href="/${id}/"${actual === id ? ' aria-current="page"' : ''}><b>${nom}</b><span>${ESTAT[e]}</span></a>`
-    : `<span class="gn-prox"><b>${nom}</b><span>Properament</span></span>`).join('');
+    : `<span class="gn-prox"><b>${nom}</b><span>Pròximament</span></span>`).join('');
   return `<nav class="gn" aria-label="Urbacad">${marca}<div class="gn-l">
 <a href="/"${actual === 'inici' ? ' aria-current="page"' : ''}>Inici</a>
 <div class="gn-dd"><button type="button" aria-haspopup="true"${PARRS.some(p => p[0] === actual) ? ' class="gn-act"' : ''}>Parròquies<svg viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
@@ -113,13 +113,17 @@ export function mapaAndorra(M) {
     const [ex, ey] = [p.etiqueta[0], -p.etiqueta[1] + (p.id === 'andorra-la-vella' ? 700 : p.id === 'escaldes' ? -400 : 0)];
     const aw = Math.max(...linies.map(l => ample(l, mida, 1.12))), ah = mida * 1.15 * linies.length;
     caixes.push([ex - aw * 0.62, ey - ah * 0.75, ex + aw * 0.62, ey + ah * 0.6]);
-    const clar = !['poup'].includes(estat[p.id][2]);
-    return `<text class="pq-n${clar ? ' clar' : ''}${petita ? ' petita' : ''}" data-pq="${p.id}" x="${ex}" y="${ey}" font-size="${mida.toFixed(0)}">${
-      linies.map((l, i) => `<tspan x="${ex}" dy="${linies.length > 1 ? (i ? '1.1em' : '-0.2em') : '0.35em'}">${esc(l)}</tspan>`).join('')}</text>`;
+    const clar = !['poup'].includes(estat[p.id][2]), prox = !estat[p.id][2];
+    // una parròquia desactivada: només el nom i «Pròximament», sense pobles, i no es pot clicar
+    return `<text class="pq-n${clar ? ' clar' : ''}${petita ? ' petita' : ''}${prox ? ' prox' : ''}" data-pq="${p.id}" x="${ex}" y="${ey}" font-size="${mida.toFixed(0)}">${
+      linies.map((l, i) => `<tspan x="${ex}" dy="${linies.length > 1 ? (i ? '1.1em' : '-0.2em') : '0.35em'}">${esc(l)}</tspan>`).join('')}${
+      prox ? `<tspan class="pq-prox" x="${ex}" dy="1.35em" font-size="${(mida * 0.62).toFixed(0)}">Pròximament</tspan>` : ''}</text>`;
   });
   const R = 3.6 * U, RC = 5.2 * U, MIDA = 11 * U;
-  for (const n of M.poblacions) caixes.push([n.x - R, -n.y - R, n.x + R, -n.y + R]);
-  const ordre = [...M.poblacions].sort((a, b) => (b.cap - a.cap) || ((PRIORITAT.indexOf(a.nom) + 1 || 99) - (PRIORITAT.indexOf(b.nom) + 1 || 99)));
+  const actiu = n => !!estat[idPq[n.pq]]?.[2];
+  const pobles = M.poblacions.filter(actiu);
+  for (const n of pobles) caixes.push([n.x - R, -n.y - R, n.x + R, -n.y + R]);
+  const ordre = [...pobles].sort((a, b) => (b.cap - a.cap) || ((PRIORITAT.indexOf(a.nom) + 1 || 99) - (PRIORITAT.indexOf(b.nom) + 1 || 99)));
   const etiqN = [];
   for (const n of ordre) {
     if (n.cap) continue;   // els caps de parròquia ja tenen el nom de la parròquia al costat
@@ -138,7 +142,7 @@ export function mapaAndorra(M) {
   style="--u:${U.toFixed(2)}" xmlns="http://www.w3.org/2000/svg">
 <g class="pqs">${M.parroquies.map(p => `<path data-pq="${p.id}" class="pq${estat[p.id][2] ? '' : ' prox'}" fill="${TONS[p.id]}" d="${p.anells.map(camí).join('')}" fill-rule="evenodd"><title>${esc(p.nom)} · ${ESTAT[estat[p.id][2]]}</title></path>`).join('')}</g>
 <g class="ets" font-size="${MIDA.toFixed(0)}">${etiqPq.join('')}${etiqN.join('')}</g>
-<g class="nus">${M.poblacions.map(n => `<circle class="nu${n.cap ? ' cap' : ''}" data-pq="${idPq[n.pq]}" cx="${n.x}" cy="${-n.y}" r="${(n.cap ? RC : R).toFixed(0)}"><title>${esc(n.nom)}</title></circle>`).join('')}</g>
+<g class="nus">${pobles.map(n => `<circle class="nu${n.cap ? ' cap' : ''}" data-pq="${idPq[n.pq]}" cx="${n.x}" cy="${-n.y}" r="${(n.cap ? RC : R).toFixed(0)}"><title>${esc(n.nom)}</title></circle>`).join('')}</g>
 </svg>`;
   return svg;
 }
@@ -148,7 +152,8 @@ export const MAPA_CSS = `
 .and svg{display:block;width:100%;height:auto;max-height:min(78vh,760px);overflow:visible;-webkit-tap-highlight-color:transparent}
 .and .pq{stroke:#fff;stroke-width:calc(var(--u) * 1.6);stroke-linejoin:round;cursor:pointer;transition:filter .18s}
 .and .pq:hover,.and .pq.sobre{filter:brightness(.88) saturate(1.15)}
-.and .pq.prox{cursor:default}.and .pq.prox:hover{filter:brightness(.97)}
+.and .pq.prox{cursor:default}.and .pq.prox:hover{filter:none}
+.and .pq-n.prox{pointer-events:none}.and .pq-prox{font-weight:600;letter-spacing:.02em}
 .and text{pointer-events:none;cursor:pointer;font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
 .and .pq-n{pointer-events:auto;font-weight:750;letter-spacing:.04em;fill:#fff;text-anchor:middle;paint-order:stroke;stroke:rgba(11,42,87,.55);stroke-width:calc(var(--u) * 3);stroke-linejoin:round}
 .and .pq-n.clar{fill:#0B2A57;stroke:rgba(255,255,255,.75)}
@@ -168,7 +173,8 @@ export const MAPA_CSS = `
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.32s}`;
 
 // el comportament: ressaltar, rètol, clic → zoom cap al punt i obrir el plànol de la parròquia
-export const MAPA_JS = `
+// es genera en cridar-la (després d'aplicaActivacio), perquè porti l'estat real de cada parròquia
+export const MAPA_JS = () => `
 (function(){
 'use strict';
 const svg = document.getElementById('and'); if (!svg) return;
@@ -186,7 +192,7 @@ function precarrega(id){
 const punt = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; return p.matrixTransform(svg.getScreenCTM().inverse()); };
 function mostraTip(e, id, poble){
   const r = caixa.getBoundingClientRect(), [nom, , txt] = ESTAT[id];
-  tip.innerHTML = '<b>' + (poble ? poble + ' · ' + nom : nom) + '</b><span>' + (!ESTAT[id][1] ? 'Properament'
+  tip.innerHTML = '<b>' + (poble ? poble + ' · ' + nom : nom) + '</b><span>' + (!ESTAT[id][1] ? 'Pròximament'
     : poble ? 'Clica per anar-hi' : txt + ' · clica per veure-la sencera') + '</span>';
   tip.style.display = 'block';
   tip.style.left = Math.min(e.clientX - r.left + 14, r.width - tip.offsetWidth - 4) + 'px'; tip.style.top = (e.clientY - r.top + 16) + 'px';
@@ -213,7 +219,7 @@ svg.addEventListener('click', e => {
   if (anant) return;
   const pb = poble(e), p = e.target.closest && e.target.closest('[data-pq]');
   const id = pb ? pb.pq : p && p.dataset.pq; if (!id) return;
-  if (!ESTAT[id][1]){ mostraTip(e, id); return; }
+  if (!ESTAT[id][1]) return;      // desactivada: no fa res
   precarrega(id);
   // un poble: el plànol de la parròquia centrat en el poble; la resta (la parròquia, el seu nom): tota la parròquia
   let desti, fi;
