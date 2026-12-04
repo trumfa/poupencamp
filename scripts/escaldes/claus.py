@@ -111,6 +111,22 @@ for (n, _), t in zip(list(USOS_ART.items()), tmp):
     USOS_ART[n] = t['usos']
 
 
+def planer_usos(n):
+    us = USOS_ART.get(n)
+    if not us:
+        return ''
+    g = {}
+    for u in us:
+        r = u['regim'].lower()
+        k = 'dominant' if r.startswith('dominant') else 'compatible' if r.startswith('compatible') else 'condicionat' if r.startswith('condicionat') else 'incompatible'
+        g.setdefault(k, []).append(u['us'].lower() + (f" {r.split(' ', 1)[1]}" if k == 'condicionat' and ' ' in r else ''))
+    parts = [f"Ús principal: {', '.join(g['dominant'])}." if g.get('dominant') else '',
+             f"També s'hi pot fer: {', '.join(g['compatible'])}." if g.get('compatible') else '',
+             f"Amb condicions (vegeu les notes del text): {', '.join(g['condicionat'])}." if g.get('condicionat') else '',
+             f"No s'hi pot fer: {', '.join(g['incompatible'])}." if g.get('incompatible') else '']
+    return ' '.join(x for x in parts if x)
+
+
 def text_usos(n, original):
     us = USOS_ART.get(n)
     if not us:
@@ -120,6 +136,7 @@ def text_usos(n, original):
     return llista + '.' + (' ' + NN(original[m.start():]) if m else '')
 
 
+PLANER = json.load(open('norma/escaldes/claus-planer.json', encoding='utf-8'))['pl'] if os.path.exists('norma/escaldes/claus-planer.json') else {}
 claus, ordre = {}, []
 for a in A:
     m = re.search(r'\b[Cc]lau\s+(\d[a-e]?)\b', a['titol'])
@@ -140,7 +157,8 @@ for a in A:
                 c['valors'].append({'p': comu(e) or e, 'a': f'Article {a["n"]}', 'no': v[:3000], 't_article': e, 'apartat': ap['n'].rstrip('.'),
                                     **({'grup': sub} if sub else {})})
         elif re.match(r'^(Condicions d.ús|Usos|Règim d.usos)', t):
-            c['valors'].append({'p': 'Usos', 'a': f'Article {a["n"]}', 'no': text_usos(a['n'], t)[:3500], 't_article': 'Usos', 'apartat': ap['n'].rstrip('.')})
+            c['valors'].append({'p': 'Usos', 'a': f'Article {a["n"]}', 'no': text_usos(a['n'], t)[:3500], 't_article': 'Usos', 'apartat': ap['n'].rstrip('.'),
+                                **({'pl': planer_usos(a['n'])} if planer_usos(a['n']) else {})})
     if not c['valors']:          # zona sense taula de paràmetres (1b, 8e): cada apartat és una condició
         for ap in a['apartats'][1:]:
             t = NN(ap['t'])
@@ -151,6 +169,8 @@ for a in A:
     for v in c['valors']:
         if (v['p'], v['a'], v.get('t_article')) in pl:
             v['pl'] = pl[(v['p'], v['a'], v.get('t_article'))]
+        if PLANER.get(f"{k}|{v.get('t_article')}"):
+            v['pl'] = PLANER[f"{k}|{v.get('t_article')}"]
     claus[k] = c
     ordre.append(k)
 

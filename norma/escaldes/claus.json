@@ -21,7 +21,8 @@
      "no": "No es determina.",
      "t_article": "Parcel·la mínima",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 1a"
+     "grup": "Condicions de parcel·lació de la zona 1a",
+     "pl": "No n'hi ha."
     },
     {
      "p": "Parcel·les no edificables",
@@ -37,7 +38,8 @@
      "no": "No es determina.",
      "t_article": "Front mínim de parcel·la",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 1a"
+     "grup": "Condicions de parcel·lació de la zona 1a",
+     "pl": "No n'hi ha."
     },
     {
      "p": "Fondària mínima de parcel·la",
@@ -69,7 +71,8 @@
      "no": "L’alçada màxima és de 12,50 metres fins a carener, presos des del nivell més baix de la parcel·la o del vial més baix. En cap supòsit les façanes no poden sobrepassar l’alçada de 12,50 metres (vegeu gràfics annexos: croquis 16).",
      "t_article": "Alçada màxima a carener",
      "apartat": "4.1",
-     "grup": "Paràmetres referits al carrer de la zona 1a"
+     "grup": "Paràmetres referits al carrer de la zona 1a",
+     "pl": "Fins a 12,50 m al carener, comptats des del punt més baix de la parcel·la o del carrer. Cap façana no pot passar de 12,50 m."
     },
     {
      "p": "Alçades reguladores",
@@ -77,7 +80,8 @@
      "no": "4 plantes = planta baixa + 3 plantes (referides al punt mes baix del carrer o terreny). L’alçada en possibles nous plans especials no sobrepassarà l’alçada de les tipologies de l’entorn en què s’ubiquen els edificis.",
      "t_article": "Nombre de plantes referit al carrer",
      "apartat": "4.1",
-     "grup": "Paràmetres referits al carrer de la zona 1a"
+     "grup": "Paràmetres referits al carrer de la zona 1a",
+     "pl": "4 plantes (planta baixa + 3), comptades des del punt més baix del carrer o del terreny. Un pla especial no pot fer edificis més alts que els de l'entorn."
     },
     {
      "p": "Pati d’illa",
@@ -93,7 +97,8 @@
      "no": "L’edificabilitat màxima és la que resulta de multiplicar la superfície, definida entre el front i la fondària edificable, pel nombre de plantes referit a carrer.",
      "t_article": "Edificabilitat màxima de parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 1a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 1a",
+     "pl": "El sostre màxim és la superfície edificable (del front a la fondària permesa) multiplicada pel nombre de plantes."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -101,7 +106,8 @@
      "no": "100 %.",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 1a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 1a",
+     "pl": "Es pot ocupar tota la parcel·la (100 %)."
     },
     {
      "p": "Plantes subterrànies",
@@ -178,9 +184,10 @@
     {
      "p": "Usos",
      "a": "Article 114",
-     "no": "Habitatge unifamiliar: dominant; Habitatge plurifamiliar: compatible; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: condicionat (1); Comerç petit: compatible; Comerç mitjà: condicionat (2); Comerç gran: incompatible; Oficines i serveis: condicionat (3); Restauració: compatible; Recreatiu: condicionat (8); Magatzems: condicionat (4); Industrial: incompatible; Educatiu: compatible; Assistencial: compatible; Sanitari: condicionat (5); Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: incompatible; Estacion. i aparcament: condicionat (6); Agrícola: condicionat (7); Ramader: incompatible; Forestal: incompatible. (1) Compatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Condic. (2) Incompatible Condic. (3) Compatible Condic. (8) Condic. (4) Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Condic. (5) Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (6) Condic. (7) Incompatible Incompatible Amb caràcter general, els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà al conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Quan l’establiment compleixi la normativa establerta per a aquest tipus d’activitat. (2) Es tindrà cura especialment de la integració arquitectònica d’aquests establiments en el conjunt on estan edificats i les condicions de reserva de places d’aparcament. (3) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència, i a la integració arquitectònica. (4) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que puguin generar aquest tipus d’usos, i a la integració arquitectònica. Es limita a la planta baixa i al primer soterrani. (5) Admeten únicament els centres d’assistència primària, dispensaris i similars, clíniques veterinàries i establiments similars, complint la normativa general establerta per a aquest tipus d’activitats. (6) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. Seran incompatibles en carrers per a vianants. (7) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra i complint la normativa general per a aquest tipus d’activitats. (8) Limitat a activitats que no generin sorolls o altres emissions molestes.",
+     "no": "Habitatge unifamiliar: dominant; Habitatge plurifamiliar: compatible; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: condicionat (1); Comerç petit: compatible; Comerç mitjà: condicionat (2); Comerç gran: incompatible; Oficines i serveis: condicionat (3); Restauració: compatible; Recreatiu: condicionat (8); Magatzems: condicionat (4); Industrial: incompatible; Educatiu: compatible; Assistencial: compatible; Sanitari: condicionat (5); Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: incompatible; Estacionament i aparcament: condicionat (6); Agrícola: condicionat (7); Ramader: incompatible; Forestal: incompatible. (1) Compatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Condic. (2) Incompatible Condic. (3) Compatible Condic. (8) Condic. (4) Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Condic. (5) Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (6) Condic. (7) Incompatible Incompatible Amb caràcter general, els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà al conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Quan l’establiment compleixi la normativa establerta per a aquest tipus d’activitat. (2) Es tindrà cura especialment de la integració arquitectònica d’aquests establiments en el conjunt on estan edificats i les condicions de reserva de places d’aparcament. (3) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència, i a la integració arquitectònica. (4) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que puguin generar aquest tipus d’usos, i a la integració arquitectònica. Es limita a la planta baixa i al primer soterrani. (5) Admeten únicament els centres d’assistència primària, dispensaris i similars, clíniques veterinàries i establiments similars, complint la normativa general establerta per a aquest tipus d’activitats. (6) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. Seran incompatibles en carrers per a vianants. (7) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra i complint la normativa general per a aquest tipus d’activitats. (8) Limitat a activitats que no generin sorolls o altres emissions molestes.",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "Ús principal: habitatge unifamiliar. També s'hi pot fer: habitatge plurifamiliar, residencial especial, comerç petit, restauració, educatiu, assistencial, sociocultural, esportiu, administratiu. Amb condicions (vegeu les notes del text): hoteler (1), comerç mitjà (2), oficines i serveis (3), recreatiu (8), magatzems (4), sanitari (5), estacion. i aparcament (6), agrícola (7). No s'hi pot fer: habitatge rural, residencial mòbil, comerç gran, industrial, serveis tècnics, ramader, forestal."
     }
    ]
   },
@@ -317,7 +324,8 @@
      "no": "No es determina. Parcel·les no edificades Tot solar o parcel·la no edificat que confronti amb carretera, carrer, plaça o lloc públic ha de ser tancat (paret de dos metres d’alçada i arrebossada) al límit d’edificació, segons les alineacions que pertoquin i construïda la corresponent voravia. En qualsevol cas, els tancaments de parcel·les privades o públiques no es poden efectuar amb elements que puguin ocasionar danys a tercers.",
      "t_article": "Parcel·la mínima",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 2a"
+     "grup": "Condicions de parcel·lació de la zona 2a",
+     "pl": "No n'hi ha. Els solars sense edificar que donen a un carrer s'han de tancar amb una paret arrebossada de 2 m a l'alineació i fer-hi la vorera."
     },
     {
      "p": "Front mínim de parcel·la",
@@ -325,7 +333,8 @@
      "no": "No es determina.",
      "t_article": "Front mínim de parcel·la",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 2a"
+     "grup": "Condicions de parcel·lació de la zona 2a",
+     "pl": "No n'hi ha."
     },
     {
      "p": "Fondària mínima de parcel·la",
@@ -357,7 +366,8 @@
      "no": "L’alçada reguladora màxima (ARM) és de 19,50 metres (19,50 m + 4 m), quan l’edifici estigui davant d’un carrer d’amplada igual o superior a 8 metres. L’edificació de la UA-SUC-10 tindrà una altura de 21,50 metres (21,50 m + 3 m). L’alçada reguladora màxima (ARM) és de 12,50 metres (12,50 m + 3 m), quan l’edifici estigui davant d’un carrer d’amplada inferior a 8 metres.",
      "t_article": "Alçada reguladora referida al carrer",
      "apartat": "4.1",
-     "grup": "Paràmetres referits al carrer de la zona 2a"
+     "grup": "Paràmetres referits al carrer de la zona 2a",
+     "pl": "19,50 m (més 4 m per sobre) davant de carrers de 8 m d'amplada o més; 12,50 m (més 3 m) davant de carrers més estrets. La UA-SUC-10 té 21,50 m."
     },
     {
      "p": "Aplicació de les alçades reguladores",
@@ -373,7 +383,8 @@
      "no": "Quan l’edifici estigui davant d’un carrer d’amplada superior a 8 metres: 7 plantes (planta baixa + 6 plantes). L’edificació de la UA-SUC-10 tindrà una altura de 8 plantes. Quan l’edifici estigui davant d’un carrer d’amplada inferior a 8 metres: 5 plantes (p. b. + 4 p.).",
      "t_article": "Nombre de plantes referit al carrer",
      "apartat": "4.1",
-     "grup": "Paràmetres referits al carrer de la zona 2a"
+     "grup": "Paràmetres referits al carrer de la zona 2a",
+     "pl": "7 plantes (planta baixa + 6) davant de carrers de més de 8 m; 5 plantes (planta baixa + 4) davant de carrers més estrets. La UA-SUC-10, 8 plantes."
     },
     {
      "p": "Front principal i secundari",
@@ -397,7 +408,8 @@
      "no": "L’edificabilitat màxima és la que resulta de multiplicar la superfície de la parcel·la neta pel nombre de plantes autoritzat referit al carrer, en terreny horitzontal, i mai no superarà un índex de 7 vegades la parcel·la neta. A les parcel·les en pendent l’edificabilitat màxima no superarà mai la que resultaria d’edificar en terreny horitzontal.",
      "t_article": "Edificabilitat màxima de parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 2a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 2a",
+     "pl": "La superfície neta de la parcel·la per les plantes permeses, i mai més de 7 m² de sostre per m² de parcel·la. En pendent, no més del que es faria en terreny pla."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -405,7 +417,8 @@
      "no": "L’ocupació serà del 100 %. L’ocupació dels patis a la planta baixa es regula per la fondària màxima autoritzada. Patis davanter i posterior de parcel·la Complint la fondària màxima autoritzada.",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 2a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 2a",
+     "pl": "Es pot ocupar tota la parcel·la (100 %), dins de la fondària edificable."
     },
     {
      "p": "Tanques",
@@ -514,9 +527,10 @@
     {
      "p": "Usos",
      "a": "Article 117",
-     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1); Comerç gran: condicionat (1); Oficines i serveis: compatible; Restauració: compatible; Recreatiu: condicionat (2); Magatzems: condicionat (3); Industrial: incompatible; Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: incompatible; Estacion. i aparcament: condicionat (4); Agrícola: condicionat (5); Ramader: incompatible; Forestal: incompatible. (1) Condic (1) Compatible Compatible Condic. (2) Condic. (3) Industrial Educatiu Assistencial Sanitari Sociocultural Esportiu Incompatible Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegi destinar a l’ús per a vianants. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra i complint la normativa general per a aquest tipus d’activitats.",
+     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1); Comerç gran: condicionat (1); Oficines i serveis: compatible; Restauració: compatible; Recreatiu: condicionat (2); Magatzems: condicionat (3); Industrial: incompatible; Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: incompatible; Estacionament i aparcament: condicionat (4); Agrícola: condicionat (5); Ramader: incompatible; Forestal: incompatible. (1) Condic (1) Compatible Compatible Condic. (2) Condic. (3) Industrial Educatiu Assistencial Sanitari Sociocultural Esportiu Incompatible Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegi destinar a l’ús per a vianants. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra i complint la normativa general per a aquest tipus d’activitats.",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "Ús principal: habitatge plurifamiliar. També s'hi pot fer: habitatge unifamiliar, residencial especial, hoteler, comerç petit, oficines i serveis, restauració, educatiu, assistencial, sanitari, sociocultural, esportiu, administratiu. Amb condicions (vegeu les notes del text): comerç mitjà (1), comerç gran (1), recreatiu (2), magatzems (3), estacion. i aparcament (4), agrícola (5). No s'hi pot fer: habitatge rural, residencial mòbil, industrial, serveis tècnics, ramader, forestal."
     }
    ]
   },
@@ -556,7 +570,8 @@
      "no": "L’altura màxima reguladora serà de: . Edificis de 7 plantes (pb+6): 25 m Edificis de 15 plantes (pb+14): 55 m Edificis de 20 plantes (pb+19): 70 m. V (Art. 4) Modificació (BOPA núm. 102 – 27 de novembre del 2019)",
      "t_article": "Alçada reguladora referida al carrer",
      "apartat": "8.1",
-     "grup": "Paràmetres referits al carrer de la zona 2b.2"
+     "grup": "Paràmetres referits al carrer de la zona 2b.2",
+     "pl": "Segons l'altura de l'edifici: 25 m per a 7 plantes, 55 m per a 15 plantes i 70 m per a 20 plantes."
     },
     {
      "p": "Aplicació de les alçades reguladores",
@@ -572,7 +587,8 @@
      "no": "20 plantes (pb+19)",
      "t_article": "Nombre de plantes referit al carrer",
      "apartat": "8.1",
-     "grup": "Paràmetres referits al carrer de la zona 2b.2"
+     "grup": "Paràmetres referits al carrer de la zona 2b.2",
+     "pl": "Fins a 20 plantes (planta baixa + 19)."
     },
     {
      "p": "Front principal i secundari",
@@ -596,7 +612,8 @@
      "no": "L’edificabilitat màxima de parcel·la és la resultant del càlcul del coeficient d’edificabilitat de 7 m2 de sostre / m2 de sòl net. L’edificabilitat es distribuirà dins el volum màxim autoritzat.",
      "t_article": "Edificabilitat màxima de parcel·la",
      "apartat": "8.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 2b.2"
+     "grup": "Paràmetres referits a la parcel·la de la zona 2b.2",
+     "pl": "7 m² de sostre per cada m² de solar net, repartits dins el volum permès."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -604,7 +621,8 @@
      "no": "Es fixa una ocupació màxima del 50 % del sòl en la implantació. El 50% d’espai lliure d’edificació sobre rasant es situarà preferentment en una sola peça. Dins de l’espai haurà de poder inscriure’s un cercle de 15 m de diàmetre. En les illes amb una consolidació de l’edificació existent i una ocupació de l’illa superior al 60%, no s’admetrà la clau 2b2 i s’aplicarà la clau 2b1. En les illes llindants amb l’avinguda Carlemany, i que tinguin una ocupació de l’edificació consolidada en un 15% del total de la superfície de la illa, no s’admetrà la clau 2b2 i s’aplicarà la clau 2b1. En les illes que tinguin autorització d’aplicació de la clau 2b2, en les parcel·les restants no s’admetrà la clau 2b1 en una superfície d’ocupació de l’edificació superior al 15% de la illa, i sense perjudicar l’estudi volumètric autoritzat. En aquest cas l’espai lliure d’edificació en parcel·la utilitzada en clau 2b1 també haurà de ser d’ús públic. Edifici esglaonat : (un sol edifici per parcel·la) L’ocupació màxima de cada esglaó de les edificacions seran de: 50 % 7 plantes des de la planta baixa fins a la planta 6. 30 % 9 plantes des de la planta 7 fins a la planta 15.(ambdues incloses) 20% 4 plantes des de la planta 16 fins a la planta 19. (ambdues incloses) Edificis continus (varis edificis per parcel·la) La superfície màxima d’ocupació en planta de cada edifici no pot superar ni 500 m² en planta ni el 18 % de la superfície de la parcel·la. Aspectes generals: Els edificis de mes de 7 plantes s’hauran de separar un mínim de 10 m entre ells. Als efectes d’ordenar els volums i els espais privatius d’ús públic lliures d’edificació, els estudis volumètrics previs al permís d’edificació es faran seguint l’estudi d’implantacions de l’Annex 2 i qualsevol variació d’aquest estudi haurà de ser aprovat pel Comú en el moment de donar la conformitat al projecte d’ordenació volumètrica. Per assegurar el millor assolellament del conjunt, preferentment es situaran els volums d’altura en l’àmbit que s’indica a continuació:",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "8.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 2b.2"
+     "grup": "Paràmetres referits a la parcel·la de la zona 2b.2",
+     "pl": "Com a màxim el 50 % del solar; l'altra meitat queda lliure, preferentment en una sola peça on hi càpiga un cercle de 15 m. Hi ha excepcions per a les illes ja molt edificades (clau 2b1)."
     },
     {
      "p": "Planta soterrani",
@@ -689,9 +707,10 @@
     {
      "p": "Usos",
      "a": "Article 118",
-     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1); Comerç gran: condicionat (1); Oficines i serveis: compatible; Restauració: compatible; Recreatiu: condicionat (1); Magatzems: condicionat (3); Industrial: incompatible; Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: incompatible; Estacion. i aparcament: condicionat (4); Agrícola: condicionat (5); Ramader: incompatible; Forestal: incompatible. (1) Condic (1) Compatible Compatible Condic. (1) Condic. (3) Industrial Educatiu Assistencial Sanitari Sociocultural Esportiu Incompatible Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegin destinar a l’ús per a vianants. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra i complint a normativa general per a aquest tipus d’activitats",
+     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1); Comerç gran: condicionat (1); Oficines i serveis: compatible; Restauració: compatible; Recreatiu: condicionat (1); Magatzems: condicionat (3); Industrial: incompatible; Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: incompatible; Estacionament i aparcament: condicionat (4); Agrícola: condicionat (5); Ramader: incompatible; Forestal: incompatible. (1) Condic (1) Compatible Compatible Condic. (1) Condic. (3) Industrial Educatiu Assistencial Sanitari Sociocultural Esportiu Incompatible Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegin destinar a l’ús per a vianants. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra i complint a normativa general per a aquest tipus d’activitats",
      "t_article": "Usos",
-     "apartat": "9"
+     "apartat": "9",
+     "pl": "Ús principal: habitatge plurifamiliar. També s'hi pot fer: habitatge unifamiliar, residencial especial, hoteler, comerç petit, oficines i serveis, restauració, educatiu, assistencial, sanitari, sociocultural, esportiu, administratiu. Amb condicions (vegeu les notes del text): comerç mitjà (1), comerç gran (1), recreatiu (1), magatzems (3), estacion. i aparcament (4), agrícola (5). No s'hi pot fer: habitatge rural, residencial mòbil, industrial, serveis tècnics, ramader, forestal."
     }
    ]
   },
@@ -715,7 +734,8 @@
      "no": "La superfície mínima de tota parcel·la és de 400 m2 nets. Parcel·les no edificades Tot solar o parcel·la no edificat que confronti amb carretera, carrer, plaça o lloc públic ha de ser tancat (paret de 2 metres d’alçada i arrebossada) al límit d’edificació segons les alineacions que pertoquin i ha de tenir construïda la corresponent voravia.",
      "t_article": "Parcel·la mínima",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 2c"
+     "grup": "Condicions de parcel·lació de la zona 2c",
+     "pl": "400 m² nets. Els solars sense edificar que donen a un carrer s'han de tancar amb una paret de 2 m a l'alineació i fer-hi la vorera."
     },
     {
      "p": "Front mínim de parcel·la",
@@ -723,7 +743,8 @@
      "no": "No es determina.",
      "t_article": "Front mínim de parcel·la",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 2c"
+     "grup": "Condicions de parcel·lació de la zona 2c",
+     "pl": "No n'hi ha."
     },
     {
      "p": "Fondària mínima de parcel·la",
@@ -755,7 +776,8 @@
      "no": "L’alçada reguladora màxima (ARM) és de 19,50 metres (19,50 m + 4 m) per a vials d’amplada igual o superior a 8 metres.",
      "t_article": "Alçada reguladora referida al carrer",
      "apartat": "4.1",
-     "grup": "Paràmetres referits al carrer de la zona 2c"
+     "grup": "Paràmetres referits al carrer de la zona 2c",
+     "pl": "19,50 m (més 4 m per sobre) davant de carrers de 8 m d'amplada o més."
     },
     {
      "p": "Aplicació de les alçades reguladores",
@@ -771,7 +793,8 @@
      "no": "7 plantes = planta baixa + 6 plantes.",
      "t_article": "Nombre de plantes referit al carrer",
      "apartat": "4.1",
-     "grup": "Paràmetres referits al carrer de la zona 2c"
+     "grup": "Paràmetres referits al carrer de la zona 2c",
+     "pl": "7 plantes (planta baixa + 6)."
     },
     {
      "p": "Front principal i secundari",
@@ -795,7 +818,8 @@
      "no": "L’edificabilitat màxima de parcel·la és la que resulta de la suma de la superfície de les plantes autoritzades dins del volum autoritzat. A les parcel·les en pendent l’edificabilitat màxima no superarà mai la que resultaria d’edificar en terreny horitzontal.",
      "t_article": "Edificabilitat màxima de parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 2c"
+     "grup": "Paràmetres referits a la parcel·la de la zona 2c",
+     "pl": "La suma de les plantes que caben dins el volum permès. En pendent, no més del que es faria en terreny pla."
     },
     {
      "p": "Dimensió màxima en planta",
@@ -811,7 +835,8 @@
      "no": "L’ocupació màxima de la parcel·la és del 80 %. A les plantes baixa i primera es permetrà l’ocupació de la parcel·la fins als límits per a usos altres que el residencial.",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 2c"
+     "grup": "Paràmetres referits a la parcel·la de la zona 2c",
+     "pl": "Fins al 80 % de la parcel·la. A planta baixa i primera es pot arribar als límits si no és habitatge."
     },
     {
      "p": "Acabats de la parcel·la lliure d’edificació",
@@ -904,9 +929,10 @@
     {
      "p": "Usos",
      "a": "Article 119",
-     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1); Comerç gran: condicionat (1); Oficines i serveis: compatible; Restauració: compatible; Recreatiu: condicionat (2); Magatzems: condicionat (3); Industrial: condicionat (3); Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administrat.: compatible; Serveis tècnics: incompatible; Estacion. i aparcament: condicionat (4); Agrícola: condicionat (5); Ramader: incompatible; Forestal: incompatible. (1) Condic. (1) Compatible Compatible Condic. (2) Condic. (3) Condic. (3) Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Compatible Compatible Compatible Administrat. Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegi destinar a l’ús per a vianants. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra, i complint la normativa general per a aquest tipus d’activitats.",
+     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1); Comerç gran: condicionat (1); Oficines i serveis: compatible; Restauració: compatible; Recreatiu: condicionat (2); Magatzems: condicionat (3); Industrial: condicionat (3); Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: incompatible; Estacionament i aparcament: condicionat (4); Agrícola: condicionat (5); Ramader: incompatible; Forestal: incompatible. (1) Condic. (1) Compatible Compatible Condic. (2) Condic. (3) Condic. (3) Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Compatible Compatible Compatible Administrat. Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegi destinar a l’ús per a vianants. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra, i complint la normativa general per a aquest tipus d’activitats.",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "Ús principal: habitatge plurifamiliar. També s'hi pot fer: habitatge unifamiliar, residencial especial, hoteler, comerç petit, oficines i serveis, restauració, educatiu, assistencial, sanitari, sociocultural, esportiu, administrat.. Amb condicions (vegeu les notes del text): comerç mitjà (1), comerç gran (1), recreatiu (2), magatzems (3), industrial (3), estacion. i aparcament (4), agrícola (5). No s'hi pot fer: habitatge rural, residencial mòbil, serveis tècnics, ramader, forestal."
     }
    ]
   },
@@ -930,7 +956,8 @@
      "no": "La superfície mínima de tota parcel·la és de 300 metres quadrats. Parcel·les no edificades Tot solar o parcel·la no edificat que confronti amb carretera, carrer, plaça o lloc públic ha de ser tancat (paret de 2 metres d’alçada i arrebossada) al límit d’edificació segons les alineacions que pertoquin, i ha de tenir construïda la corresponent voravia.",
      "t_article": "Parcel·la mínima",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 3a"
+     "grup": "Condicions de parcel·lació de la zona 3a",
+     "pl": "300 m²."
     },
     {
      "p": "Front mínim de parcel·la",
@@ -938,7 +965,8 @@
      "no": "No es determina.",
      "t_article": "Front mínim de parcel·la",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 3a"
+     "grup": "Condicions de parcel·lació de la zona 3a",
+     "pl": "No n'hi ha."
     },
     {
      "p": "Fondària mínima de parcel·la",
@@ -978,7 +1006,8 @@
      "no": "L’edificabilitat màxima de parcel·la és la que resulta de la suma de la superfície de les plantes autoritzades dins del volum autoritzat.",
      "t_article": "Edificabilitat màxima de parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 3a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 3a",
+     "pl": "La suma de les plantes que caben dins el volum permès."
     },
     {
      "p": "Dimensió màxima en planta",
@@ -994,7 +1023,8 @@
      "no": "L’ocupació màxima de la parcel·la és del 75 %. Només es permetrà a la planta baixa l’ocupació de la parcel·la fins als límits. De forma específica per la UA SUble 19 l’ocupació màxima de la parcel.la és de 70%. De forma específica per la UA SUble 20 l’ocupació màxima de la parcel.la és de 40%. De forma específica per la UA SUble 21 l’ocupació màxima de la parcel.la és de 45%.",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 3a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 3a",
+     "pl": "Fins al 75 % de la parcel·la (a la planta baixa, fins als límits). Excepcions: UA-SUble-19, 70 %; UA-SUble-20, 40 %; UA-SUble-21, 45 %."
     },
     {
      "p": "Acabats de la parcel·la lliure d’edificació",
@@ -1010,7 +1040,8 @@
      "no": "L’alçada màxima a carener és de 19 metres respecte al vial, al pla natural del terreny o al seu nivell si ha estat objecte de modificació. Independentment de l’alçada màxima a carener fixada, l’alçada màxima d’edificació no pot sobrepassar 2,5 vegades la seva dimensió mínima en planta.",
      "t_article": "Alçada màxima a carener",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 3a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 3a",
+     "pl": "19 m al carener des del carrer o el terreny, i mai més de 2,5 vegades l'amplada més petita de l'edifici."
     },
     {
      "p": "Alçades reguladores",
@@ -1018,7 +1049,8 @@
      "no": "6 plantes = planta baixa + 5 plantes.",
      "t_article": "Nombre de plantes",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 3a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 3a",
+     "pl": "6 plantes (planta baixa + 5)."
     },
     {
      "p": "Tanques",
@@ -1042,7 +1074,8 @@
      "no": "L’alçada màxima de l’edificació des del punt més baix de la parcel·la és de 4 metres (adaptació topogràfica màxima) + 19 metres (alçada màxima a carener) = 23 metres, des del punt més baix de la parcel·la fins al carener més alt de l’edificació entre successives adaptacions al terreny.",
      "t_article": "Alçada màxima volumètrica",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 3a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 3a",
+     "pl": "Com a màxim 23 m des del punt més baix de la parcel·la fins al carener (4 m de moviment de terres + 19 m)."
     },
     {
      "p": "Planta soterrani",
@@ -1119,9 +1152,10 @@
     {
      "p": "Usos",
      "a": "Article 121",
-     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1); Comerç gran: condicionat (1); Oficines i serveis: compatible; Restauració: compatible; Recreatiu: compatible; Magatzems: condicionat (2); Industrial: condicionat (3); Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: compatible; Estacion. i aparcament: condicionat (4); Agrícola: compatible; Ramader: incompatible; Forestal: incompatible. (1) Condic. (1) Compatible Compatible Compatible Condic. (2) Condic. (3) Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Compatible Condic. (4) Compatible Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú i del Govern reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb l’ús residencial i amb l’ordinació del Comú i del Govern per a aquest tipus d’ús. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegi destinar a l’ús per a vianants. Resten condicionats també al compliment de la corresponent ordinació del Comú i del Govern. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats.",
+     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1); Comerç gran: condicionat (1); Oficines i serveis: compatible; Restauració: compatible; Recreatiu: compatible; Magatzems: condicionat (2); Industrial: condicionat (3); Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: compatible; Estacionament i aparcament: condicionat (4); Agrícola: compatible; Ramader: incompatible; Forestal: incompatible. (1) Condic. (1) Compatible Compatible Compatible Condic. (2) Condic. (3) Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Compatible Condic. (4) Compatible Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú i del Govern reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb l’ús residencial i amb l’ordinació del Comú i del Govern per a aquest tipus d’ús. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegi destinar a l’ús per a vianants. Resten condicionats també al compliment de la corresponent ordinació del Comú i del Govern. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats.",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "Ús principal: habitatge plurifamiliar. També s'hi pot fer: habitatge unifamiliar, residencial especial, hoteler, comerç petit, oficines i serveis, restauració, recreatiu, educatiu, assistencial, sanitari, sociocultural, esportiu, administratiu, serveis tècnics, agrícola. Amb condicions (vegeu les notes del text): comerç mitjà (1), comerç gran (1), magatzems (2), industrial (3), estacion. i aparcament (4). No s'hi pot fer: habitatge rural, residencial mòbil, ramader, forestal."
     }
    ]
   },
@@ -1145,7 +1179,8 @@
      "no": "300 metres quadrats.",
      "t_article": "Parcel·la mínima",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 3b, intensitat II"
+     "grup": "Condicions de parcel·lació de la zona 3b, intensitat II",
+     "pl": "300 m²."
     },
     {
      "p": "Front mínim de parcel·la",
@@ -1153,7 +1188,8 @@
      "no": "No es determina.",
      "t_article": "Front mínim de parcel·la",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 3b, intensitat II"
+     "grup": "Condicions de parcel·lació de la zona 3b, intensitat II",
+     "pl": "No n'hi ha."
     },
     {
      "p": "Fondària mínima de parcel·la",
@@ -1193,7 +1229,8 @@
      "no": "L’edificabilitat màxima de parcel·la és la que resulta de la suma de la superfície de les plantes autoritzades dins del volum autoritzat.",
      "t_article": "Edificabilitat màxima de parcel·la",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 3b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 3b",
+     "pl": "La suma de les plantes que caben dins el volum permès."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -1201,7 +1238,8 @@
      "no": "La superfície màxima d’ocupació en planta és del 60 % de la superfície total de la parcel·la.",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 3b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 3b",
+     "pl": "Fins al 60 % de la parcel·la."
     },
     {
      "p": "Acabats de la parcel·la lliure d’edificació",
@@ -1217,7 +1255,8 @@
      "no": "L’alçada màxima a carener és d’11,50 metres respecte al vial, al pla natural del terreny o al seu nivell si ha estat objecte de modificació.",
      "t_article": "Alçada màxima a carener",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 3b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 3b",
+     "pl": "11,50 m al carener des del carrer o el terreny."
     },
     {
      "p": "Alçades reguladores",
@@ -1225,7 +1264,8 @@
      "no": "3 plantes = planta baixa + 2 plantes. De forma específica per les UA SUble 19, 20 i 21 el nombre màxim de plantes és de 4 plantes.",
      "t_article": "Nombre de plantes",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 3b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 3b",
+     "pl": "3 plantes (planta baixa + 2); a les UA-SUble-19, 20 i 21, 4 plantes."
     },
     {
      "p": "Tanques",
@@ -1249,7 +1289,8 @@
      "no": "L’alçada màxima de l’edificació des del punt més baix de la parcel·la, és de 9 metres (adaptació topogràfica màxima) + 11,50 m (alçada màxima a carener) = 20,50 metres, des del punt més baix de la parcel·la fins al carener més alt de l’edificació entre successives adaptacions al terreny.",
      "t_article": "Alçada màxima volumètrica",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 3b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 3b",
+     "pl": "Com a màxim 20,50 m des del punt més baix de la parcel·la fins al carener (9 m de moviment de terres + 11,50 m)."
     },
     {
      "p": "Dimensió màxima en planta",
@@ -1334,9 +1375,10 @@
     {
      "p": "Usos",
      "a": "Article 122",
-     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: incompatible; Comerç gran i mitjà: incompatible; Comerç al detall: incompatible; Oficines i serveis: condicionat (1); Restauració: condicionat (1); Recreatiu: condicionat (1); Magatzems: condicionat (2); Industrial: incompatible; Educatiu: condicionat (3); Assistencial: condicionat (3); Sanitari: condicionat (3); Sociocultural: condicionat (3); Esportiu: compatible; Administratiu: condicionat (3); Serveis tècnics: incompatible; Estacion. i aparcament: condicionat (4); Agrícola: compatible; Ramader: incompatible; Forestal: incompatible. (1) Condic. (1) Condic. (1) Condic. (2) Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Condic. (3) Condic. (3) Condic. (3) Condic. (3) Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Condic. (3) Incompatible Condic. (4) Compatible Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Es tindrà cura especialment de la integració arquitectònica d’aquestes construccions en el conjunt on estan edificades. (2) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes i en especial les activitats d’aquest tipus que es puguin portar a terme a l’espai lliure de parcel·la, i en tot cas s’ha de complir la normativa que regula aquest tipus d’activitat. (3) Condicionats a no causar distorsions ni efectes molestos en l’entorn en què s’ubiquin. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. SECCIÓ 4 Zona residencial en edificació aïllada. clau 4",
+     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: incompatible; Comerç gran i mitjà: incompatible; Comerç al detall: incompatible; Oficines i serveis: condicionat (1); Restauració: condicionat (1); Recreatiu: condicionat (1); Magatzems: condicionat (2); Industrial: incompatible; Educatiu: condicionat (3); Assistencial: condicionat (3); Sanitari: condicionat (3); Sociocultural: condicionat (3); Esportiu: compatible; Administratiu: condicionat (3); Serveis tècnics: incompatible; Estacionament i aparcament: condicionat (4); Agrícola: compatible; Ramader: incompatible; Forestal: incompatible. (1) Condic. (1) Condic. (1) Condic. (2) Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Condic. (3) Condic. (3) Condic. (3) Condic. (3) Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Condic. (3) Incompatible Condic. (4) Compatible Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Es tindrà cura especialment de la integració arquitectònica d’aquestes construccions en el conjunt on estan edificades. (2) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes i en especial les activitats d’aquest tipus que es puguin portar a terme a l’espai lliure de parcel·la, i en tot cas s’ha de complir la normativa que regula aquest tipus d’activitat. (3) Condicionats a no causar distorsions ni efectes molestos en l’entorn en què s’ubiquin. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. SECCIÓ 4 Zona residencial en edificació aïllada. clau 4",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "Ús principal: habitatge plurifamiliar. També s'hi pot fer: habitatge unifamiliar, residencial especial, hoteler, esportiu, agrícola. Amb condicions (vegeu les notes del text): oficines i serveis (1), restauració (1), recreatiu (1), magatzems (2), educatiu (3), assistencial (3), sanitari (3), sociocultural (3), administratiu (3), estacion. i aparcament (4). No s'hi pot fer: habitatge rural, residencial mòbil, comerç petit, comerç gran i mitjà, comerç al detall, industrial, serveis tècnics, ramader, forestal."
     }
    ]
   },
@@ -1360,7 +1402,8 @@
      "no": "Superfície de 400 metres quadrats en unifamiliar i 2.500 metres quadrats en plurifamiliar, deduint els espais de voravia.",
      "t_article": "Parcel·la mínima",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 4a"
+     "grup": "Condicions de parcel·lació de la zona 4a",
+     "pl": "400 m² per a una casa unifamiliar i 2.500 m² per a un edifici plurifamiliar, sense comptar la vorera."
     },
     {
      "p": "Front mínim de parcel·la",
@@ -1368,7 +1411,8 @@
      "no": "No es determina.",
      "t_article": "Front mínim de parcel·la",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 4a"
+     "grup": "Condicions de parcel·lació de la zona 4a",
+     "pl": "No n'hi ha."
     },
     {
      "p": "Fondària mínima de parcel·la",
@@ -1400,7 +1444,8 @@
      "no": "La superfície màxima edificable no pot sobrepassar 0,8 vegades la superfície de la parcel·la neta, en sòl consolidat. En les unitats d’actuació en sòl urbà no consolidat o urbanitzable l’edificabilitat màxima de parcel·la és l’estipulada per la unitat d’actuació. L’edificabilitat es distribuirà dins el volum màxim autoritzat.",
      "t_article": "Edificabilitat màxima de parcel·la",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 4a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 4a",
+     "pl": "En sòl urbà consolidat, 0,8 m² de sostre per m² de parcel·la neta. Dins d'una unitat d'actuació, el que digui la fitxa."
     },
     {
      "p": "Densitat màxima habitatges",
@@ -1408,7 +1453,8 @@
      "no": "Per a habitatges unifamiliars: un habitatge per parcel·la mínima. Per a habitatges en edificis plurifamiliars, s’aplicarà una densitat màxima d’un habitatge per cada 250 m2 de solar net.",
      "t_article": "Densitat màxima, neta d’habitatges",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 4a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 4a",
+     "pl": "Una casa per parcel·la mínima; en plurifamiliar, un habitatge per cada 250 m² de solar net."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -1416,7 +1462,8 @@
      "no": "La superfície màxima d’ocupació en planta és del 33 % de la superfície total de la parcel·la.",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 4a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 4a",
+     "pl": "Fins al 33 % de la parcel·la."
     },
     {
      "p": "Mancomunitat de parcel·les",
@@ -1440,7 +1487,8 @@
      "no": "L’alçada màxima fins a carener és d’11,50 metres, en paral·lel respecte al vial, al pla natural del terreny o al seu nou nivell si ha estat modificat. En qualsevol cas cap façana podrà superar l’alçada de 11,50 metres.",
      "t_article": "Alçada màxima a carener",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 4a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 4a",
+     "pl": "11,50 m al carener, paral·lel al carrer o al terreny; cap façana no pot passar d'11,50 m."
     },
     {
      "p": "Alçades reguladores",
@@ -1448,7 +1496,8 @@
      "no": "3 plantes = planta baixa + 2 plantes en cas de no esglaonar l’edifici (croquis núm. 11) 4 plantes = planta baixa + 3 plantes en el conjunt de tota l’edificació esglaonada.(croquis núm. 12). En aquest cas les plantes semisoterrànies computaran a nivell d’edificabilitat en tota la superfície que sigui habitable. En el cas d’unitats d’actuació en sòl urbanitzable en què no s’esgoti l’edificabilitat anterior al POUPEE, i en terrenys de sòl Urbà Consolidat provinents del desenvolupament de Unitats d’Actuació que compleixen les condicions que s’exposen, i només en el cas que amb l’anterior normativa estigués qualificada en una zona amb una edificabilitat superior a la residencial (4a), en el procés del planejament derivat i prèvia justificació d’aquella edificabilitat es podrà arribar a 5 plantes (planta baixa + 4 plantes), sempre dins del gàlib màxim determinat en el croquis núm. 22 dels gràfics annexos a aquestes Normes.",
      "t_article": "Nombre de plantes",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 4a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 4a",
+     "pl": "3 plantes (planta baixa + 2); 4 si l'edifici s'esglaona (els semisoterranis habitables compten). En alguns casos de planejament derivat, fins a 5 plantes."
     },
     {
      "p": "Tanques",
@@ -1480,7 +1529,8 @@
      "no": "L’alçada màxima de l’edificació des del punt més baix de la parcel·la és de 9 metres (adaptació topogràfica màxima) + 11,50 metres (alçada màxima a carener) = 20,50 metres, des del punt més baix de la parcel·la fins al carener més alt de l’edificació entre successives adaptacions al terreny.",
      "t_article": "Alçada màxima volumètrica",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 4a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 4a",
+     "pl": "Com a màxim 20,50 m des del punt més baix de la parcel·la fins al carener (9 m de moviment de terres + 11,50 m)."
     },
     {
      "p": "Dimensió màxima en planta",
@@ -1565,9 +1615,10 @@
     {
      "p": "Usos",
      "a": "Article 124",
-     "no": "Habitatge unifamiliar: dominant; Habitatge plurifamiliar: compatible; Habitatge rural: compatible; Residencial especial: condicionat (1); Residencial mòbil: condicionat (2); Hoteler: condicionat (1); Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: condicionat (5); Restauració: condicionat (3); Recreatiu: condicionat (3); Magatzems: incompatible; Industrial: incompatible; Educatiu: compatible; Assistencial: condicionat (1); Sanitari: incompatible; Sociocultural: condicionat (3); Esportiu: condicionat (3); Administratiu: incompatible; Serveis tècnics: incompatible; Estacion. i aparcament: incompatible; Agrícola: compatible; Ramader: condicionat (4); Forestal: compatible. (1) Condic. (2) Condic. (1) Incompatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Incompatible Incompatible Condic. (5) Condic. (3) Condic. (3) Incompatible Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Condic. (1) Incompatible Condic. (3) Condic. (3) Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Incompatible Incompatible Compatible Condic. (4) Compatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes, i en especial les activitats d’aquest tipus que es puguin realitzar a l’espai lliure de parcel·la. La densitat màxima d’unitats d’allotjament serà de 2 unitats per cada 130 metres quadrats de solar. Les places mínimes d’aparcament seran d’una plaça d’aparcament per cada unitat d’allotjament. (2) Es tindrà especialment cura de la integració arquitectònica d’aquestes construccions en el conjunt en el qual estan edificades. (3) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes, i en especial les activitats d’aquest tipus que es puguin realitzar a l’espai lliure de parcel·la. (4) Condicionats a no causar distorsions ni efectes molestos en l’entorn en què s’ubiquin. (5) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes. La densitat màxima d’unitats de despatx serà d’una unitat per cada 100 metres quadrats de solar. Les places mínimes d’aparcament seran d’una plaça d’aparcament per cada unitat de despatx.",
+     "no": "Habitatge unifamiliar: dominant; Habitatge plurifamiliar: compatible; Habitatge rural: compatible; Residencial especial: condicionat (1); Residencial mòbil: condicionat (2); Hoteler: condicionat (1); Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: condicionat (5); Restauració: condicionat (3); Recreatiu: condicionat (3); Magatzems: incompatible; Industrial: incompatible; Educatiu: compatible; Assistencial: condicionat (1); Sanitari: incompatible; Sociocultural: condicionat (3); Esportiu: condicionat (3); Administratiu: incompatible; Serveis tècnics: incompatible; Estacionament i aparcament: incompatible; Agrícola: compatible; Ramader: condicionat (4); Forestal: compatible. (1) Condic. (2) Condic. (1) Incompatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Incompatible Incompatible Condic. (5) Condic. (3) Condic. (3) Incompatible Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Condic. (1) Incompatible Condic. (3) Condic. (3) Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Incompatible Incompatible Compatible Condic. (4) Compatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes, i en especial les activitats d’aquest tipus que es puguin realitzar a l’espai lliure de parcel·la. La densitat màxima d’unitats d’allotjament serà de 2 unitats per cada 130 metres quadrats de solar. Les places mínimes d’aparcament seran d’una plaça d’aparcament per cada unitat d’allotjament. (2) Es tindrà especialment cura de la integració arquitectònica d’aquestes construccions en el conjunt en el qual estan edificades. (3) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes, i en especial les activitats d’aquest tipus que es puguin realitzar a l’espai lliure de parcel·la. (4) Condicionats a no causar distorsions ni efectes molestos en l’entorn en què s’ubiquin. (5) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes. La densitat màxima d’unitats de despatx serà d’una unitat per cada 100 metres quadrats de solar. Les places mínimes d’aparcament seran d’una plaça d’aparcament per cada unitat de despatx.",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "Ús principal: habitatge unifamiliar. També s'hi pot fer: habitatge plurifamiliar, habitatge rural, educatiu, agrícola, forestal. Amb condicions (vegeu les notes del text): residencial especial (1), residencial mòbil (2), hoteler (1), oficines i serveis (5), restauració (3), recreatiu (3), assistencial (1), sociocultural (3), esportiu (3), ramader (4). No s'hi pot fer: comerç petit, comerç mitjà, comerç gran, magatzems, industrial, sanitari, administratiu, serveis tècnics, estacion. i aparcament."
     }
    ]
   },
@@ -1591,7 +1642,8 @@
      "no": "500 metres quadrats de superfície deduint els espais de voravia.",
      "t_article": "Parcel·la mínima",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 4b"
+     "grup": "Condicions de parcel·lació de la zona 4b",
+     "pl": "500 m², sense comptar la vorera."
     },
     {
      "p": "Front mínim de parcel·la",
@@ -1599,7 +1651,8 @@
      "no": "No es determina.",
      "t_article": "Front mínim de parcel·la",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 4b"
+     "grup": "Condicions de parcel·lació de la zona 4b",
+     "pl": "No n'hi ha."
     },
     {
      "p": "Fondària mínima de parcel·la",
@@ -1631,7 +1684,8 @@
      "no": "La superfície màxima edificable no pot sobrepassar 0,8 vegades la superfície de la parcel·la neta, en sòl consolidat. En les unitats d’actuació en sòl urbà no consolidat o urbanitzable l’edificabilitat màxima de parcel·la és l’estipulada per la unitat d’actuació. L’edificabilitat es distribuirà dins el volum màxim autoritzat. Densitat màxima neta d’habitatges 1 habitatge per parcel·la.",
      "t_article": "Edificabilitat màxima de parcel·la",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 4b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 4b",
+     "pl": "En sòl urbà consolidat, 0,8 m² de sostre per m² de parcel·la neta; dins d'una unitat, el que digui la fitxa. Un sol habitatge per parcel·la."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -1639,7 +1693,8 @@
      "no": "50 % de la parcel·la.",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 4b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 4b",
+     "pl": "Fins al 50 % de la parcel·la."
     },
     {
      "p": "Acabats de la parcel·la lliure d’edificació",
@@ -1655,7 +1710,8 @@
      "no": "L’alçada màxima fins a carener és de 9 metres en paral·lel respecte al vial, al pla natural del terreny o al seu nou nivell si ha estat modificat.",
      "t_article": "Alçada màxima a carener",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 4b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 4b",
+     "pl": "9 m al carener, paral·lel al carrer o al terreny."
     },
     {
      "p": "Alçades reguladores",
@@ -1663,7 +1719,8 @@
      "no": "2 plantes : planta baixa + 1 planta.",
      "t_article": "Nombre de plantes",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 4b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 4b",
+     "pl": "2 plantes (planta baixa + 1)."
     },
     {
      "p": "Modificació del terreny",
@@ -1679,7 +1736,8 @@
      "no": "Per a habitatges unifamiliars, la distància mínima del punt més sortint de l’edificació fins als límits del solar és de 3 metres i la separació mínima entre dues edificacions és de 6 metres.",
      "t_article": "Separacions mínimes",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a l’edificació de la zona 4b"
+     "grup": "Paràmetres referits a l’edificació de la zona 4b",
+     "pl": "3 m del punt més sortint de l'edifici a qualsevol límit del solar, i 6 m entre dos edificis."
     },
     {
      "p": "Planta soterrani",
@@ -1748,9 +1806,10 @@
     {
      "p": "Usos",
      "a": "Article 125",
-     "no": "Habitatge unifamiliar: dominant; Habitatge plurifamiliar: incompatible; Habitatge rural: compatible; Residencial especial: condicionat (4); Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: condicionat (3); Recreatiu: condicionat (3); Magatzems: incompatible; Industrial: incompatible; Educatiu: condicionat (1-2); Assistencial: incompatible; Sanitari: incompatible; Sociocultural: condicionat (1-2); Esportiu: condicionat (1-2); Administratiu: incompatible; Serveis tècnics: incompatible; Estacion. i aparcament: incompatible; Agrícola: compatible; Ramader: condicionat (2); Forestal: compatible. Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Es tindrà cura especialment de la integració arquitectònica d’aquestes construccions en el conjunt en el qual estan edificades, prèvia aprovació pel Comú de l’avantprojecte. (2) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes, i en especial les activitats d’aquest tipus que es puguin realitzar a l’espai lliure de parcel·la, prèvia aprovació pel Comú de l’avantprojecte. (3) Condicionats a no causar distorsions ni efectes molestos en l’entorn en què s’ubiquin i prèvia aprovació pel Comú de l’avantprojecte. (4) Prèvia presentació de l’avantprojecte i tenint en compte el seu interès, impacte i repercussió específica, el Comú decidirà atorgar o no l’autorització. SECCIÓ 5 Zona d’edificació amb volumetria específica. CLAU 5",
+     "no": "Habitatge unifamiliar: dominant; Habitatge plurifamiliar: incompatible; Habitatge rural: compatible; Residencial especial: condicionat (4); Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: condicionat (3); Recreatiu: condicionat (3); Magatzems: incompatible; Industrial: incompatible; Educatiu: condicionat (1-2); Assistencial: incompatible; Sanitari: incompatible; Sociocultural: condicionat (1-2); Esportiu: condicionat (1-2); Administratiu: incompatible; Serveis tècnics: incompatible; Estacionament i aparcament: incompatible; Agrícola: compatible; Ramader: condicionat (2); Forestal: compatible. Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Es tindrà cura especialment de la integració arquitectònica d’aquestes construccions en el conjunt en el qual estan edificades, prèvia aprovació pel Comú de l’avantprojecte. (2) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes, i en especial les activitats d’aquest tipus que es puguin realitzar a l’espai lliure de parcel·la, prèvia aprovació pel Comú de l’avantprojecte. (3) Condicionats a no causar distorsions ni efectes molestos en l’entorn en què s’ubiquin i prèvia aprovació pel Comú de l’avantprojecte. (4) Prèvia presentació de l’avantprojecte i tenint en compte el seu interès, impacte i repercussió específica, el Comú decidirà atorgar o no l’autorització. SECCIÓ 5 Zona d’edificació amb volumetria específica. CLAU 5",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "Ús principal: habitatge unifamiliar. També s'hi pot fer: habitatge rural, agrícola, forestal. Amb condicions (vegeu les notes del text): residencial especial (4), restauració (3), recreatiu (3), educatiu (1-2), sociocultural (1-2), esportiu (1-2), ramader (2). No s'hi pot fer: habitatge plurifamiliar, residencial mòbil, hoteler, comerç petit, comerç mitjà, comerç gran, oficines i serveis, magatzems, industrial, assistencial, sanitari, administratiu, serveis tècnics, estacion. i aparcament."
     }
    ]
   },
@@ -1774,7 +1833,8 @@
      "no": "No es determina. Parcel·les no edificades Tot solar o parcel·la no edificat que confronti amb carretera, carrer, plaça o lloc públic ha de ser tancat (paret de 2 metres d’alçada i arrebossada) al límit d’edificació segons les alineacions que pertoquin i ha de tenir construïda la corresponent voravia.",
      "t_article": "Parcel·la mínima",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 5a"
+     "grup": "Condicions de parcel·lació de la zona 5a",
+     "pl": "No n'hi ha. Els solars sense edificar que donen a un carrer s'han de tancar amb una paret de 2 m i fer-hi la vorera."
     },
     {
      "p": "Front mínim de parcel·la",
@@ -1782,7 +1842,8 @@
      "no": "No es determina.",
      "t_article": "Front mínim de parcel·la",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 5a"
+     "grup": "Condicions de parcel·lació de la zona 5a",
+     "pl": "No n'hi ha."
     },
     {
      "p": "Fondària mínima de parcel·la",
@@ -1822,7 +1883,8 @@
      "no": "L’edificabilitat màxima de parcel·la és l’estipulada per la unitat d’actuació. L’edificabilitat es distribuirà dins el volum màxim autoritzat.",
      "t_article": "Edificabilitat màxima de parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 5a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 5a",
+     "pl": "La que fixa la fitxa de la unitat d'actuació, repartida dins el volum permès."
     },
     {
      "p": "Dimensió màxima en planta",
@@ -1838,7 +1900,8 @@
      "no": "L’ocupació màxima de la parcel·la és la que resulta de les dimensions en planta autoritzades i dels límits a veïns. A la planta baixa es permetrà l’ocupació de la parcel·la fins els límits per a usos altres que el residencial.",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 5a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 5a",
+     "pl": "La que surt de les dimensions de l'edifici i de les separacions als veïns. A planta baixa es pot arribar als límits si no és habitatge."
     },
     {
      "p": "Acabats de la parcel·la lliure d’edificació",
@@ -1854,7 +1917,8 @@
      "no": "Segons la volumetria.",
      "t_article": "Nombre de plantes referit al carrer",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 5a"
+     "grup": "Paràmetres referits a la parcel·la de la zona 5a",
+     "pl": "Segons la volumetria fixada."
     },
     {
      "p": "Tanques",
@@ -1947,9 +2011,10 @@
     {
      "p": "Usos",
      "a": "Article 127",
-     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1-2); Comerç gran: condicionat (3); Oficines i serveis: condicionat (4); Restauració: compatible; Recreatiu: condicionat (5); Magatzems: condicionat (6); Industrial: incompatible; Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: incompatible; Estacion. i aparcament: condicionat (7); Agrícola: condicionat (8); Ramader: incompatible; Forestal: incompatible. Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Quan l’establiment compleixi la normativa establerta per a aquest tipus d’activitat. (2) Es tindrà cura especialment de la integració arquitectònica d’aquests establiments en el conjunt on estan edificats i les condicions de reserva de places d’aparcament. (3) En edificis al nucli antic: incompatible. En edificis amb façana a la carretera de l’Obac: condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència i a la integració arquitectònica. (4) En edificis al nucli antic: condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència i a la integració arquitectònica. En edificis amb façana a la carretera de l’Obac: compatible. (5) En edificis al nucli antic: incompatible. En edificis amb façana a la carretera. de l’Obac: resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (6) En edificis al nucli antic: resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos, i a la integració arquitectònica. Es limita a la planta baixa i al primer soterrani. En edificis amb façana a la carretera de l’Obac: resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que puguin generar aquests tipus d’usos. No es permetran en aquells carrers que es prevegi destinar al ús per a vianants. (7) En edificis al nucli antic: els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. Seran incompatibles en carrers per a vianants. En edificis amb façana a la carretera de l’Obac: els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (8) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra, i que compleixin la normativa general per a aquest tipus d’activitats.",
+     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1-2); Comerç gran: condicionat (3); Oficines i serveis: condicionat (4); Restauració: compatible; Recreatiu: condicionat (5); Magatzems: condicionat (6); Industrial: incompatible; Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: incompatible; Estacionament i aparcament: condicionat (7); Agrícola: condicionat (8); Ramader: incompatible; Forestal: incompatible. Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Quan l’establiment compleixi la normativa establerta per a aquest tipus d’activitat. (2) Es tindrà cura especialment de la integració arquitectònica d’aquests establiments en el conjunt on estan edificats i les condicions de reserva de places d’aparcament. (3) En edificis al nucli antic: incompatible. En edificis amb façana a la carretera de l’Obac: condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència i a la integració arquitectònica. (4) En edificis al nucli antic: condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència i a la integració arquitectònica. En edificis amb façana a la carretera de l’Obac: compatible. (5) En edificis al nucli antic: incompatible. En edificis amb façana a la carretera. de l’Obac: resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (6) En edificis al nucli antic: resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos, i a la integració arquitectònica. Es limita a la planta baixa i al primer soterrani. En edificis amb façana a la carretera de l’Obac: resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que puguin generar aquests tipus d’usos. No es permetran en aquells carrers que es prevegi destinar al ús per a vianants. (7) En edificis al nucli antic: els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. Seran incompatibles en carrers per a vianants. En edificis amb façana a la carretera de l’Obac: els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (8) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra, i que compleixin la normativa general per a aquest tipus d’activitats.",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "Ús principal: habitatge plurifamiliar. També s'hi pot fer: habitatge unifamiliar, residencial especial, hoteler, comerç petit, restauració, educatiu, assistencial, sanitari, sociocultural, esportiu, administratiu. Amb condicions (vegeu les notes del text): comerç mitjà (1-2), comerç gran (3), oficines i serveis (4), recreatiu (5), magatzems (6), estacion. i aparcament (7), agrícola (8). No s'hi pot fer: habitatge rural, residencial mòbil, industrial, serveis tècnics, ramader, forestal."
     }
    ]
   },
@@ -1973,7 +2038,8 @@
      "no": "La superfície mínima de tota parcel·la és de 300 metres quadrats. Parcel·les no edificades Tot solar o parcel·la no edificat que confronti amb carretera, carrer, plaça o lloc públic ha de ser tancat (en aplicació de l’Article 23 d’aquestes Normes) al límit d’edificació segons les alineacions que pertoqui, i ha de tenir construïda la corresponent voravia.",
      "t_article": "Parcel·la mínima",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 5b"
+     "grup": "Condicions de parcel·lació de la zona 5b",
+     "pl": "300 m². Els solars sense edificar que donen a un carrer s'han de tancar i fer-hi la vorera."
     },
     {
      "p": "Front mínim de parcel·la",
@@ -1981,7 +2047,8 @@
      "no": "No es determina.",
      "t_article": "Front mínim de parcel·la",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 5b"
+     "grup": "Condicions de parcel·lació de la zona 5b",
+     "pl": "No n'hi ha."
     },
     {
      "p": "Fondària mínima de parcel·la",
@@ -2021,7 +2088,8 @@
      "no": "L’edificabilitat màxima de parcel·la és la que resulta de la suma de la superfície de les plantes autoritzades dins del volum autoritzat.",
      "t_article": "Edificabilitat màxima de parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 5b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 5b",
+     "pl": "La suma de les plantes que caben dins el volum permès."
     },
     {
      "p": "Dimensió màxima en planta",
@@ -2045,7 +2113,8 @@
      "no": "La superfície màxima d’ocupació en planta baixa és del 100 % de la superfície total de la parcel·la, la resta de plantes hauran de respectar la separació a veïns.",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 5b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 5b",
+     "pl": "La planta baixa pot ocupar tota la parcel·la; les altres plantes han de respectar la separació als veïns."
     },
     {
      "p": "Acabats de la parcel·la lliure d’edificació",
@@ -2061,7 +2130,8 @@
      "no": "L’alçada màxima a carener no pot sobrepassar els 9 metres respecte al vial (voravia de la carretera dels Vilars, CS 300), en qualsevol punt de l’edifici (vegeu gràfics annexos: croquis 21).",
      "t_article": "Alçada màxima a carener",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 5b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 5b",
+     "pl": "Cap punt de l'edifici no pot passar de 9 m per sobre de la vorera de la carretera dels Vilars (CS-300)."
     },
     {
      "p": "Alçades reguladores",
@@ -2069,7 +2139,8 @@
      "no": "No es contempla.",
      "t_article": "Nombre de plantes referit al carrer",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 5b"
+     "grup": "Paràmetres referits a la parcel·la de la zona 5b",
+     "pl": "No es fixa."
     },
     {
      "p": "Tanques",
@@ -2162,9 +2233,10 @@
     {
      "p": "Usos",
      "a": "Article 128",
-     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1); Comerç gran: condicionat (1); Oficines i serveis: compatible; Restauració: compatible; Recreatiu: compatible; Magatzems: condicionat (2); Industrial: incompatible; Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: condicionat (2); Estacion. i aparcament: condicionat (4); Agrícola: condicionat (5); Ramader: incompatible; Forestal: incompatible. (1) Condic. (1) Compatible Compatible Compatible Condic. (2) Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Condic. (2) Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú i del Govern reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb l’ús residencial i amb l’ordinació del Comú i del Govern per aquest tipus . (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegi destinar a l’ús per a vianants. Resten condicionats també al compliment de la corresponent ordinació del Comú i del Govern. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra i complint la normativa general per a aquest tipus d’activitats.",
+     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1); Comerç gran: condicionat (1); Oficines i serveis: compatible; Restauració: compatible; Recreatiu: compatible; Magatzems: condicionat (2); Industrial: incompatible; Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: condicionat (2); Estacionament i aparcament: condicionat (4); Agrícola: condicionat (5); Ramader: incompatible; Forestal: incompatible. (1) Condic. (1) Compatible Compatible Compatible Condic. (2) Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Condic. (2) Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú i del Govern reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb l’ús residencial i amb l’ordinació del Comú i del Govern per aquest tipus . (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegi destinar a l’ús per a vianants. Resten condicionats també al compliment de la corresponent ordinació del Comú i del Govern. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra i complint la normativa general per a aquest tipus d’activitats.",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "Ús principal: habitatge plurifamiliar. També s'hi pot fer: habitatge unifamiliar, residencial especial, hoteler, comerç petit, oficines i serveis, restauració, recreatiu, educatiu, assistencial, sanitari, sociocultural, esportiu, administratiu. Amb condicions (vegeu les notes del text): comerç mitjà (1), comerç gran (1), magatzems (2), serveis tècnics (2), estacion. i aparcament (4), agrícola (5). No s'hi pot fer: habitatge rural, residencial mòbil, industrial, ramader, forestal."
     }
    ]
   },
@@ -2188,7 +2260,8 @@
      "no": "No es determina. Parcel·les no edificades Tot solar o parcel·la no edificat que confronti amb carretera, carrer, plaça o lloc públic ha de ser tancat (paret de dos metres d’alçada, arrebossada) al límit d’edificació, segons les alineacions que pertoquin i construïda la corresponent voravia. Els tancaments de parcel·les privades o públiques no es poden efectuar amb elements que puguin ocasionar danys a tercers.",
      "t_article": "Parcel·la mínima",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 5c"
+     "grup": "Condicions de parcel·lació de la zona 5c",
+     "pl": "No n'hi ha. Els solars sense edificar que donen a un carrer s'han de tancar amb una paret de 2 m i fer-hi la vorera."
     },
     {
      "p": "Front mínim de parcel·la",
@@ -2196,7 +2269,8 @@
      "no": "No es determina.",
      "t_article": "Front mínim de parcel·la",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 5c"
+     "grup": "Condicions de parcel·lació de la zona 5c",
+     "pl": "No n'hi ha."
     },
     {
      "p": "Fondària mínima de parcel·la",
@@ -2228,7 +2302,8 @@
      "no": "L’alçada reguladora màxima (ARM) serà de 19,50 metres (19,50 metres + 4 metres) quan l’edifici estigui situat davant d’un vial existent d’amplada superior a 11 metres i de 18,50 metres (18,50 metres + 3 metres) quan estigui situat davant d’un vial d’amplada inferior a 11 metres. En la resta de l’àmbit l’ARM serà de 55 metres i el nombre de plantes màxim podrà ser de planta baixa + 14 plantes. (BOPA núm. 54 – any 23 – 31.8.2011 / art.4)",
      "t_article": "Alçada reguladora referida al carrer",
      "apartat": "4.1",
-     "grup": "Paràmetres referits al carrer de la zona 5c"
+     "grup": "Paràmetres referits al carrer de la zona 5c",
+     "pl": "19,50 m (més 4 m) davant de vials de més d'11 m, i 18,50 m (més 3 m) davant de vials més estrets. A la resta de l'àmbit, fins a 55 m i planta baixa + 14."
     },
     {
      "p": "Aplicació de les alçades reguladores",
@@ -2244,7 +2319,8 @@
      "no": "Segons les determinacions del planejament derivat.",
      "t_article": "Nombre de plantes referit al carrer",
      "apartat": "4.1",
-     "grup": "Paràmetres referits al carrer de la zona 5c"
+     "grup": "Paràmetres referits al carrer de la zona 5c",
+     "pl": "El que fixi el planejament derivat."
     },
     {
      "p": "Front principal i secundari",
@@ -2268,7 +2344,8 @@
      "no": "L’edificabilitat màxima de parcel·la és l’estipulada per la unitat d’actuació. L’edificabilitat es distribuirà dins el volum màxim autoritzat.",
      "t_article": "Edificabilitat màxima de parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 5c"
+     "grup": "Paràmetres referits a la parcel·la de la zona 5c",
+     "pl": "La que fixa la fitxa de la unitat d'actuació, repartida dins el volum permès."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -2276,7 +2353,8 @@
      "no": "Es fixarà segons les determinacions del planejament derivat i podrà ser fins al 100 %.",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "4.3",
-     "grup": "Paràmetres referits a la parcel·la de la zona 5c"
+     "grup": "Paràmetres referits a la parcel·la de la zona 5c",
+     "pl": "La que fixi el planejament derivat, fins al 100 %."
     },
     {
      "p": "Tanques",
@@ -2377,9 +2455,10 @@
     {
      "p": "Usos",
      "a": "Article 129",
-     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1); Comerç gran: condicionat (1); Oficines i serveis: compatible; Restauració: compatible; Recreatiu: condicionat (2); Magatzems: condicionat (3); Industrial: incompatible; Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: incompatible; Estacion. i aparcament: condicionat (4); Agrícola: condicionat (5); Ramader: incompatible; Forestal: incompatible. (1) Condic (1) Compatible Compatible Condic. (2) Condic. (3) Industrial Educatiu Assistencial Sanitari Sociocultural Esportiu Incompatible Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegin destinar a l’ús per a vianants. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra, i complint la normativa general per a aquest tipus d’activitats. SECCIÓ 6 Zona d’edificació amb volumetria específica - zona residencial pla d’engolasters. clau 6",
+     "no": "Habitatge unifamiliar: compatible; Habitatge plurifamiliar: dominant; Habitatge rural: incompatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: compatible; Comerç petit: compatible; Comerç mitjà: condicionat (1); Comerç gran: condicionat (1); Oficines i serveis: compatible; Restauració: compatible; Recreatiu: condicionat (2); Magatzems: condicionat (3); Industrial: incompatible; Educatiu: compatible; Assistencial: compatible; Sanitari: compatible; Sociocultural: compatible; Esportiu: compatible; Administratiu: compatible; Serveis tècnics: incompatible; Estacionament i aparcament: condicionat (4); Agrícola: condicionat (5); Ramader: incompatible; Forestal: incompatible. (1) Condic (1) Compatible Compatible Condic. (2) Condic. (3) Industrial Educatiu Assistencial Sanitari Sociocultural Esportiu Incompatible Compatible Compatible Compatible Compatible Compatible Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Compatible Incompatible Condic. (4) Condic. (5) Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Condicionats al compliment de la corresponent ordinació del Comú reguladora dels edificis de pública concurrència. (2) Resten condicionats a la compatibilitat amb la residència establerta a l’ordinació comunal d’activitats, segons la càrrega de foc del magatzem. (3) Resten condicionats segons la superfície, el trànsit i la càrrega i descàrrega que pugui generar aquest tipus d’usos. No es permetran en aquells carrers que es prevegin destinar a l’ús per a vianants. (4) Els possibles edificis d’aparcament respectaran especialment la integració al conjunt en el qual siguin edificats. (5) Limitat a les petites activitats de caràcter familiar relacionades amb el cultiu de la terra, i complint la normativa general per a aquest tipus d’activitats. SECCIÓ 6 Zona d’edificació amb volumetria específica - zona residencial pla d’engolasters. clau 6",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "Ús principal: habitatge plurifamiliar. També s'hi pot fer: habitatge unifamiliar, residencial especial, hoteler, comerç petit, oficines i serveis, restauració, educatiu, assistencial, sanitari, sociocultural, esportiu, administratiu. Amb condicions (vegeu les notes del text): comerç mitjà (1), comerç gran (1), recreatiu (2), magatzems (3), estacion. i aparcament (4), agrícola (5). No s'hi pot fer: habitatge rural, residencial mòbil, industrial, serveis tècnics, ramader, forestal."
     }
    ]
   },
@@ -2403,7 +2482,8 @@
      "no": "Es definiran mitjançant planejament derivat.",
      "t_article": "Parcel·la mínima",
      "apartat": "4",
-     "grup": "Condicions de parcel·lació de la zona 6"
+     "grup": "Condicions de parcel·lació de la zona 6",
+     "pl": "La fixarà el planejament derivat."
     },
     {
      "p": "Parcel·les no edificables",
@@ -2419,7 +2499,8 @@
      "no": "Es definiran mitjançant planejament derivat.",
      "t_article": "Front mínim de parcel·la",
      "apartat": "4",
-     "grup": "Condicions de parcel·lació de la zona 6"
+     "grup": "Condicions de parcel·lació de la zona 6",
+     "pl": "El fixarà el planejament derivat."
     },
     {
      "p": "Fondària mínima de parcel·la",
@@ -2443,7 +2524,8 @@
      "no": "L’alçada màxima és de 11 metres fins a carener, presos des del nivell més baix de la parcel·la o des del vial més baix",
      "t_article": "Alçada màxima a carener",
      "apartat": "5.1",
-     "grup": "Paràmetres referits al carrer de la zona 6"
+     "grup": "Paràmetres referits al carrer de la zona 6",
+     "pl": "11 m al carener, des del punt més baix de la parcel·la o del carrer."
     },
     {
      "p": "Alçades reguladores",
@@ -2451,7 +2533,8 @@
      "no": "3 plantes = planta baixa + 2 plantes.",
      "t_article": "Nombre de plantes referit al carrer",
      "apartat": "5.1",
-     "grup": "Paràmetres referits al carrer de la zona 6"
+     "grup": "Paràmetres referits al carrer de la zona 6",
+     "pl": "3 plantes (planta baixa + 2)."
     },
     {
      "p": "Coeficient màxim d'edificabilitat",
@@ -2459,7 +2542,8 @@
      "no": "Segons les determinacions del planejament derivat. Es repartirà sobre la unitat d’actuació, respectant l’edificabilitat màxima autoritzada (unitat d’actuació).",
      "t_article": "Edificabilitat màxima de parcel·la",
      "apartat": "5.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 6"
+     "grup": "Paràmetres referits a la parcel·la de la zona 6",
+     "pl": "La de la unitat d'actuació, repartida pel planejament derivat."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -2467,7 +2551,8 @@
      "no": "L’ocupació màxima serà del 30%. Densitat màxima neta d’habitatge 1 habitatge cada 500 metres quadrats de superfície de terreny net de la unitat d’actuació.",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "5.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 6"
+     "grup": "Paràmetres referits a la parcel·la de la zona 6",
+     "pl": "Fins al 30 %. Un habitatge per cada 500 m² de terreny net de la unitat."
     },
     {
      "p": "Acabats de la parcel·la lliure d’edificació",
@@ -2552,9 +2637,10 @@
     {
      "p": "Usos",
      "a": "Article 130",
-     "no": "Habitatge unifamiliar: dominant; Habitatge plurifamiliar: compatible; Habitatge rural: compatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: condicionat (1); Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: condicionat (2); Recreatiu: condicionat (2); Magatzems: incompatible; Industrial: incompatible; Educatiu: condicionat (1-2); Assistencial: incompatible; Sanitari: incompatible; Sociocultural: condicionat (1-2); Esportiu: condicionat (1-2); Administrat.: incompatible; Serveis tècnics: incompatible; Estacion. i aparcament: incompatible; Agrícola: compatible; Ramader: condicionat (3); Forestal: compatible. (1) Incompatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Incompatible Incompatible Incompatible Condic. (2) Condic. (2) Incompatible Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Condic. (1-2) Incompatible Incompatible Condic. (1-2) Condic. (1-2) Administrat. Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Incompatible Incompatible Compatible Condic. (3) Compatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Es tindrà cura especialment de la integració arquitectònica d’aquestes construccions en el conjunt en el qual estan edificades. (2) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes i en especial les activitats d’aquest tipus que es puguin realitzar a l’espai lliure de parcel·la. (3) Condicionats a no causar distorsions ni efectes molestos a l’entorn en què s’ubiquin.",
+     "no": "Habitatge unifamiliar: dominant; Habitatge plurifamiliar: compatible; Habitatge rural: compatible; Residencial especial: compatible; Residencial mòbil: incompatible; Hoteler: condicionat (1); Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: condicionat (2); Recreatiu: condicionat (2); Magatzems: incompatible; Industrial: incompatible; Educatiu: condicionat (1-2); Assistencial: incompatible; Sanitari: incompatible; Sociocultural: condicionat (1-2); Esportiu: condicionat (1-2); Administratiu: incompatible; Serveis tècnics: incompatible; Estacionament i aparcament: incompatible; Agrícola: compatible; Ramader: condicionat (3); Forestal: compatible. (1) Incompatible Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Incompatible Incompatible Incompatible Condic. (2) Condic. (2) Incompatible Incompatible Educatiu Assistencial Sanitari Sociocultural Esportiu Condic. (1-2) Incompatible Incompatible Condic. (1-2) Condic. (1-2) Administrat. Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Incompatible Incompatible Compatible Condic. (3) Compatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) Es tindrà cura especialment de la integració arquitectònica d’aquestes construccions en el conjunt en el qual estan edificades. (2) Es condiciona l’ús als efectes molestos que puguin produir sobre les edificacions veïnes i en especial les activitats d’aquest tipus que es puguin realitzar a l’espai lliure de parcel·la. (3) Condicionats a no causar distorsions ni efectes molestos a l’entorn en què s’ubiquin.",
      "t_article": "Usos",
-     "apartat": "6"
+     "apartat": "6",
+     "pl": "Ús principal: habitatge unifamiliar. També s'hi pot fer: habitatge plurifamiliar, habitatge rural, residencial especial, agrícola, forestal. Amb condicions (vegeu les notes del text): hoteler (1), restauració (2), recreatiu (2), educatiu (1-2), sociocultural (1-2), esportiu (1-2), ramader (3). No s'hi pot fer: residencial mòbil, comerç petit, comerç mitjà, comerç gran, oficines i serveis, magatzems, industrial, assistencial, sanitari, administrat., serveis tècnics, estacion. i aparcament."
     }
    ]
   },
@@ -2570,7 +2656,8 @@
      "no": "750 metres quadrats.",
      "t_article": "Parcel·la mínima",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 7"
+     "grup": "Condicions de parcel·lació de la zona 7",
+     "pl": "750 m²."
     },
     {
      "p": "Front mínim de parcel·la",
@@ -2578,7 +2665,8 @@
      "no": "36 metres.",
      "t_article": "Front mínim de parcel·la",
      "apartat": "3",
-     "grup": "Condicions de parcel·lació de la zona 7"
+     "grup": "Condicions de parcel·lació de la zona 7",
+     "pl": "36 m."
     },
     {
      "p": "Fondària mínima de parcel·la",
@@ -2594,7 +2682,8 @@
      "no": "75 %.",
      "t_article": "Ocupació màxima de la parcel·la",
      "apartat": "4.2",
-     "grup": "Paràmetres referits a la parcel·la de la zona 7"
+     "grup": "Paràmetres referits a la parcel·la de la zona 7",
+     "pl": "Fins al 75 % de la parcel·la."
     },
     {
      "p": "Acabats de la parcel·la lliure d’edificació",
@@ -2663,9 +2752,10 @@
     {
      "p": "Usos",
      "a": "Article 132",
-     "no": "Habitatge unifamiliar: condicionat (1); Habitatge plurifamiliar: incompatible; Habitatge rural: incompatible; Residencial especial: incompatible; Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: condicionat (2); Comerç mitjà: condicionat (2); Comerç gran: compatible; Oficines i serveis: condicionat (3); Restauració: incompatible; Recreatiu: condicionat (4); Magatzems: compatible; Industrial: dominant; Educatiu: condicionat (3); Assistencial: condicionat (3); Sanitari: condicionat (3); Sociocultural: condicionat (3); Esportiu: condicionat (3); Administratiu: condicionat (3); Serveis tècnics: compatible; Estacion. i aparcament: compatible; Agrícola: incompatible; Ramader: incompatible; Forestal: incompatible. (1) Incompatible Incompatible Incompatible Incompatible Incompatible Condic. (2) Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Condic. (2) Compatible Condic. (3) Incompatible Condic. (4) Compatible Dominant Educatiu Assistencial Sanitari Sociocultural Esportiu Condic. (3) Condic. (3) Condic. (3) Condic. (3) Condic. (3) Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Condic. (3) Compatible Compatible Incompatible Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) S’admet tan sols l’ús d’habitatge per al personal de vigilància, conservació o guarda de l’establiment, i es limita a un habitatge per parcel·la. (2) Es consideren compatibles únicament els destinats a la venda al detall de maquinària, elements auxiliars a la indústria i, en general, aquells productes que per les seves dimensions o naturalesa necessiten grans superfícies (automòbils i altres vehicles, mobiliari, piscines, materials de construcció i articles de sanejament, articles de ferreteria i jardineria, bricolatge...). (3) S’admeten únicament aquells usos vinculats al servei de l’activitat industrial pròpia de la parcel·la. (4) Es podrà autoritzar mitjançant un pla especial que resolgui l’ordenació, les infraestructures i els accessos i compleixi els requisits següents: justificar que l’àmbit està situat a una distància mínima de 50 metres de qualsevol zona urbana residencial; preveure un aparcament annex a l’activitat amb una capacitat d’una plaça per a cada tres persones o fracció d’aforament màxim; preveure l’accés i sortida amb un vial de 12 metres d’amplada mínima o bé amb més d’un vial amb una amplada mínima total de 15 metres, sempre que un d’ells tingui una amplada mínima de 5 metres (en aquest darrer cas, també es podran comptabilitzar vials públics o privats reservats per a l’accés i evacuació en els casos d’emergència). SECCIÓ 8 SÒL VERT PRIVAT. CLAU VP (BOPA núm.70 – any21 – 30.9.2009 / 4)",
+     "no": "Habitatge unifamiliar: condicionat (1); Habitatge plurifamiliar: incompatible; Habitatge rural: incompatible; Residencial especial: incompatible; Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: condicionat (2); Comerç mitjà: condicionat (2); Comerç gran: compatible; Oficines i serveis: condicionat (3); Restauració: incompatible; Recreatiu: condicionat (4); Magatzems: compatible; Industrial: dominant; Educatiu: condicionat (3); Assistencial: condicionat (3); Sanitari: condicionat (3); Sociocultural: condicionat (3); Esportiu: condicionat (3); Administratiu: condicionat (3); Serveis tècnics: compatible; Estacionament i aparcament: compatible; Agrícola: incompatible; Ramader: incompatible; Forestal: incompatible. (1) Incompatible Incompatible Incompatible Incompatible Incompatible Condic. (2) Comerç mitjà Comerç gran Oficines i serveis Restauració Recreatiu Magatzems Industrial Condic. (2) Compatible Condic. (3) Incompatible Condic. (4) Compatible Dominant Educatiu Assistencial Sanitari Sociocultural Esportiu Condic. (3) Condic. (3) Condic. (3) Condic. (3) Condic. (3) Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Condic. (3) Compatible Compatible Incompatible Incompatible Incompatible Els diferents condicionants per a cadascun dels usos responen a la necessitat prèvia de justificar que l’ús no crearà distorsions en el teixit edificat, s’integrarà en el conjunt urbà consolidat i no generarà conflicte respecte de l’ús dominant establert pel POUPEE per a cada sector, zona o subzona. La justificació que l’ús condicionat és compatible amb la zona o subzona corresponent es farà mitjançant sol·licitud d’informe previ o qualsevol altre document que estableixi l’ordinació corresponent, el qual es resoldrà de conformitat amb les disposicions d’aquest POUPEE i les fixades per les ordinacions reguladores corresponents. (1) S’admet tan sols l’ús d’habitatge per al personal de vigilància, conservació o guarda de l’establiment, i es limita a un habitatge per parcel·la. (2) Es consideren compatibles únicament els destinats a la venda al detall de maquinària, elements auxiliars a la indústria i, en general, aquells productes que per les seves dimensions o naturalesa necessiten grans superfícies (automòbils i altres vehicles, mobiliari, piscines, materials de construcció i articles de sanejament, articles de ferreteria i jardineria, bricolatge...). (3) S’admeten únicament aquells usos vinculats al servei de l’activitat industrial pròpia de la parcel·la. (4) Es podrà autoritzar mitjançant un pla especial que resolgui l’ordenació, les infraestructures i els accessos i compleixi els requisits següents: justificar que l’àmbit està situat a una distància mínima de 50 metres de qualsevol zona urbana residencial; preveure un aparcament annex a l’activitat amb una capacitat d’una plaça per a cada tres persones o fracció d’aforament màxim; preveure l’accés i sortida amb un vial de 12 metres d’amplada mínima o bé amb més d’un vial amb una amplada mínima total de 15 metres, sempre que un d’ells tingui una amplada mínima de 5 metres (en aquest darrer cas, també es podran comptabilitzar vials públics o privats reservats per a l’accés i evacuació en els casos d’emergència). SECCIÓ 8 SÒL VERT PRIVAT. CLAU VP (BOPA núm.70 – any21 – 30.9.2009 / 4)",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "Ús principal: industrial. També s'hi pot fer: comerç gran, magatzems, serveis tècnics, estacion. i aparcament. Amb condicions (vegeu les notes del text): habitatge unifamiliar (1), comerç petit (2), comerç mitjà (2), oficines i serveis (3), recreatiu (4), educatiu (3), assistencial (3), sanitari (3), sociocultural (3), esportiu (3), administratiu (3). No s'hi pot fer: habitatge plurifamiliar, habitatge rural, residencial especial, residencial mòbil, hoteler, restauració, agrícola, ramader, forestal."
     }
    ]
   },
@@ -2678,9 +2768,10 @@
     {
      "p": "Usos",
      "a": "Article 135",
-     "no": "Habitatge unifamiliar: incompatible; Habitatge plurifamiliar: incompatible; Habitatge rural: compatible; Residencial especial: condicionat (2); Residencial mòbil: condicionat (3); Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: condicionat (2); Recreatiu: incompatible; Magatzems: incompatible; Industrial: incompatible; Educatiu: condicionat (1); Assistencial: incompatible; Sanitari: incompatible; Sociocultural: condicionat (1); Esportiu: condicionat (2); Administratiu: incompatible; Serveis tècnics: condicionat (1-2); Estacion. i aparcament: incompatible; Agrícola: dominant; Ramader: compatible; Forestal: compatible. (1) Incompatible Incompatible Condic. (1) Condic. (2) Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Condic. (1-2) Incompatible Dominant Compatible Compatible Els diferents usos condicionats respectaran les condicions paisatgístiques i formals de l’entorn i en especial seran considerats compatibles els que suposin una recuperació del patrimoni històric de les construccions existents, sempre que mantinguin el caràcter significatiu de l’edificació i de l’entorn. (1) L’ús educatiu i sociocultural estarà condicionat al desenvolupament d’activitats que no entrin en contradicció amb l’ús dominant definit per a aquesta zona. (2) S’admet l’ús residencial especial (únicament les cases de colònies i els allotjaments de turisme rural), el de restauració i l’esportiu, condicionats a la rehabilitació de les edificacions existents i al pla especial corresponent que reguli els usos i els serveis necessaris i que prevegi la dignificació de totes les edificacions agropecuàries existents. (3) S’admet l’ús residencial mòbil, condicionat a la justificació de no afectar negativament el paisatge, els elements naturals i l’activitat agrícola i ramadera, mitjançant la tramitació d’un pla especial que prevegi els seus accessos. A la zona 8a, l’ús extractiu resta condicionat al que s’estableix en aquestes Normes. Els usos atribuïts a aquesta zona (clau 8a) sobre els terrenys situats a la zona de protecció Madriu-Perafita-Claror, delimitada en aquest Pla (a la llum del Decret dels Delegats Permanents de data 14 de juny de 1978, del conveni bilateral de data 14 de juny de 1988 i del conveni trilateral de data 22 de desembre de 1987), seran determinats en el pla especial d’aquesta zona. BOPA núm. 49 – Any 25 – 16.10.2013 SECCIÓ 3 Zona de sòl protegit de valor forestal. CLAU 8b",
+     "no": "Habitatge unifamiliar: incompatible; Habitatge plurifamiliar: incompatible; Habitatge rural: compatible; Residencial especial: condicionat (2); Residencial mòbil: condicionat (3); Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: condicionat (2); Recreatiu: incompatible; Magatzems: incompatible; Industrial: incompatible; Educatiu: condicionat (1); Assistencial: incompatible; Sanitari: incompatible; Sociocultural: condicionat (1); Esportiu: condicionat (2); Administratiu: incompatible; Serveis tècnics: condicionat (1-2); Estacionament i aparcament: incompatible; Agrícola: dominant; Ramader: compatible; Forestal: compatible. (1) Incompatible Incompatible Condic. (1) Condic. (2) Administratiu Serveis tècnics Estacion. i aparcament Agrícola Ramader Forestal Incompatible Condic. (1-2) Incompatible Dominant Compatible Compatible Els diferents usos condicionats respectaran les condicions paisatgístiques i formals de l’entorn i en especial seran considerats compatibles els que suposin una recuperació del patrimoni històric de les construccions existents, sempre que mantinguin el caràcter significatiu de l’edificació i de l’entorn. (1) L’ús educatiu i sociocultural estarà condicionat al desenvolupament d’activitats que no entrin en contradicció amb l’ús dominant definit per a aquesta zona. (2) S’admet l’ús residencial especial (únicament les cases de colònies i els allotjaments de turisme rural), el de restauració i l’esportiu, condicionats a la rehabilitació de les edificacions existents i al pla especial corresponent que reguli els usos i els serveis necessaris i que prevegi la dignificació de totes les edificacions agropecuàries existents. (3) S’admet l’ús residencial mòbil, condicionat a la justificació de no afectar negativament el paisatge, els elements naturals i l’activitat agrícola i ramadera, mitjançant la tramitació d’un pla especial que prevegi els seus accessos. A la zona 8a, l’ús extractiu resta condicionat al que s’estableix en aquestes Normes. Els usos atribuïts a aquesta zona (clau 8a) sobre els terrenys situats a la zona de protecció Madriu-Perafita-Claror, delimitada en aquest Pla (a la llum del Decret dels Delegats Permanents de data 14 de juny de 1978, del conveni bilateral de data 14 de juny de 1988 i del conveni trilateral de data 22 de desembre de 1987), seran determinats en el pla especial d’aquesta zona. BOPA núm. 49 – Any 25 – 16.10.2013 SECCIÓ 3 Zona de sòl protegit de valor forestal. CLAU 8b",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "Ús principal: agrícola. També s'hi pot fer: habitatge rural, ramader, forestal. Amb condicions (vegeu les notes del text): residencial especial (2), residencial mòbil (3), restauració (2), educatiu (1), sociocultural (1), esportiu (2), serveis tècnics (1-2). No s'hi pot fer: habitatge unifamiliar, habitatge plurifamiliar, hoteler, comerç petit, comerç mitjà, comerç gran, oficines i serveis, recreatiu, magatzems, industrial, assistencial, sanitari, administratiu, estacion. i aparcament."
     }
    ]
   },
@@ -2693,9 +2784,10 @@
     {
      "p": "Usos",
      "a": "Article 136",
-     "no": "Habitatge unifamiliar: incompatible; Habitatge plurifamiliar: incompatible; Habitatge rural: compatible; Residencial especial: incompatible; Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: incompatible; Recreatiu: incompatible; Magatzems: incompatible; Industrial: incompatible; Educatiu: incompatible; Assistencial: incompatible; Sanitari: incompatible; Sociocultural: incompatible; Esportiu: incompatible; Administratiu: incompatible; Serveis tècnics: incompatible; Estacion. i aparcament: incompatible; Agrícola: condicionat (1); Ramader: condicionat (1); Forestal: dominant; Habitatge unifamiliar: incompatible; Habitatge plurifamiliar: incompatible; Habitatge rural: incompatible; Residencial especial: incompatible; Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: incompatible; Recreatiu: incompatible; Magatzems: incompatible; Industrial: incompatible; Educatiu: incompatible; Assistencial: incompatible; Sanitari: incompatible; Sociocultural: incompatible; Esportiu: incompatible; Administratiu: incompatible; Serveis tècnics: incompatible; Estacion. i aparcament: incompatible; Agrícola: incompatible; Ramader: incompatible; Forestal: incompatible. (1) Condic. (1) Dominant Els diferents usos condicionats respectaran les condicions paisatgístiques i formals de l’entorn i en especial seran considerats compatibles els que suposin una recuperació del patrimoni històric de les construccions existents i que mantinguin sempre el caràcter significatiu de l’edificació i l’entorn. (1) L’ús agrícola només s’admet limitat als conreus dins de la zona forestal en aquelles superfícies destinades a aquest ús en la data d’executivitat del Pla, sense que aquestes superfícies puguin ser augmentades en perjudici de les masses arbòries actualment existents. A la zona 8b, l’ús extractiu resta condicionat a allò que s’estableix als articles d’aquestes Normes i a la normativa general. Els usos atribuïts a aquesta zona sobre els terrenys situats a la zona de protecció MadriuPerafita-Claror, delimitada en aquest Pla (a la llum del Decret dels Delegats Permanents de data 14 de juny de 1978, del conveni bilateral de data 14 de juny de 1988 i del conveni trilateral de data 22 de desembre de 1987), seran determinats en el pla especial d’aquesta zona. BOPA núm. 49 – Any 25 – 16.10.2013 SECCIÓ 4 Zona d’entorn fluvial. clau 8c",
+     "no": "Habitatge unifamiliar: incompatible; Habitatge plurifamiliar: incompatible; Habitatge rural: compatible; Residencial especial: incompatible; Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: incompatible; Recreatiu: incompatible; Magatzems: incompatible; Industrial: incompatible; Educatiu: incompatible; Assistencial: incompatible; Sanitari: incompatible; Sociocultural: incompatible; Esportiu: incompatible; Administratiu: incompatible; Serveis tècnics: incompatible; Estacionament i aparcament: incompatible; Agrícola: condicionat (1); Ramader: condicionat (1); Forestal: dominant; Habitatge unifamiliar: incompatible; Habitatge plurifamiliar: incompatible; Habitatge rural: incompatible; Residencial especial: incompatible; Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: incompatible; Recreatiu: incompatible; Magatzems: incompatible; Industrial: incompatible; Educatiu: incompatible; Assistencial: incompatible; Sanitari: incompatible; Sociocultural: incompatible; Esportiu: incompatible; Administratiu: incompatible; Serveis tècnics: incompatible; Estacionament i aparcament: incompatible; Agrícola: incompatible; Ramader: incompatible; Forestal: incompatible. (1) Condic. (1) Dominant Els diferents usos condicionats respectaran les condicions paisatgístiques i formals de l’entorn i en especial seran considerats compatibles els que suposin una recuperació del patrimoni històric de les construccions existents i que mantinguin sempre el caràcter significatiu de l’edificació i l’entorn. (1) L’ús agrícola només s’admet limitat als conreus dins de la zona forestal en aquelles superfícies destinades a aquest ús en la data d’executivitat del Pla, sense que aquestes superfícies puguin ser augmentades en perjudici de les masses arbòries actualment existents. A la zona 8b, l’ús extractiu resta condicionat a allò que s’estableix als articles d’aquestes Normes i a la normativa general. Els usos atribuïts a aquesta zona sobre els terrenys situats a la zona de protecció MadriuPerafita-Claror, delimitada en aquest Pla (a la llum del Decret dels Delegats Permanents de data 14 de juny de 1978, del conveni bilateral de data 14 de juny de 1988 i del conveni trilateral de data 22 de desembre de 1987), seran determinats en el pla especial d’aquesta zona. BOPA núm. 49 – Any 25 – 16.10.2013 SECCIÓ 4 Zona d’entorn fluvial. clau 8c",
      "t_article": "Usos",
-     "apartat": "6"
+     "apartat": "6",
+     "pl": "Ús principal: forestal. També s'hi pot fer: habitatge rural. Amb condicions (vegeu les notes del text): agrícola (1), ramader (1). No s'hi pot fer: habitatge unifamiliar, habitatge plurifamiliar, residencial especial, residencial mòbil, hoteler, comerç petit, comerç mitjà, comerç gran, oficines i serveis, restauració, recreatiu, magatzems, industrial, educatiu, assistencial, sanitari, sociocultural, esportiu, administratiu, serveis tècnics, estacion. i aparcament, habitatge unifamiliar, habitatge plurifamiliar, habitatge rural, residencial especial, residencial mòbil, hoteler, comerç petit, comerç mitjà, comerç gran, oficines i serveis, restauració, recreatiu, magatzems, industrial, educatiu, assistencial, sanitari, sociocultural, esportiu, administratiu, serveis tècnics, estacion. i aparcament, agrícola, ramader, forestal."
     }
    ]
   },
@@ -2708,9 +2800,10 @@
     {
      "p": "Usos",
      "a": "Article 137",
-     "no": "Habitatge unifamiliar: incompatible; Habitatge plurifamiliar: incompatible; Habitatge rural: incompatible; Residencial especial: incompatible; Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: incompatible; Recreatiu: incompatible; Magatzems: incompatible; Industrial: incompatible; Educatiu: incompatible; Assistencial: incompatible; Sanitari: incompatible; Sociocultural: incompatible; Esportiu: incompatible; Administratiu: incompatible; Serveis tècnics: incompatible; Estacion. i aparcament: incompatible; Agrícola: incompatible; Ramader: incompatible; Forestal: incompatible; Habitatge unifamiliar: incompatible; Habitatge plurifamiliar: incompatible; Habitatge rural: incompatible; Residencial especial: incompatible; Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: incompatible; Recreatiu: incompatible; Magatzems: incompatible; Industrial: incompatible; Educatiu: incompatible; Assistencial: incompatible; Sanitari: incompatible; Sociocultural: incompatible; Esportiu: incompatible; Administratiu: incompatible; Serveis tècnics: incompatible; Estacion. i aparcament: incompatible; Agrícola: compatible; Ramader: condicionat (1); Forestal: compatible.",
+     "no": "Habitatge unifamiliar: incompatible; Habitatge plurifamiliar: incompatible; Habitatge rural: incompatible; Residencial especial: incompatible; Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: incompatible; Recreatiu: incompatible; Magatzems: incompatible; Industrial: incompatible; Educatiu: incompatible; Assistencial: incompatible; Sanitari: incompatible; Sociocultural: incompatible; Esportiu: incompatible; Administratiu: incompatible; Serveis tècnics: incompatible; Estacionament i aparcament: incompatible; Agrícola: incompatible; Ramader: incompatible; Forestal: incompatible; Habitatge unifamiliar: incompatible; Habitatge plurifamiliar: incompatible; Habitatge rural: incompatible; Residencial especial: incompatible; Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: incompatible; Recreatiu: incompatible; Magatzems: incompatible; Industrial: incompatible; Educatiu: incompatible; Assistencial: incompatible; Sanitari: incompatible; Sociocultural: incompatible; Esportiu: incompatible; Administratiu: incompatible; Serveis tècnics: incompatible; Estacionament i aparcament: incompatible; Agrícola: compatible; Ramader: condicionat (1); Forestal: compatible.",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "També s'hi pot fer: agrícola, forestal. Amb condicions (vegeu les notes del text): ramader (1). No s'hi pot fer: habitatge unifamiliar, habitatge plurifamiliar, habitatge rural, residencial especial, residencial mòbil, hoteler, comerç petit, comerç mitjà, comerç gran, oficines i serveis, restauració, recreatiu, magatzems, industrial, educatiu, assistencial, sanitari, sociocultural, esportiu, administratiu, serveis tècnics, estacion. i aparcament, agrícola, ramader, forestal, habitatge unifamiliar, habitatge plurifamiliar, habitatge rural, residencial especial, residencial mòbil, hoteler, comerç petit, comerç mitjà, comerç gran, oficines i serveis, restauració, recreatiu, magatzems, industrial, educatiu, assistencial, sanitari, sociocultural, esportiu, administratiu, serveis tècnics, estacion. i aparcament."
     }
    ]
   },
@@ -2723,9 +2816,10 @@
     {
      "p": "Usos",
      "a": "Article 138",
-     "no": "Habitatge unifamiliar: incompatible; Habitatge plurifamiliar: incompatible; Habitatge rural: incompatible; Residencial especial: incompatible; Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: incompatible; Recreatiu: incompatible; Magatzems: incompatible; Industrial: incompatible; Educatiu: incompatible; Assistencial: incompatible; Sanitari: incompatible; Sociocultural: incompatible; Esportiu: incompatible; Administratiu: incompatible; Serveis tècnics: incompatible; Estacion. i aparcament: incompatible; Agrícola: compatible; Ramader: condicionat (1); Forestal: compatible. (1) Compatible Els diferents usos condicionats respectaran les condicions paisatgístiques i formals de l’entorn i en especial seran considerats compatibles els que suposin una recuperació del patrimoni històric de les construccions existents i que mantinguin sempre el caràcter significatiu de l’edificació i l’entorn. (1) Les edificacions hauran de situar-se a una cota tal que no es produeixi la condició d’inundació greu amb Q500. A la zona 8d, l’ús extractiu es considera incompatible. SECCIÓ 6 Sòl sense designació específica. clau 8e",
+     "no": "Habitatge unifamiliar: incompatible; Habitatge plurifamiliar: incompatible; Habitatge rural: incompatible; Residencial especial: incompatible; Residencial mòbil: incompatible; Hoteler: incompatible; Comerç petit: incompatible; Comerç mitjà: incompatible; Comerç gran: incompatible; Oficines i serveis: incompatible; Restauració: incompatible; Recreatiu: incompatible; Magatzems: incompatible; Industrial: incompatible; Educatiu: incompatible; Assistencial: incompatible; Sanitari: incompatible; Sociocultural: incompatible; Esportiu: incompatible; Administratiu: incompatible; Serveis tècnics: incompatible; Estacionament i aparcament: incompatible; Agrícola: compatible; Ramader: condicionat (1); Forestal: compatible. (1) Compatible Els diferents usos condicionats respectaran les condicions paisatgístiques i formals de l’entorn i en especial seran considerats compatibles els que suposin una recuperació del patrimoni històric de les construccions existents i que mantinguin sempre el caràcter significatiu de l’edificació i l’entorn. (1) Les edificacions hauran de situar-se a una cota tal que no es produeixi la condició d’inundació greu amb Q500. A la zona 8d, l’ús extractiu es considera incompatible. SECCIÓ 6 Sòl sense designació específica. clau 8e",
      "t_article": "Usos",
-     "apartat": "5"
+     "apartat": "5",
+     "pl": "També s'hi pot fer: agrícola, forestal. Amb condicions (vegeu les notes del text): ramader (1). No s'hi pot fer: habitatge unifamiliar, habitatge plurifamiliar, habitatge rural, residencial especial, residencial mòbil, hoteler, comerç petit, comerç mitjà, comerç gran, oficines i serveis, restauració, recreatiu, magatzems, industrial, educatiu, assistencial, sanitari, sociocultural, esportiu, administratiu, serveis tècnics, estacion. i aparcament."
     }
    ]
   },
