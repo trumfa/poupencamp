@@ -48,4 +48,4 @@ revisat les zones canviades. L'O.10 de la III està redibuixat sencer; el vigent
 
 ## Pendent
 - VI modificació: el BOPA de l'aprovació definitiva, si es troba.
-- Croquis de la III (19, 23, 24) i de la VI (11, 11 bis, 12, 13); catàleg de la VIII (pont de la CG2).
+- Croquis 11 bis i 12 de la VI (l'acord només porta l'11 i el 13); catàleg de la VIII (pont de la CG2): el catàleg encara no és a la norma.

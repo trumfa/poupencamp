@@ -51,3 +51,6 @@ El seguiment detallat de cada modificació (què canvia, estat, documents) és a
 - Perímetres refets: base O.9 (2018) i, on coincideixen, les peces dels fulls O4.a, O4.b i O4.c de la III modificació
   (2019, 1:2.500), situats sobre l'O.9 per les etiquetes comunes (error < 0,1 punts). 74 de les 103 peces ja són de 2019.
   Les canvis de la V (PA-06, PA-14) i la IX (UA-SUble-28) no tenen plànol d'ordenació: el perímetre no els recull.
+- **Croquis** (`figures/`, `figures.json`, `scripts/escaldes/croquis.py`): els 25 gràfics annexos del 2018 retallats del
+  PDF de les normes (OCR del rètol «Croquis NN»), amb el 10 bis, el 19, el 23 i el 24 de la III i l'11 i el 13 de la VI.
+  Cada croquis va a l'article que el cita.
