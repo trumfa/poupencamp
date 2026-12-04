@@ -143,12 +143,12 @@ export async function generaEscaldes({ ARREL, DIST, SITE, plantilla, encampData,
   // ---------------------------------------------------------------- textos
   const subt = "Consulta què diu el POUPEE (Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany) sobre cada unitat " +
     "d'actuació, en llenguatge planer: la primera revisió del 2018 amb les modificacions I a IX ja incorporades. " +
-    "Encara no hi ha el cadastre del Comú: els perímetres de les unitats són orientatius (plànol O.9 del 2018).";
+    "Encara no hi ha el cadastre del Comú: els perímetres de les unitats, presos dels plànols d'ordenació, són orientatius.";
   const T = { ...encampData.T,
     home_titol: "El POUPEE d'Escaldes-Engordany",
     home_subtitol: subt + (AVIS_X ? ' ' + AVIS_X : ''),
     cerca_placeholder: 'Unitat (UA-SUC-, PA-, UA-SUNC-, UA-SUble-)',
-    cerca_ajuda: "Busca la unitat pel codi (per exemple «UA-SUNC-03» o «UA-SUble-21»), o clica-la al plànol. Els perímetres són els del plànol O.9 del 2018, situats sobre l'ortofoto: són orientatius.",
+    cerca_ajuda: "Busca la unitat pel codi (per exemple «UA-SUNC-03» o «UA-SUble-21»), o clica-la al plànol. Els perímetres surten dels plànols d'ordenació (fulls O4 de la III modificació, 2019, i O.9 del 2018) situats sobre l'ortofoto: són orientatius.",
     peu_credits: "Projecte independent · Dades del POUPEE d'Escaldes-Engordany (primera revisió del 2018 i modificacions I a IX, publicades al BOPA) i límits parroquials de l'IDE del Govern d'Andorra",
     ua_intro: '', avis_bopa: "L'únic text vàlid és el publicat oficialment al BOPA.",
     btn_fitxa_bopa: 'Fitxa original (PDF)',

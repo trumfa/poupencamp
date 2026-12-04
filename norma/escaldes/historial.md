@@ -48,3 +48,6 @@ El seguiment detallat de cada modificació (què canvia, estat, documents) és a
   modificacions III, V i IX n'han canviat alguns (UA-SUNC-08 i 09, UA-SUble-25, PA-06, PA-14, UA-SUble-28).
 - VII, fulls O.10 i O.12: el full nou està redibuixat (canvia el traç dels límits) i la comparació automàtica no aïlla
   els canvis; el canvi substantiu és el que diu el decret.
+- Perímetres refets: base O.9 (2018) i, on coincideixen, les peces dels fulls O4.a, O4.b i O4.c de la III modificació
+  (2019, 1:2.500), situats sobre l'O.9 per les etiquetes comunes (error < 0,1 punts). 74 de les 103 peces ja són de 2019.
+  Les canvis de la V (PA-06, PA-14) i la IX (UA-SUble-28) no tenen plànol d'ordenació: el perímetre no els recull.
