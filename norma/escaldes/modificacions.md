@@ -14,7 +14,7 @@ Llegenda:
 | Mod. | Data i estat | Què canvia | Documents a la carpeta | Estat |
 |---|---|---|---|---|
 | **I** | Decret 26-2-2019 (definitiva; acord provisional BOPA 66 del 7-11-2018) | Fitxa UA-SUble-11 Étang Salé (dades físiques i de desenvolupament) | Decret (txt) i annexos 1 i 2 (PDF) | ✅ fitxa |
-| **II** | Acord del 4-2-2019 (publicació de fitxes modificades per resolucions fermes de la CTU sobre recursos contra el POUPEE) | Fitxes UA-SUC-01, UA-SUble-10, UA-SUble-45 (plànol) i UA-SUble-04.2 (el fitxer «Suble02» és la UA-SUble-04.2); clau 5a de l'Hotel Panorama (plànol) | Acord (PDF) i fitxes (PDF) | ✅ fitxes · ⚠️ comprovar que el full O4 de la III recull la clau 5a |
+| **II** | Acord del 4-2-2019 (publicació de fitxes modificades per resolucions fermes de la CTU sobre recursos contra el POUPEE) | Fitxes UA-SUC-01, UA-SUble-10, UA-SUble-45 (plànol) i UA-SUble-04.2 (el fitxer «Suble02» és la UA-SUble-04.2); clau 5a de l'Hotel Panorama (plànol) | Acord (PDF) i fitxes (PDF) | ✅ fitxes · ✅ el full O4.c ja té la parcel·la de l'hotel en clau 5a (ubicació confirmada per l'usuari) |
 | **III** | Decret 19-8-2019 (definitiva; acord provisional BOPA 13 del 13-2-2019; Govern 10-4-2019, **excepte la modificació «quinzena»**, que cal tornar a aprovar) | Fitxes UA-SUble-21, PA-14, UA-SUNC-08, UA-SUNC-09, UA-SUble-25, UA-SUble-30, UA-SUble-13 i UA-SUble-08; art. 18 (croquis 10 bis), art. 24.2, art. 175, art. 119, 121 i 127; croquis 19, 23 i 24; plànols O4.a, O4.b, O4.c i O.10 (UA-SUC-1.3, 1.5, 1.13, 1.15; fora d'ordenació Hortalets de Ribot 6 i 8) | Decret (txt) i 19 annexos (PDF) | ✅ articles, fitxes i plànols (O4.a, O4.b, O4.c, O.10) · ⏳ croquis 19, 23, 24 |
 | **IV** | Acord provisional del 19-8-2019 (BOPA 12-9-2019); **aprovació definitiva al BOPA núm. 102 del 27-11-2019** (la cita la VIII) | Art. 172: amplada dels camins (6 m; 3,25 m en sòl urbà consolidat i clau 1a) | Acord provisional (txt) | ✅ |
 | **V** | Acord provisional del 19-8-2019; **aprovació definitiva al BOPA núm. 102 del 27-11-2019** | PA-06 (una parcel·la → UA-SUC-1.5); límits UA-SUC-1.11; art. 117.4.2; art. 118.8.1 i 8.4 (després reescrit per la VIII); art. 174.3; Can Diumenge; art. 19.2, 117.4.1, 119.4.1, 127.4.3; elimina el PA-14 (→ UA-SUC-1.3) | Acord (txt) i annexos 1a, 1b i 2 | ✅ articles i fitxes (plànols: només plànols de fitxa) |
@@ -22,7 +22,7 @@ Llegenda:
 | **VII** | Decret 8-6-2022 (definitiva; amb exclusions de la CTU: cul de sac de la Plana i de Sacalma, escales del Falgueró i del carrer Peces Caldes, avinguda de les Escoles) | Plànols O.5 (sistema viari), O.12 (resum) i O.10 (fora d'ordenació: av. del Pessebre 1 i 1b) | Decret (txt) i annexos 1, 2 i 3 | ✅ |
 | **VIII** | Decret 20-3-2023 (definitiva; acord provisional 1-8-2022) | Art. 118 (Clot d'Emprivat, clau 2b, gran part del text), art. 25.1 i 25.5, art. 19.3, art. 121 i art. 129; catàleg: Pont de la CG2 passa d'Eli 19 a Edoc | Decret (txt, amb el text nou) i annexos 1 i 2 (PDF) | ✅ articles · ⏳ catàleg |
 | **IX** | Decret 29-4-2024 (definitiva, BOPA núm. 51 del 2-5-2024) | Límit de la UA-SUble-28 amb la parcel·la que l'origina: uns terrenys de vialitat de la UA-SUC-1.4 passen a la UA-SUble-28 | Decret (PDF) i plànol de l'annex 1 | ✅ (nota a les fitxes) |
-| **X** | **Acord provisional** 9-1-2024 (BOPA núm. 3) | Disposició addicional: suspèn plans parcials, parcel·lacions, urbanitzacions i edificacions de nova planta fins als estudis de capacitat de càrrega (Llei 32/2022) | Decret (PDF) | ⚠️ en tràmit: es diu a la web; cal saber si s'ha aprovat o caducat |
+| **X** | **Acord provisional** 9-1-2024 (BOPA núm. 3) | Disposició addicional: suspèn plans parcials, parcel·lacions, urbanitzacions i edificacions de nova planta fins als estudis de capacitat de càrrega (Llei 32/2022) | Decret (PDF) | ⚠️ només acord provisional (no hi ha BOPA de l'aprovació definitiva): suspèn la petició de llicències, el POUPEE no canvia; es diu a la web |
 
 ## Ordre i criteris de la consolidació
 1. Es carrega el text del 2018 (`articles-2018.json`, fitxes 03A–03D, plànols d'ordenació 1–12).
@@ -47,7 +47,5 @@ revisat les zones canviades. L'O.10 de la III està redibuixat sencer; el vigent
   planejament derivat, no modifiquen el POUPEE.
 
 ## Pendent
-- X modificació: si s'ha aprovat definitivament, i amb quin text.
 - VI modificació: el BOPA de l'aprovació definitiva, si es troba.
-- Hotel Panorama (II): confirmar que la parcel·la 5a del costat del PA-06 al full O4.c és la de l'hotel.
 - Croquis de la III (19, 23, 24) i de la VI (11, 11 bis, 12, 13); catàleg de la VIII (pont de la CG2).

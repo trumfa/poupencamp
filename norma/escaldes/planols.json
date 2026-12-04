@@ -302,8 +302,10 @@
    ],
    "imatge": "static/escaldes/planols/O4.c.webp",
    "pendent": [
-    "II modificació (acord del 4-2-2019): l'Hotel Panorama (carrer de l'Obac 64) i el seu terreny passen a la clau 5a. La II no publica plànol. Al full O4.c (2018 i III) la parcel·la del costat del PA-06, a la carretera de l'Obac, ja és 5a: sembla recollit, però la ubicació s'ha deduït de la cartografia i convé confirmar-ho.",
     "La V (2019) i la IX (2024) modifiquen límits d'unitats (PA-06, PA-14 suprimit, UA-SUC-1.3, 1.5, 1.11, Can Diumenge, UA-SUC-1.4 i UA-SUble-28) només amb plànols de fitxa: val la fitxa."
+   ],
+   "notes": [
+    "II modificació (acord del 4-2-2019): l'Hotel Panorama (carrer de l'Obac 64) i el seu terreny passen a la clau 5a. La II no publica plànol. Al full O4.c (2018 i III) la parcel·la de l'hotel, al costat del PA-06 a la carretera de l'Obac, ja és 5a: recollit (ubicació confirmada per l'usuari)."
    ]
   },
   {

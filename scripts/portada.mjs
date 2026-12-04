@@ -10,9 +10,9 @@
 export const PARRS = [
   ['canillo', 'Canillo', 'poup'], ['encamp', 'Encamp', 'poup'], ['ordino', 'Ordino', 'poup'],
   ['massana', 'La Massana', 'tramit'], ['andorra-la-vella', 'Andorra la Vella', 'poup'],
-  ['escaldes', 'Escaldes-Engordany', null], ['sant-julia', 'Sant Julià de Lòria', null],
+  ['escaldes', 'Escaldes-Engordany', 'nomespoup'], ['sant-julia', 'Sant Julià de Lòria', null],
 ];
-const ESTAT = { poup: 'POUP i cadastre', tramit: 'POUP en tràmit i cadastre', cadastre: 'Cadastre', null: 'Properament' };
+const ESTAT = { poup: 'POUP i cadastre', nomespoup: 'POUP', tramit: 'POUP en tràmit i cadastre', cadastre: 'Cadastre', null: 'Properament' };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
 /* ---------------------------------------------------------------- menú global */
@@ -66,7 +66,7 @@ export const NAV_CSS = `
 /* ---------------------------------------------------------------- plànol d'Andorra */
 // tons de blau: més intensos on hi ha el POUP, més pàl·lids on només hi ha el cadastre o res encara
 export const TONS = { canillo: '#4C8AD2', encamp: '#2F6FBF', ordino: '#3D7CC8', massana: '#9CC0E8', 'andorra-la-vella': '#86B0E0',
-  escaldes: '#C7DBF2', 'sant-julia': '#D3E3F5' };
+  escaldes: '#6FA0DA', 'sant-julia': '#D3E3F5' };
 // els nuclis que s'escriuen primer (la resta, si hi caben)
 // l'ordre en què s'intenta escriure el nom dels nuclis (de més a menys habitants, 2021): si no hi cap, queda el punt
 const PRIORITAT = ['Arinsal', 'El Pas de la Casa', 'Santa Coloma', 'Les Bons', 'Vila', 'Aixirivall', 'Anyós', 'La Cortinada',
