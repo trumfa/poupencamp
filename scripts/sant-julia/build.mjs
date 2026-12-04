@@ -128,7 +128,7 @@ export async function generaSantJulia({ ARREL, DIST, SITE, plantilla, encampData
     "Les fitxes són escanejades: n'hi ha la imatge original. Encara no hi ha el cadastre ni els perímetres de les unitats al plànol.";
   const T = { ...encampData.T,
     home_titol: 'El POUPSJL de Sant Julià de Lòria',
-    home_subtitol: subt + (SUSP ? ' ' + SUSP : '') + (TRAMIT ? ' ' + TRAMIT : ''),
+    home_subtitol: subt + ' Hi ha una suspensió temporal de llicències de parcel·lació i noves urbanitzacions (2025, ampliada el 2026) i dues modificacions del pla en tràmit: es detallen a cada fitxa i als articles afectats.',
     cerca_placeholder: 'Unitat (SUCS-N-, SUCS-U-, SUNC-, SURB-)',
     cerca_ajuda: "Busca la unitat pel codi (per exemple «SURB-002A», «SUCS-U-19B» o «SUNC-01»). Encara no hi ha els perímetres de les unitats al plànol.",
     peu_credits: "Projecte independent · Dades del POUPSJL de Sant Julià de Lòria (text refós del 2021 i modificacions definitives fins al 2025, publicades al BOPA) i límits parroquials de l'IDE del Govern d'Andorra",
