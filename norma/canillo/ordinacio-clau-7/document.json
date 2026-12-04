@@ -1,0 +1,28 @@
+{
+  "parroquia": "Canillo",
+  "nom": "Ordinació reguladora de les construccions provisionals en clau 7 (zones de protecció) del POUPC",
+  "pla": "POUPC",
+  "tipus": "ordinació",
+  "versio": "Ordinació del 26-3-2026, BOPA núm. 33 de l'1 d'abril del 2026",
+  "vigent_des_de": "2026-04-01",
+  "ambit": "Construccions en règim d'usos provisionals (habitatge unifamiliar, borda rural o agroturisme, restauració en construccions rústiques i magatzem) en les unitats de sòl urbanitzable amb la clau 7.",
+  "normes_pdf": null,
+  "desfasament_pagines": 0,
+  "fonts": [
+    {
+      "id": "ORD7-2026",
+      "titol": "Ordinació del 26-3-2026 reguladora de les construccions amb caràcter provisional en les unitats de sòl urbanitzable amb la clau 7 (zones de protecció)",
+      "tipus": "ordinació",
+      "bopa": {"num": "33", "data": "2026-04-01"},
+      "url": "https://drive.google.com/file/d/1oKZtuXougxfolY9df3v51seHVStIO0gV/view",
+      "substitueix": "Ordinació del 14-10-2024 (BOPA núm. 112 del 16-10-2024) i la seva modificació del 17-4-2025"
+    }
+  ],
+  "dades": {
+    "articles": "articles.json (articles 1-6 i disposicions DA1, DA2, DD, DF1)",
+    "figures": "figures.json i figures/ (els 11 croquis)"
+  },
+  "guions": {
+    "articles": "scripts/canillo/ordinacio-clau-7.py"
+  }
+}

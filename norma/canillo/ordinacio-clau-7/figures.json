@@ -1,0 +1,68 @@
+[
+ {
+  "pagina": 3,
+  "fitxer": "croquis-01.webp",
+  "article": 2,
+  "titol": "Croquis 1. Paisatge i entorn"
+ },
+ {
+  "pagina": 4,
+  "fitxer": "croquis-02.webp",
+  "article": 3,
+  "titol": "Croquis 2. Excavació i reposició de terres"
+ },
+ {
+  "pagina": 5,
+  "fitxer": "croquis-03.webp",
+  "article": 3,
+  "titol": "Croquis 3. Exemples d’algunes possibles disposicions del mur de pedra seca en relació a l’edificació"
+ },
+ {
+  "pagina": 5,
+  "fitxer": "croquis-04.webp",
+  "article": 4,
+  "titol": "Croquis 4. Aparcament i accessos"
+ },
+ {
+  "pagina": 6,
+  "fitxer": "croquis-05.webp",
+  "article": 5,
+  "titol": "Croquis 5. Alçada reguladora màxima, punt d’inici ARM i nombre de plantes"
+ },
+ {
+  "pagina": 7,
+  "fitxer": "croquis-06.webp",
+  "article": 5,
+  "titol": "Croquis 6. Proporció i relació dels costats en planta"
+ },
+ {
+  "pagina": 7,
+  "fitxer": "croquis-07.webp",
+  "article": 5,
+  "titol": "Croquis 7. Posició carener respecte el pendent del terreny"
+ },
+ {
+  "pagina": 8,
+  "fitxer": "croquis-08.webp",
+  "article": 5,
+  "titol": "Croquis 8. Possibles disposicions del volum annex en relació al volum principal"
+ },
+ {
+  "pagina": 8,
+  "fitxer": "croquis-09.webp",
+  "article": 5,
+  "titol": "Croquis 9. Geometria de coberta"
+ },
+ {
+  "pagina": 9,
+  "fitxer": "croquis-10.webp",
+  "article": 5,
+  "titol": "Croquis 10. Composició dels ràfecs"
+ },
+ {
+  "pagina": 10,
+  "fitxer": "croquis-11.webp",
+  "article": 6,
+  "titol": "Croquis 11. Parts massisses i obertures trapezoidals en contacte amb el pla de coberta"
+ }
+]
