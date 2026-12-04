@@ -284,7 +284,7 @@ footer .autor{margin-top:18px;line-height:0}
     <p class="intro">El pla urbanístic de cada parròquia (el POUP) i el cadastre, junts i en llenguatge planer.
     Clica una parròquia per veure-la sencera, o el nom d'un poble per anar-hi directament.</p>
     <ul class="lleg">
-${[['poup', 'POUP i cadastre', TONS_LLISTA.encamp], ['nomespoup', 'POUP (sense cadastre)', '#6FA0DA'], ['cadastre', 'Cadastre', '#9CC0E8'], [null, 'Properament', '#D3E3F5']]
+${[['poup', 'POUP i cadastre', TONS_LLISTA.encamp], ['nomespoup', 'POUP (sense cadastre)', '#6FA0DA'], ['cadastre', 'Cadastre', '#9CC0E8'], [null, 'Pròximament', '#D3E3F5']]
   .filter(([e]) => PARRS.some(p => e === 'poup' ? ['poup', 'tramit'].includes(p[2]) : e === 'nomespoup' ? ['nomespoup', 'tramitsol'].includes(p[2]) : p[2] === e))
   .map(([, t, c]) => `      <li><i style="background:${c}"></i>${t}</li>`).join('\n')}
     </ul>
@@ -294,7 +294,7 @@ ${[['poup', 'POUP i cadastre', TONS_LLISTA.encamp], ['nomespoup', 'POUP (sense c
 ${PEU}
 </div>
 <div class="and-vel"></div>
-<script>${MAPA_JS}</script>
+<script>${MAPA_JS()}</script>
 </body>
 </html>
 `);
