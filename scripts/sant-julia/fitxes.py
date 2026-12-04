@@ -24,6 +24,9 @@ from PIL import Image
 DOCS, OCR = sys.argv[1], sys.argv[2]
 IMG = 'static/sant-julia/planols'
 os.makedirs(IMG, exist_ok=True)
+for _f in os.listdir(IMG):
+    if _f.endswith('.webp'):
+        os.remove(os.path.join(IMG, _f))
 NN = lambda t: re.sub(r'\s+', ' ', t or '').strip()
 TMP = '/tmp/_codisj'
 ENV = {**os.environ, 'OMP_THREAD_LIMIT': '1'}
@@ -83,7 +86,7 @@ def normalitza(c):
     if not m:
         return None
     pre, resta = m.group(1), m.group(2).strip('-')
-    resta = re.sub(r'(?<![A-Z])[OD](?=\d|$|-)', '0', resta)          # O/D en lloc de 0
+    resta = re.sub(r'(?<![A-Z])O(?=\d|$|-)', '0', resta)          # O en lloc de 0
     resta = re.sub(r'^[IT](?=\d)', '', resta)                         # «I12», «T12»
     resta = resta.replace('O', '0')
     m2 = re.match(r'^(\d+)(?:-?([A-F])(\d?))?(?:-([A-F]\d?))?$', resta)
@@ -233,6 +236,12 @@ NOM = {'M2022': 'modificació puntual del 2-11-2022 (BOPA núm. 132)', 'M2023B':
 res = []
 for codi, fs in out.items():
     fs.sort(key=lambda f: f['data'])
+    uniq = []
+    for f in fs:          # la mateixa fitxa publicada dues vegades al mateix BOPA: es queda la primera
+        if uniq and uniq[-1]['font'] == f['font']:
+            uniq[-1].setdefault('duplicada', []).append(f['pagina']); continue
+        uniq.append(f)
+    fs = uniq
     v = fs[-1]
     id_ = re.sub(r'[^A-Za-z0-9]+', '_', codi).strip('_')
     for k, im in enumerate(v['_ims']):
