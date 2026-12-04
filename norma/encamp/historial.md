@@ -23,3 +23,18 @@ Cada article, apartat o fitxa substituït es conserva a les taules amb `vigent =
 - **M05:** illes E i F de l'annex 04. A la Illa E, l'edifici 14 passa de casa a cobert. A la Illa F, l'edifici 21 pot augmentar 3,00 m. Es conserva també la redacció de la M04.
 - **`document.json`:** els títols de les fonts M01 i M04 eren erronis (error de `scripts/encamp/norma.py`); corregits.
 - **Última actualització:** BOPA núm. 141 del 2-12-2026.
+
+## 2026-12-04 · Planejament derivat, convenis i preus de repercussió
+
+Ho fa `scripts/encamp/afegeix_pp_convenis_preus.py`.
+
+- **`taules/plans_parcials.json` (nova):** els 9 plans parcials aprovats entre el 2023 i el 2026, sense noms de promotors.
+  - Casa Areny 1 (només els àmbits 1 i 6 del sector S1), Mirador del Mig 1, Calcinera 3, Aviar 4, Ajustants del Mig,
+    Aviar 2, Clos 1, Nanta Alta i Hortal de Vila.
+  - A la web, la fitxa de la unitat diu que el pla parcial ja està aprovat, en lloc de l'avís genèric «cal aprovar un pla
+    parcial». Si el pla només n'ordena una part (Casa Areny 1), es manté l'avís i s'hi afegeix la nota.
+- **`taules/preus_repercussio.json` (nova):** el preu de repercussió del sòl sobre el sostre edificat de 112 unitats en
+  SUC i SUCc (decret del 23-9-2022, BOPA núm. 115). Surt a «Quant pots construir».
+  - «Pasturessos Alts» no correspon a cap unitat del POUPE vigent.
+- **`web/convenis.json`:** 5 convenis nous (CV10 a CV14, 2023-2026), sense noms de les parts privades.
+  - El CV10 (eixamplament d'un vial) no diu a quina unitat afecta i no surt a cap fitxa.
