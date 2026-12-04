@@ -54,3 +54,7 @@ El seguiment detallat de cada modificació (què canvia, estat, documents) és a
 - **Croquis** (`figures/`, `figures.json`, `scripts/escaldes/croquis.py`): els 25 gràfics annexos del 2018 retallats del
   PDF de les normes (OCR del rètol «Croquis NN»), amb el 10 bis, el 19, el 23 i el 24 de la III i l'11 i el 13 de la VI.
   Cada croquis va a l'article que el cita.
+- **Catàleg comunal** (`cataleg.json`, `cataleg.md`): 242 elements en 11 classes (monuments, paisatge cultural, zones
+  arqueològiques i EPA, conjunts, béns i edificis inventariats, edificis d'interès, itineraris, elements d'interès i
+  documentables), amb les dades de les 32 fitxes del capítol 3 (sense l'apartat «Dades d'interès»). VIII: el pont de la
+  CG2 passa a Element documentable (el decret en diu «Eli 19», el número de la fitxa; a la llista és l'ELi.22).

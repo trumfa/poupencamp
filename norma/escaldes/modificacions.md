@@ -20,7 +20,7 @@ Llegenda:
 | **V** | Acord provisional del 19-8-2019; **aprovació definitiva al BOPA núm. 102 del 27-11-2019** | PA-06 (una parcel·la → UA-SUC-1.5); límits UA-SUC-1.11; art. 117.4.2; art. 118.8.1 i 8.4 (després reescrit per la VIII); art. 174.3; Can Diumenge; art. 19.2, 117.4.1, 119.4.1, 127.4.3; elimina el PA-14 (→ UA-SUC-1.3) | Acord (txt) i annexos 1a, 1b i 2 | ✅ articles i fitxes (plànols: només plànols de fitxa) |
 | **VI** | Acord provisional del 25-1-2021; **BOPA de l'aprovació definitiva no localitzat** (vigent segons l'usuari) | Art. 124 (parcel·la mínima, densitat, mancomunitat, superfície edificable, plantes, sòl lliure) i adaptació topogràfica als art. 122, 124, 125 i 128 (la del 121 la reescriu la VIII) | Acord provisional (PDF) | ✅ (croquis 11, 11 bis, 12 i 13 pendents) |
 | **VII** | Decret 8-6-2022 (definitiva; amb exclusions de la CTU: cul de sac de la Plana i de Sacalma, escales del Falgueró i del carrer Peces Caldes, avinguda de les Escoles) | Plànols O.5 (sistema viari), O.12 (resum) i O.10 (fora d'ordenació: av. del Pessebre 1 i 1b) | Decret (txt) i annexos 1, 2 i 3 | ✅ |
-| **VIII** | Decret 20-3-2023 (definitiva; acord provisional 1-8-2022) | Art. 118 (Clot d'Emprivat, clau 2b, gran part del text), art. 25.1 i 25.5, art. 19.3, art. 121 i art. 129; catàleg: Pont de la CG2 passa d'Eli 19 a Edoc | Decret (txt, amb el text nou) i annexos 1 i 2 (PDF) | ✅ articles · ⏳ catàleg |
+| **VIII** | Decret 20-3-2023 (definitiva; acord provisional 1-8-2022) | Art. 118 (Clot d'Emprivat, clau 2b, gran part del text), art. 25.1 i 25.5, art. 19.3, art. 121 i art. 129; catàleg: Pont de la CG2 passa d'Eli 19 a Edoc | Decret (txt, amb el text nou) i annexos 1 i 2 (PDF) | ✅ articles i catàleg (el pont de la CG2, «Eli 19» al decret i ELi.22 a la llista, passa a Element documentable) |
 | **IX** | Decret 29-4-2024 (definitiva, BOPA núm. 51 del 2-5-2024) | Límit de la UA-SUble-28 amb la parcel·la que l'origina: uns terrenys de vialitat de la UA-SUC-1.4 passen a la UA-SUble-28 | Decret (PDF) i plànol de l'annex 1 | ✅ (nota a les fitxes) |
 | **X** | **Acord provisional** 9-1-2024 (BOPA núm. 3) | Disposició addicional: suspèn plans parcials, parcel·lacions, urbanitzacions i edificacions de nova planta fins als estudis de capacitat de càrrega (Llei 32/2022) | Decret (PDF) | ⚠️ només acord provisional (no hi ha BOPA de l'aprovació definitiva): suspèn la petició de llicències, el POUPEE no canvia; es diu a la web |
 
@@ -48,4 +48,4 @@ revisat les zones canviades. L'O.10 de la III està redibuixat sencer; el vigent
 
 ## Pendent
 - VI modificació: el BOPA de l'aprovació definitiva, si es troba.
-- Croquis 11 bis i 12 de la VI (l'acord només porta l'11 i el 13); catàleg de la VIII (pont de la CG2): el catàleg encara no és a la norma.
+- Croquis 11 bis i 12 de la VI (l'acord només porta l'11 i el 13).
