@@ -1,0 +1,331 @@
+[
+ {
+  "n": 107,
+  "titol": "Condicions de la parcel·la",
+  "apartats": [
+   {
+    "n": "1.",
+    "t": "Subzona CE1:"
+   },
+   {
+    "n": "-",
+    "t": "L’edificació: l’edificació ha de ser contigua a una altra existent."
+   },
+   {
+    "n": "-",
+    "t": "Alineacions: l’edificació ha de poder ajustar-se a una alineació consolidada."
+   },
+   {
+    "n": "-",
+    "t": "Fondària edificable: com a màxim ha de ser de 22 m."
+   },
+   {
+    "n": "-",
+    "t": "Alçada: només aplicarà l’AM i és prendrà sempre des del punt més baix del terreny natural o vial (veure figures núm. 6, 7 i 8)."
+   },
+   {
+    "n": "-",
+    "t": "Front mínim: el front mínim de les parcel·les serà de 6,00 m., s’exceptuen les parcel·les amb edificació existent a les dues parcel·les veïnes (a banda i banda) amb una alçada superior a PB o els derivades de la parcel·lació històrica dels cascos antics."
+   },
+   {
+    "n": "2.",
+    "t": "Subzones CE2:"
+   },
+   {
+    "n": "",
+    "t": "Unihabitatge, restauració, allotjament rural, agrícola, ramader · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: 3.000,00 m2",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Plurihabitatge · Cota terreny <1.200 m: 2.000,00 m2 · Cota terreny <1.400 m: 3.000,00 m2 · Cota terreny <1.600 m: --- · Cota terreny >1.600 m: ---",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Hoteler, aparthotel o similar · Cota terreny <1.200 m: 2.000,00 m2 · Cota terreny <1.400 m: 3.000,00 m2 · Cota terreny <1.600 m: --- · Cota terreny >1.600 m: ---",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Altres usos (*) · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: ---",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Aquelles parcel·les que tinguin una superfície inferior a la esmentada, es consideraran edificables, sempre que es justifiqui de manera fefaent l’adquisició de la finca en data anterior al dia 30 de desembre de 1992."
+   },
+   {
+    "n": "3.",
+    "t": "Subzona CE2.2:"
+   },
+   {
+    "n": "",
+    "t": "Hoteler · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: 3.000,00 m2",
+    "taula": true
+   }
+  ],
+  "titol_doc": "",
+  "capitol": "",
+  "seccio": ""
+ },
+ {
+  "n": 110,
+  "titol": "Ocupació de la parcel·la, dimensió màxima dels edificis i densitat màxima",
+  "apartats": [
+   {
+    "n": "a)",
+    "t": "Ocupació de la parcel·la:"
+   },
+   {
+    "n": "",
+    "t": "CE1 · Ocupació en plantes exteriors: 100% · Ocupació en plantes soterrani: 100%",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "CE2 · Ocupació en plantes exteriors: 33% · Ocupació en plantes soterrani: 100%",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "CE2.2 · Ocupació en plantes exteriors: 33% · Ocupació en plantes soterrani: 100%",
+    "taula": true
+   },
+   {
+    "n": "b)",
+    "t": "Dimensió màxima dels edificis:"
+   },
+   {
+    "n": "-",
+    "t": "Subzona CE1: No s’estableix."
+   },
+   {
+    "n": "-",
+    "t": "Subzona CE2:"
+   },
+   {
+    "n": "",
+    "t": "Unihabitatge · Dimensió màxima: ---",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Plurihabitatge, hoteler, aparthotel o similar · Dimensió màxima: 30 x 16 m.",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Altres usos admesos · Dimensió màxima: 30 x 16 m.",
+    "taula": true
+   },
+   {
+    "n": "-",
+    "t": "Subzona CE2.2:"
+   },
+   {
+    "n": "",
+    "t": "Hoteler · Dimensió màxima en planta baixa: 60 x 16",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "S’entén per planta baixa, aquella que es troba directament per sobre de la rasant del vial d’accés peatonal i/o rodat o del terreny natural no modificat."
+   },
+   {
+    "n": "c)",
+    "t": "Densitat màxima"
+   },
+   {
+    "n": "",
+    "t": "Unihabitatge · Densitat màxima: 1 unitat / parcel·la",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Plurihabitatge, aparthotel o similar · Densitat màxima: 1 unitat cada 200 m2 o 300 m2 de parcel·la si es troba per sota de 1.200 m, 1.400 m. alçada altimètrica",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Altres usos (*) · Densitat màxima: No s’estableix",
+    "taula": true
+   }
+  ],
+  "titol_doc": "",
+  "capitol": "",
+  "seccio": ""
+ },
+ {
+  "n": 128,
+  "titol": "Edificabilitat",
+  "apartats": [
+   {
+    "n": "",
+    "t": "Zona Urbana Aïllada Intensitat 1 (Clau UA1) · Edificabilitat màxima de parcel·la: 0,8 m2st/m2s",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Zona Urbana Intensitat 1 (clau UA1) cota > 1.600 m · Edificabilitat màxima de parcel·la: 900,00 m2",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Zona Urbana Aïllada Intensitat 2 (Clau UA2) · Edificabilitat màxima de parcel·la: 2,5 m2st/m2s",
+    "taula": true
+   }
+  ],
+  "titol_doc": "",
+  "capitol": "",
+  "seccio": ""
+ },
+ {
+  "n": 130,
+  "titol": "Parcel·la mínima",
+  "apartats": [
+   {
+    "n": "a.",
+    "t": "Subzona UA1"
+   },
+   {
+    "n": "",
+    "t": "Unihabitatge, restauració, allotjament rural, agrícola, ramader · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: 3.000,00 m2",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Plurihabitatge · Cota terreny <1.200 m: 2.000,00 m2 · Cota terreny <1.400 m: 3.000,00 m2 · Cota terreny <1.600 m: --- · Cota terreny >1.600 m: ---",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Hoteler, aparthotel o similar · Cota terreny <1.200 m: 2.000,00 m2 · Cota terreny <1.400 m: 3.000,00 m2 · Cota terreny <1.600 m: --- · Cota terreny >1.600 m: ---",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Altres usos (*) · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2 · Cota terreny <1.600 m: 3.000,00 m2 · Cota terreny >1.600 m: ---",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "(*) Degut a l’altimetria de les unitats d’actuació, els usos autoritzats en les fitxes de les mateixes s’ajustaran sempre a les indicades en aquest quadre, que preval sobre la descripció de la fitxa."
+   },
+   {
+    "n": "b.",
+    "t": "Subzona UA2:"
+   },
+   {
+    "n": "",
+    "t": "Unihabitatge, restauració, allotjament rural · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Plurihabitatge · Cota terreny <1.200 m: 2.000,00 m2 · Cota terreny <1.400 m: 3.000,00 m2",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Hoteler, aparthotel o similar · Cota terreny <1.200 m: 2.000,00 m2 · Cota terreny <1.400 m: 3.000,00 m2",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Altres usos (*) · Cota terreny <1.200 m: 450,00 m2 · Cota terreny <1.400 m: 600,00 m2",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "En ambdós casos, aquelles parcel·les que no formant part de cap urbanització legalment aprovada, tinguin una superfície inferior a la esmentada, es consideraran edificables, sempre que es justifiqui de manera fefaent l’adquisició de la finca en data anterior al dia 30 de desembre de 1992."
+   }
+  ],
+  "titol_doc": "",
+  "capitol": "",
+  "seccio": ""
+ },
+ {
+  "n": 131,
+  "titol": "Densitat màxima",
+  "apartats": [
+   {
+    "n": "a)",
+    "t": "Subzona UA1:"
+   },
+   {
+    "n": "",
+    "t": "Unihabitatge · Densitat màxima: 1 unitat / parcel·la",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Plurihabitatge, aparthotel o similar · Densitat màxima: 1 unitat cada 200 m2 o 300 m2 de parcel·la si es troba per sota de 1.200 m, 1.400 m. alçada altimètrica",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Altres usos (*) · Densitat màxima: No s’estableix",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "(*) Degut a l’altimetria de les unitats d’actuació, els usos autoritzats en les fitxes de les mateixes s’ajustaran sempre a les indicades en aquest quadre, que preval sobre la descripció de la fitxa."
+   },
+   {
+    "n": "b)",
+    "t": "Subzona UA2:"
+   },
+   {
+    "n": "",
+    "t": "Unihabitatge · Densitat màxima: 1 unitat / parcel·la",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Altres (*) · Densitat màxima: No s’estableix",
+    "taula": true
+   }
+  ],
+  "titol_doc": "",
+  "capitol": "",
+  "seccio": ""
+ },
+ {
+  "n": 135,
+  "titol": "Ocupació de la parcel·la",
+  "apartats": [
+   {
+    "n": "a.",
+    "t": "Subzona UA1"
+   },
+   {
+    "n": "",
+    "t": "Unihabitatge, restauració, allotjament rural, agrícola, ramader · Cota terreny <1.200 m: 33 % · Cota terreny <1.400 m: 33 % · Cota terreny <1.600 m: 33 % · Cota terreny >1.600 m: 450,00 m2",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Plurihabitatge · Cota terreny <1.200 m: 33 % · Cota terreny <1.400 m: 33 % · Cota terreny <1.600 m: --- · Cota terreny >1.600 m: ---",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Hoteler, aparthotel o similar · Cota terreny <1.200 m: 33 % · Cota terreny <1.400 m: 33 %",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "Altres usos (*) · Cota terreny <1.200 m: 33 % · Cota terreny <1.400 m: 33 % · Cota terreny <1.600 m: 33 % · Cota terreny >1.600 m: ---",
+    "taula": true
+   },
+   {
+    "n": "",
+    "t": "La resta de l’article (subzona UA2) no canvia: Subzona Urbana Aïllada Intensitat 2 (Clau UA2) · Ocupació residencial: 50% · Ocupació altres usos: 70% · Ocupació en plantes soterrani: 100%."
+   }
+  ],
+  "titol_doc": "",
+  "capitol": "",
+  "seccio": ""
+ }
+]

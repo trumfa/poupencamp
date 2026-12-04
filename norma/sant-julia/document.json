@@ -1,0 +1,148 @@
+{
+ "parroquia": "Sant Julià de Lòria",
+ "nom": "Pla d'Ordenació i Urbanisme Parroquial de Sant Julià de Lòria (POUPSJL)",
+ "pla": "POUPSJL",
+ "versio": "Revisió del 2015 amb el text refós de les modificacions del 2021, consolidat amb les modificacions definitives del 2022, 2023, 2024 i 2025; dues modificacions del 2026 en tràmit",
+ "vigent_des_de": "2015-12-09",
+ "normes_pdf": null,
+ "desfasament_pagines": 0,
+ "dades": {
+  "articles": "articles.json (consolidat: scripts/sant-julia/modificacions.py sobre articles-2021.json)",
+  "seguiment": "modificacions.md",
+  "fitxes": "fitxes.json (scripts/sant-julia/fitxes.py, OCR de les fitxes escanejades)"
+ },
+ "guions": {
+  "articles": "scripts/sant-julia/normes.py",
+  "consolidacio": "scripts/sant-julia/modificacions.py",
+  "fitxes": "scripts/sant-julia/fitxes.py"
+ },
+ "fonts": [
+  {
+   "id": "REV2015",
+   "titol": "Revisió del POUPSJL (edicte del 26-11-2015): normes, fitxes, plànols i catàleg",
+   "tipus": "normes",
+   "bopa": {
+    "num": "83",
+    "data": "2015-12-09"
+   }
+  },
+  {
+   "id": "M2021",
+   "titol": "Modificacions del 7-7-2021: text refós de les normes urbanístiques (juliol del 2021), gràfics annexos i totes les fitxes de les unitats d'actuació",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "87",
+    "data": "2021-08-04"
+   },
+   "url": "https://drive.google.com/file/d/1iElhzUrCJYNmP6UWNycC5R58km899UoH/view",
+   "nota": "Acord provisional del 24-2-2021 (BOPA núm. 33 del 2021, decret del 12-3-2021). És el text de partida de la consolidació."
+  },
+  {
+   "id": "M2022",
+   "titol": "Modificació puntual del 2-11-2022: usos de les UA SUNC-01, SURB-43, SURB-46, SURB-47, SURB-48 i SURB-86",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "132",
+    "data": "2022-11-09"
+   },
+   "url": "https://drive.google.com/file/d/1Abdd2ipHTvAy6odir5v1n1eN03YVxFtM/view"
+  },
+  {
+   "id": "M2023A",
+   "titol": "Modificació del 28-2-2023: reordenació del front est de la plaça Major",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "40",
+    "data": "2023-03-22"
+   },
+   "url": "https://drive.google.com/file/d/1x_6bCKEwbr8EW4NMrtcS36Oy9ZXyPZCQ/view"
+  },
+  {
+   "id": "M2023B",
+   "titol": "Modificació del 22-11-2023: articles 48, 70, 72, 75, 129 i 134, articles nous 167 a 171 i fitxes",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "146",
+    "data": "2023-11-29"
+   },
+   "url": "https://drive.google.com/file/d/1o5lF-zE3wljtiHzzWULOYP8YeI6ZJ_6a/view",
+   "nota": "Acords provisionals del 4-5-2023 (BOPA núm. 60) i del 20-7-2023 (BOPA núm. 93, amb correcció d'errata al BOPA núm. 110)."
+  },
+  {
+   "id": "M2024",
+   "titol": "Adaptació del 20-6-2024: nova unitat d'actuació SURB-141",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "72",
+    "data": "2024-06-26"
+   },
+   "url": "https://drive.google.com/file/d/1i3aCxonaht4JjGwGNRkSgfUyI1i-HaLO/view"
+  },
+  {
+   "id": "M2025A",
+   "titol": "Modificació del 25-6-2025: ampliació del catàleg comunal (fàbriques de tabac Reig i CATSA)",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "80",
+    "data": "2025-07-02"
+   },
+   "url": "https://drive.google.com/file/d/1Yhf_ZfjrS8-coP8S86FpXjVqyE9a-BBV/view",
+   "nota": "Acord provisional del 3-10-2024 (BOPA núm. 106 i publicació íntegra al núm. 107)."
+  },
+  {
+   "id": "M2025B",
+   "titol": "Modificació del 25-6-2025: normes del sòl urbà (parcel·la mínima, densitat i edificabilitat per cotes)",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "80",
+    "data": "2025-07-02"
+   },
+   "url": "https://drive.google.com/file/d/1aoLS0XjmoNdPDNMoA6ENhGgbvZJdOY-N/view",
+   "nota": "Acord provisional del 30-1-2025 (BOPA núm. 12)."
+  },
+  {
+   "id": "P2026A",
+   "titol": "Modificació en tràmit (acord provisional del 23-7-2026): cessió del 10 % al 15 %, aparcaments, usos provisionals",
+   "tipus": "en tràmit",
+   "bopa": {
+    "num": "85",
+    "data": "2026-07-24"
+   },
+   "url": "https://drive.google.com/file/d/1b7h1IAon-yrFhdeyBEl0jzkgZKFtQ-wX/view"
+  },
+  {
+   "id": "P2026B",
+   "titol": "Modificació en tràmit (acord provisional del 24-9-2026): ordenació volumètrica OV-1 a OV-4 (art. 26, 43 i nou 66 bis)",
+   "tipus": "en tràmit",
+   "bopa": {
+    "num": "111",
+    "data": "2026-09-30"
+   },
+   "url": "https://drive.google.com/file/d/19lTMp31q_YKCTMoNi23k99KxfqjFQ4ud/view"
+  },
+  {
+   "id": "SUSP2025",
+   "titol": "Suspensió temporal de llicències de parcel·lació i noves urbanitzacions (decret del 30-1-2025), prorrogada el 28-1-2026 i ampliada el 23-7-2026",
+   "tipus": "altres",
+   "bopa": {
+    "num": "12",
+    "data": "2025-02-05"
+   },
+   "url": "https://drive.google.com/file/d/1lPN9PmcTabzNxfBqA6O9BCP6iBY4qMzl/view"
+  }
+ ],
+ "estat_tramit": [
+  {
+   "per": "P2026A",
+   "nota": "Acord provisional del 23-7-2026 (BOPA núm. 85): la cessió obligatòria i gratuïta passa del 10 % al 15 %; se suprimeix el punt de les places d'aparcament mínimes (s'aplica l'article 20 del Reglament de construcció); per als usos provisionals cal un terreny lliure d'edificació de 5.000 m². Encara no és definitiva."
+  },
+  {
+   "per": "P2026B",
+   "nota": "Acord provisional del 24-9-2026 (BOPA núm. 111): quatre àmbits d'ordenació volumètrica (OV-1 a OV-4), modificació dels articles 26 i 43 i nou article 66 bis. Encara no és definitiva."
+  },
+  {
+   "per": "SUSP2025",
+   "nota": "Suspensió temporal de llicències (decret del 30-1-2025, BOPA núm. 12; prorrogada pel decret del 28-1-2026, BOPA núm. 7): no es donen llicències de parcel·lació ni de noves urbanitzacions d'iniciativa privada (no afecta les llicències d'edificació en sòl urbà ni els equipaments). El decret del 23-7-2026 (BOPA núm. 85) l'amplia: zona 1, sense llicències d'habitatge, residencial i hoteler a les zones industrials i comercials; zona 2, sense llicències d'edificació en general en els terrenys marcats al plànol. El POUP no canvia."
+  }
+ ]
+}
