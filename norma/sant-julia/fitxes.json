@@ -354,7 +354,7 @@
   "imatges": [
    "SUCS_N_19.webp"
   ],
-  "superficie_m2": 7.0,
+  "superficie_m2": 7276.0,
   "observacions": "— és Les zones I sistemes d'aquesta unitat d'actuació es regularan segons els poràmetres de les Normes Urbanístiques del POUP.",
   "ordinacions": {},
   "altres": ""
@@ -411,7 +411,7 @@
    "SUCS_N_22.webp"
   ],
   "nucli": "Classificació del Sòl: Sòl urbà consolidat de",
-  "superficie_m2": 9.0,
+  "superficie_m2": 9660.0,
   "observacions": "Ot Les zones i sistemes d'aquesta unitat d'actuació es regularan segons els poràmetres de les Normes Urbanístiques del POUP.",
   "ordinacions": {},
   "altres": ""
@@ -544,7 +544,7 @@
    "SUCS_N_29.webp"
   ],
   "nucli": "Cortal Sabater",
-  "superficie_m2": 5.0,
+  "superficie_m2": 5182.0,
   "observacions": "—r——— aa Les zones l sistemes d'aquesta unitat d'actuació es regularan segons els paràmetres de les Normes Urbanístiques del POUP.",
   "ordinacions": {},
   "altres": ""
@@ -1832,6 +1832,7 @@
   "nucli": "Juberri",
   "classificacio": "Sòl urbà no consolidat",
   "superficie_m2": 12672.0,
+  "coeficient": "3,01",
   "sostre_m2": 38143.0,
   "observacions": ". —————————————---—-€-€-(-eeEeE-t-eLC-t La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
@@ -2036,6 +2037,7 @@
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 21665.0,
   "coeficient": "0,64",
+  "sostre_m2": 13866.0,
   "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles Plantada de a presents Ordinacions ri poradfiva subsidiària.",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
@@ -2134,6 +2136,7 @@
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 72762.0,
+  "coeficient": "0,64",
   "sostre_m2": 46568.0,
   "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiàrio.",
   "ordinacions": {
@@ -2277,7 +2280,7 @@
   "classificacio": "Superfície de la unitat d'actuació: 32.992 m²",
   "superficie_m2": 32992.0,
   "coeficient": "0,64",
-  "sostre_m2": 2115.0,
+  "sostre_m2": 21115.0,
   "observacions": "Lo regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària,",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
@@ -2349,6 +2352,7 @@
   "imatges": [
    "SURB_021.webp"
   ],
+  "superficie_m2": 100096.0,
   "coeficient": "0,66",
   "sostre_m2": 66063.0,
   "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
@@ -2422,6 +2426,7 @@
   "imatges": [
    "SURB_024.webp"
   ],
+  "superficie_m2": 35010.0,
   "coeficient": "0,64",
   "sostre_m2": 22406.0,
   "observacions": "DO Ó Ma de 8 Prenent TT a nata ma",
@@ -2495,6 +2500,7 @@
   "imatges": [
    "SURB_027B.webp"
   ],
+  "superficie_m2": 4795.0,
   "coeficient": "2,00",
   "sostre_m2": 9590.0,
   "observacions": "",
@@ -2593,6 +2599,7 @@
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 18610.0,
+  "coeficient": "0,64",
   "sostre_m2": 11910.0,
   "observacions": "————--lrl————————— La regulació d'aquesta unitat d'actuació es completa amb els articles Introductoris de les presents Ordinacions de normativa subsidiàrio.",
   "ordinacions": {
@@ -2741,6 +2748,7 @@
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 107352.0,
+  "coeficient": "0,64",
   "sostre_m2": 68705.0,
   "observacions": "Le rmenó depenia r'tró es cemplte mb de tt",
   "ordinacions": {
@@ -2762,6 +2770,7 @@
   "imatges": [
    "SURB_038.webp"
   ],
+  "superficie_m2": 33718.0,
   "coeficient": "0,64",
   "sostre_m2": 21580.0,
   "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles Introductoris de les presents Ordinacions de normativa subsidiària.",
@@ -2985,6 +2994,7 @@
   "superficie_m2": 2712.0,
   "coeficient": "0,69",
   "sostre_m2": 1736.0,
+  "revisar": "superfície × coeficient no dona el sostre: cal revisar les xifres amb la fitxa original",
   "observacions": "a —n————————oes La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
@@ -3031,6 +3041,7 @@
   "imatges": [
    "SURB_045.webp"
   ],
+  "superficie_m2": 14868.0,
   "coeficient": "0,64",
   "sostre_m2": 9516.0,
   "observacions": "",
@@ -3268,6 +3279,7 @@
    "SURB_049.webp"
   ],
   "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 93551.0,
   "coeficient": "0,87",
   "sostre_m2": 81389.0,
   "observacions": "Elies L - salsa dim de pair are ' a regulació d'aquesta unitat d'actuació es completa amb els articles",
@@ -3392,6 +3404,7 @@
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 10109.0,
+  "coeficient": "0,64",
   "sostre_m2": 6470.0,
   "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària,",
   "ordinacions": {
@@ -3417,6 +3430,7 @@
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 42533.0,
   "coeficient": "0,7524",
+  "sostre_m2": 32001.0,
   "observacions": "Der La regulació d'aquesta unitat d'actuació es completa amb els articles introduetoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
@@ -3441,6 +3455,7 @@
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 29775.0,
   "coeficient": "0,64",
+  "sostre_m2": 19056.0,
   "observacions": "La re ' \" gulació d'aquesta unitat d'actuació es completa amb els articles Introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
@@ -3464,6 +3479,7 @@
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 72826.0,
+  "coeficient": "1,84",
   "sostre_m2": 134000.0,
   "observacions": "EE TE EE La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
@@ -3612,6 +3628,7 @@
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 130527.0,
+  "coeficient": "0,68",
   "sostre_m2": 88758.0,
   "observacions": "ame eren a a mo mn La regulació d'aquesta unitat d'actuació es completa amb els articles Introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
@@ -3761,6 +3778,7 @@
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 53256.0,
+  "coeficient": "0,64",
   "sostre_m2": 34084.0,
   "observacions": "———————————————————————————— La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
@@ -4089,6 +4107,8 @@
   "imatges": [
    "SURB_077.webp"
   ],
+  "superficie_m2": 8141.0,
+  "coeficient": "0,64",
   "sostre_m2": 5210.0,
   "observacions": "",
   "ordinacions": {
@@ -4138,6 +4158,7 @@
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 6018.0,
+  "coeficient": "0,76",
   "sostre_m2": 4572.0,
   "observacions": "0 La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària,",
   "ordinacions": {
@@ -4186,6 +4207,8 @@
    "SURB_079.webp"
   ],
   "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 50306.0,
+  "coeficient": "0,98",
   "sostre_m2": 49300.0,
   "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introduetoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
@@ -4311,7 +4334,7 @@
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 23456.0,
   "coeficient": "1,17",
-  "sostre_m2": 28475.0,
+  "sostre_m2": 28175.0,
   "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles Introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
@@ -4405,7 +4428,8 @@
    "SURB_087.webp"
   ],
   "classificacio": "Sòl urbanitzable",
-  "coeficient": "243",
+  "superficie_m2": 7175.0,
+  "coeficient": "2,13",
   "sostre_m2": 15283.0,
   "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introduetoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
@@ -4477,6 +4501,8 @@
   "imatges": [
    "SURB_090.webp"
   ],
+  "superficie_m2": 78163.0,
+  "coeficient": "0,64",
   "sostre_m2": 50274.0,
   "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles Introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
@@ -4649,6 +4675,7 @@
    "SURB_096B.webp"
   ],
   "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 1531.0,
   "coeficient": "0,67",
   "sostre_m2": 1026.0,
   "observacions": "rs La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
@@ -4675,6 +4702,7 @@
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 49149.0,
   "coeficient": "0,65",
+  "sostre_m2": 31947.0,
   "observacions": "reac dera ut d'actuació se caneleta amb ds alla La regulació d'aquesta unitat d'actuació es completa amb els articles Introduetoris de les presents Ordinacions de normativa subsidiàrio.",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
@@ -4840,6 +4868,7 @@
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 50849.0,
+  "coeficient": "0,64",
   "sostre_m2": 32543.0,
   "observacions": "I La regulació d'aquesta unitat d'actuació es completa amb els articles introduetoris de les presents Ordinacions de normativa subsidiària,",
   "ordinacions": {
@@ -4863,6 +4892,7 @@
    "SURB_100.webp"
   ],
   "classificacio": "Sòl urbanitzable",
+  "superficie_m2": 58384.0,
   "coeficient": "0,64",
   "sostre_m2": 37366.0,
   "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles Introductoris de les presents Ordinacions de normativa subsidiària.",
@@ -5095,6 +5125,7 @@
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 72769.0,
+  "coeficient": "0,64",
   "sostre_m2": 46572.0,
   "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
@@ -5344,7 +5375,8 @@
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 2304.0,
-  "sostre_m2": 127.0,
+  "coeficient": "0,55",
+  "sostre_m2": 1271.0,
   "observacions": "a a in La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
@@ -5569,6 +5601,7 @@
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 3554.0,
   "coeficient": "0,64",
+  "sostre_m2": 2275.0,
   "observacions": "- La regulació d'aquesta unitat d'actuació es completa amb els articles introductoris de les presents Ordinacions de normativa subsidiàrio.",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
@@ -5806,6 +5839,8 @@
   "imatges": [
    "SURB_130.webp"
   ],
+  "superficie_m2": 14188.0,
+  "coeficient": "0,64",
   "sostre_m2": 9080.0,
   "observacions": "",
   "ordinacions": {},
@@ -5851,6 +5886,7 @@
   ],
   "classificacio": "Sòl urbanitzable",
   "superficie_m2": 55123.0,
+  "coeficient": "0,64",
   "sostre_m2": 35279.0,
   "observacions": "Dema La regulació d'aquesta unitat d'actuació es completa amb els articles Introductoris de les presents Ordinacions de normativa subsidiària.",
   "ordinacions": {
@@ -5898,6 +5934,7 @@
   "imatges": [
    "SURB_134.webp"
   ],
+  "superficie_m2": 10483.0,
   "coeficient": "0,64",
   "sostre_m2": 6709.0,
   "observacions": "",
@@ -5941,7 +5978,9 @@
   "imatges": [
    "SURB_136.webp"
   ],
+  "superficie_m2": 46998.0,
   "coeficient": "0,64",
+  "sostre_m2": 30078.0,
   "observacions": "",
   "ordinacions": {},
   "altres": "introductoris de les presents Ordinacions $ I Emplaçament rs . un i OD NS UG SURR— SURB À ú VV Pe N// od LO. UN NA 977) Dl 9/7 ee ////////77 NN A JP 7) 4 4 Ni EI 7 VU NY o u)) VI VU) VV Se UC) CIM Val 1) z2 Zones de risc juan ay 1 D I pet pc dr pere ir diri ir —ÉÉ ll 1 1"
@@ -5959,7 +5998,9 @@
   "imatges": [
    "SURB_137.webp"
   ],
+  "superficie_m2": 14024.0,
   "coeficient": "0,64",
+  "sostre_m2": 8975.0,
   "observacions": "",
   "ordinacions": {
    "execucio": "Pla parcial o pla especial",
@@ -6031,6 +6072,7 @@
   "imatges": [
    "SURB_139.webp"
   ],
+  "superficie_m2": 4283.0,
   "coeficient": "0,64",
   "sostre_m2": 2741.0,
   "observacions": "La regulació d'aquesta unitat d'actuació es completa amb els orticles Introductoris de les presents Ordinacions de normativa subsidiària,",
@@ -6080,7 +6122,7 @@
    "SURB_141.webp"
   ],
   "classificacio": "Sòl urbanitzable",
-  "superficie_m2": 5.0,
+  "superficie_m2": 5145.0,
   "coeficient": "0,64",
   "sostre_m2": 3292.0,
   "observacions": "DU —— La regulació d'aquesta unitat d'actuació es completo omb els orticles introduetoris de les presents Ordinacions de normativa subsidiària,",
