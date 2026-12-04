@@ -13,7 +13,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 - **Volum**: IIId
 - **Pàgines**: 171, 172, 173
 - **Pàgina del plànol**: 171
-- **Superfície (m²)**: 7196657.0
+- **Superfície (m²)**: 71966.57
 
 ## Àmbit
 

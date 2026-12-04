@@ -110,7 +110,7 @@ console.log(`  Andorra la Vella: ${alv.unitats} unitats d'actuació, ${alv.parce
 const esc_ = await generaEscaldes({ ARREL, DIST, SITE, plantilla, encampData: dades,
   appFitxers: [join(PUB, 'app.js'), join(PUB, 'app.css'), ...['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'].map(f => join(MARCA, f))] });
 fets['Escaldes-Engordany'] = esc_;
-console.log(`  Escaldes-Engordany: ${esc_.unitats} unitats d'actuació (sense cadastre)`);
+console.log(`  Escaldes-Engordany: ${esc_.unitats} unitats d'actuació, ${esc_.dibuixades} amb perímetre (sense cadastre)`);
 console.log(`  Ordino: ${ord.unitats} unitats d'actuació, ${ord.dibuixades} amb perímetre`);
 const cad = n => fets[n] ? [`/${fets[n].id}/`, `Cadastre · ${fets[n].parcelles.toLocaleString('ca')} parcel·les`] : [];
 // 3e. el plànol d'Andorra de la portada (scripts/portada.mjs, dades de scripts/mapa-andorra.py)

@@ -39,3 +39,12 @@ El seguiment detallat de cada modificació (què canvia, estat, documents) és a
 - **IX** (decret del 29-4-2024): límit de la UA-SUble-28 i de la UA-SUC-1.4 (nota a les fitxes).
 - **X** (acord provisional del 9-1-2024): suspensió de llicències de nova planta i de planejament derivat fins als
   estudis de capacitat de càrrega: avís general (`document.json`, `estat_tramit`).
+
+## 2026-12-04 · Claus de zona, perímetres i revisió de la VII
+- **Claus de zona** (`claus.json`, `scripts/escaldes/claus.py`): 19 claus (1a a 8e) amb els paràmetres de les taules dels
+  articles 114-139 ja consolidats i el quadre d'usos de cada zona. Falta la versió planera («pl»).
+- **Perímetres** (`data/escaldes/recintes.geojson`, `scripts/escaldes/perimetres.py`): les 79 unitats, tretes del
+  plànol O.9 (2018) i situades casant-ne l'ortofoto amb la del Govern (error mitjà ~2 m). Són els límits del 2018: les
+  modificacions III, V i IX n'han canviat alguns (UA-SUNC-08 i 09, UA-SUble-25, PA-06, PA-14, UA-SUble-28).
+- VII, fulls O.10 i O.12: el full nou està redibuixat (canvia el traç dels límits) i la comparació automàtica no aïlla
+  els canvis; el canvi substantiu és el que diu el decret.
