@@ -191,7 +191,7 @@ export async function generaEscaldes({ ARREL, DIST, SITE, plantilla, encampData,
     .replace('</head>', ld(t, `${SITE}/${SLUG}${cami}`, d) + '\n</head>')
     .replace('<span>Urbacad <small>Encamp</small></span>', `<span>Urbacad <small>${NOM}</small></span>`)
     .replace('<b>Urbacad · Encamp</b>', `<b>Urbacad · ${NOM}</b>`)
-    .replace(/\s*<a class="gran" href="esquema\.html">[\s\S]*?<\/a>/, '')
+    .replace(/<a class="gran" href="esquema\.html">[\s\S]*?<\/a>/, '<a class="gran" href="cataleg">Catàleg<span>Edificis, espais i elements d\'interès històric, cultural o ambiental</span></a>')
     .replace(/<div class="pre">[\s\S]*?<\/div><\/main>/, `<div class="pre">${pre}</div></main>`);
   const llista = ua.map(u => `<li><a href="ua/${encodeURIComponent(u.id)}">${esc(u.n)}</a></li>`).join('');
   await writeFile(join(OUT, 'index.html'), pagina(titol, desc, '/', `<h1>El POUPEE d'Escaldes-Engordany</h1><p>${esc(T.home_subtitol)}</p>
@@ -211,10 +211,46 @@ ${Pp.pr.map(x => `<h2>${esc(x.et)}</h2><p>${esc(x.pl)}</p>`).join('\n')}
 <p><img src="planols/${esc(u.id)}.webp" alt="Plànol de la unitat ${esc(u.n)}" width="600" loading="lazy"></p>`;
     await writeFile(join(OUT, 'ua', `${u.id}.html`), pagina(t, d, '/ua/' + encodeURIComponent(u.id), cosU));
   }
+  // ---------------------------------------------------------------- el catàleg comunal (pàgina estàtica, sense l'aplicació)
+  const CAT = existsSync(N('cataleg.json')) ? (await llegeix(N('cataleg.json'))).elements : [];
+  if (CAT.length) {
+    const ETQ = { localitzacio: 'Localització', adreca: 'Adreça', us_actual: 'Ús actual', us_original: 'Ús original', estat: 'Estat de conservació',
+      titularitat: 'Titularitat', altres_regims: 'Altres proteccions', justificacio: 'Per què està catalogat', normativa: 'Normativa específica',
+      efectes_ua: 'Efectes sobre les unitats d\'actuació' };
+    const classes = [...new Set(CAT.map(e => e.classe).filter(Boolean))];
+    const item = e => {
+      const fx = e.fitxa ? Object.entries(ETQ).filter(([k]) => e.fitxa[k]).map(([k, et]) => `<dt>${esc(et)}</dt><dd>${esc(e.fitxa[k])}</dd>`).join('') : '';
+      const mod = (e.historial || []).map(h => `<p class="cat-mod">${esc(h.nota)}</p>`).join('');
+      const cap = `<span class="cat-codi">${esc(e.codi)}</span> ${esc(e.denominacio)}${e.cami_historic ? ' <small>(camí històric)</small>' : ''}`;
+      return `<li data-t="${esc((e.codi + ' ' + e.denominacio + ' ' + (e.fitxa?.localitzacio || '') + ' ' + (e.fitxa?.adreca || '')).toLowerCase())}">` +
+        (fx || mod ? `<details><summary>${cap}</summary>${mod}${fx ? `<dl>${fx}</dl>` : ''}</details>` : cap) + '</li>';
+    };
+    const cos = `<h1>Catàleg comunal</h1>
+<p>Els edificis, espais i elements d'interès històric, monumental, cultural o ambiental d'Escaldes-Engordany que protegeix el POUPEE
+(catàleg del 2018, amb la VIII modificació). Els que tenen fitxa s'obren per veure'n la localització, l'estat, la protecció i per què
+estan catalogats. ${CAT.length} elements.</p>
+<p><input id="cat-q" type="search" placeholder="Busca per nom, codi o lloc (p. ex. «pont», «Engordany», «EDi.12»)" aria-label="Buscar al catàleg"></p>
+${classes.map(c => { const els = CAT.filter(e => e.classe === c);
+  return `<section class="cat-cl"><h2>${esc(c)} <small>(${els.length})</small></h2><ul class="cat">${els.map(item).join('')}</ul></section>`; }).join('\n')}
+<p class="cat-peu">Font: catàleg comunal del POUPEE (document 05, maig del 2018) i decret del 20-3-2023 (VIII modificació). L'únic text vàlid és el publicat al BOPA.</p>
+<style>.cat{list-style:none;padding:0;margin:0 0 1.5em}.cat li{padding:.45em 0;border-bottom:1px solid #e6e9ee}.cat summary{cursor:pointer}
+.cat-codi{display:inline-block;min-width:5.5em;font:600 .85em/1.4 ui-monospace,monospace;color:#3B5B8C}.cat dl{display:grid;grid-template-columns:minmax(8em,14em) 1fr;gap:.3em 1em;margin:.6em 0 .4em 1em;font-size:.93em}
+.cat dt{color:#5b6573}.cat dd{margin:0}.cat-mod{margin:.5em 0 0 1em;padding:.4em .7em;background:#fdf3e3;border-left:3px solid #d08a1c;font-size:.92em}
+.cat-cl h2 small,.cat small{color:#7a8492;font-weight:400}#cat-q{width:100%;max-width:34em;padding:.6em .8em;font-size:1em;border:1px solid #c9d0d9;border-radius:8px}
+.cat-peu{color:#7a8492;font-size:.9em}.cat-pag{padding:1.5em 0 3em;line-height:1.5}.cat-pag h1{font-size:2em;margin:.2em 0 .5em}.cat-pag h2{margin:1.2em 0 .4em}.cat-pag p{margin:.6em 0}@media(max-width:640px){.cat dl{grid-template-columns:1fr}}</style>
+<script>(function(){const q=document.getElementById('cat-q');q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();
+for(const s of document.querySelectorAll('.cat-cl')){let n=0;for(const li of s.querySelectorAll('li')){const ok=!v||li.dataset.t.includes(v);li.hidden=!ok;if(ok)n++;}s.hidden=!n;}});})();</script>`;
+    const dC = `El catàleg comunal del POUPEE d'Escaldes-Engordany: ${CAT.length} edificis, espais i elements protegits (monuments, conjunts, edificis inventariats, itineraris i elements d'interès).`;
+    const h = pagina("Catàleg comunal · POUPEE Escaldes-Engordany", dC, '/cataleg', cos)
+      .replace(/<script id="dades" type="application\/json">[\s\S]*?<\/script>/, '')
+      .replace(/<script src="app\.js[^"]*"><\/script>/, '')
+      .replace('<div class="pre">', '<div class="cat-pag">');    // .js .pre s'amaga: aquí no hi ha l'aplicació
+    await writeFile(join(OUT, 'cataleg.html'), h);
+  }
   const url = c => `<url><loc>${SITE}/${SLUG}${c}</loc></url>`;
   await writeFile(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${[url('/'), url('/explora'), ...ua.map(u => url('/ua/' + encodeURIComponent(u.id)))].join('\n')}
+${[url('/'), url('/explora'), url('/cataleg'), ...ua.map(u => url('/ua/' + encodeURIComponent(u.id)))].join('\n')}
 </urlset>
 `);
   return { id: SLUG, nom: NOM, unitats: nUA, dibuixades: Object.keys(mapaUa).length, parcelles: 0 };
