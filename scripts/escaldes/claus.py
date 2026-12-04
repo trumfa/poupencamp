@@ -167,7 +167,7 @@ for a in A:
                 c['valors'].append({'p': comu(et) or et, 'a': f'Article {a["n"]}', 'no': t[:3000], 't_article': et, 'apartat': ap['n'].rstrip('.')})
     pl = {(v['p'], v['a'], v.get('t_article')): v.get('pl') for v in (vell.get(k) or {}).get('valors', []) if v.get('pl')}
     for v in c['valors']:
-        if (v['p'], v['a'], v.get('t_article')) in pl:
+        if (v['p'], v['a'], v.get('t_article')) in pl and not v.get('pl'):
             v['pl'] = pl[(v['p'], v['a'], v.get('t_article'))]
         if PLANER.get(f"{k}|{v.get('t_article')}"):
             v['pl'] = PLANER[f"{k}|{v.get('t_article')}"]
