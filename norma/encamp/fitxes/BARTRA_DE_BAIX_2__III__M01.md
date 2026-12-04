@@ -39,7 +39,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa entre la carretera General, a l'altura de la Bartra, i el riu Valira d'Orient. La superfície de la unitat d'actuació és de 2./6/ m". Limita amb les unitats d'actuació Bartra de Baix 1, Carcamanya, Corb i Ribera, en SUC. Vs re NN REL LL LL Les os RR LL LL l'e pa itrà de B - RR LL LL LL LL ie) LP NE A OA LL LL Ll LD — Cl Pd RR 4 N LL LL ue ll PRI A AI LL LL LL LL LL LL LL ET P LL LL LLAR LLAR LL el eeeeec ies L RR Ge er Bel P EE PIA Ds EE CORS RR LL LL I SN LM re RR LL LL LL ea ea SAC CR RO RCDE DE RGCDEDRE OSOR TS SEGRE COSES RESS CREC SC a /) l EL LL LA LL LL LL LL LL Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa entre la carretera General, a l'altura de la Bartra, i el riu Valira d'Orient. La superfície de la unitat d'actuació és de 2./6/ m". Limita amb les unitats d'actuació Bartra de Baix 1, Carcamanya, Corb i Ribera, en SUC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1fCTa_w4XstHuBN0fTKYJmL6WLjQzVEyx

@@ -40,7 +40,7 @@ Gestió directa condicionada pel respecte de l'eixample de la Desviació d'Encam
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora de la Desviació d'Encamp. La superfície de la unitat d'actuació és de 2.477 m7. Limita amb les unitats d'actuació Riu Blanc Alt i Prats de l'Obac 2, en SUC, Vena, en SUCc i Calcinera 3, en SUBLE. l East: ta Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora de la Desviació d'Encamp. La superfície de la unitat d'actuació és de 2.477 m2. Limita amb les unitats d'actuació Riu Blanc Alt i Prats de l'Obac 2, en SUC, Vena, en SUCc i Calcinera 3, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1wjygF3-vU9jQceUp-H0ozvIiejcn_asO

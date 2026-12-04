@@ -36,7 +36,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al solà d'Encamp. La superfície de la unitat d'actuació és de 9.739 m2. Limita amb les unitats d'actuació Aviar 2, Aviar 5, Aviar 6 i Casa Areny 1, en SUNC i Cal Notari 2, en SUBLE. SUNC Aviar 5 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al solà d'Encamp. La superfície de la unitat d'actuació és de 9.739 m2. Limita amb les unitats d'actuació Aviar 2, Aviar 5, Aviar 6 i Casa Areny 1, en SUNC i Cal Notari 2, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona + sistema
 - **pdf_drive_id**: 1-n85IXo8g_IMZ0jNRKgwvyiFkDG-grDi

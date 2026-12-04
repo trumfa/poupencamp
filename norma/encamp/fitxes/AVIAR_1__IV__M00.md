@@ -34,7 +34,7 @@ Gestió directa condicionada pel respecte de l'eixample de la Carretera de Vila 
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora del la carretera de Vila i de Beixalís. La superfície de la unitat d'actuació és de 19.599 m.. Limita amb les unitats d'actuació Aviar 2, Aviar 3, Aviar 4, Aviar 6 i Casa Areny 2, en SUNC. —s—ssssssssssssssss Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora del la carretera de Vila i de Beixalís. La superfície de la unitat d'actuació és de 19.599 m.. Limita amb les unitats d'actuació Aviar 2, Aviar 3, Aviar 4, Aviar 6 i Casa Areny 2, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: sostre assignat a la fitxa
 - **edificabilitat_max_m2**: 45.318

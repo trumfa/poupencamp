@@ -31,12 +31,12 @@ Zona Urbana del Pas de la Casa (Clau ZP) Subzona 4 (Clau 4), Subzona éa (Clau �
 
 ## gestio
 
-Gestió per pla especial. Per al desenvolupament de la unitat d'actuació s'han de justificar i ajustar tots els paràmetres estimats en la present fitxa, i tenir en compte, si es dona el cas, els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel lació dels contractes de cens emfitèutic.
+Gestió per pla especial. Per al desenvolupament de la unitat d'actuació s'han de justificar i ajustar tots els paràmetres estimats en la present fitxa, i tenir en compte, si es dona el cas, els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel·lació dels contractes de cens emfitèutic.
 
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa al llarg de l'avinguda del Consell General, a la perifèria del sòl urbà. La superfície de la unitat d'actuació és de 8.596 m2. Limita amb les unitats d'actuació Sant Pere 1 i Sant Pere 2, en SUNC. SUNC, SantPere4 — FRANÇA Veure plànols de classificació i ordenació.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa al llarg de l'avinguda del Consell General, a la perifèria del sòl urbà. La superfície de la unitat d'actuació és de 8.596 m2. Limita amb les unitats d'actuació Sant Pere 1 i Sant Pere 2, en SUNC. Veure plànols de classificació i ordenació.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1lIB1aS4nBs1TaI2aIZKdCelHH7HVE5_I

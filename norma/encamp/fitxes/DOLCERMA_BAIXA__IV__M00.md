@@ -40,7 +40,7 @@ Gestió directa condicionada pel respecte de l'eixample del carrer Dolcerma, ass
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa al solà d'Encamp, a la vora de les Bons. La superfície de la unitat d'actuació és de 8.615 m2. Limita amb les unitats d'actuació Bons 1, en SUC, Terra Bancasa, en SUNC i Dolcerma Alta i Segalars, en SUBLE. SUNG: Terra Bànitasà ZB4 80 100 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa al solà d'Encamp, a la vora de les Bons. La superfície de la unitat d'actuació és de 8.615 m2. Limita amb les unitats d'actuació Bons 1, en SUC, Terra Bancasa, en SUNC i Dolcerma Alta i Segalars, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1YwqBtyWH7aJ2N-1upbZEglwpu4OcnUXR

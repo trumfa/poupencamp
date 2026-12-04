@@ -41,8 +41,9 @@ for a in L('articles'):
         continue
     nou = [{'n': x.get('apartat', ''), 't': x.get('text', '')} for x in aps if x.get('article') == a['article'] and vig(x)]
     vell = [x for x in aps if x.get('article') == a['article'] and not vig(x)]
-    r = {'n': num(a['article']), 'titol': a.get('titol', ''), 'titol_doc': a.get('document', ''), 'capitol': '', 'seccio': '',
-         'pagina': None, 'apartats': nou, 'text': '\n'.join(((x['n'] + ' ') if x['n'] else '') + x['t'] for x in nou)}
+    r = {'n': num(a['article']), 'titol': a.get('titol', ''), 'titol_doc': a.get('titol_doc') or a.get('document', ''),
+         'capitol': a.get('capitol', ''), 'seccio': a.get('seccio', ''), 'pagina': int(a['pagina']) if a.get('pagina') else None,
+         **({'url': a['url']} if a.get('url', '').startswith('https://drive') else {}), 'apartats': nou, 'text': '\n'.join(((x['n'] + ' ') if x['n'] else '') + x['t'] for x in nou)}
     if vell:
         mods = sorted({x.get('modificacio') for x in aps if x.get('article') == a['article'] and vig(x)} - {None})
         r['historial'] = [{'per': mods[-1] if mods else a.get('modificacio'), 'data': vell[0].get('vigent_fins_a'), 'tipus': 'modificat',

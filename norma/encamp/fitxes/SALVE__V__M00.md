@@ -19,7 +19,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 ## ordenacio
 
-L'edificabilitat màxima privada de la unitat d'actuació és de 1.474,24 m7. Els paràmetres d'ordenació de l'edificació són els establerts al Pla Parcial aprovat. Tots aquells paràmetres que no estiguin regulats al Pla Parcial es regulen mitjançant els paràmetres d'ordenació de la Subzona 2 (Clau 2) de les Normes Urbanístiques del Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp Revisió Any 2019.
+L'edificabilitat màxima privada de la unitat d'actuació és de 1.474,24 m2. Els paràmetres d'ordenació de l'edificació són els establerts al Pla Parcial aprovat. Tots aquells paràmetres que no estiguin regulats al Pla Parcial es regulen mitjançant els paràmetres d'ordenació de la Subzona 2 (Clau 2) de les Normes Urbanístiques del Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp Revisió Any 2019.
 
 
 ## Règim d'usos
@@ -34,7 +34,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'obac d'Encamp, a la vora de la carretera dels Cortals. La superfície de la unitat d'actuació és de 2.802 m7. Limita amb les unitats d'actuació Noguer Mig, en SUC i Boixader, en SUBLE. ag Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'obac d'Encamp, a la vora de la carretera dels Cortals. La superfície de la unitat d'actuació és de 2.802 m2. Limita amb les unitats d'actuació Noguer Mig, en SUC i Boixader, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: sostre assignat a la fitxa
 - **edificabilitat_max_m2**: 1.474

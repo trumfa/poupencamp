@@ -35,12 +35,12 @@ Usos: per a aquesta unitat d'actuació es permeten els usos establerts a la subz
 
 ## gestio
 
-Gestió per pla especial. Per al desenvolupament de la unitat d'actuació s'han de justificar i ajustar tots els paràmetres estimats en la present fitxa, i tenir en compte, si es dona el cas, els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel lació dels contractes de cens emfitèutic.
+Gestió per pla especial. Per al desenvolupament de la unitat d'actuació s'han de justificar i ajustar tots els paràmetres estimats en la present fitxa, i tenir en compte, si es dona el cas, els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel·lació dels contractes de cens emfitèutic.
 
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'avinguda del Consell General, a la perifèria del sòl urbà. La superfície de la unitat d'actuació és de 7.987 m2. Limita amb les unitats d'actuació Pas de la Casa 1, Pas de la Casa 3, Pas de la Casa 4, Sant Pere 5 i Sant Pere 6, en SUC i Sant Pere 2, Sant Pere 3 i Sant Pere 4, en SUNC. FRANÇA Veure plànols de classificació i ordenació.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'avinguda del Consell General, a la perifèria del sòl urbà. La superfície de la unitat d'actuació és de 7.987 m2. Limita amb les unitats d'actuació Pas de la Casa 1, Pas de la Casa 3, Pas de la Casa 4, Sant Pere 5 i Sant Pere 6, en SUC i Sant Pere 2, Sant Pere 3 i Sant Pere 4, en SUNC. Veure plànols de classificació i ordenació.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1kpeXgu1kvqz2-vUCoQjByGAapNbtAnvm

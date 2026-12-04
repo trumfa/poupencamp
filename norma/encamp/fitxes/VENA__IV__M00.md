@@ -40,7 +40,7 @@ Gestió directa condicionada pel respecte de l'eixample del carrer de la Vena i 
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a l'obac d'Encamp, a la vora del carrer de la Vena. La superfície de la unitat d'actuació és de 2.595 m2. Limita amb les unitats d'actuació Vena 2 i Tribala 1, en SUC, Riu Blanc Baix, en SUCc i Calcinera 3, en SUBLE. ZR ee i Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a l'obac d'Encamp, a la vora del carrer de la Vena. La superfície de la unitat d'actuació és de 2.595 m2. Limita amb les unitats d'actuació Vena 2 i Tribala 1, en SUC, Riu Blanc Baix, en SUCc i Calcinera 3, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1OMwKHl60yo99faeS3GsnFBFo0FaEQ9uW

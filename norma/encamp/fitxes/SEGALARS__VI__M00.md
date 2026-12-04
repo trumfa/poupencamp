@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa al solà d'Encamp, sobre l'Hotel Rosaleda. La superfície de la unitat d'actuació és de 31.824 m7. Limita amb les unitats d'actuació Dolcerma Baixa, en SUCc, Terra Bancasa, en SUNC i Artics, Dolcerma Alta i Taús, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa al solà d'Encamp, sobre l'Hotel Rosaleda. La superfície de la unitat d'actuació és de 31.824 m2. Limita amb les unitats d'actuació Dolcerma Baixa, en SUCc, Terra Bancasa, en SUNC i Artics, Dolcerma Alta i Taús, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1FM_upxqm6Ev9hF_YCzzPbM_cFGOsItIx

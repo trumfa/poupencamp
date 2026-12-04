@@ -37,7 +37,7 @@ Gestió directa condicionada pel respecte de l'eixample de carrer, assumit dilla
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa al solà d'Encamp, a la vora del carrer Hort de Godí. La superfície de la unitat d'actuació és de 21.288 m7. Limita amb les unitats d'actuació Torrent Estret 1, en SUC, Aviar 3 i Horta, en SUNC i Camp de Pont i Travesseres, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa al solà d'Encamp, a la vora del carrer Hort de Godí. La superfície de la unitat d'actuació és de 21.288 m2. Limita amb les unitats d'actuació Torrent Estret 1, en SUC, Aviar 3 i Horta, en SUNC i Camp de Pont i Travesseres, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 18CMlfjFsYf3pocZYMP7d_-1aXnLeWKcN

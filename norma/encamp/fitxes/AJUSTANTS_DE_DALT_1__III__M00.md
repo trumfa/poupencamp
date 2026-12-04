@@ -40,7 +40,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la carretera dels Cortals i a la vora el riu de les Pardines. La superfície de la unitat d'actuació és de 3.733 m. Limita amb les unitats d'actuació Ajustants de Dalt 2, en SUC, Ajustants del Mig, Plana Baixa i Dragó Alt, en SUNC i Palanca Alta en SUBLE. SUBLE Nanta Alta Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la carretera dels Cortals i a la vora el riu de les Pardines. La superfície de la unitat d'actuació és de 3.733 m. Limita amb les unitats d'actuació Ajustants de Dalt 2, en SUC, Ajustants del Mig, Plana Baixa i Dragó Alt, en SUNC i Palanca Alta en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1Edh30bDUmU_fbXnQpfKxL1CxPqXS_x-S

@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora de la carretera de Vila-Beixalís, propera a vila. La superfície de la unitat d'actuació és de 26.882 m2. Limita amb les unitats d'actuació Lladrer de Baix i Riaca, en SUC, Camp de la Cirera del Mig, en SUNC i Espeluga 1, Peguera i Puigut, en SUBLE. Lladreride Dalt Cirera de Dalt SUBLI Beixalís del Mig ZR2 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora de la carretera de Vila-Beixalís, propera a vila. La superfície de la unitat d'actuació és de 26.882 m2. Limita amb les unitats d'actuació Lladrer de Baix i Riaca, en SUC, Camp de la Cirera del Mig, en SUNC i Espeluga 1, Peguera i Puigut, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1tYeRvjLBH0YNo4OfJdTIbiwjKMYc_X9D

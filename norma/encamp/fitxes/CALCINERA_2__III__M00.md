@@ -40,7 +40,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a l'obac d'Encamp, al centre i per sota de la Desviació d'Encamp. La superfície de la unitat d'actuació és de 1.630 m-. Limita amb les unitats d'actuació Calcinera 1, en SUNC i Calcinera 3, Prats de l'Obac 1 i Torrents de l'Obac 2, en SUBLE. nu L- - - - - EF —ia Es a Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a l'obac d'Encamp, al centre i per sota de la Desviació d'Encamp. La superfície de la unitat d'actuació és de 1.630 m-. Limita amb les unitats d'actuació Calcinera 1, en SUNC i Calcinera 3, Prats de l'Obac 1 i Torrents de l'Obac 2, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1Ti-0fl_WLrtHljecG6Vj0WvHlLOADWL6

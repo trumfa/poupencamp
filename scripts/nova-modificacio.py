@@ -17,13 +17,13 @@ No escriu res al full ni al repositori: tu revises l'informe i enganxes les file
     python scripts/nova-modificacio.py "<carpeta amb els PDF>" --mod M06 \\
         --bopa 123 --data "12 de març del 2027" --sortida sortida/M06
 
-Per defecte llegeix el full publicat (el de scripts/config.mjs). Amb --csv <carpeta> llegeix
+Per defecte llegeix les taules de norma/encamp/taules/ (abans, el full de càlcul). Amb --csv <carpeta> llegeix
 CSV exportats (els mateixos noms de pestanya), per treballar sense connexió o per provar-lo
 contra una còpia antiga del full.
 
 Cal poppler (pdftotext, pdftoppm) i, per als plànols,  pip install pillow numpy.
 """
-import argparse, csv, difflib, io, os, re, subprocess, sys, unicodedata, urllib.request
+import argparse, csv, difflib, io, json, os, re, subprocess, sys, unicodedata, urllib.request
 
 ARREL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 VOL_FITXES = {'III', 'IV', 'V', 'VI', 'VII'}
@@ -34,27 +34,27 @@ ap.add_argument('--mod', required=True, help='codi de la modificació: M06, M07�
 ap.add_argument('--bopa', required=True, help='número del BOPA')
 ap.add_argument('--data', required=True, help='data del BOPA en lletres: «12 de març del 2027»')
 ap.add_argument('--sortida', default=None, help='carpeta de sortida (per defecte sortida/<mod>)')
-ap.add_argument('--csv', default=None, help='llegeix el full de CSV locals en lloc del publicat')
+ap.add_argument('--csv', default=None, help='llegeix CSV locals en lloc de les taules de norma/encamp/taules/')
 ap.add_argument('--sense-planols', action='store_true', help='no retallis els plànols')
 a = ap.parse_args()
 a.mod = a.mod.upper()
 SORTIDA = a.sortida or os.path.join('sortida', a.mod)
 os.makedirs(SORTIDA, exist_ok=True)
 
-# ------------------------------------------------------------------ el full
+# ------------------------------------------------------------------ les taules (abans, el full de càlcul)
+def taula_encamp(t):
+    """una taula d'Encamp (norma/encamp/taules/<t>.json) com a llista de files amb totes les columnes, igual que el CSV
+    que abans es baixava del full de càlcul"""
+    j = json.load(open(os.path.join(ARREL, 'norma', 'encamp', 'taules', t + '.json'), encoding='utf-8'))
+    return [{c: f.get(c, '') for c in j['columnes']} for f in j['files']]
+
+
 def full():
     if a.csv:
-        llegeix = lambda t: open(os.path.join(a.csv, t + '.csv'), encoding='utf-8-sig').read()
+        llegeix = lambda t: list(csv.DictReader(io.StringIO(open(os.path.join(a.csv, t + '.csv'), encoding='utf-8-sig').read())))
     else:
-        cfg = open(os.path.join(ARREL, 'scripts', 'config.mjs'), encoding='utf-8').read()
-        fid = re.search(r"FULL = '([^']+)'", cfg)[1]
-        def llegeix(t):
-            u = f'https://docs.google.com/spreadsheets/d/{fid}/gviz/tq?tqx=out:csv&headers=1&sheet={t}'
-            return urllib.request.urlopen(u, timeout=60).read().decode('utf-8')
-    T = {}
-    for t in ['documents', 'fitxes', 'unitats', 'articles', 'apartats', 'claus_parametres']:
-        T[t] = list(csv.DictReader(io.StringIO(llegeix(t))))
-    return T
+        llegeix = taula_encamp
+    return {t: llegeix(t) for t in ['documents', 'fitxes', 'unitats', 'articles', 'apartats', 'claus_parametres']}
 
 T = full()
 vigent = lambda r: str(r.get('vigent', '')).strip().upper() != 'NO'
@@ -334,7 +334,7 @@ cap = [f'# {a.mod} — BOPA núm. {a.bopa}, {a.data}\n',
        (f'; sense processar: {", ".join(altres)}' if altres else '') + '.\n']
 cua = ['## Què has de fer ara\n',
        '1. Llegeix aquest informe i comprova cada canvi amb el PDF.',
-       '2. Al full: enganxa `documents.csv` i `fitxes_noves.csv` al final de les seves pestanyes; a les files '
+       '2. A les taules de norma/encamp/taules/: afegeix-hi les files de `documents.csv` i `fitxes_noves.csv`; a les files '
        'de `fitxes_antigues.csv`, posa-hi `vigent`, `substituida_per` i `vigent_fins_a`.',
        '3. A les fitxes noves, omple `pdf_drive_id` amb l\'identificador del PDF al Drive.',
        '4. Norma: als CSV, la columna `accio` diu què fer amb cada fila (afegir-la al final o substituir-ne '

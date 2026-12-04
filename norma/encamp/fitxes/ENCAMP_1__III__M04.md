@@ -44,7 +44,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al final de la Carretera de Vila-Beixalís, a la intersecció amb l'av. Copríncep Benlloch, al centre d'Encamp. La superfície de la unitat d'actuació és de 11.225 m2. Limita amb les unitats d'actuació Cal Notari 5, Casa Areny 1, Encamp 2, Pedral de Baix i Pedral de Dalt 2, en SUC i Casa Areny 1 i Casa Areny 2, en SUNC. — na Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al final de la Carretera de Vila-Beixalís, a la intersecció amb l'av. Copríncep Benlloch, al centre d'Encamp. La superfície de la unitat d'actuació és de 11.225 m2. Limita amb les unitats d'actuació Cal Notari 5, Casa Areny 1, Encamp 2, Pedral de Baix i Pedral de Dalt 2, en SUC i Casa Areny 1 i Casa Areny 2, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: volumètric (nucli tradicional)
 - **pdf_drive_id**: 1PuBVh-8oHl6mAyeEYYsQdIBBAIPKM3Gr

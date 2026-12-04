@@ -40,7 +40,7 @@ Gestió directa condicionada pel respecte de l'eixample del carrer, assumit dill
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora de la carretera de Vila, entre Vila i el cementiri de Sant Marc. La superfície de la unitat d'actuació és de 2.032 m2. Limita amb les unitats d'actuació Cal Notari 7 i Vila del Sol, en SUC i Torrent del Pont, en SUBLE. AviarZ 4 /3 80 100 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora de la carretera de Vila, entre Vila i el cementiri de Sant Marc. La superfície de la unitat d'actuació és de 2.032 m2. Limita amb les unitats d'actuació Cal Notari 7 i Vila del Sol, en SUC i Torrent del Pont, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1mMGvB-jJ3Mzd_LKWN0S8WgM-AnPmEIi4

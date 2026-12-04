@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'obac d'Encamp, entre la carretera dels Cortals i el carrer de la Plana. La superfície de la unitat d'actuació és de 9.269 m.. Limita amb les unitats d'actuació Ajustants de Dalt 1, Ajustants de Dalt 2, Dragó Alt 1, Rita Alta, Rita Mitja, Terres dels Ajustants i Dragó Baix 1, en SUC, Ajustants del Mig, Dragó Alt 2, Dragó Baix 2, 3 i Rita Baixa, en SUNC. Rita Baixa ZR2 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'obac d'Encamp, entre la carretera dels Cortals i el carrer de la Plana. La superfície de la unitat d'actuació és de 9.269 m.. Limita amb les unitats d'actuació Ajustants de Dalt 1, Ajustants de Dalt 2, Dragó Alt 1, Rita Alta, Rita Mitja, Terres dels Ajustants i Dragó Baix 1, en SUC, Ajustants del Mig, Dragó Alt 2, Dragó Baix 2, 3 i Rita Baixa, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1RFpxSSg6cRlqfGPccO3-pqsPvhGbDL57

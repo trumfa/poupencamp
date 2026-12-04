@@ -36,7 +36,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al carrer de la Plana. La superfície de la unitat d'actuació és de 2.143 m2. Limita amb les unitats d'actuació Dragó Baix 1, en SUC i Plana Baixa i Rita Baixa, en SUNC. ya eds a Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al carrer de la Plana. La superfície de la unitat d'actuació és de 2.143 m2. Limita amb les unitats d'actuació Dragó Baix 1, en SUC i Plana Baixa i Rita Baixa, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1aLGIkzOBPOGmz2R_2O0lQrpy8RxI6I0x

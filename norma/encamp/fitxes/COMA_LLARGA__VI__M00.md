@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora del carrer Mirador d'Encamp i del carrer de la Vena, propera al Tremat. La superfície de la unitat d'actuació és de 13.773 m2. Limita amb les unitats d'actuació Coma i Mirador de Dalt, en SUC, Calcinera 1, Clos 1, Clos 3 i Mirador de Baix, en SUNC i Calcinera 3, en SUBLE. i uU o m alcinera 3 é : — Terres de l'Obac — oo ZB4 —s—-sssssssssssssss Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora del carrer Mirador d'Encamp i del carrer de la Vena, propera al Tremat. La superfície de la unitat d'actuació és de 13.773 m2. Limita amb les unitats d'actuació Coma i Mirador de Dalt, en SUC, Calcinera 1, Clos 1, Clos 3 i Mirador de Baix, en SUNC i Calcinera 3, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1mf2igxJDu70McVQAFrDZZYhVyb1LcCyg

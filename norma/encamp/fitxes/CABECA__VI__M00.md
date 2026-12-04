@@ -19,7 +19,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 ## ordenacio
 
-L'edificabilitat màxima privada de la unitat d'actuació és de 526.229,33 m7. Els paràmetres d'ordenació de l'edificació són els establerts al Pla Parcial aprovat. Tots aquells paràmetres que no estiguin regulats al Pla Parcial es regulen mitjançant els paràmetres d'ordenació de la Subzona 4 (Clau 4) i la Subzona 6A (Clau 6A) de les Normes Urbanístiques del Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp Revisió Any 2019.
+L'edificabilitat màxima privada de la unitat d'actuació és de 526.229,33 m2. Els paràmetres d'ordenació de l'edificació són els establerts al Pla Parcial aprovat. Tots aquells paràmetres que no estiguin regulats al Pla Parcial es regulen mitjançant els paràmetres d'ordenació de la Subzona 4 (Clau 4) i la Subzona 6A (Clau 6A) de les Normes Urbanístiques del Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp Revisió Any 2019.
 
 
 ## Règim d'usos

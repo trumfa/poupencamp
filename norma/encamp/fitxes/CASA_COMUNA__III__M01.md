@@ -38,7 +38,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al centre d'Encamp. La superfície de la unitat d'actuació és de 4.769 m.. Limita amb les unitats d'actuació Cavallers de Baix i Mosquera, en SUC i Arínsols, en SUNC. 80 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al centre d'Encamp. La superfície de la unitat d'actuació és de 4.769 m.. Limita amb les unitats d'actuació Cavallers de Baix i Mosquera, en SUC i Arínsols, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona + sistema
 - **pdf_drive_id**: 1IV_tsZEqYF0s2KqBTSoR5pVGQKlTusiV

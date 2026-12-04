@@ -35,7 +35,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'obac d'Encamp, a la vora de la carretera dels Cortals i del riu de les Pardines. La superfície de la unitat d'actuació és de 9.119 m2. Limita amb les unitats d'actuació Noguer Baix, en SUC i Mollar Mig, Nanta Alta 1, Nanta Alta 2 i Planamondou 1, en SUBLE. SUBLE Noguer Alí ZR2 Nanta Alta Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'obac d'Encamp, a la vora de la carretera dels Cortals i del riu de les Pardines. La superfície de la unitat d'actuació és de 9.119 m2. Limita amb les unitats d'actuació Noguer Baix, en SUC i Mollar Mig, Nanta Alta 1, Nanta Alta 2 i Planamondou 1, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: a determinar pel tècnic
 - **pdf_drive_id**: 1sRcjmfWai5tcjz77qU0YlHfWClSDkyA0

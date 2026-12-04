@@ -36,7 +36,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al solà d'Encamp, al centre de la parròquia i a la vora del riu Valira d'Orient. La superfície de la unitat d'actuació és de 3.100 m2. Limita amb les unitats d'actuació Canemar i Rossell, en SUC. SS 10 40 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al solà d'Encamp, al centre de la parròquia i a la vora del riu Valira d'Orient. La superfície de la unitat d'actuació és de 3.100 m2. Limita amb les unitats d'actuació Canemar i Rossell, en SUC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona + sistema
 - **pdf_drive_id**: 1Hp6zRtoUQ-JW8N0lNhE1yziAJlC9pqOM

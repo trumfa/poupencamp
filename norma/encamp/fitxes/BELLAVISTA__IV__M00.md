@@ -40,7 +40,7 @@ Gestió directa condicionada pel respecte de l'eixample del carrer Bellavista i 
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora del riu Aixec i del carrer Bellavista. La superfície de la unitat d'actuació és de 10.696 m2. Limita amb les unitats d'actuació Funicamp en SUC, Pastoressos Baixos i Pastoressos Mitjos, en SUCc i Arínsols, en SUNC. UV Oratori de Baix Z ZB4 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora del riu Aixec i del carrer Bellavista. La superfície de la unitat d'actuació és de 10.696 m2. Limita amb les unitats d'actuació Funicamp en SUC, Pastoressos Baixos i Pastoressos Mitjos, en SUCc i Arínsols, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1Tv_UXJ_YMaDwdR5fx32gOzvkfrB215SU

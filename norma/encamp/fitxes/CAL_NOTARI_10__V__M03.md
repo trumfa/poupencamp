@@ -41,7 +41,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a la vora de l'avinguda François Miterrand, per sota del carrer dels Avellaners. La superfície de la unitat d'actuació és de 5.680 m.. Limita amb les unitats d'actuació Copríncep Francès, Pialassos de Baix 1, Pialassos del Mig, Traveneres i Tirader, en SUC i Obac Alti Obac Baix, en SUNC. Traveneres 40 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a la vora de l'avinguda François Miterrand, per sota del carrer dels Avellaners. La superfície de la unitat d'actuació és de 5.680 m.. Limita amb les unitats d'actuació Copríncep Francès, Pialassos de Baix 1, Pialassos del Mig, Traveneres i Tirader, en SUC i Obac Alti Obac Baix, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: sostre assignat a la fitxa
 - **edificabilitat_max_m2**: 10.200

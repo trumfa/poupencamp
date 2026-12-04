@@ -35,12 +35,12 @@ Usos: per a aquesta unitat d'actuació es permeten els usos establerts a la subz
 
 ## gestio
 
-Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel lació dels contractes de cens emfitèutic.
+Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel·lació dels contractes de cens emfitèutic.
 
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa entre la carretera general i l'avinguda del Consell General, a la perifèria de tot el sòl urbà. La superfície de la unitat d'actuació és de 6.852 m2. Limita amb les unitats d'actuació Pas de la Casa 1 i Sant Pere 4, en SUC i Sant Pere 1, en SUNC. 2 RA RRI 3m xo SUNC DERR I ARS ds ZP4 Veure plànols de classificació i ordenació.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa entre la carretera general i l'avinguda del Consell General, a la perifèria de tot el sòl urbà. La superfície de la unitat d'actuació és de 6.852 m2. Limita amb les unitats d'actuació Pas de la Casa 1 i Sant Pere 4, en SUC i Sant Pere 1, en SUNC. Veure plànols de classificació i ordenació.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1dYb2bCLfg2_ScyYZj7VX53ZwJ5i6id4c

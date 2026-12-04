@@ -34,7 +34,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a l'obac d'Encamp, a la vora de la carretera dels Cortals, és l'antiga església de Sant Jaume dels Cortals. La superfície de la unitat d'actuació és de 124 m7. Limita amb les unitats d'actuació Casa 2, en SUBLE. RS —— RR I, Es Té RE II: Ri P RR: a REIS —— RR Res RR AA RR RS RAL S RE SS) e—Ò RNR P III CCSS SAGA SI CSESA o IS SILS ROS ERROR SS SS SS X) Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a l'obac d'Encamp, a la vora de la carretera dels Cortals, és l'antiga església de Sant Jaume dels Cortals. La superfície de la unitat d'actuació és de 124 m2. Limita amb les unitats d'actuació Casa 2, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1diF0AN99TMeXLyi2j3OFe0mXbLWZAPk8

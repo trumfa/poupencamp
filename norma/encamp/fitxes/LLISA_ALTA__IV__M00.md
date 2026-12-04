@@ -40,7 +40,7 @@ Gestió directa condicionada pel respecte de l'eixample del carrer mirador d'Enc
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora de la desviació d'Encamp, a la part alta del Mirador d'Encamp. La superfície de la unitat d'actuació és de 6.506 m-. Limita amb les unitats d'actuació Cavallers de Dalt, Traveneres, Mirador de Dalt i Pialassos de Baix 1, en SUC i Plianamondou 1, en SUBLE. SUNÇ es / lirador de B, SUBLI Terres de l'Obac ZB4 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat condicionat (SUCc). Es situa a la vora de la desviació d'Encamp, a la part alta del Mirador d'Encamp. La superfície de la unitat d'actuació és de 6.506 m-. Limita amb les unitats d'actuació Cavallers de Dalt, Traveneres, Mirador de Dalt i Pialassos de Baix 1, en SUC i Plianamondou 1, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 10lerzpPEP-nv73Kst7XnQxB4um1Ndpqz

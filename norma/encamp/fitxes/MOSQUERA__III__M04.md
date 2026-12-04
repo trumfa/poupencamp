@@ -44,7 +44,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora de l'avinguda Joan Martí i de l'avinguda François Miitterrand. La superfície de la unitat d'actuació és de 13.908 m2. Limita amb les unitats d'actuació Cal Notari 1, Cal Notari 2, Cal Notari 3, Casa Comuna, Cavallers de Baix,, Genil Mitjorn i TTemat, en SUC i Arínsols, en SUNC. i Q20 50 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora de l'avinguda Joan Martí i de l'avinguda François Miitterrand. La superfície de la unitat d'actuació és de 13.908 m2. Limita amb les unitats d'actuació Cal Notari 1, Cal Notari 2, Cal Notari 3, Casa Comuna, Cavallers de Baix,, Genil Mitjorn i TTemat, en SUC i Arínsols, en SUNC. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: volumètric (nucli tradicional)
 - **pdf_drive_id**: 1bgeBy-6pMElBfQzARI86VnXaLbKJKtZx

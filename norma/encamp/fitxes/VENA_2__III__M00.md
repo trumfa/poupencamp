@@ -40,7 +40,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a l'obac d'Encamp, a la vora del carrer de la Vena. La superfície de la unitat d'actuació és de 4.337 m2. Limita amb les unitats d'actuació Riu Blanc Alt i Tribala 1, en SUC i Costelles Baixes i Vena, en SUCc. Vol a El ÇO Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a l'obac d'Encamp, a la vora del carrer de la Vena. La superfície de la unitat d'actuació és de 4.337 m2. Limita amb les unitats d'actuació Riu Blanc Alt i Tribala 1, en SUC i Costelles Baixes i Vena, en SUCc. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1UvPEGP_THlqPRkpmJBJzRJTSisLpezh3

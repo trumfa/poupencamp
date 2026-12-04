@@ -40,7 +40,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora del Tremat. La superfície de la unitat d'actuació és de 2.568 m. Limita amb les unitats d'actuació Clos 3 i temat, en SUC, Mirador de Baix, en SUNC i Coma Llarga, en SUBLE. SUNC dx irador de B4í: ZA4 ador d'Encamp / Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora del Tremat. La superfície de la unitat d'actuació és de 2.568 m. Limita amb les unitats d'actuació Clos 3 i temat, en SUC, Mirador de Baix, en SUNC i Coma Llarga, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1VB5Zdzm1p_tE_txk08iaZbuDq2qNDKrb

@@ -35,12 +35,12 @@ Usos: per a aquesta unitat d'actuació es permeten els usos establerts a la subz
 
 ## gestio
 
-Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel lació dels contractes de cens emfitèutic.
+Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel·lació dels contractes de cens emfitèutic.
 
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al llarg del carrer de la Solana. La superfície de la unitat d'actuació és de 1.480 m2. Limita amb la unitat d'actuació Pas de la Casa 1, en SUC. BE El Ra NE NA VE RE SNUBL Re Da Mel, Era NN - RR Pas df SUC) 1 LI soc NR —— EO BS /SUG maia ll l'(sàntgosèp N, P POR ACC PA DO PC SOC IC ICS OOS CSC SCIC SC DASSAS CIA SA É PTI i E I I Yo 8 1 Esc, o -—- Re coc lles RI idd ip L H I a 2 RS - sl Die EI ESA ler 1 l. brdels Vaquer Q — VV P3,/ All ul Ri RR . AR ICT IEC, i RE Les —El RR) ES NUSCESI NUBELER nt dl GOS MO SA RR VR IBI J I Vaquers/de Be AS MU MM SA RR BS / J ISUC I S/N AM a DE Cf JE NM ego RR RE RI F / come a i i , LS A ei lec RH 3 a L I le VERS Dec a ale RI aj Ni DM V I I cd PER Leeeeió Le) RI RP, PTA 6 sé PER CR (BV / I ea Ni ES OA RRI ES Ce al i DAR ió Eeiiel ES /h . aquersi DD US RR Dl RR) 1 Lee 7 ox Dg dd ds RI Ra (i aiss ae se me OR LL LL LL DR 3 fe NS 4 ORAL LL LL LLA RR) Rial Ed 7/ PREA al da de AR SS l'ideal La LT RR NS ZP LL RA Veure plànols de classificació i ordenació.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al llarg del carrer de la Solana. La superfície de la unitat d'actuació és de 1.480 m2. Limita amb la unitat d'actuació Pas de la Casa 1, en SUC. BE El Ra NE NA VE RE SNUBL Re Da Mel, Era NN - RR Pas df SUC) 1 LI soc NR —— EO BS /SUG maia ll l'(sàntgosèp N, P POR ACC PA DO PC SOC IC ICS OOS CSC SCIC SC DASSAS CIA SA É PTI i E I I Yo 8 1 Esc, o -—- Re coc lles RI idd ip L H I a 2 RS - sl Die EI ESA ler 1 l. brdels Vaquer Q — VV P3,/ All ul Ri RR . AR ICT IEC, i RE Les —El RR) ES NUSCESI NUBELER nt dl GOS MO SA RR VR IBI J I Vaquers/de Be AS MU MM SA RR BS / J ISUC I S/N AM a DE Cf JE NM ego RR RE RI F / come a i i , LS A ei lec RH 3 a L I le VERS Dec a ale RI aj Ni DM V I I cd PER Leeeeió Le) RI RP, PTA 6 sé PER CR (BV / I ea Ni ES OA RRI ES Ce al i DAR ió Eeiiel ES /h . Veure plànols de classificació i ordenació.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1xjmR4XKYBPmYtwCBal4uYHDtEPmMXr7j

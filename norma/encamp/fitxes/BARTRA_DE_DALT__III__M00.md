@@ -40,7 +40,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora de la carretera General. La superfície de la unitat d'actuació és de 6.136 m:. Limita amb la unitat d'actuació Pui d'Encamp 1, en SUBLE. RT IL s JET VV a 5/0 P ca es SNUBLE CS ia D'OREN. Le es es a dONON i 3 Os NN a ui h VA MN So Ha DS Bartra de Da VV — esetel Re 2/4 DO Es Derccon Dr ces dà o OO Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora de la carretera General. La superfície de la unitat d'actuació és de 6.136 m:. Limita amb la unitat d'actuació Pui d'Encamp 1, en SUBLE. RT IL s JET VV a 5/0 P ca es SNUBLE CS ia D'OREN. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1JfGt9FkfVOTjROpkFaJtzKtALnePZKTW

@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a l'obac d'Encamp, a la vora de la Desviació i de Ràdio Andorra. La superfície de la unitat d'actuació és de 34.717 m2. Limita amb les unitats d'actuació Costelles Altes 1, en SUC, Costelles Baixes, en SUCc, Prada de Moles Baixa, en SUNC, Prats de l'Obac 1, Pui d'Encamp 1 i Torrents de l'Obac 4, en SUBLE. ZB2-ZB6A Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a l'obac d'Encamp, a la vora de la Desviació i de Ràdio Andorra. La superfície de la unitat d'actuació és de 34.717 m2. Limita amb les unitats d'actuació Costelles Altes 1, en SUC, Costelles Baixes, en SUCc, Prada de Moles Baixa, en SUNC, Prats de l'Obac 1, Pui d'Encamp 1 i Torrents de l'Obac 4, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1l0PM-hHy4gQnHwZ58vSVwoRhvfUdMcAU

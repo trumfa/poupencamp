@@ -38,3 +38,18 @@ Ho fa `scripts/encamp/afegeix_pp_convenis_preus.py`.
   - «Pasturessos Alts» no correspon a cap unitat del POUPE vigent.
 - **`web/convenis.json`:** 5 convenis nous (CV10 a CV14, 2023-2026), sense noms de les parts privades.
   - El CV10 (eixamplament d'un vial) no diu a quina unitat afecta i no surt a cap fitxa.
+
+## 2026-12-04 · Neteja de l'OCR, estructura i figures
+
+- **Neteja de l'OCR** (`scripts/encamp/neteja_ocr.py`): 348 camps de fitxes i proteccions, sense tocar la redacció.
+  - Fitxes: «m7» → «m2», «parcel lació» → «parcel·lació», «Col.legis» → «Col·legis».
+  - Fitxes: les etiquetes i l'escala del plànol colades a la descripció, abans de «Veure plànols…».
+  - Proteccions: el text de l'índex del volum IX colat a l'adreça.
+  - Títols dels articles 20 i 84. El de l'article 73 («Subzona 7(Clau 7)») és així a l'original i no es toca.
+- **Estructura dels articles** (`scripts/encamp/estructura.py`, del volum II de la M04):
+  - títol, capítol, secció i pàgina de cada article;
+  - l'enllaç de cada article apunta al PDF del decret que el publica (M04, M05 o M06), amb la pàgina;
+  - **annex 03 (carta de colors)** afegit, amb els 45 colors (codi NCS o RAL).
+- **Figures** (`scripts/encamp/figures.py`, 25): annex 01, annex 03 i les làmines de l'annex 04 (les illes E i F, de la M05).
+- **Scripts:** `nova-modificacio.py`, `compara-planol-pdf.py` i `recintes-de-pdf.py` llegeixen les taules i ja no el full de càlcul.
+- **`valida.py`:** avisa dels patrons d'OCR típics («m7», «parcel l…», «parcel.l…», text d'índex colat, traços de plànol).

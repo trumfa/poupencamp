@@ -42,7 +42,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al centre d'Encamp. La superfície de la unitat d'actuació és de 8.112 m-. Limita amb les unitats d'actuació Pialassos de Baix 1 i Pialassos de Baix 2, en SUC, Llisa Alta, Pastoressos Baixos i Pastoressos Mitjos, en SUCc, Arínsols i Cavallers del Mig, en SUNC i Planamondoul, en SUBLE. ador del Mig ZA4 7) A A Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al centre d'Encamp. La superfície de la unitat d'actuació és de 8.112 m-. Limita amb les unitats d'actuació Pialassos de Baix 1 i Pialassos de Baix 2, en SUC, Llisa Alta, Pastoressos Baixos i Pastoressos Mitjos, en SUCc, Arínsols i Cavallers del Mig, en SUNC i Planamondoul, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1mutjQAsZp0G7HHJqyF0MMNvLE-hhFPFF

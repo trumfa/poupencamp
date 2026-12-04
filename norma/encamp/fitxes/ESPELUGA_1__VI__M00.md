@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora de la carretera de Vila-Beixalís, sobre el Roc de la Vinya. La superfície de la unitat d'actuació és de 85.177 m2. Limita amb les unitats d'actuació Peguera, Puigut i Serradal, en SUBLE. ra i I Ii lL, A dE Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora de la carretera de Vila-Beixalís, sobre el Roc de la Vinya. La superfície de la unitat d'actuació és de 85.177 m2. Limita amb les unitats d'actuació Peguera, Puigut i Serradal, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 184nqy4tQbSJHgGIMSZA5SdacRjTuJA6E

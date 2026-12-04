@@ -35,12 +35,12 @@ Usos: per a aquesta unitat d'actuació es permeten els usos establerts a la subz
 
 ## gestio
 
-Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel lació dels contractes de cens emfitèutic.
+Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel·lació dels contractes de cens emfitèutic.
 
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa entre al carretera general i el carrer Sant Jordi, a la perifèria de tot el sòl urbà. La superfície de la unitat d'actuació és de 570 m.. Limita amb les unitats d'actuació Pas de la Casa 1 i Pas de la Casa 2, en SUC. Ra El MR RE Re PEN Le i C) ll EE) TT RE Q s ere EX RJ ES RI Na I LS DA LE: LL LA LE LA 3 EE :: RR RA RAÓ RN E EE) EU RR (A A dj TL EE a Es Ra el doma, RA ll I Le TR A eren cie cs A JUGI —It I Miami ee RR DR CRC RIGOR Sell Tl A ee els aa ESE RI AE RR RR RO OD i ) ep dl Generar RS II a Val NN CM a a DR qe des Nom qe rr È Ec eciió El (RA Ú leer anal le E EO BUQ i ES RSC DC A DOGC GAS CA SARA OSSOS CIOSOS CIÓ) (P) ser dgemeeebeesess ss EE . h NE eres ora orcó olis Í eda Casa/z RE Erra terna el N i RR NN NN —SUCN SS A AL RE n Gea iaia esa ee l ——— i Vil al dl Veure plànols de classificació i ordenació.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa entre al carretera general i el carrer Sant Jordi, a la perifèria de tot el sòl urbà. La superfície de la unitat d'actuació és de 570 m.. Limita amb les unitats d'actuació Pas de la Casa 1 i Pas de la Casa 2, en SUC. Ra El MR RE Re PEN Le i C) ll EE) TT RE Q s ere EX RJ ES RI Na I LS DA LE: LL LA LE LA 3 EE :: RR RA RAÓ RN E EE) EU RR (A A dj TL EE a Es Ra el doma, RA ll I Le TR A eren cie cs A JUGI —It I Miami ee RR DR CRC RIGOR Sell Tl A ee els aa ESE RI AE RR RR RO OD i ) ep dl Generar RS II a Val NN CM a a DR qe des Nom qe rr È Ec eciió El (RA Ú leer anal le E EO BUQ i ES RSC DC A DOGC GAS CA SARA OSSOS CIOSOS CIÓ) (P) ser dgemeeebeesess ss EE . Veure plànols de classificació i ordenació.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1UZbXbVDQeOAnZT3epc_AsXJo_aQimetB

@@ -40,7 +40,7 @@ Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prè
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora dels rius Aixec i Valira d'Orient. La superfície de la unitat d'actuació és de 14.779 m2. Limita amb amb les unitats d'actuació Ciutat Pubilla i Prat del Pont i Prat de la Mola, en SUC, Aixec i Arínsols, en SUNC i Arenal, en SUBLE. Oratori de Baix ZB4 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa a la vora dels rius Aixec i Valira d'Orient. La superfície de la unitat d'actuació és de 14.779 m2. Limita amb amb les unitats d'actuació Ciutat Pubilla i Prat del Pont i Prat de la Mola, en SUC, Aixec i Arínsols, en SUNC i Arenal, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1GLe13dOY3hzmT_rhsLKOfmaCrbwD9Mu-

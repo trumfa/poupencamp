@@ -241,13 +241,16 @@ No es mantenen fulls resum a mà.
 
 ## 7. Vocabulari comú de paràmetres (per comparar parròquies)
 
-Noms que s'han de fer servir a `p` (claus.json), en aquest ordre si hi són:
+Noms que s'han de fer servir a `p` (claus.json), en aquest ordre si hi són. Són els de la pestanya `parametres` d'Encamp
+(`norma/encamp/web/parametres.json`), que és la que fa servir la web per agrupar-los en blocs; les altres parròquies s'hi
+alineen (per exemple, `VOCAB` a `scripts/escaldes/claus.py`). Abans aquesta llista deia uns altres noms («Índex
+d'edificabilitat», «Separacions a vial»…) que cap parròquia no feia servir.
 
-Usos · Sistema d'ordenació · Tipologia · Parcel·la mínima · Front mínim de parcel·la · Ocupació màxima de la
-parcel·la · Índex d'edificabilitat · Índex d'aprofitament · Densitat d'habitatges · Alçada màxima · Alçades
-reguladores (nombre de plantes) · Planta soterrani · Separacions a vial · Separacions a veïns · Profunditat
-edificable · Volum · Cobertes · Composició i acabats de façanes · Aparcament · Espais lliures · Condicions
-especials
+Usos · Parcel·la mínima · Front mínim de parcel·la · Coeficient màxim d'edificabilitat · Densitat màxima habitatges ·
+Ocupació màxima de la parcel·la · Alçades reguladores · Aplicació de les alçades reguladores · Separació a vial ·
+Separacions a veïns · Dimensió màxima en planta · Planta soterrani · Planta sota coberta · Modificació del terreny ·
+Acabats de la parcel·la lliure d’edificació · Edificacions auxiliars · Composició i acabats de façanes · Cobertes ·
+Cossos volats sobre la via pública
 
 Si una parròquia regula alguna cosa que no hi és, s'hi afegeix aquí el nom nou abans de fer-lo servir.
 

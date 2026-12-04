@@ -34,7 +34,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'obac d'Encamp, vora la carretera general, a la sortida d'Encamp. La superfície de la unitat d'actuació és de 26.796 m2. Limita amb les unitats d'actuació Urbanització del Salitar, en SUCc i Moixa, Oratori de Baix, Oratori de Dalt i Posa, en SUBLE. SE — es ES re Em sà iii Sa di sl querE RE —ébs —sssssssssssssss Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbà no consolidat (SUNC). Es situa a l'obac d'Encamp, vora la carretera general, a la sortida d'Encamp. La superfície de la unitat d'actuació és de 26.796 m2. Limita amb les unitats d'actuació Urbanització del Salitar, en SUCc i Moixa, Oratori de Baix, Oratori de Dalt i Posa, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: sostre assignat a la fitxa
 - **edificabilitat_max_m2**: 60.802

@@ -31,7 +31,7 @@ Gestió directa amb tramitació de permís d'edificació. Cal confirmar, prèvia
 
 ## Descripció
 
-Àrea diferenciada comunal d'ús privat en Sòl No Urbanitzable (SNUBLE) per ser terreny comunal. Es situa al Port d'Envalira. La superfície de l'àrea diferenciada comunal d'ús privat és de 56.084 m7. Limita en general amb SNUBLE. Veure plànols de classificació i ordenació.
+Àrea diferenciada comunal d'ús privat en Sòl No Urbanitzable (SNUBLE) per ser terreny comunal. Es situa al Port d'Envalira. La superfície de l'àrea diferenciada comunal d'ús privat és de 56.084 m2. Limita en general amb SNUBLE. Veure plànols de classificació i ordenació.
 
 - **cobertura**: només sistema: sense aprofitament privat
 - **pdf_drive_id**: 1pcpLAvtfy5iyoS0SJRHiry3PEfGsng0T

@@ -40,7 +40,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora de les Bons. La superfície de la unitat d'actuació és de 30.687 m2. Limita amb les unitats d'actuació Pla de Baix, en SUCc, Roc de la Forca, en SUNC i Comes, en SUBLE. 200 Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa a la vora de les Bons. La superfície de la unitat d'actuació és de 30.687 m2. Limita amb les unitats d'actuació Pla de Baix, en SUCc, Roc de la Forca, en SUNC i Comes, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: coeficient de zona
 - **pdf_drive_id**: 1w4f2NtluW_6LKG8VH_AplIkGsP7Q1FP6

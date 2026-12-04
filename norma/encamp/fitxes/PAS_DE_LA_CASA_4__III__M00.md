@@ -35,12 +35,12 @@ Usos: per a aquesta unitat d'actuació es permeten els usos establerts a la subz
 
 ## gestio
 
-Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel lació dels contractes de cens emfitèutic.
+Gestió directa, tenint en compte els convenis urbanístics. Cal confirmar, prèviament, els graus d'afectació dels terrenys que es deriven dels riscos naturals, de la protecció del patrimoni cultural i natural, i dels sistemes urbanístics. S'han de tenir en compte les restriccions del cens emfitèutic i la parcel·lació dels contractes de cens emfitèutic.
 
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al llarg de l'avinguda Consell d'Europa. La superfície de la unitat d'actuació és de 4.883 m7. Limita amb les unitats d'actuació Pas de la Casa 1 i Sant Pere 6, en SUC i Sant Pere 1, en SUNC. r S ) ZP4- I Sant Su NO - b Veure plànols de classificació i ordenació.
+Unitat d'actuació amb classificació de sòl urbà consolidat (SUC). Es situa al llarg de l'avinguda Consell d'Europa. La superfície de la unitat d'actuació és de 4.883 m2. Limita amb les unitats d'actuació Pas de la Casa 1 i Sant Pere 6, en SUC i Sant Pere 1, en SUNC. Veure plànols de classificació i ordenació.
 
 - **cobertura**: coeficient de zona + sistema
 - **pdf_drive_id**: 1CcUHSCdy_TUJpdSEeHC37a1cPGcTcB4I

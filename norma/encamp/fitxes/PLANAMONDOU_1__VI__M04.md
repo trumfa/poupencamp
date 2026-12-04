@@ -44,7 +44,7 @@ Gestió per pla parcial. Per al desenvolupament de la unitat d'actuació s'han d
 
 ## Descripció
 
-Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa Part a la vora del Tremat: part entre la Ctra. General i la Ctra. dels Cortals: part a la vora del riu dels Cortals. La superfície de la unitat d'actuació és de 38.574 m". Limita amb les unitats d'actuació Cavallers de Dalt, Copríncep Francés i Palanca Baixa, en SUC, Llisa Alta, en SUCc, Cavallers del Mig i Mirador del Mig 2, en SUNC i Boixader, Planamondou 2 i Prat de la costa, en SUBLE. SUBLI Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
+Unitat d'actuació amb classificació de sòl urbànitzable (SUBLE). Es situa Part a la vora del Tremat: part entre la Ctra. General i la Ctra. dels Cortals: part a la vora del riu dels Cortals. La superfície de la unitat d'actuació és de 38.574 m". Limita amb les unitats d'actuació Cavallers de Dalt, Copríncep Francés i Palanca Baixa, en SUC, Llisa Alta, en SUCc, Cavallers del Mig i Mirador del Mig 2, en SUNC i Boixader, Planamondou 2 i Prat de la costa, en SUBLE. Veure plànols de classificació i ordenació. S'exclou de la unitat d'actuació la possible existència de terreny comunal no patrimonial, altre que el destinat a sistemes d'infraestructures, serveis i equipaments i espais lliures, que queda classificat, per defecte, com a sòl no urbanitzable sense designació específica.
 
 - **cobertura**: sostre assignat a la fitxa
 - **edificabilitat_max_m2**: 8.272
