@@ -76,11 +76,10 @@ SUBST = [
     ('O.12', 'M07', '2022-06-08', 'm7a2.pdf', 'VII modificació, annex 2: plànol resum.', 'revisat'),
     ('O.10', 'M07', '2022-06-08', 'm7a3.pdf', "VII modificació, annex 3: l'avinguda del Pessebre 1 i 1b passen a fora d'ordenació.", 'revisat'),
 ]
-PENDENTS = {
-    'O4.c': ["II modificació (acord del 4-2-2019): l'Hotel Panorama (carrer de l'Obac 64) i el seu terreny passen a la clau 5a. "
-             "La II no publica plànol. Al full O4.c (2018 i III) la parcel·la del costat del PA-06, a la carretera de l'Obac, ja "
-             "és 5a: sembla recollit, però la ubicació s'ha deduït de la cartografia i convé confirmar-ho."],
+NOTES = {
+    'O4.c': ["II modificació (acord del 4-2-2019): l'Hotel Panorama (carrer de l'Obac 64) i el seu terreny passen a la clau 5a. La II no publica plànol. Al full O4.c (2018 i III) la parcel·la de l'hotel, al costat del PA-06 a la carretera de l'Obac, ja és 5a: recollit (ubicació confirmada per l'usuari)."],
 }
+PENDENTS = {}
 for f in ('O.2', 'O.3', 'O3.2', 'O3.3', 'O.4', 'O.9'):
     PENDENTS.setdefault(f, []).append("La III modificació canvia límits d'unitats als fulls O4.a i O4.c però no torna a publicar "
                                       "aquest full: on no coincideixin, val el full O4 modificat.")
@@ -178,6 +177,8 @@ for full, titol, escala, pdf, pag, web in FULLS:
         e['imatge'] = f'static/escaldes/planols/{full}.webp'
     if full in PENDENTS:
         e['pendent'] = PENDENTS[full]
+    if full in NOTES:
+        e['notes'] = NOTES[full]
     if full in TRAMIT:
         e['en_tramit'] = TRAMIT[full]
     out.append(e)
@@ -196,7 +197,7 @@ md = ['# Plànols d\'ordenació del POUPEE (Escaldes-Engordany)\n',
       '| Full | Títol | Escala | Versió vigent | Canvis | Pendent / en tràmit |', '|---|---|---|---|---|---|']
 for e in out:
     canvis = '; '.join(f'{h["per"]} ({h["data"]}): {h["nota"]}' for h in e['historial'])
-    pend = ' '.join(e.get('pendent', []) + e.get('en_tramit', []))
+    pend = ' '.join(e.get('notes', []) + e.get('pendent', []) + e.get('en_tramit', []))
     nom = f'[{e["full"]}](../../{e["imatge"]})' if e.get('imatge') else e['full']
     md.append(f'| {nom} | {e["titol"]} | {e["escala"]} | {e["vigent"]} | {canvis} | {pend} |')
 open('norma/escaldes/planols.md', 'w', encoding='utf-8').write('\n'.join(md) + '\n')
