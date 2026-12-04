@@ -1,0 +1,323 @@
+[
+ {
+  "pagina": 143,
+  "fitxer": "croquis-1.webp",
+  "article": 18,
+  "croquis": "1",
+  "titol": "Croquis 1",
+  "articles": [
+   18
+  ]
+ },
+ {
+  "pagina": 143,
+  "fitxer": "croquis-2.webp",
+  "article": 18,
+  "croquis": "2",
+  "titol": "Croquis 2",
+  "articles": [
+   18,
+   19,
+   25
+  ]
+ },
+ {
+  "pagina": 144,
+  "fitxer": "croquis-3.webp",
+  "article": 18,
+  "croquis": "3",
+  "titol": "Croquis 3",
+  "articles": [
+   18,
+   19,
+   25
+  ]
+ },
+ {
+  "pagina": 144,
+  "fitxer": "croquis-4.webp",
+  "article": 18,
+  "croquis": "4",
+  "titol": "Croquis 4",
+  "articles": [
+   18
+  ]
+ },
+ {
+  "pagina": 145,
+  "fitxer": "croquis-5.webp",
+  "article": 18,
+  "croquis": "5",
+  "titol": "Croquis 5",
+  "articles": [
+   18
+  ]
+ },
+ {
+  "pagina": 145,
+  "fitxer": "croquis-5b.webp",
+  "article": 18,
+  "croquis": "5b",
+  "titol": "Croquis 5b",
+  "articles": [
+   18
+  ]
+ },
+ {
+  "pagina": 146,
+  "fitxer": "croquis-6.webp",
+  "article": 18,
+  "croquis": "6",
+  "titol": "Croquis 6",
+  "articles": [
+   18
+  ]
+ },
+ {
+  "pagina": 146,
+  "fitxer": "croquis-7.webp",
+  "article": 18,
+  "croquis": "7",
+  "titol": "Croquis 7",
+  "articles": [
+   18
+  ]
+ },
+ {
+  "pagina": 147,
+  "fitxer": "croquis-8.webp",
+  "article": 18,
+  "croquis": "8",
+  "titol": "Croquis 8",
+  "articles": [
+   18
+  ]
+ },
+ {
+  "pagina": 147,
+  "fitxer": "croquis-9.webp",
+  "article": 18,
+  "croquis": "9",
+  "titol": "Croquis 9",
+  "articles": [
+   18
+  ]
+ },
+ {
+  "pagina": 148,
+  "fitxer": "croquis-10.webp",
+  "article": 18,
+  "croquis": "10",
+  "titol": "Croquis 10",
+  "articles": [
+   18
+  ]
+ },
+ {
+  "pagina": null,
+  "fitxer": "croquis-10bis.webp",
+  "article": 18,
+  "croquis": "10 bis",
+  "titol": "Croquis 10 bis (M03)",
+  "articles": [
+   18
+  ],
+  "historial": [
+   {
+    "per": "M03",
+    "data": "2019-08-19",
+    "nota": "III modificació, annex 2 (nou)",
+    "tipus": "nou"
+   }
+  ]
+ },
+ {
+  "pagina": 148,
+  "fitxer": "croquis-11.webp",
+  "article": 24,
+  "croquis": "11",
+  "titol": "Croquis 11 (M06)",
+  "articles": [
+   24,
+   122,
+   124,
+   125,
+   128
+  ],
+  "historial": [
+   {
+    "per": "M06",
+    "data": "2021-01-25",
+    "nota": "VI modificació, acord (pàgina 11)",
+    "tipus": "substituït"
+   }
+  ]
+ },
+ {
+  "pagina": 149,
+  "fitxer": "croquis-12.webp",
+  "article": 122,
+  "croquis": "12",
+  "titol": "Croquis 12",
+  "articles": [
+   122,
+   124,
+   125,
+   128
+  ]
+ },
+ {
+  "pagina": 149,
+  "fitxer": "croquis-13.webp",
+  "article": 24,
+  "croquis": "13",
+  "titol": "Croquis 13 (M06)",
+  "articles": [
+   24,
+   124
+  ],
+  "historial": [
+   {
+    "per": "M06",
+    "data": "2021-01-25",
+    "nota": "VI modificació, acord (pàgina 11)",
+    "tipus": "substituït"
+   }
+  ]
+ },
+ {
+  "pagina": 150,
+  "fitxer": "croquis-14.webp",
+  "article": 24,
+  "croquis": "14",
+  "titol": "Croquis 14",
+  "articles": [
+   24
+  ]
+ },
+ {
+  "pagina": 150,
+  "fitxer": "croquis-15.webp",
+  "article": 24,
+  "croquis": "15",
+  "titol": "Croquis 15",
+  "articles": [
+   24
+  ]
+ },
+ {
+  "pagina": 151,
+  "fitxer": "croquis-16.webp",
+  "article": 17,
+  "croquis": "16",
+  "titol": "Croquis 16",
+  "articles": [
+   17,
+   114
+  ]
+ },
+ {
+  "pagina": 151,
+  "fitxer": "croquis-17.webp",
+  "article": 127,
+  "croquis": "17",
+  "titol": "Croquis 17",
+  "articles": [
+   127
+  ]
+ },
+ {
+  "pagina": 152,
+  "fitxer": "croquis-18.webp",
+  "article": 127,
+  "croquis": "18",
+  "titol": "Croquis 18",
+  "articles": [
+   127
+  ]
+ },
+ {
+  "pagina": 152,
+  "fitxer": "croquis-19.webp",
+  "article": 127,
+  "croquis": "19",
+  "titol": "Croquis 19 (M03)",
+  "articles": [
+   127
+  ],
+  "historial": [
+   {
+    "per": "M03",
+    "data": "2019-08-19",
+    "nota": "III modificació, annex 14",
+    "tipus": "substituït"
+   }
+  ]
+ },
+ {
+  "pagina": 153,
+  "fitxer": "croquis-20.webp",
+  "article": 127,
+  "croquis": "20",
+  "titol": "Croquis 20",
+  "articles": [
+   127
+  ]
+ },
+ {
+  "pagina": 153,
+  "fitxer": "croquis-21.webp",
+  "article": 128,
+  "croquis": "21",
+  "titol": "Croquis 21",
+  "articles": [
+   128
+  ]
+ },
+ {
+  "pagina": 154,
+  "fitxer": "croquis-22.webp",
+  "article": 124,
+  "croquis": "22",
+  "titol": "Croquis 22",
+  "articles": [
+   124
+  ]
+ },
+ {
+  "pagina": null,
+  "fitxer": "croquis-23.webp",
+  "article": 127,
+  "croquis": "23",
+  "titol": "Croquis 23 (M03)",
+  "articles": [
+   127
+  ],
+  "historial": [
+   {
+    "per": "M03",
+    "data": "2019-08-19",
+    "nota": "III modificació, annex 15",
+    "tipus": "nou"
+   }
+  ]
+ },
+ {
+  "pagina": null,
+  "fitxer": "croquis-24.webp",
+  "article": 127,
+  "croquis": "24",
+  "titol": "Croquis 24 (M03)",
+  "articles": [
+   127
+  ],
+  "historial": [
+   {
+    "per": "M03",
+    "data": "2019-08-19",
+    "nota": "III modificació, annex 16",
+    "tipus": "nou"
+   }
+  ]
+ }
+]

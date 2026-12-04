@@ -197,7 +197,7 @@ def normes(pq, doc, articles, figs):
                 cos.append(f'> **Derogat** per {a["derogat"].get("per")} ({a["derogat"].get("data", "")}).\n')
             cos.append(enllaca_lleis(text_article(a), pq) + '\n')
             for f in per_art.get(a['n'], []):
-                cos.append(f'![Figura de la pàgina {f["pagina"]}](../figures/{f["fitxer"]})\n')
+                cos.append(f'![{f.get("titol") or "Figura de la pàgina " + str(f["pagina"])}](../figures/{f["fitxer"]})\n')
             hist = a.get('historial') or []
             nota = f'*Font: {doc["versio"]}, pàgina {a.get("pagina")}*'
             if hist:

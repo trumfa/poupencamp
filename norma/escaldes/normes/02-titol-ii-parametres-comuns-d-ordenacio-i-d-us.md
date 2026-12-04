@@ -41,6 +41,8 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **6.** A la zona d’edificació entre mitgeres, es tindrà en compte, en relació amb l’alçada màxima, allò que es preveuen aquestes Normes respecte als elements tècnics de les instal·lacions en els seus aspectes bàsics, i d’altres que comunament tinguin aquest valor de l’element tècnic i que no constitueixin una part de l’edifici que es pugui comercialitzar independentment.
 
+![Croquis 16](../figures/croquis-16.webp)
+
 *Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 11*
 
 <a id="art-18"></a>
@@ -65,6 +67,30 @@ Annex 1, croquis 10 bis. (BOPA núm. 2 –any 21 – 7.1.2009 / art.3) El punt d
 **b)** Si no fan cantonada o xamfrà, a cada front de carrer es determinarà el punt de l’aplicació de l’alçada reguladora seguint les normes anteriors d’una forma independent. En el cas en què l’alçada reguladora màxima assenyalada per a cada front sigui diferent, l’alçada de cadascun d’aquests fronts es portarà fins a la fondària edificable, si existeix pati d’illa (vegeu gràfics annexos: croquis 6), i fins al lloc geomètric dels punts equidistants de l’alineació objecte d’edificació, en el cas d’illes compactes (vegeu gràfics annexos: croquis 7 i 8)
 
 **3.** Edificis amb front a un carrer situats sobre parcel·les amb fort desnivell: Si estan situats entre un carrer al qual donen front i un espai lliure (propi o veí), es procedirà de manera similar a l’establerta al punt anterior, aplicant l’alçada reguladora màxima també des de la rasant d’aquest espai lliure com si fos un carrer més, per tal que l’alçada aparent de l’edifici des del sòl lliure veí o propi no sigui superior a la que té a la seva façana principal (vegeu gràfics annexos: croquis 9 i 10).
+
+![Croquis 1](../figures/croquis-1.webp)
+
+![Croquis 2](../figures/croquis-2.webp)
+
+![Croquis 3](../figures/croquis-3.webp)
+
+![Croquis 4](../figures/croquis-4.webp)
+
+![Croquis 5](../figures/croquis-5.webp)
+
+![Croquis 5b](../figures/croquis-5b.webp)
+
+![Croquis 6](../figures/croquis-6.webp)
+
+![Croquis 7](../figures/croquis-7.webp)
+
+![Croquis 8](../figures/croquis-8.webp)
+
+![Croquis 9](../figures/croquis-9.webp)
+
+![Croquis 10](../figures/croquis-10.webp)
+
+![Croquis 10 bis (M03)](../figures/croquis-10bis.webp)
 
 *Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 11*
 
@@ -151,6 +177,14 @@ Mentre la normativa específica de cada zona no estableixi el contrari, les tanq
 **2.** Les plataformes d’anivellació de terrenys possibles en les zones edificables amb la tipologia aïllada, destinada a usos residencial o terciari, s’ajustaran a les limitacions següents: a) En general, el màxim desnivell entre el terreny transformat i el que pugui entendre’s com a natural serà de 9 metres per sobre. Aquests límits màxims de variació topogràfica s’aplicaran de manera esglaonada. Cap mur podrà superar l’alçada màxima de 3 metres, excepte el primer mur, que podrà tenir una alçada màxima de 4 metres. Es podran construir talussos enjardinats d’un màxim de 45º de pendent i per sobre d’aquests talussos només es podrà fer un mur que estigui separat tres metres com a mínim del primer i sense superar els nou metres d’alçada màxima total, determinats en el Reglament de construcció. (Vegeu gràfic annex: croquis 11) b) Excepcionalment, en la zona d’edificació residencial aïllada, Intensitat I, Clau 4a, en les parcel·les amb accés únic des d’un vial situat en la cota superior, el màxim desnivell entre el terreny modificat i el que pugui entendre’s com a natural podrà ser d’11 metres. Aquest desnivell màxim de variació topogràfica s’aplicarà de manera esglaonada. Els murs tindran obligatòriament una alçada de 3 metres, excepte el primer mur, que podrà tenir una alçada màxima de 5 metres sobre la cota de la rasant del terreny. Es podran construir talussos enjardinats d’un màxim de 45º de pendent entre murs, mesurats des del coronament del mur situat a cota inferior. La distància mínima entre murs emprats en la modificació del terreny haurà de ser com a mínim de 3 metres. En aquests casos, serà obligatori aplicar l’alçada reguladora màxima de l’edificació d’11,50 metres, i cap punt de l’edificació podrà superar els 6 metres d’alçada respecte de la rasant del vial. (Vegeu gràfic annex: croquis 13)
 
 **a)** En general, el màxim desnivell entre el terreny transformat i el que pugui entendre’s com a natural serà de 9 metres per sobre. Aquests límits màxims de variació topogràfica s’aplicaran de manera esglaonada. Cap mur podrà superar l’alçada màxima de 3 metres, excepte el primer mur, que podrà tenir una alçada màxima de 4 metres. (BOPA núm. 2 – any 21 – 7.1.2009 / art.5) Es podran construir talussos enjardinats d’un màxim de 45º de pendent i per sobre d’aquests talussos només es podrà fer un mur que estigui separat tres metres com a mínim del primer i sense superar els nou metres d’alçada màxima total, determinats en el Reglament de construcció (vegeu gràfics annexos: croquis 13).
+
+![Croquis 11 (M06)](../figures/croquis-11.webp)
+
+![Croquis 13 (M06)](../figures/croquis-13.webp)
+
+![Croquis 14](../figures/croquis-14.webp)
+
+![Croquis 15](../figures/croquis-15.webp)
 
 *Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 14* · *Modificat per: M03*
 
