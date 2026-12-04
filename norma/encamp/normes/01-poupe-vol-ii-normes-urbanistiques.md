@@ -1,7 +1,7 @@
 ---
 parroquia: encamp
 pla: POUPE
-versio: POUPE 2021 consolidat amb les modificacions fins a la M05
+versio: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06
 titol: "POUPE Vol II — Normes urbanístiques"
 articles: 1-Annex 04
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,14 +9,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # POUPE Vol II — Normes urbanístiques
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE) · POUPE 2021 consolidat amb les modificacions fins a la M05*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE) · POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06*
 
 <a id="art-1"></a>
 #### Article 1. Objecte i àmbit territorial
 
 **1** El Pla d’Ordenació i Urbanisme de la Parròquia d’Encamp (en endavant POUPE) té per objecte la planificació i l’ordenació urbanística de tot el territori de la parròquia d’Encamp, de conformitat amb allò que disposa la legislació d’ordenació del territori i urbanisme, en el marc de les competències atribuïdes per la Llei qualificada de delimitació de competències dels comuns i les que es deriven de la Constitució del Principat d’Andorra.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-2"></a>
 #### Article 2. Marc legal
@@ -31,14 +31,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5** El POUPE és públic, executiu i obligatori.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-3"></a>
 #### Article 3. Obligatorietat
 
 **1** L’Administració pública i els particulars estan obligats a complir les determinacions i disposicions del POUPE, i qualsevol actuació i intervenció sobre el territori, sigui d’iniciativa pública o privada, s’ha d’ajustar a les disposicions del POUPE.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-4"></a>
 #### Article 4. Contingut
@@ -59,14 +59,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **8** Als efectes de la localització de la planificació urbanística del territori de la parròquia d’Encamp, s’estableix la localització de: a) La Vall d’Encamp. b) La zona d’Envalira - Pas de la Casa, en la que queden integrats els terrenys de la zona de la urbanització Sant Pere del Pas de la Casa, que la Llei general d’ordenació del territori i urbanisme exceptua de la classificació com a sòl no urbanitzable.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-5"></a>
 #### Article 5. Vigència
 
 **1** El POUPE, d’acord amb la present revisió, entra en vigor l’endemà de la seva publicació al Butlletí Oficial del Principat d’Andorra (en endavant BOPA), i manté la seva vigència mentre no es produeixi la seva revisió. Títol II. Regulació del sòl Capítol primer. Disposicions generals
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-6"></a>
 #### Article 6. Classificació del sòl
@@ -79,7 +79,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **94** Poden existir altres cursos d’aigua no reflectits als plànols, els quals s’han d’identificar i de localitzar als projectes de pla parcial, d’urbanització o de construcció.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-7"></a>
 #### Article 7. Unitats d’actuació i sectors
@@ -90,7 +90,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3** Els terrenys de titularitat del Govern o del Comú inclosos en les unitats d’actuació, que actualment estan destinats a infraestructures de comunicació viària o a camins comunals, o a espais de la xarxa viària destinats a l’estacionament, a places, a passos i passatges de domini públic, o a passos i passatges inclosos a la zona d’Envalira - Pas de la Casa, i que es reserven en el POUPE com a sistema viari, no confereixen drets, ni deures, d’aprofitament urbanístic. Capítol segon. Regulació del sòl no urbanitzable
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-8"></a>
 #### Article 8. Àrees diferenciades
@@ -103,7 +103,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** En cas contrari, si la variació de la perillositat de risc natural augmenta a perillositat alta i afecta nous àmbits de sòl que abans no estaven afectats, aquests passaran a formar part del sòl de l’àrea diferenciada de sòl no urbanitzable amb el mateix nom que la unitat d’actuació original però com a sòl no urbanitzable. Capítol tercer. Regulació general de les construccions en el sòl no urbanitzable
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-9"></a>
 #### Article 9. Edificis del domini esquiable en sòl no urbanitzable
@@ -112,14 +112,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** Tots aquests edificis han de tenir en compte els següents criteris de regulació: a) Han d’estar ubicats en els terrenys que integren un domini esquiable. b) Els usos permesos han de correspondre als usos que són necessaris per a l’explotació i el funcionament de les activitats pròpies del domini esquiable i als usos directes i accessoris que acompanyen els usos principals esportiu i esportivo-recreatiu, que es desenvolupin en època hivernal o durant tota la resta de l’any. c) Es permeten els usos de magatzem, oficines, comercial, restauració, educatiu en matèria d’escola d’esquí, sanitari en matèria de tractament de malalts, social en matèria de guarderia, estacionament de vehicles, aparcament, tallers de reparació de maquinària i altres usos anàlegs que, per les seves característiques, es poden incloure en aquestes categories, sempre que acompanyin els usos principals i estiguin exclusivament vinculats a l’explotació i el funcionament de les activitats pròpies del domini esquiable i/o als usuaris. d) L’ocupació de l’edificació sobre el terreny, inclosos els cossos volats i les plantes soterrànies, s’ha de poder inscriure a l’interior d’un quadrat de 40 m de costat en el cas dels edificis construïts en els sectors de peu de pistes, dintre d’un rectangle de 30 x 70 m en el cas dels edificis construïts en els sectors de zones tècniques i dintre d’un quadrat de 30 m de costat amb una ocupació màxima de 480 m² en planta, en el cas dels edificis construïts fora dels sectors de peu de pistes i de zones tècniques. e) No es permet la modificació del perfil natural del terreny als efectes de la rasant des de la qual s’aplica l’alçada reguladora. L’alçada reguladora de l’edificació es comptabilitza a partir de la cota del nivell més baix de la intersecció de les façanes de l’edificació amb el perfil natural del terreny no modificat. f) L’alçada de l’edificació mesurada entre la cota del nivell més baix del perímetre de les façanes i la cota més alta del carener de la coberta, no pot superar els 18,50 m, pels edificis construïts en els sectors de peu de pistes, i 13,00 m, pels edificis construïts fora del sector de peu de pistes. Per als edificis construïts en els sectors de zones tècniques, l’alçada de l’edificació mesurada entre la cota del nivell més baix del perímetre d’implantació de l’edifici en el terreny natural existent i la cota més alta de la coberta, no pot superar els 13,00 m. Les façanes en cap cas podran tenir més de 6,00 m d’alçada, exceptuant una longitud de façana de 10 m que podrà tenir una alçada màxima de 13,00 m per tal de poder emplaçar l’accés a l’edifici. El perímetre de l’edifici que es troba per sota de la projecció de la façana estarà soterrat pel propi terreny natural o terraplenat per terres d’aportació, que hauran de ser acabades amb un talús amb acabat de vegetació natural amb una pendent màxima del 30%. S’exceptuaran, amb les justificacions pertinents, els edificis de les estacions de les instal·lacions de transport per cable. g) La distància de separació dels edificis, inclosos els cossos volats, no pot ser inferior a 3 m respecte al límit del domini esquiable, no pot ser inferior a 6 m respecte a altres edificacions, no pot ser inferior a 3 m respecte als límits d’edificació de la xarxa viària constituïda pels vials, els camins comunals, les places, els passos i els passatges de la planificació aprovada, i no pot ser inferior a 10 m, respecte al límit oficial de la xarxa hidrològica constituïda pels llacs, els estanys, els rius i els torrents. Aquestes distàncies es mesuraran des dels cossos volats més sortints de l’edificació, i des dels murs, des de les esculleres i des dels talussos propis de la construcció de l’edificació. h) En els edificis construïts en els sectors de zones de peu de pista i la zona genèrica, l’acabat exterior de les façanes ha de ser fet amb pedra rústica natural o fusta natural. S’admeten elements puntuals de ferro, en el tractament i la composició de les façanes. En el cas dels edificis construïts en els sectors de zones tècniques l’acabat exterior de les façanes ha de ser fet amb pedra rústica natural en un 100%. i) En els edificis construïts en els sectors de zones de peu de pistes i la zona genèrica, el pendent de la coberta respecte al pla horitzontal no pot ser inferior a 30% en un 50% de la superfície total de la coberta, permetent que la resta sigui coberta plana, i el seu acabat ha de ser fet amb llosa de pissarra natural formant escames, vegetat o amb planxa metàl·lica de color negre o gris fosc. En el cas dels edificis construïts en els sectors de zones tècniques es permet que el 100% sigui coberta plana, el seu acabat ha de ser 100% vegetat, exceptuant si l’ús de la coberta es destina a aparcament, en quin cas es permeten altres materials. j) Ha de tenir en compte els criteris de regulació de l’alçada lliure interior de l’edificació establerts a l’article 34 de les presents normes. k) La modificació i l’adaptació topogràfica del terreny ha de donar compliment a les condicions establertes en les presents normes per a la modificació del terreny motivada per a la implantació de les edificacions. l) Es permet únicament 1 habitatge per cada edifici construït en el sector de peu de pistes destinat al personal d’explotació i de funcionament de les activitats pròpies del domini esquiable, i la superfície útil d’aquest habitatge no pot ser inferior a 40 m² ni superior a 100 m². m)Cal disposar d’aigua apta per a consum humà i d’un sistema de depuració d’aigües residuals, conformes amb la normativa sectorial establerta, en cas de no disposar de serveis urbanístics connectats a les xarxes respectives autoritzades. Títol III. Zonificació genèrica del sòl
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-10"></a>
 #### Article 10. Zonificació
 
 **1** El règim urbanístic del sòl, d’acord amb les consideracions generals d’allò que disposa la legislació d’ordenació del territori i urbanisme, es regula en el POUPE a partir de la zonificació urbanística dels terrenys com a: a) Sistemes urbanístics, que integren els terrenys reservats a usos públics i comunitaris, de domini públic. b) Zones, que integren els terrenys destinats a acollir els aprofitaments privats. En els plànols d’ordenació i en les fitxes de les Ordinacions reguladores de la normativa subsidiària de les unitats d’actuació i de les àrees diferenciades es delimiten i s’identifiquen els diferents sistemes urbanístics i les diferents zones amb les seves claus identificatives.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-11"></a>
 #### Article 11. Sistemes urbanístics
@@ -140,14 +140,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **8** El sistema hidrològic queda inclòs i identificat de forma implícita en els plànols d’ordenació i en les fitxes de les Ordinacions reguladores de la normativa subsidiària de les unitats d’actuació i de les àrees diferenciades del sòl no urbanitzable, d’acord amb la delimitació establerta pel traçat de la xarxa hidrològica.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-12"></a>
 #### Article 12. Nuclis tradicionals
 
 **1** Amb l’objectiu de regular el règim urbanístic del sòl i la protecció dels béns culturals el POUPE té en consideració els següents nuclis tradicionals: a) Encamp. b) La Mosquera. c) El Tremat. d) Les Bons. e) Vila. En els plànols d’ordenació i en les fitxes de les Ordinacions reguladores de la normativa subsidiària de les unitats d’actuació es delimiten i s’identifiquen els diferents nuclis tradicionals amb el seu nom propi. Títol IV. Desenvolupament de la planificació
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-13"></a>
 #### Article 13. Desenvolupament de la planificació i execució de l’ordenació
@@ -162,7 +162,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5** L’obtenció del dret d’urbanitzar requereix l’aprovació del POUPE i del pla parcial o del pla especial corresponent, i el dret d’edificar s’obté amb la llicència d’edificació.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-14"></a>
 #### Article 14. Cessions urbanístiques
@@ -215,14 +215,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **24** L’Administració pública competent pren possessió efectiva dels terrenys de cessió obligatòria i gratuïta corresponents als sistemes hidrològics que s’hagin d’incorporar a la xarxa hidrològica, una volta que s’hagin executat degudament els treballs d’urbanització i s’hagi efectuat la recepció provisional de les obres d’urbanització, en els quals el Govern i el Comú participen en el cas d’un pla parcial o un pla especial, en el percentatge que els hi correspongui, únicament si són titulars de terrenys patrimonials destinats a usos diferents als d’infraestructures, d’equipaments col·lectius, d’habitatges de protecció pública o de serveis públics col·lectius. No obstant això, L’Administració pública competent pot prendre possessió d’aquests terrenys de cessió obligatòria i gratuïta des del moment de l’elevació a públic d’aquestes cessions, sense perjudici de l’obligació de l’Associació de Promoció Urbanística o el propietari únic, en el cas d’un pla parcial, o el propietari i/o titular de la llicència, en el cas d’una llicència d’obres d’edificació, a realitzar degudament tots els treballs d’urbanització.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-15"></a>
 #### Article 15. Cessió voluntària
 
 **1** El Comú i els propietaris de terrenys, per interessos generals i públics, poden subscriure convenis urbanístics de cessió voluntària de terrenys a favor del Comú.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-16"></a>
 #### Article 16. Deures d’ús i conservació
@@ -237,7 +237,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5** En el cas que el propietari no executi les obres necessàries per tal de conservar les condicions de seguretat, salubritat i higiene en el termini fixat pel Comú, i que, d’acord amb el que estableix la llei general d’ordenació del territori i urbanisme, sigui el Comú qui executi aquestes obres per compte i a càrrec del propietari, els costos econòmics de les obres, projectes, estudis i gestió administrativa a abonar per part del propietari que no ha executat les obres s’incrementaran, com a mínim, en un 20%.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-17"></a>
 #### Article 17. Edificis existents en unitats d’actuació que requereixen planejament derivat
@@ -246,7 +246,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** En el cas que es tracti d’una borda existent amb una part enderrocada i que encara quedi alguna part de la mateixa aixecada, aquesta es podrà reconstruir amb la mateixa volumetria i plantes que l’edifici original, s’haurà d’aportar documentació gràfica que demostri la volumetria inicial de la construcció. En cas de no disposar de documentació gràfica justificativa, es podrà reconstruir el volum existent amb un màxim de 2 plantes. L’acabat de l’edifici serà 100% pedra rústica natural no tractada. Títol V. Paràmetres comuns d’ordenació i d’ús Capítol primer. Definició dels paràmetres que regulen la parcel·lació
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-18"></a>
 #### Article 18. Parcel·les
@@ -271,7 +271,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **10** Es permet edificar un únic edifici sobre un agrupament de parcel·les distintes, únicament en el sòl urbà consolidat de la urbanització Sant Pere del Pas de la Casa, i amb els criteris de regulació següents: a) Les parcel·les han de ser adjacents. b) L’edificabilitat del conjunt de les parcel·les no pot superar la suma de les edificabilitats establertes per cada una de les parcel·les. c) L’ocupació del conjunt de les parcel·les no pot superar la suma de les ocupacions màximes establertes per cada una de les parcel·les. d) La distància de separació entre els límits exteriors que engloben el conjunt de les parcel·les i les façanes de l’edifici, inclosos els cossos volats, no pot ser inferior a la distància mínima de separació establerta entre límits de parcel·la i de façanes d’edificis en la zona on es troben ubicades les parcel·les. e) La suma de les distàncies de separació entre els límits exteriors que engloben el conjunt de les parcel·les i les façanes de l’edifici, inclosos els cossos volats, no pot ser inferior a la suma de les distàncies mínimes de separació, preses individualment per cada una de les parcel·les, establertes entre límits de parcel·la i façanes d’edificis en la zona on es troben ubicades les parcel·les. Capítol segon. Definició dels paràmetres que regulen l’edificació Secció primera. Paràmetres referits a la parcel·la
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-19"></a>
 #### Article 19. Ocupació de l’edificació
@@ -280,7 +280,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** Les plantes soterrànies, inclosos els patis de parcel·la tancats, poden ocupar la totalitat de la superfície de la parcel·la.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-20"></a>
 #### Article 20. Sòl de parcel.la lliure d’edificació
@@ -297,7 +297,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **6** El manteniment d’aquests espais lliures és a càrrec dels particulars. En el seu defecte i pels espais lliures privats però d’ús públic pot ser assumit pel Comú amb càrrec als privats o bé fer-se altrament previ conveni urbanístic.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-21"></a>
 #### Article 21. Separacions de l’edificació
@@ -312,14 +312,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5** Respecte al sistema hidrològic i els límits oficial de la xarxa hidrològica de rius i torrents, com a protecció urbanística dels sistemes urbanístics, la separació mínima de l’edificació respecte als límits oficials d’edificació en les actuacions urbanístiques d’iniciativa privada, inclosos els patis de parcel·la, els cossos volats i les edificacions auxiliars, queda establerta d’acord amb la regulació següent: a) En les parcel·les del sòl urbà consolidat que resulti d’un canvi de classificació del sòl mitjançant la revisió del POUPE, la separació de l’edificació no pot ser inferior a 5 m. b) En les parcel·les que resultin de l’aprovació d’un planejament derivat de terrenys situats en unitats d’actuació constituïdes inicialment en sòl urbà no consolidat, la separació de l’edificació no pot ser inferior a 5 m. c) En les parcel·les que resultin de l’aprovació d’un planejament derivat de terrenys situats en unitats d’actuació constituïdes inicialment en sòl urbanitzable, la separació de l’edificació no pot ser inferior a 5 m. d) En terrenys situats en àrees diferenciades del sòl no urbanitzable, la separació de l’edificació no pot ser inferior a 10 m.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-22"></a>
 #### Article 22. Fondària màxima edificable
 
 **1** Per cada zona de la zonificació urbanística dels terrenys, el POUPE estableix una fondària màxima edificable, que correspon a la distància màxima, mesurada perpendicularment a la línia de façana, que limita per la seva part posterior l’edificació respecte de l’alineació establerta.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-23"></a>
 #### Article 23. Tancat de terrenys
@@ -344,7 +344,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **11** Per a la construcció de tancats i portells d’accés a les finques es prohibeix la utilització de materials de colors llampants, així com la utilització de materials de plàstic, de vidre, de materials de recuperació, i la utilització de materials que puguin ocasionar danys a les persones.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-24"></a>
 #### Article 24. Modificació del terreny
@@ -359,7 +359,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5** En el cas de modificacions de terreny per a ús agrícola o de pastura, els paraments verticals de contenció del terreny han de tenir en compte els següents criteris de regulació: a) En el cas de terraplenaments del terreny mitjançant la construcció de murs, l’alçada del parament visible de cada mur ha de ser de 2 m com a màxim. b) En el cas de terraplenaments del terreny mitjançant la construcció d’esculleres, l’alçada del parament visible de cada escullera ha de ser de 3 m com a màxim i les esculleres han de tenir una inclinació màxima del 100%. c) Es poden construir diversos murs o diverses esculleres esglaonats i separats entre sí per terrasses d’amplada mínima de 6 m entre paraments i de pendent màxim del 5%. d) En cas de construir diversos murs esglaonats o diverses esculleres esglaonades, l’alçada total dels paraments, incloses les alçades resultants del pendent de les terrasses entre murs o entre esculleres, ha de ser, en conjunt, de 8 m com a màxim, mesurada a partir de la cota inferior de la modificació del terreny. e) Els murs, les esculleres i les terrasses han de ser de materials d’acabament amb criteris d’integració al paisatge. f) En cas que, per raons de pendent, no puguin ser materialitzades terrasses de 6 metres d’amplada entre paraments, es poden construir terrasses, murs i esculleres de dimensions diferents. En aquest cas el projecte ha d’incorporar un estudi d’integració paisatgística, el qual ha de garantir que l’actuació s’integra a l’entorn. g) Els murs i les esculleres han de ser construïts amb pedra natural tractada el mínim necessari per una col·locació de forma concertada amb fileres irregulars, i pel cas dels murs, enllaçada i rejuntada amb morter o amb formigó, amb la junta refosa. També s’accepten els murs de pedra seca amb una alçada del parament visible del mur de 1,50 m com a màxim. h) Els talussos de les parts posteriors i laterals resultants de l’excavació han de ser integrats paisatgísticament a l’entorn emprant, si escau, tècniques de restauració ambiental. i) No es poden utilitzar terres o pedres contaminades per a la construcció de murs o per als terraplenaments del terreny o reomplerts. j) En cas de col·locar dispositius de seguretat sobre la coronació dels murs o esculleres, han de ser baranes o barreres de fusta natural. k) Les característiques de la pedra emprada per a construir els murs o les esculleres, així com de la terra vegetal i del material de terraplenament, han de ser conformes amb les disposicions normatives del Govern. Secció segona. Paràmetres referits a l’edificació
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-25"></a>
 #### Article 25. Ancoratges
@@ -368,14 +368,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** En el cas d’afectar terrenys particulars o públics s’ha de presentar l’autorització dels titulars dels terrenys.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-26"></a>
 #### Article 26. Passarel·les d’accés a l’edificació
 
 **1** Es permeten passarel·les en prolongació de la xarxa viària, per a l’accés als edificis, sense que aquests elements constructius es comptabilitzin per a la determinació dels paràmetres urbanístics d’ordenació i d’edificació que afecten l’edificabilitat, l’alçada, les separacions, els cossos volats o els elements sortints, els espais lliures de la parcel·la o les dimensions de l’edificació, sempre que tinguin en compte els criteris de regulació següents: a) La passarel·la no pot estar subjecta, ni recolzada, als elements que constitueixen l’espai públic. b) L’amplada de la passarel·la no pot ser inferior a 1,50 m, ni superior a 4 m. c) La distància entre dues passarel·les consecutives d’un mateix edifici, no pot ser inferior a 10 m. d) La passarel·la no pot ser coberta. e) L’espai de la passarel·la ha d’estar protegit mitjançant baranes, en cas que sigui destinada al pas dels vianants i mitjançant baranes i barreres de seguretat homologades en cas que sigui destinada al pas de vehicles.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-27"></a>
 #### Article 27. Condicions de construcció i d’habitabilitat dels edificis
@@ -386,7 +386,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3** La superfície útil d’un habitatge no pot ser inferior a 40 m2.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-28"></a>
 #### Article 28. Edificació principal i edificacions auxiliars
@@ -395,7 +395,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** S’entén com a edificació auxiliar, la que està al servei de l’edifici o edificis principals d’una parcel·la. Les edificacions auxiliars que es construeixin en la mateixa parcel·la o el mateix terreny en la que està bastit l’edifici principal, han de tenir en compte els criteris de regulació següents: a) Han de correspondre a edificis de petita magnitud volumètrica i de caràcter secundari respecte a l’edifici principal, i han d’acompanyar de manera accessòria l’edifici principal. b) S’han de destinar exclusivament a usos vinculats a l’edifici principal. c) S’han d’ubicar a l’interior del mateix terreny, parcel·la o solar, en que està bastit l’edifici principal. d) El conjunt de les edificacions auxiliars no poden superar els 7 m2. e) L’alçada, mesurada entre la cota del nivell més baix del perímetre de les façanes i la cota del nivell més alt de la coberta, no pot superar 2,20 m. f) Aquestes edificacions auxiliars han de respectar les separacions a veïns que s’estableixi a la Subzona on es realitzin. g) Aquestes edificacions auxiliars també computen com a ocupació de la parcel·la i es tindran en compte en el còmput de l’edificabilitat global i de la superfície construïda. h) No poden volar sobre la xarxa viària i el sistema viari, ni sobre la xarxa hidrològica i el sistema hidrològic, ni tampoc sobre l’espai públic. i) La coberta pot ser plana o inclinada. j) Els materials i les proporcions de materials d’acabat de les façanes i de la coberta han de ser els mateixos que els que són exigibles per a l’edifici principal. Es poden combinar els materials pedra, fusta i ferro. k) Han d’estar ubicats a la mateixa cota altimètrica que la planta baixa de l’edifici.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-29"></a>
 #### Article 29. Dimensions en planta
@@ -418,7 +418,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **9** Excepcionalment, en la Subzona 3 (Clau 3) i Subzona 4 (Clau 4), i únicament en cas que l’edifici no contingui l’ús d’habitatge, l’edifici en planta s’ha d’inscriure dins d’un rectangle màxim de 75x50 m i ha de complir obligatòriament la resta de paràmetres: I. Ocupació màxima en planta és del 50% de la parcel·la. II. L’edifici no pot tenir més de 1.900 m2 per planta. III. L’alçada màxima de l’edifici és de 12 m en el 50% de l’edifici i de 6m en l’altre 50% de l’edifici. Aplicada sempre des del punt més baix d’intersecció del perímetre de l’edifici sobre el terreny. IV. De l’espai lliure d’edificació s’ha d’acabar com a mínim amb un 30% enjardinat. V. Les cobertes poden ser 100% planes. VI. Aquests edificis no poden ocupar el 100% de la parcel·la en planta baixa, s’han de ajustar a les condicions generals marcades en aquest article. 10.La resta dels edificis que no estan inclosos en els apartats anteriors del present article, s’han d’inscriure en planta dins d’un quadrat de 40 m de costat.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-30"></a>
 #### Article 30. Alçades de l’edificació
@@ -441,7 +441,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **9** En els dos casos anteriors, en tenir l’edifici plantes soterrànies o per sota de la rasant del carrer, es considera el punt més baix aquesta rasant en contacte amb el perímetre de l’edifici. Pels casos en que no modificant el terreny es trobi sobre la rasant del carrer o espai públic es considera com a punt més baix el nivell del perímetre d’intersecció de l’edifici sobre el terreny. 10.En les parcel·les en SUC i SUCc que estiguin entre dues o més Zones (zones segons s’estableix a l’article 60.2 de la present normativa) i que tinguin dues o més alçades de l’edificació regulades a les Ordinacions Reguladores de la Normativa subsidiària de les Unitats d’Actuació, la forma d’aplicació d’aquestes és la següent: I. S’haurà de calcular el % d’aportació de parcel·la neta situada en cada Zona i l’edificabilitat màxima de la mateixa. II. L’aplicació de les diferents alçades de la parcel·la sobre l’edificabilitat màxima, es realitzarà seguint el % d’aportació inicial de cada Zona. L’aplicació de les diferents alçades de les edificacions, definides per cada zona, es calcularan en funció del % d’edificabilitat màxima de cada una d’aquestes zones, i es repartiran en la parcel·la en funció de les necessitats del projecte. 11.Per sobre de les alçades de l’edificació, únicament poden haver els elements tècnics que es defineixen al Reglament de Construcció.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-31"></a>
 #### Article 31. Volums de l’edificació
@@ -454,14 +454,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** Els edificis situats en la Zona Urbana del Pas de la Casa, un cop aplicats els paràmetres d’ordenació i edificació, s’han de poder inscriure en un volum específic delimitat, inclosos els cossos volats, tal i com es transcriu a la figura 08 de l’annex 01 de la present normativa.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-32"></a>
 #### Article 32. Cossos volats de l’edificació
 
 **1** Els cossos volats de l’edificació, com tribunes, terrasses o els balcons dels edificis, i altres elements anàlegs que per les seves característiques es poden incloure en aquesta categoria, han de tenir en compte els següents criteris de regulació: a) La distància del cos volat obert i semitancat respecte al límit de la parcel·la que limita amb les parcel·les o terrenys veïns no podrà ser inferior a 1 m, ni podrà ser inferior a la distància mínima establerta pels edificis separats. b) La distància del cos volat tancat respecte al límit de la parcel·la que limita amb les parcel·les o terrenys veïns no podrà ser inferior a la distància mínima establerta pels edificis separats. En el cas dels edificis entre parets veïnes o mitgeres, el cos volat tancat pot anar fins al límit de parcel·la amb el veí. c) La longitud de volada respecte al pla de façana que limiti amb el sistema viari i amb el límit d’edificació de la xarxa viària no pot ser superior a l’amplada de la voravia descomptat 1 m ni superior a 1/10 de l’amplada del vial. d) La longitud de volada respecte al pla de façana que limiti amb el sistema viari i amb el límit d’edificació de la xarxa viària no pot ser superior a 1,50 m. e) L’alçada lliure respecte a la cota del nivell de la rasant del paviment acabat dels sistemes viaris i de l’espai públic no pot ser inferior a 3,50 m. f) No s’admeten cossos volats en patis d’illa o en patis de parcel·la. g) No s’admeten cossos volats que resultin d’un projecte d’iniciativa privada que volin sobre el sistema viari destinat a vials inclosos dins dels nuclis tradicionals, sobre el sistema viari destinat a camins comunals, sobre el sistema viari destinat a passos i passatges de domini públic o destinat a passos i passatges inclosos a la zona d’Envalira - Pas de la Casa, sobre el sistema d’espais lliures, sobre els sistema d’infraestructures, sobre el sistema hidrològic, ni sobre la franja de protecció ambiental i de seguretat, no construïble per a la iniciativa privada, que limita amb els sistema hidrològic en cada un dels marges.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-33"></a>
 #### Article 33. Elements sortints de l’edificació
@@ -472,7 +472,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3** També tenen la consideració d’elements sortints que no es consideren cossos volats, els elements no permanents de l’edificació com tendals plegables, persianes, rètols i altres elements anàlegs que per les seves característiques es poden incloure en aquesta categoria. Aquests elements sortints han de tenir en compte els criteris de regulació establerts en les disposicions de la normativa sectorial específica.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-34"></a>
 #### Article 34. Obertures de l’edificació
@@ -485,14 +485,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** Totes les finestres dels edificis que proporcionin il·luminació i/o ventilació, amb obertura practicable o amb obertura de vidre fixe, han de donar a un pati de parcel·la en el qual es pugui inscriure un cercle de diàmetre d’acord amb el que es disposa a la legislació del territori i urbanisme i als instruments d’ordenació i les disposicions sectorials de rang superior. El cercle de diàmetre mínim inscriptible ha de ser tangent a cada finestra que proporcioni il·luminació i/o ventilació.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-35"></a>
 #### Article 35. Alçada lliure interior de l’edificació
 
 **1** L’alçada lliure interior de l’edificació, que correspon a la distància entre l’acabat del paviment i l’acabat del sostre o del fals sostre de les plantes dels edificis, ha de tenir en compte els criteris següents de regulació: a) L’alçada lliure interior de les plantes dels edificis, llevat dels casos excepcionals establerts en el present article, no pot ser inferior a 2,50 m. b) L’alçada lliure fins a fals sostres en el cas de cambres higièniques, cuines, passadissos, distribuïdors i rebedors, ha de ser com a mínim de 2,10 m. c) En els espais destinats a ús d’aparcament de vehicles es permet una alçada interior inferior a 2,50 m, però sense que aquesta alçada pugui ser inferior a 2,20 m. d) En els habitatges de les plantes de l’edifici situades immediatament per sota de cobertes inclinades, l’alçada lliure interior ha de ser igual o superior a 1,80 m en, com a mínim, un 70% de la superfície útil de l’espai sota coberta. e) De forma puntual i limitada, es permet una alçada lliure interior inferior a les alçades establertes en el present article sota elements estructurals o conductes d’instal·lacions.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-36"></a>
 #### Article 36. Composició i acabats de les façanes
@@ -519,7 +519,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **11** Les baranes de la façana han de ser de colors integrats a la façana. Si són pintades, únicament s’accepten colors negre, gris, verd fosc i els colors de la família del marró.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-37"></a>
 #### Article 37. Cobertes de l’edificació
@@ -554,7 +554,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **16** Es permeten les plaques solars a les cobertes dels edifici, exceptuant les següents excepcions: a) A la Subzona 1 (Clau 1) es permeten les plaques solars a la coberta dels edificis però aquestes s’han de separar 50 cm del límit de la coberta amb el sistema viari. b) A la Subzona 1-1 (Clau 1) estan prohibides les plaques solars a la coberta. Tot el conjunt de les plaques solars tindran que ser de color negre, inclòs les plaques, l’estructura, els perfils de remats, les fixacions mecàniques, etc...
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-38"></a>
 #### Article 38. Superfícies de l’edificació
@@ -563,7 +563,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** La superfície d’il·luminació i de ventilació de cada peça, dependència o espai de cada planta de l’edificació, es determina de forma independent mesurant la superfície neta de les obertures de la façana que permeten la il·luminació i ventilació de la peça, dependència o espai de l’edificació. Capítol tercer. Paràmetres reguladors d’usos i activitats Secció primera. Classificació urbanística dels usos
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-39"></a>
 #### Article 39. Usos
@@ -572,7 +572,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** Respecte a l’ús industrial, en funció de les activitats que s’hi desenvolupin, es distingeixen, en el POUPE, tres tipologies d’usos industrials: a) Indústria de tipus lleugera (Subzona 6A. Clau 6), que comprèn aquelles activitats industrials compatibles amb l’habitatge, que no es classifiquen com a indústria de tipus intensa o de tipus logística. b) Indústria de tipus logística (Subzona 6A. Clau 6), que comprèn la gestió de mercaderies o productes en grans quantitats, tant a nivell de magatzem com de transport o de manipulació. c) Indústria de tipus intensa (Subzona 6B. Clau 6), que comprèn aquelles indústries que, per les seves característiques de transformació de matèries primeres, s’han d’instal·lar en zones industrials sense contigüitat amb altres estranyes a elles. Secció segona. Regulació específica dels usos i activitats
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-40"></a>
 #### Article 40. Actuacions urbanístiques per a obres i usos provisionals
@@ -585,7 +585,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** En el sòl urbanitzable, mentre no s’aprovin ni s’executin els plans parcials o especials de desenvolupament del POUPE també s’hi permeten les mateixes actuacions d’excepció que en sòl no urbanitzable, en les següents condicions: a) Sempre que les actuacions s’acullin a les mateixes condicions establertes per les actuacions permeses com a actuacions excepcionals en el sòl no urbanitzable. b) Sempre que els edificis s’acullin a les mateixes condicions establertes per les obres i usos provisionals permesos mentre no s’aprovin ni s’executin els corresponents plans parcials o especials de desenvolupament del POUPE, amb l’excepció del que disposa l’apartat c) següent, amb la limitació addicional que la seva implantació s’ha de poder inscriure a l’interior d’un quadrat de 40 m de costat. c) Sempre que les edificacions d’instal·lacions pròpies de les activitats forestal, agrícola i ramadera del tipus granges, pletes, corrals, pallers, vivers i hivernacles, no superin els 400 m2 de superfície construïda per planta, i sempre que la superfície total construïda d’aquestes edificacions, inclosos els cossos volats, no superi els 1.200 m2, ni la superfície màxima construïble corresponent al 75% de la superfície de l’àmbit de sòl en el qual quedi ubicada l’edificació.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-41"></a>
 #### Article 41. Condicions de l’aparcament i de l’estacionament
@@ -606,14 +606,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **8** Quan es tracti d’una carretera general, les portes o barreres d’accés a l’aparcament dels edificis s’han de situar a una distància superior o igual a 4 m respecte al límit d’edificació.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-42"></a>
 #### Article 42. Aparcaments en obres de reforma o rehabilitació
 
-**1** Si un edifici existent requereix un increment del nombre de les places d’aparcament a resultes d’una reforma, rehabilitació, ampliació o canvi d’ús, i que per les seves característiques l’edifici no pugui encabir totes les places d’aparcament, s’admet que aquestes places que no puguin ser encabides en el mateix immoble se situïn en edificis de l’entorn, a una distància de l’edifici que no pot superar 500 m per als casos d’edificis ubicats a la Vall d’Encamp, i a l’interior de la urbanització de Sant Pere del Pas de la Casa per als casos d’edificis ubicats a la població del Pas de la Casa. En aquests casos, abans de sol·licitar la llicència d’ús de l’edificació, el propietari de l’edifici que requereixi les places d’aparcament complementàries ha d’adquirir aquestes places complementàries en règim de propietat o justificar un lloguer de les mateixes. Secció tercera. Regulació dels paràmetres d’ús
+**1** Si un edifici existent, d’una antiguitat superior a 15 anys, requereix un increment del nombre de les places d’aparcament a resultes d’una reforma, rehabilitació, ampliació o canvi d’ús, i que per les seves característiques l’edifici no pugui encabir totes les places d’aparcament, s’admet que aquestes places que no puguin ser encabides en el mateix immoble se situïn en edificis de l’entorn, a una distància de l’edifici que no pot superar 500 m per als casos d’edificis ubicats a la Vall d’Encamp, i a l’interior de la urbanització de Sant Pere del Pas de la Casa per als casos d’edificis ubicats a la població del Pas de la Casa. En aquests casos, abans de sol·licitar la llicència d’ús de l’edificació, el propietari de l’edifici que requereixi les places d’aparcament complementàries ha d’adquirir aquestes places complementàries en règim de propietat o justificar un lloguer de les mateixes.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None* · *Modificat per: M06*
 
 <a id="art-43"></a>
 #### Article 43. Usos prohibits
@@ -624,7 +624,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3** Es prohibeix l’ús energètic en cas que sigui per fer un parc solar, a excepció de la construcció de parcs solars executats en terreny comunal per entitats de dret públic o per entitats amb participació pública.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-44"></a>
 #### Article 44. Condicions d’habitabilitat
@@ -633,7 +633,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** La porta d’accés de l’habitatge ha de tenir una amplada mínima de pas lliure de 90 cm. Les portes de l’interior de l’habitatge han de tenir una amplada mínima de 80 cm.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-45"></a>
 #### Article 45. Càmpings
@@ -644,7 +644,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3** Queda prohibida aquesta activitat de sojorn temporal fora dels recintes autoritzats.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-46"></a>
 #### Article 46. Estacions de servei
@@ -659,7 +659,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5** Per a computar la cessió, es considerarà la zona d’intervenció entenent com a tal la totalitat de plataforma acondiciada. Títol VI. Qualificació del sòl Capítol primer. Disposicions generals
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-47"></a>
 #### Article 47. Qualificació del sòl
@@ -674,7 +674,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5** La qualificació indicada en plànol té caràcter de genèrica. L’acceptació d’altres qualificacions és possible dins la unitat d’actuació sempre que es reconegui en les ORNS de les UA. Capítol segon. Regulació general dels sistemes
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-48"></a>
 #### Article 48. Definició
@@ -683,14 +683,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** El POUP estableix les determinacions generals dels sistemes sense perjudici del que estableixi de forma més específica la normativa vigent en cadascuna de les matèries que afecten cada sistema.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-49"></a>
 #### Article 49. Sistemes urbanístics
 
 **1** El POUPE estableix les determinacions pels següents sistemes urbanístics: a) Sistema viari (clau C), que integra els terrenys que es reserven per ser destinats a infraestructures de comunicació viària. b) Sistema d’espais lliures (clau P), que integra els terrenys que es reserven per ser destinats a espais lliures, zones de protecció natural, zones destinades a parcs i jardins públics, a l’esport a l’aire lliure i al lleure. c) Sistema d’infraestructures (clau I), que integra els terrenys que es reserven per ser destinats a infraestructures. d) Sistema d’equipaments (clau E), que integra els terrenys que es reserven per ser destinats a equipaments col·lectius, públics i comunitaris. e) Sistema d’aparcaments (clau Ap), que integra els terrenys que es reserven per ser destinats a aparcaments. f) Sistema de serveis tècnics (clau S), que integra els terrenys que es reserven per ser destinats a instal·lacions i serveis tècnics. g) Sistema urbanístic d’habitatges de protecció social (HPS), que integra els terrenys que es reserven per ser destinats a habitatges de protecció social. h) Sistema urbanístic hidrològic (clau H), que integra els terrenys que es reserven per ser destinats a la xarxa hidrològica de llacs, estanys, rius i torrents.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-50"></a>
 #### Article 50. Titularitat i afectació del sòl destinat a sistemes
@@ -701,7 +701,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3** La titularitat pública no exclou la possibilitat de la gestió privada en règim de concessió administrativa, o altre règim equivalent, d’acord amb el que preveu l’article següent, sempre que aquesta forma de gestió sigui compatible amb la naturalesa del bé i amb els objectius urbanístics del pla.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-51"></a>
 #### Article 51. Gestió i execució dels sistemes
@@ -718,7 +718,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **6** Independentment de la tramitació i aprovació d’aquells instruments de planejament d’execució, que es requereixen per al desenvolupament i implantació dels sistemes, les construccions, les instal·lacions, les edificacions i les altres activitats que poden situar-se d’acord amb aquest POUP en els sòls qualificats de sistema i en les zones adjacents de protecció de sistemes, estan subjectes en qualsevol cas, i sense perjudici d’altres autoritzacions o procediments que es requereixin, a l’obtenció de la corresponent llicència del Comú, la qual es subjecta al que determinen aquestes normes, sempre que la iniciativa no sigui del Govern ni del Comú. Capítol tercer. Sistema viari
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-52"></a>
 #### Article 52. Definició i identificació
@@ -729,7 +729,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3** El sistema viari queda inclòs i s’identifica de forma implícita en els plànols d’ordenació d’acord amb la delimitació establerta per l’Administració pública.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-53"></a>
 #### Article 53. Tipus de vies
@@ -752,7 +752,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **9** Les calçades o voravies provisionals construïdes per l’Administració pública, podran disposar d’amplades inferiors i de traçats, de planta i de pendents de rasant, diferents als establerts en el present article. Tanmateix, les voravies provisionals construïdes per l’Administració pública es podran integrar, amb aquestes condicions de provisionalitat, a l’espai viari destinat a la calçada. 10.Els camins i passatges comunals de la urbanització Sant Pere del Pas de la Casa no són considerats com a vials d’urbanització de les parcel·les. Capítol quart. Sistema de parcs i espais lliures Secció primera. Disposicions comunes
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-54"></a>
 #### Article 54. Definició i tipus. Identificació
@@ -763,7 +763,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3** Els sòls que aquest pla destina a sistema d’espais lliures, s’inclouen en la categoria de Xarxa de parcs i espais lliures (clau P). Secció segona. Sistema hidrològic.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-55"></a>
 #### Article 55. Definició i identificació
@@ -782,7 +782,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **6** En cas de discrepància, preval la xarxa hidrogràfica del Ministeri d’Ordenament Territorial del Govern d’Andorra. Secció tercera. Sistema d’equipaments
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-56"></a>
 #### Article 56. Definició i identificació
@@ -791,7 +791,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** S’identifica en els plànols d’ordenació amb la clau E.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-57"></a>
 #### Article 57. Condicions d’ordenació i edificació
@@ -804,7 +804,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** Els equipaments de titularitat privada poden tenir la consideració d’edificació singular en els casos que el Comú ho determini. Secció quarta. Sistema de serveis tècnics
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-58"></a>
 #### Article 58. Definició i identificació
@@ -813,14 +813,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** S’identifica en els plànols d’ordenació amb la clau S.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-59"></a>
 #### Article 59. Condicions d’ordenació i edificació
 
 **1** Les condicions d’ordenació i edificació s’han d’ajustar al seu homòleg d’equipaments. Capítol cinquè. Regulació general de les zones
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-60"></a>
 #### Article 60. Identificació de les zones i subzones
@@ -831,7 +831,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3** Les subzones estan representes amb part numèrica (0) hi ha les següents variants: a) Subzona 1 - Clau 1 b) Subzona 2 - Clau 2 c) Subzona 3 - Clau 3 d) Subzona 4 - Clau 4 e) Subzona 5 - Clau 5 f) Subzona 6 - Clau 6 g) Subzona 7 - Clau 7 h) Subzona 8 - Clau 8 i) Subzona 9 - Clau 9 j) Subzona 10 - Clau 10 k) Subzona 11 - Clau 11 l) Subzona 12 – Clau 12 m) Subzona 13 – Clau 13 Capítol sisè. Regulació específica de les zones
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-61"></a>
 #### Article 61. Zona nucli tradicional (Clau ZC)
@@ -840,7 +840,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** L’edificabilitat màxima d’aquesta zona és delimita per la volumetria de l’edifici, amb una alçada màxima de les edificacions fins a carener de 12,50 m, comptats des del nivell més baix del terreny natural o del vial més baix. De forma que en cap punt les façanes de l’edifici sobrepassaran l’alçada màxima de 12,50 metres.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-62"></a>
 #### Article 62. Zona Urbana A (Clau ZA)
@@ -849,7 +849,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** El càlcul de l’edificabilitat màxima de les parcel·les situades a la zona Urbana A, s’obté de l’aplicació conjunta dels següents paràmetres d’ordenació i edificació. Un cop obtingut aquest paràmetre d’edificabilitat màxima s’ha de completar amb els paràmetres d’ordenació i d’edificació establerts per cada subzona: a) Coeficient màxim d’edificabilitat de 7,0 m²sostre/m²sòl aplicable a la parcel·la neta. b) Edificació entre mitgeres amb alineació a vial. c) La profunditat màxima edificable és de 22 m, mesurats equidistantment del límit de l’edificació. d) L’alçada màxima és de 15,50 m fins a carener. Si una edificació està enfront a un carrer ja existent d’amplada inferior a 8 m, la gotera o ràfec de coberta es situa, obligatòriament, a 12,50 m com a màxim. En cas d’un edifici situat entre un vial existent d’amplada igual o superior a 8 m, i un terreny descendent, es pren una alçada de 15,50 m des del nivell de la vorera de carrer. Però en cap cas, pot una edificació sobrepassar l’alçada de 21,50 m, presos des del nivell més baix. e) La primera baixa edificada no pot estar situada a més de 3,00m del nivell natural del terreny o d’un vial d’accés. f) Les alçades entre les plantes fins a la penúltima planta han de tenir un mínim de 2,80 m inclòs el forjat, la penúltima planta ha de tenir un mínim de 2,65 m inclòs el forjat i la planta sotacoberta, la distància màxima que podrà existir entre la solera de la darrera planta edificada i el carener de la coberta, en tots els casos, serà de 4,50 m. g) Per acabar de realitzar la simulació i conèixer el punt d’aplicació de l’alçada màxima, s’han de consultar el complement de l’annex 2 de la present normativa que correspon al contingut de l’Ordinació general d’urbanisme i construcció de la Parròquia d’Encamp (OGUC).
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-63"></a>
 #### Article 63. Zona Urbana B (Clau ZB)
@@ -858,7 +858,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** El càlcul de l’edificabilitat màxima de les parcel·les situades a la zona Urbana B, s’obté de l’aplicació conjunta dels següents paràmetres d’ordenació i edificació. Un cop obtingut aquest paràmetre d’edificabilitat màxima s’ha de completar amb els paràmetres d’ordenació i d’edificació establerts per cada subzona: a) Coeficient màxim d’edificabilitat de 2,5 m²sostre/m²sòl aplicable a la parcel·la neta. b) La distància mínima dels punts més sortints de l’edificació fins als límits del solar és de 3 m i 3 m més d’edificis existents a la data. El límit amb el vial compta com a línia d’edificació. c) La dimensió màxima en planta de tota edificació és un quadrat de 22 m de costat. d) L’alçada màxima és de 12,50 m de carener i es pren, sempre, en els plans de façana més important. Es consideraran plans de façana importants tots els del perímetre (interior i exterior) que sobrepassi la meitat de l’alçada de l’edifici des del carener fins al nivell natural del terreny o el vial més baix. En el cas d’un edifici ubicat entre un vial i un terreny en pendent descendent, s’aplicarà la mateixa normativa que en la zona urbana A, però amb alçada de 12,50 m, sense que en cap cas l’edificació pugui sobrepassar l’alçada de 18,50 m, presos a nivell més baix. e) La primera baixa edificada no pot estar situada a més de 3,00m del nivell natural del terreny o d’un vial d’accés. f) Les alçades entre les plantes fins a la penúltima planta han de tenir un mínim de 2,80 m inclòs el forjat, la penúltima planta ha de tenir un mínim de 2,65 m inclòs el forjat i la planta sotacoberta, la distància màxima que podrà existir entre la solera de la darrera planta edificada i el carener de la coberta, en tots els casos, serà de 4,50 m. g) Per acabar de realitzar la simulació i conèixer el punt d’aplicació de l’alçada màxima, s’han de consultar el complement de l’annex 2 de la present normativa que correspon al contingut de l’Ordinació general d’urbanisme i construcció de la Parròquia d’Encamp (OGUC).
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-64"></a>
 #### Article 64. Zona Urbana D (Clau ZD)
@@ -867,14 +867,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** El càlcul de l’edificabilitat màxima de les parcel·les situades a la zona Urbana D (antiga Zona Urbana B1), s’obté de l’aplicació conjunta dels següents paràmetres d’ordenació i edificació. Un cop obtingut aquest paràmetre d’edificabilitat màxima s’ha de completar amb els paràmetres d’ordenació i d’edificació establerts per cada subzona: a) Coeficient màxim d’edificabilitat de 3,5 m²sostre/m²sòl aplicable a la parcel·la neta. b) La distància mínima dels punts més sortints de l’edificació fins als límits del solar és de 3 m i 3 m més d’edificis existents a la data. El límit amb el vial compta com a línia d’edificació. c) La dimensió màxima en planta de tota edificació és un quadrat de 22 m de costat. d) L’alçada màxima és de 15,50 m de carener i es pren, sempre, en els plans de façana més important. Es consideraran plans de façana importants tots els del perímetre (interior i exterior) que sobrepassi la meitat de l’alçada de l’edifici des del carener fins al nivell natural del terreny o el vial més baix. En el cas d’un edifici ubicat entre un vial i un terreny en pendent descendent, s’aplicarà la mateixa normativa que en la zona urbana A, però amb alçada de 15,50 m, sense que en cap cas l’edificació pugui sobrepassar l’alçada de 21,50 m, presos a nivell més baix. e) La primera baixa edificada no pot estar situada a més de 3,00m del nivell natural del terreny o d’un vial d’accés. f) Les alçades entre les plantes fins a la penúltima planta han de tenir un mínim de 2,80 m inclòs el forjat, la penúltima planta ha de tenir un mínim de 2,65 m inclòs el forjat i la planta sotacoberta, la distància màxima que podrà existir entre la solera de la darrera planta edificada i el carener de la coberta, en tots els casos, serà de 4,50 m. g) Per acabar de realitzar la simulació i conèixer el punt d’aplicació de l’alçada màxima, s’han de consultar el complement de l’annex 2 de la present normativa que correspon al contingut de l’Ordinació general d’urbanisme i construcció de la Parròquia d’Encamp (OGUC).
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-65"></a>
 #### Article 65. Zona Residencial (Clau ZR)
 
 **1** El coeficient màxim d’edificabilitat de la Zona Residencial és de 0,8 m²sostre/m²sòl aplicables a la parcel·la neta.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-66"></a>
 #### Article 66. Zona Urbana del Pas de la Casa (Clau ZP)
@@ -883,7 +883,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** El càlcul de l’edificabilitat màxima de les parcel·les situades a la zona Urbana del Pas de la Casa (antiga Zona Urbana – Urbanització Sant Pere del Pas de la Casa, Fra Miquel), s’obté de l’aplicació conjunta dels següents paràmetres d’ordenació i edificació. Un cop obtingut aquest paràmetre d’edificabilitat màxima s’ha de completar amb els paràmetres d’ordenació i d’edificació establerts per cada subzona: a) Coeficient màxim d’edificabilitat de 7,0 m²sostre/m²sòl aplicable a la parcel·la neta. b) -. c) La profunditat màxima edificable és de 22 metres, mesurats al centre de les façanes. d) Cada parcel·la té unes alçades i una volumetria màxima específica que es defineix a l’annex 2 de la present normativa segons cada parcel·la. e) La primera baixa edificada no pot estar situada a més de 3,00m del nivell natural del terreny o d’un vial d’accés. f) Les alçades entre les plantes fins a la penúltima planta han de tenir un mínim de 2,80 m inclòs el forjat, la penúltima planta ha de tenir un mínim de 2,65 m inclòs el forjat i la planta sotacoberta, la distància màxima que podrà existir entre la solera de la darrera planta edificada i el carener de la coberta, en tots els casos, serà de 4,50 m. g) Per acabar de realitzar la simulació i conèixer l’alçada i la volumetria màxima, s’han de consultar el complement de l’annex 2 de la present normativa que correspon al contingut de l’Ordinació general d’urbanisme i construcció de la Parròquia d’Encamp (OGUC). h) En tota aquesta zona, els espais de la zona verda de les parcel·les són no edificables. Capítol setè. Regulació específica de les subzones
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-67"></a>
 #### Article 67. Subzona 1 (Clau 1)
@@ -900,7 +900,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5** Els paràmetres d’ordenació de l’edificació per a la subzona 1-1 són els que s’estableixen a l’Annex 04 de les presents normes.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-68"></a>
 #### Article 68. Subzona 2 (Clau 2)
@@ -917,7 +917,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5** Els paràmetres d’ordenació de l’edificació per a la subzona 2B són: a) Parcel·la mínima: la superfície mínima de la parcel·la és de 1.500 m2. b) Front mínim de parcel·la: el front mínim de parcel·la és de 40 m de longitud sense discontinuïtats. c) Ocupació màxima de la parcel·la: l’ocupació màxima de l’edificació en la parcel.la és del 60 % de la superfície neta de la parcel·la. d) Acabats de la parcel·la lliure d’edificació: com a mínim el 60% del sòl lliure d’edificació ha de ser enjardinat. e) Separació a vial: es poden alinear amb el vial. f) Separacions a veïns: la separació de les edificacions respecte al límit de la parcel·la amb el veí, ha de ser mínim de 4 m. g) Dimensió màxima en planta: l’edificació s’ha d’inscriure dintre d’un rectangle de 60x30 m, l’edifici no pot tenir un pla de façana de més de 20 m de longitud sense recular. Aquesta reculada ha de tenir un mínim de 3 metres de profunditat. D’acord amb la figura 09 de l’annex 01 de la present normativa. h) Alçades reguladores: les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació. i) Aplicació de les alçades reguladores: l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa j) Modificació del terreny: l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa. k) Cossos volats sobre la via pública: s’admeten els cossos volats d’acord amb el que s’estableix a l’article 32 de la present normativa. l) Edificacions auxiliars: s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa. m) Planta soterrani: la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta. n) Planta sota coberta: no s’estableix cap alçada màxima en la planta sota coberta. o) Cobertes: les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa. p) Composició i acabats de façanes: les façanes de l’edificació han de tenir, com a mínim, un acabat de pedra rústica natural no tractada en un 40% de la superfície de cada façana, descomptant la superfície de les obertures. Únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. No s’admeten acabats d’arrebossat i pintat, exceptuant en els casos dels edificis existents que es realitzi un aïllament tèrmic per la cara exterior de l’edifici, únicament en aquest cas, es permet l’arrebossat i acabat amb pintura, seguint els mateixos colors definits en aquest punt. q) Densitat màxima habitatges: el nombre màxim d’habitatges s’estableix en 3 unitats per cada bloc i amb un total de 9 unitats per cada 1500m2 de parcel·la neta. r) Usos: per a cada edificació, s’admeten els usos d’habitatge i hotel com a mínim en un 75% de la superfície edificada computable. Per la resta de l’edifici també s’admeten els usos de residencial, hoteler, oficines, comercial, restauració, educatiu, cultural i recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament i aparcament. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-69"></a>
 #### Article 69. Subzona 3 (Clau 3)
@@ -930,7 +930,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** Els paràmetres d’ordenació de l’edificació són: a) Parcel·la mínima: correspon a l’existent de cada solar sempre i quan no es modifiqui la dimensió de la mateixa. Si es reparcel·la, la superfície mínima de cada parcel·la és de 400 m2. b) Front mínim de parcel·la: correspon a l’existent de cada solar sempre i quan no es modifiqui la dimensió de la parcel·la. Si es reparcel·la, el front mínim de parcel·la és de 12 m de longitud sense discontinuïtats. c) Ocupació màxima de la parcel·la: es pot ocupar el 100% de la parcel·la. d) Acabats de la parcel·la lliure d’edificació: els acabats per a la parcel·la lliure d’edificació poden ser enjardinats o pavimentats. e) Separació a vial: ha de limitar amb el vial. f) Separacions a veïns: les edificacions s’han d’alinear a la paret veïna de les altres edificacions. g) Dimensió màxima en planta: l’edificació no pot tenir més de 22 metres de profunditat mesurat equidistantment del límit de l’edificació. En el cas de Urbanització Sant Pere del Pas de la Casa, l’edificació no pot tenir més de 30 metres de profunditat mesurat equidistantment del límit de l’edificació. h) Alçades reguladores: les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació. i) Aplicació de les alçades reguladores: l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa j) Modificació del terreny: l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa. k) Cossos volats sobre la via pública: s’admeten els cossos volats d’acord amb el que s’estableix a l’article 32 de la present normativa. l) Edificacions auxiliars: s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa. m) Planta soterrani: la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta. n) Planta sota coberta: no s’estableix cap alçada màxima en la planta sota coberta. o) Cobertes: les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa. p) Composició i acabats de façanes: en aquest cas es diferencien el acabats de l’edificació segons la cota altimètrica on estigui situat l’edifici: I. Per als edificis que estiguin situats a una cota altimètrica inferior als 1.900m, es permeten tots els materials, únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. II. Per als edificis que estiguin situats a una cota altimètrica superior als 1.900m, es prohibeix la pedra rústica natural no tractada exceptuant els primers 3,50 m de cada façana, a comptabilitzar des del punt més alt d’intersecció de l’edifici amb cada vial, aquesta alçada és màxima per a cada façana de forma independent, aquesta superfície també pot ser acabat amb aplacat ceràmic imitació pedra. La resta de la façana, un cop descomptat la superfície de pedra rústica natural no tractada col·locada i la superfície de les obertures, s’ha d’acabat amb un 80% amb fusta natural o materials sintètic imitació fusta de cada façana, i la resta del 20% es permet qualsevol material exceptuant la pedra rústica natural, únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. q) Densitat màxima habitatges: no s’estableix nombre màxim d’habitatges. r) Usos: s’admeten els usos d’habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament, aparcament, tallers de reparació de vehicles, estacions de servei i rural. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-70"></a>
 #### Article 70. Subzona 4 (Clau 4)
@@ -943,7 +943,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** Els paràmetres d’ordenació de l’edificació són: a) Parcel·la mínima: la superfície mínima de la parcel·la és de 600 m2. b) Front mínim de parcel·la: el front mínim de parcel·la és de 10 m de longitud sense discontinuïtats per cada edificació de la parcel·la. c) Ocupació màxima de la parcel·la: l’ocupació màxima de l’edificació en la parcel.la és del 100 % de la superfície neta de la parcel·la per a la planta baixa fins a una alçada màxima de 4 m des del punt més baix d’intersecció de l’edifici amb el vial (en el cas d’edificis que tinguin dos vials, la regulació s’estableix a les diferents figures 10-13 de l’annex 01 de la present normativa) i del 75 % de la superfície neta de la parcel·la per a les plantes per sobre de la planta baixa. Per als edificis que s’inscriguin en un rectangle de 75x50m l’ocupació màxima és del 50% de la superfície neta de la parcel·la des de planta baixa. d) Acabats de la parcel·la lliure d’edificació: els acabats per a la parcel·la lliure d’edificació poden ser enjardinats o pavimentats. e) Separació a vial: es poden alinear amb el vial. f) Separacions a veïns: no s’estableix separació mínima a veïns per les plantes soterrani i la planta baixa, la resta de plantes, la separació de les edificacions respecte al límit de la parcel·la amb el veí, ha de ser mínim de 3 m, excepte les parcel·les que limiten amb la Subzona 3 (Clau 3). En aquest cas les edificacions s’han d’alinear al límit de la parcel·la amb el veí de la Subzona 3 (Clau 3). g) Dimensió màxima en planta: la dimensió màxima en planta de l’edificació s’estableix d’acord amb l’article 29 de la present normativa. h) Alçades reguladores: les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació. i) Aplicació de les alçades reguladores: l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa. j) Modificació del terreny: l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa. k) Cossos volats sobre la via pública: s’admeten els cossos volats d’acord amb el que s’estableix a l’article 32 de la present normativa. l) Edificacions auxiliars: s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa. m) Planta soterrani: la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta. n) Planta sota coberta: no s’estableix cap alçada màxima en la planta sota coberta. o) Cobertes: les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa. p) Composició i acabats de façanes: s’admeten tots els materials exceptuant l’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. Excepcionalment, s’admeten acabats d’arrebossat i pintat, únicament en els casos dels edificis existents que es realitzi un aïllament tèrmic per la cara exterior de l’edifici, i seguint els mateixos colors definits en aquest punt. q) Densitat màxima habitatges: no s’estableix nombre màxim d’habitatges. r) Usos: s’admeten els usos d’habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament, aparcament, tallers de reparació de vehicles, estacions de servei i rural. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-71"></a>
 #### Article 71. Subzona 5 (Clau 5)
@@ -956,7 +956,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3** Condicions d’ús a) L’activitat agrícola és compatible amb totes les altres zones establertes en qualsevol tipus de sòl. b) L’activitat ramadera és compatible en qualsevol tipus de sòl llevat del sòl urbà consolidat. c) L’activitat forestal és compatible amb les zones del sòl urbanitzable i de tot el sòl no urbanitzable.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-72"></a>
 #### Article 72. Subzona 6 (Clau 6)
@@ -973,7 +973,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5** Els paràmetres d’ordenació de l’edificació per a la subzona 6B són: a) Parcel·la mínima: la superfície mínima de la parcel·la és de 600 m2. b) Front mínim de parcel·la: el front mínim de parcel·la és de 20 m de longitud sense discontinuïtats per cada edificació de la parcel·la. c) Ocupació màxima de la parcel·la: es pot ocupar el 80% de la parcel·la. d) Acabats de la parcel·la lliure d’edificació: els acabats per a la parcel·la lliure d’edificació poden ser enjardinats o pavimentats. e) Separació a vial: es poden alinear amb el vial. f) Separacions a veïns: la separació de les edificacions respecte al límit de la parcel·la amb el veí, ha de ser mínim de 3 m. Excepcionalment, s’accepta que les edificacions es puguin alinear al límit de la parcel·la veïna en el cas que aquesta estigui ja edificada i l’edificació existent estigui alineada al límit de la parcel·la; i en el cas de les parcel·les que limiten amb la Subzona 3 (Clau 3), les edificacions s’han d’alinear al límit de la parcel·la amb el veí de la Subzona 3 (Clau 3). g) Dimensió màxima en planta: la dimensió màxima en planta de l’edificació s’estableix d’acord amb l’article 29 de la present normativa h) Alçades reguladores: les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació. i) Aplicació de les alçades reguladores: l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa. j) Modificació del terreny: l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa. k) Cossos volats sobre la via pública: s’admeten els cossos volats d’acord amb el que s’estableix a l’article 32 de la present normativa. l) Edificacions auxiliars: s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa. m) Planta soterrani: la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta. n) Planta sota coberta: no s’estableix cap alçada màxima en la planta sota coberta. o) Cobertes: les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa. p) Composició i acabats de façanes: s’admeten tots els materials exceptuant el formigó vist i els seus derivat així com l’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. q) Densitat màxima habitatges: el nombre màxim d’habitatges s’estableix en 1 unitats per edificació. r) Usos: s’admeten els usos d’industrial lleugera i intensa, magatzem, oficines, comercial, recreatiu, energètic (exceptuant els parcs solars, que es prohibeixen a excepció de la construcció de parcs solars executats en terreny comunal per entitats de dret públic o per entitats amb participació pública ) i restauració. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None* · *Modificat per: M05*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None* · *Modificat per: M05*
 
 <a id="art-73"></a>
 #### Article 73. Subzona 7(Clau 7)
@@ -986,7 +986,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3** Condicions d’ús a) Les activitats econòmiques terciàries són compatibles amb les altres zones en el sòl urbà i urbanitzable llevat de la indústria intensa. b) El domini esquiable és compatible amb les altres zones pròpies del sòl no urbanitzable.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-74"></a>
 #### Article 74. Subzona 8 (Clau 8)
@@ -997,7 +997,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **8** S’estableixen les següents subzones: Protecció natural 8A Protecció cultura 8C Protecció d’aigües 8D Protecció de serveis 8D Protecció de riscos naturals 8E
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-75"></a>
 #### Article 75. Subzona 9 (Clau 9)
@@ -1006,7 +1006,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** S’identifica en els plànols d’ordenació amb la clau 9.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-76"></a>
 #### Article 76. Subzona 9A (Clau 9A)
@@ -1015,7 +1015,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** S’identifica en els plànols d’ordenació amb la clau 9A.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-77"></a>
 #### Article 77. Subzona 10 (Clau 10)
@@ -1028,7 +1028,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** Els paràmetres d’ordenació de l’edificació són a) Parcel·la mínima: la superfície mínima de la parcel·la és de 300 m2. b) Front mínim de parcel·la: el front mínim de parcel·la és de 15 m de longitud sense discontinuïtats. c) Ocupació màxima de la parcel·la: l’ocupació màxima de l’edificació en la parcel.la és del 40 % de la superfície neta de la parcel·la. d) Acabats de la parcel·la lliure d’edificació: com a mínim el 70% del sòl lliure d’edificació ha de ser enjardinat. e) Separació a vial: es poden alinear amb el vial. f) Separacions a veïns: la separació de les edificacions respecte al límit de la parcel·la amb el veí, ha de ser mínim de 3 m. g) Dimensió màxima en planta: l’edificació s’ha d’inscriure dintre d’un quadrat de 40 m de costat. h) Alçades reguladores: les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació. i) Aplicació de les alçades reguladores: l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa. j) Modificació del terreny: l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa. k) Cossos volats sobre la via pública: no s’admeten els cossos volats sobre la via pública. l) Edificacions auxiliars: s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa. m) Planta soterrani: la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta. n) Planta sota coberta: no s’estableix cap alçada màxima en la planta sota coberta. o) Cobertes: les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa. p) Composició i acabats de façanes: les façanes de l’edificació han de tenir, com a mínim, un acabat de pedra rústica natural no tractada en un 50% de la seva superfície de cada façana, la resta es poden acabat amb els següents materials, vegetació, fusta natural o materials sintètic imitació fusta, formigó texturitzat, acer corten, ferro, bronze i coure amb acabats naturals, oxidats o obscurs mate; descomptant la superfície de les obertures. No s’admeten acabats d’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. q) Densitat màxima habitatges: el nombre màxim s’estableix en 1 unitat d’habitatge i d’edifici per parcel·la neta inferior als 1.500 m2. En el cas de voler realitzar 2 o 3 unitats d’habitatge en una mateixa parcel·la, és necessari una parcel·la mínima de 1.500 m2 i únicament es podrà fer en un sol edifici. r) Usos: per a cada parcel·la, s’admeten els usos d’unihabitatge, plurihabitatge limitat a 3 unitats i hoteler com a mínim en un 75% de la superfície edificada computable. Per la resta de l’edifici també s’admeten els usos de residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament i aparcament. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-78"></a>
 #### Article 78. Subzona 11 (Clau 11)
@@ -1045,7 +1045,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5** Els paràmetres d’ordenació de l’edificació per a la subzona 11B són: a) És la subzona d’hotels de natura, es tracta d’un edifici format per diferents nuclis, normalment un de principal i d’altres secundaris que es troben disgregats del volum principal i que es connecten entre ells a través de passatges o passadissos. Cada un d’aquests nuclis compleixen unes funcions diferents i tenen uns paràmetres d’ordenació específics. Les 3 tipologies de nuclis que conformen els hotels de natura són: I. Nucli principal: acull tots els usos principals i complementaris de l’hotel. II. Nuclis d’habitacions: són de dimensió més petita i acullen les habitacions de l’hotel. Dintre d’una mateixa parcel·la poden haver diversos nuclis destinats a habitacions. III. Nuclis de connexió: es tracta dels passatges o passadissos que comuniquen el nucli principal amb els nuclis d’habitacions. Únicament tenen la funció de circulació de persones. b) Parcel·la mínima: la superfície mínima de la parcel·la és de 1.500 m2. c) Front mínim de parcel·la: el front mínim de parcel·la és de 20 m de longitud sense discontinuïtats. d) Ocupació màxima de la parcel·la: l’ocupació màxima de l’edificació en la parcel.la és del 40 % de la superfície neta de la parcel·la. e) Acabats de la parcel·la lliure d’edificació: com a mínim el 70% del sòl lliure d’edificació ha de ser enjardinat. f) Separació a vial: es poden alinear a vial. g) Separacions a veïns: la separació de les edificacions respecte al límit de la parcel·la amb el veí, ha de ser mínim de 6 m. h) Dimensió màxima en planta: l’edifici format pel conjunt dels nuclis s’ha d’inscriure dintre d’un rectangle de 60x40 m. L’ordenació específica per a cada tipus de nucli és: I. Nucli principal: l’edificació s’ha d’inscriure dintre d’un quadrat de 40 m de costat. II. Nuclis d’habitacions: l’edificació no pot tenir més de 250m2 per planta. III. Nuclis de connexió: els passatges o passadissos no poden tenir més de 4 m d’amplada. i) Alçades reguladores. L’ordenació específica per a cada tipus de nucli és: I. Nucli principal: les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació. II. Nuclis d’habitacions: les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació. III. Nuclis de connexió: l’alçada reguladora màxima (ARM) de l’edificació fins a carener és de 4,00m. j) Aplicació de les alçades reguladores: l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa. k) Modificació del terreny: l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa. l) Cossos volats sobre la via pública: no s’admeten els cossos volats sobre la via pública. m) Edificacions auxiliars: s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa. n) Planta soterrani: la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta. o) Planta sota coberta. L’ordenació específica per a cada tipus de nucli és: I. Nucli principal: no s’estableix cap alçada màxima en la planta sota coberta. II. Nuclis d’habitacions: no s’estableix cap alçada màxima en la planta sota coberta. III. Nuclis de connexió: la planta sota el carener de la coberta ha de tenir, com a màxim, 3,50 m, mesurat de terra acabat a sostre acabat, en el punt més alt. p) Cobertes. L’ordenació específica per a cada tipus de nucli és: I. Nucli principal: les cobertes de l’edificació s’estableixen a l’article 36 de la present normativa. II. Nuclis d’habitacions: es permet la coberta inclinada, plana, de forma corbada o de configuració singular en el 100% de la superfície. No s’estableix cap tipus d’acabat per a la coberta. III. Nuclis de connexió: es permet la coberta inclinada, plana, de forma corbada o de configuració singular en el 100% de la superfície. No s’estableix cap tipus d’acabat per a la coberta. q) Composició i acabats de façanes. L’ordenació específica per a cada tipus de nucli és: I. Nucli principal: les façanes de l’edificació han de tenir, com a mínim, un acabat de pedra rústica natural no tractada en un 50% de la seva superfície de cada façana, la resta es poden acabat amb els següents materials, vegetació, fusta natural o materials sintètic imitació fusta , formigó texturitzat, acer corten, ferro, bronze i coure amb acabats naturals, oxidats o obscurs mate; descomptant la superfície de les obertures. No s’admeten acabats d’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. II. Nuclis d’habitacions: s’admeten tots el materials exceptuant els acabats d’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. III. Nuclis de connexió: s’admeten tots el materials exceptuant els acabats d’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. r) Densitat màxima habitatges: el nombre màxim d’edificacions s’estableix en 1 unitat per parcel·la neta. s) Usos: per a cada parcel·la, s’admet l’ús d’hoteler, com a mínim en un 75% de la superfície edificada computable. Per la resta de l’edifici també s’admeten els usos de residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament i aparcament. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-79"></a>
 #### Article 79. Subzona 12 (Clau 12)
@@ -1058,7 +1058,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** Els paràmetres d’ordenació de l’edificació són: a) Parcel·la mínima: la superfície mínima de la parcel·la és de 50 m2, tot i això, mai pot ser inferior a la superfície mínima de parcel·la que es defineix a cada parcel·la del cens emfitèutic de la Urbanització de Sant Pere del Pas de la Casa. b) Front mínim de parcel·la: el front mínima de parcel·la és la que es defineix a cada parcel·la del cens emfitèutic de la Urbanització de Sant Pere del Pas de la Casa. c) Ocupació màxima de la parcel·la: l’ocupació màxima de l’edificació en la parcel·la és del 100% de la superfície neta de la parcel·la, no obstant això, mai es pot excedir l’ocupació màxima de la parcel·la que es defineix a cada parcel·la del cens emfitèutic de la Urbanització de Sant Pere del Pas de la Casa. d) Acabats de la parcel·la lliure d’edificació: els acabats per a la parcel·la lliure d’edificació poden ser enjardinats o pavimentats. e) Separació a vial: es poden alinear amb el vial. f) Separacions a veïns: les edificacions es poden alinear a la paret veïna de les altres edificacions o es poden separar respecte al límit de la parcel·la amb el veí, en aquesta segona opció la separació mínima ha de ser de 1,5 m. En aquest cas que alguna de les parcel·les veïnes estiguin construïda, la nova edificació ha d’aplicar les mateixes condicions, si el veí està separat es tindrà que separar i en cas que estigui al límit de la parcel·la la nova construcció tindrà que ser amb paret veïna. g) Dimensió màxima en planta: l’edificació no pot tenir més de 30 metres de profunditat mesurat equidistantment del límit de l’edificació, no obstant això, mai es pot excedir la dimensió màxima en planta que es defineix a cada parcel·la del cens emfitèutic de la Urbanització de Sant Pere del Pas de la Casa. h) Alçades reguladores: les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació. i) Aplicació de les alçades reguladores: l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa. j) Modificació del terreny: l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa. k) Cossos volats sobre la via pública: s’admeten els cossos volats d’acord amb el que s’estableix a l’article 32 de la present normativa. l) Edificacions auxiliars: s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa. m) Planta soterrani: la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta. n) Planta sota coberta: no s’estableix cap alçada màxima en la planta sota coberta. o) Cobertes: les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa. p) Composició i acabats de façanes: es prohibeix la pedra rústica natural no tractada exceptuant els primers 3,50 m de cada façana, a comptabilitzar des del punt més alt d’intersecció de l’edifici amb cada vial, aquesta alçada és màxima per a cada façana de forma independent, aquesta superfície també pot ser acabat amb aplacat ceràmic imitació pedra. La resta de la façana, un cop descomptat la superfície de pedra rústica natural no tractada col·locada i la superfície de les obertures, s’ha d’acabar amb un 80% amb fusta natural o materials sintètic imitació fusta de cada façana, i la resta del 20% es permet qualsevol material exceptuant la pedra rústica natural i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. q) Densitat màxima habitatges: no s’estableix nombre màxim d’habitatges. r) Usos: s’admeten els usos d’habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament, aparcament, tallers de reparació de vehicles, estacions de servei i rural. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-80"></a>
 #### Article 80. Subzona 13 (Clau 13)
@@ -1071,7 +1071,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** Els paràmetres d’ordenació de l’edificació es defineixen a cada una de les fitxes de les Ordinacions reguladores de la normativa subsidiària de cada unitat d’actuació que estigui regulada per aquesta Subzona. Per el que fa als acabats de façana, únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. Títol VII. Proteccions urbanístiques Capítol primer. Disposicions generals
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-81"></a>
 #### Article 81. Objectius i naturalesa de la protecció
@@ -1084,14 +1084,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** L’objecte de la protecció s’estructura en els següents apartats: a) protecció dels béns culturals b) protecció dels sistemes c) protecció del paisatge urbà d) protecció del medi ambient
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-82"></a>
 #### Article 82. Categories de protecció
 
 **1** En base a l’estructura de catalogació prevista, s’estableixen les següents categories de protecció, que s’identifiquen en els plànols corresponents: a) Béns d’interès cultural (BIC) b) Béns inventariats (BI) c) Espais de presumpció arqueològica i Espais de presumpció paleontològica (EPA i EPP) d) Béns culturals parroquials (BCP) e) Béns ressenyats parroquials (BRP)
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-83"></a>
 #### Article 83. Protecció urbanística dels béns culturals i dels béns ressenyats parroquials
@@ -1106,7 +1106,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5** Els béns ressenyats són aquells elements de la parròquia d’Encamp que des d’un punt de vista cultural i testimonial cal documentar-los encara que no es procedeixi a la seva conservació. Un cop aquests béns ressenyats s’hagin transformat deixen de formar part del Catàleg comunal d’edificis, espais i elements d’interès històric, monumental i cultural. La qualificació de bé ressenyat té com a finalitat obtenir i conservar fonts documentals d’aquests elements, per tal de preservar el seu testimoni cultural i establir un fons de referència d’elements com a pas previ a nous estats de catalogació si es considera escaient.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-84"></a>
 #### Article 84. Protecció urbanística dels béns d’interès cultural, béns inventariats i espais de
@@ -1115,7 +1115,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **1** Els béns d’interès cultural, els espais de presumpció arqueològica i Espais de presumpció paleontològica i els béns inventariats, queden incorporats al POUPE de conformitat amb el que estableixen les disposicions normatives de la legislació sectorial corresponent. Títol VIII. Llicències urbanístiques
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-85"></a>
 #### Article 85. Llicències urbanístiques i actes relacionats
@@ -1134,7 +1134,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **7** El Comú no és responsable, tot i haver atorgat la llicència urbanística de l’autorització administrativa i tot i haver efectuat les inspeccions comunals de comprovació de les obres amb el projecte autoritzat, de possibles deficiències en el projecte o en l'execució dels treballs d’obra.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-86"></a>
 #### Article 86. Sol·licituds
@@ -1157,7 +1157,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **9** Les sol·licituds d’aprovació d’actuacions urbanístiques, de llicències urbanístiques i d’aprovació d’actes relacionats amb les llicències urbanístiques, que comporten la realització d'obres que participen a la contenció i/o a l’estabilització de vials, espais o terrenys de titularitat comunal, s’han d’acompanyar d’un document de compromís d’ús i de conservació d’aquestes obres, amb el qual els propietaris i els titulars de les actuacions urbanístiques i de les llicències urbanístiques assumeixen la responsabilitat d’aquestes obres i es comprometen a dur a terme, sota la seva responsabilitat, i per compte i a càrrec seu, les tasques d’inspecció, de manteniment i de reparació dels murs i talussos de sosteniment dels vials, espais o terrenys de titularitat comunal, i de tots els elements constructius que participen a la contenció i a l’estabilització d’aquests vials, espais o terrenys executats a l’empara de les actuació urbanístiques i de les llicències de construcció o d’urbanització, incloses les proteccions específiques enfront dels riscos naturals i els ancoratges d’estabilització dels vials, espais o terrenys de titularitat comunal, i inclosos els serveis urbanístics i d’urbanització. En aquest document ha de constar que en les escriptures de transmissió de domini, la propietat farà constar aquest compromís.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-87"></a>
 #### Article 87. Terminis de les llicències d’obres
@@ -1170,7 +1170,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** L’incompliment dels terminis atorgats per a la iniciació i per a la finalització de les obres subjectes a llicència urbanística, incloses les pròrrogues concedides, comporten la caducitat de la llicència sense necessitat de notificació per part del Comú.
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-88"></a>
 #### Article 88. Obligacions del titular de la llicència
@@ -1179,7 +1179,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2** Per a garantir el compliment de les obligacions assenyalades anteriorment, és obligatori, sense perjudici dels permisos comunals i de fer efectius els pagaments corresponents, dipositar una garantia suficient si així ho requereix específicament el Comú. ANNEX
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-annex-01"></a>
 #### Article Annex 01. Figures
@@ -1224,7 +1224,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **20** Terreny descendent en Subzona 3 (Clau 3), Subzona 4 (Clau 4), Subzona 6 (Clau 6), Subzona 12 (Clau 12) i Subzona 13 (Clau 13). * Alçada màxima de la modificació del terreny és 11,00 metres sense que aquesta regulació pugui mai sobrepassar la cota més baixa del vial d’accés a la parcel·la. ANNEX
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-annex-02"></a>
 #### Article Annex 02. Càlcul de l’edificabilitat segons l’OGUC
@@ -1265,7 +1265,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **17** Plànols Plànols de la Zonificació de la Vall d’Encamp. a. Vall d’Encamp. b. Encamp. c. Les Bons. d. La Mosquera. e. El Tremat. f. Vila. g. Santa Maria. Plànol de la Zonificació d’Envalira - Pas de la Casa ANNEX
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None*
 
 <a id="art-annex-04"></a>
 #### Article Annex 04. Subzona 1-1 (Clau 1-1)
@@ -1298,4 +1298,8 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4** Maquinària pintada de negre. X. Les baranes han de ser de barrots rectes de ferro amb un passamà inferior i un de superior. Els barrots podran tenir algun tipus de detall a la part superior, com ara unes rodones, volutes o similar entre els barrots. Les baranes s’acabaran pintades amb un color Oxiron negre o similar. Models de baranes autoritzats són els següents, amb possibles variacions a validar per part del departament del Comú d’Encamp competent en matèria d’urbanisme: També s’accepten les reixes conegudes com “estripagecs”, realitzades amb ferro i de forma manual; no s’accepten els “estripagecs” industrialitzats. Cada un dels “estripagecs” anirà des de l’ampit de la finestra fins a la llinda, i seran independents entre ells. Aquest tipus de reixes s’acabaran pintades amb un color Oxiron negre o similar. XI. Les façanes actuals dels edificis construïts abans de 1950 no es poden enderrocar. En cas que la façana existent es trobi en un estat malmès i que representi un risc per la seguretat de les persones, aquesta part es podrà enderrocar i s’haurà de tornar a reconstruir amb la mateixa pedra. Per poder enderrocar una part d’una façana existent, cal un informe tècnic justificatiu per part d’un tècnic habilitat i s’haurà de validar per el departament del Comú d’Encamp competent en matèria d’urbanisme. XII. Queda totalment prohibida la col·locació d’elements externs a la façana, com ara antenes i repetidors, aparells de mesura climatològica, estructures metàl·liques, estenedors de roba, alarmes, rètols sortints, etc. Únicament es permeten els elements descrits al punt XIII del present article. Excepcionalment, es permeten els aparells de mesura climatològica que estiguin lligats a la domòtica de l’edifici, en aquest cas es tindran que integrar dintre de l’envolupant de l’edifici. XIII. Es permet col·locar a la façana els següents elements: numeració i noms dels edificis, bústies, intèrfon, timbre, llums exterior d’accés i reixes de ventilació; tots aquests elements han d’estar definits al projecte i a la memòria, i s’han de validar per part del departament del Comú d’Encamp competent en matèria d’urbanisme. q) Densitat màxima habitatges: no s’estableix nombre màxim d’habitatges. r) Usos: s’admeten els usos d’habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, esportiu, sanitari, sociosanitari, social, religiós, magatzem i rural. Es prohibeixen els usos recreatius, d’estacionament, d’aparcament, de taller de reparació de vehicles, estacions de servei, industrial i energètic. s) En aquesta subzona, si els edificis existents es volen aïllar tèrmicament, ho han de fer per l’interior, no està permès realitzar-ho per l’exterior. t) Tancat de terrenys i parcel·les. En cas que es vulgui realitzar un tancat del terreny o de la parcel·la es pot fer de qualsevol de les dues opcions que s’indiquen a continuació. La barana s’ha d’ajustar a les alineacions del límit de parcel·la. I. Tanca fins a 1,00 metre d’alçada. II. Tanca de més d’1,00 metre d’alçada amb un màxim de 1,80 metres. La barana de ferro ha de seguir les indicacions establertes al punt- p)x. del present article. u) Es permet la connexió d’edificis entre ells, sempre i quan sigui de forma interior i es guardi la volumetria exterior com a diferents edificis. Un cop realitzada l’actuació, des de l’exterior s’ha de seguir mantenint la mateixa estructura d’edificis independents que hi havia abans de l’actuació. v) Els terrenys o parcel·les que actualment estiguin buits de qualsevol edificació i que no estiguin regulats per una ordenació volumètrica, no es podran edificar. Per tal de poder fer efectiva la llicència urbanística, a la documentació del projecte administratiu cal incloure, a dintre de la documentació a presentar, la definició de tots els apartats continguts en el present article, incloent detalls específics, marques i models, per tal que el departament del Comú d’Encamp competent en matèria d’urbanisme, puguin avaluar i aprovar el projecte. Dintre de la documentació, cal aportar un aixecament real i acurat de les plantes i façanes existents abans del projecte i un aixecament topogràfic de la coberta, amb cotes altimètriques de tot el perímetre, dels ràfecs, del carener, de les xemeneies, etc... tot amb format paper, PDF i DWG. Totes les edificacions construïdes abans de l’any 1950 que siguin objecte de rehabilitació, de reforma i de canvi d’ús de l’edificació, es poden acollir a la “Disposició addicional tercera”, publicada a la Llei 31/2022 del 21 de juliol, per al desenvolupament i la diversificació dels sectors ramader i agrícola, publicada al BOPA número 98 del 17 d’agost del 2022, sempre i quan es compleixin les condicions establertes en la disposició. Mentre no s'aprovi l'entorn de protecció de l'església de Sant Romà de Les Bons i la torre dels Moros, les sol·licituds de llicència d'obra situades en l'àmbit de la Subzona 1-1 (Clau 1-1) necessiten un informe previ del departament competent en matèria de patrimoni cultural del Govern d'Andorra. Aquest informe serà preceptiu i vinculant, i s’haurà d’emetre en el termini màxim d’1 mes a comptar de la data de recepció de la documentació del projecte per part del ministeri responsable de l’ordenament territorial i l’urbanisme. En el cas que el Comú d'Encamp vulgui modificar les normes urbanístiques a la Subzona 1-1 (Clau 1-1), necessita un informe previ del departament competent en matèria de patrimoni cultural del Govern d'Andorra. Aquest informe serà preceptiu i vinculant. Comú d’Encamp 107/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015 Comú d’Encamp 108/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015 Comú d’Encamp 109/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015 Comú d’Encamp 110/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015 Comú d’Encamp 111/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015 Comú d’Encamp 112/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015 Comú d’Encamp 113/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015 Comú d’Encamp 114/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015 Comú d’Encamp 115/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015 Comú d’Encamp 116/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015 Comú d’Encamp 117/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015 Comú d’Encamp 118/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015 Comú d’Encamp 119/218 www.bopa.ad 12 de novembre del 2025 Núm. 135 Dipòsit legal: AND.2-2015
 
-*Font: POUPE 2021 consolidat amb les modificacions fins a la M05, pàgina None*
+**Illa E** Conjunt de les Bons, Illa E (làmina gràfica de l’annex): 14. Cobert: No pot augmentar la seva volumetria. 15. Casa: Pot augmentar fins arribar al ràfec de l’edificació núm. 16, respectant la geometria exacta de la coberta actual. 16. Casa: No pot augmentar la seva volumetria. 17. Casa: No pot augmentar la seva volumetria. 18. Cort/Era: Pot augmentar 1,00 m respectant la geometria de la coberta actual. 19. Cort/Era: Pot augmentar 1,00 m respectant la geometria de la coberta actual. 20. Cobert: No pot augmentar la seva volumetria.
+
+**Illa F** Conjunt de les Bons, Illa F (làmina gràfica de l’annex): 21. Casa: Pot augmentar 3,00 m respectant la geometria de la coberta actual. 22. Casa: No pot augmentar la seva volumetria. 23. Cort/Era: Pot augmentar 1,40 m respectant la geometria de la coberta actual. 24. Cort/Era: Pot augmentar 1,90 m respectant la geometria de la coberta actual. 25. Casa: Pot augmentar 3,00 m respectant la geometria de la coberta actual. 26. Casa: Pot augmentar 5,40 m respectant la geometria de la coberta actual. 27. Casa: Pot augmentar 3,00 m respectant la geometria de la coberta actual. 28. Casa: No pot augmentar la seva volumetria.
+
+*Font: POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06, pàgina None* · *Modificat per: M05*

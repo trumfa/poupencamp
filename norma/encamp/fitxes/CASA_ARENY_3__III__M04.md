@@ -6,7 +6,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Casa Areny 3
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE) · POUPE 2021 consolidat amb les modificacions fins a la M05*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE) · POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06*
 
 > **Modificada per M04** (12 de novembre del 2025): 
 

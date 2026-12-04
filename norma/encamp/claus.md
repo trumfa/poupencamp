@@ -5,7 +5,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Claus de zona · Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE)
 
-*POUPE 2021 consolidat amb les modificacions fins a la M05*
+*POUPE (revisió 2019, vigent des del 2021) consolidat amb les modificacions fins a la M06*
 
 <a id="clau-zc"></a>
 ## Clau ZC. Nucli tradicional
