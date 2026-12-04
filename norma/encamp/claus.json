@@ -1,0 +1,2062 @@
+{
+ "_nota": "Generat per scripts/encamp/norma.py a partir de norma/encamp/taules/ (claus i claus_parametres). No s'edita a mà.",
+ "claus": {
+  "ZC": {
+   "n": "Nucli tradicional",
+   "nom_oficial": "Zona nucli tradicional",
+   "t": "zona",
+   "a": "Article 61",
+   "f": "Zona nucli tradicional",
+   "f_planer": "Els nuclis antics: Encamp, la Mosquera, el Tremat, les Bons i Vila. Aquí no hi ha coeficient d'edificabilitat: el que pots construir ve donat pel volum de l'edifici, amb un màxim de 12,50 m fins al carener.",
+   "valors": [
+    {
+     "p": "Apartat 1",
+     "a": "Article 61",
+     "no": "La zona C es situa en la Vall d’Encamp, inclou el següents nuclis tradicionals: a) Encamp. b) La Mosquera. c) El Tremat. d) Les Bons. e) Vila. En els plànols d’ordenació i en les fitxes de les Ordinacions reguladores de la normativa subsidiària de les unitats d’actuació es delimiten i s’identifiquen els diferents nuclis tradicionals amb el seu nom propi.",
+     "lletra": "1"
+    },
+    {
+     "p": "Apartat 2",
+     "a": "Article 61",
+     "no": "L’edificabilitat màxima d’aquesta zona és delimita per la volumetria de l’edifici, amb una alçada màxima de les edificacions fins a carener de 12,50 m, comptats des del nivell més baix del terreny natural o del vial més baix. De forma que en cap punt les façanes de l’edifici sobrepassaran l’alçada màxima de 12,50 metres.",
+     "lletra": "2"
+    }
+   ]
+  },
+  "ZA": {
+   "n": "Zona Urbana A",
+   "nom_oficial": "Zona Urbana A",
+   "t": "zona",
+   "a": "Article 62",
+   "f": "Zona Urbana A",
+   "f_planer": "La zona urbana més densa. El sostre màxim surt de multiplicar els m² de parcel·la per 7,0.",
+   "coef": "7,0",
+   "valors": [
+    {
+     "p": "Coeficient màxim d'edificabilitat",
+     "a": "Article 62",
+     "no": "Coeficient màxim d’edificabilitat de 7,0 m²sostre",
+     "pl": "Multiplica els m² de la teva parcel·la per 7,0 i tindràs els m² de sostre màxims. Aquest número serveix només per calcular el sostre; com ha de ser l'edifici ho marca la subzona."
+    },
+    {
+     "p": "Apartat 1",
+     "a": "Article 62",
+     "no": "Tots els paràmetres d’ordenació i edificació establerts en aquest article, única i exclusivament serveixen per calcular l’edificabilitat màxima de cada parcel·la de la Zona Urbana A. Els paràmetres d’ordenació i edificació que regularan el projecte i la construcció de l’edifici són els establerts a cada subzona (Capítol setè de la present normativa).",
+     "lletra": "1"
+    }
+   ]
+  },
+  "ZB": {
+   "n": "Zona Urbana B",
+   "nom_oficial": "Zona Urbana B",
+   "t": "zona",
+   "a": "Article 63",
+   "f": "Zona Urbana B",
+   "f_planer": "Zona urbana de densitat mitjana. El sostre màxim surt de multiplicar els m² de parcel·la per 2,5.",
+   "coef": "2,5",
+   "valors": [
+    {
+     "p": "Coeficient màxim d'edificabilitat",
+     "a": "Article 63",
+     "no": "Coeficient màxim d’edificabilitat de 2,5 m²sostre",
+     "pl": "Multiplica els m² de la teva parcel·la per 2,5 i tindràs els m² de sostre màxims. Aquest número serveix només per calcular el sostre; com ha de ser l'edifici ho marca la subzona."
+    },
+    {
+     "p": "Apartat 1",
+     "a": "Article 63",
+     "no": "Tots els paràmetres d’ordenació i edificació establerts en aquest article, única i exclusivament serveixen per calcular l’edificabilitat màxima de cada parcel·la de la Zona Urbana B. Els paràmetres d’ordenació i edificació que regularan el projecte i la construcció de l’edifici són els establerts a cada subzona (Capítol setè de la present normativa).",
+     "lletra": "1"
+    }
+   ]
+  },
+  "ZD": {
+   "n": "Zona Urbana D",
+   "nom_oficial": "Zona Urbana D",
+   "t": "zona",
+   "a": "Article 64",
+   "f": "Zona Urbana D",
+   "f_planer": "Abans anomenada Urbana B1. El sostre màxim surt de multiplicar els m² de parcel·la per 3,5.",
+   "coef": "3,5",
+   "valors": [
+    {
+     "p": "Coeficient màxim d'edificabilitat",
+     "a": "Article 64",
+     "no": "Coeficient màxim d’edificabilitat de 3,5 m²sostre",
+     "pl": "Multiplica els m² de la teva parcel·la per 3,5 i tindràs els m² de sostre màxims. Aquest número serveix només per calcular el sostre; com ha de ser l'edifici ho marca la subzona."
+    },
+    {
+     "p": "Apartat 1",
+     "a": "Article 64",
+     "no": "Tots els paràmetres d’ordenació i edificació establerts en aquest article, única i exclusivament serveixen per calcular l’edificabilitat màxima de cada parcel·la de la Zona Urbana D (antiga Zona Urbana B1). Els paràmetres d’ordenació i edificació que regularan el projecte i la construcció de l’edifici són els establerts a cada subzona (Capítol setè de la present normativa).",
+     "lletra": "1"
+    }
+   ]
+  },
+  "ZR": {
+   "n": "Zona Residencial",
+   "nom_oficial": "Zona Residencial",
+   "t": "zona",
+   "a": "Article 65",
+   "f": "Zona Residencial",
+   "f_planer": "Zona de baixa densitat, típicament de casa aïllada. El sostre màxim surt de multiplicar els m² de parcel·la per 0,8.",
+   "coef": "0,8",
+   "valors": [
+    {
+     "p": "Coeficient màxim d'edificabilitat",
+     "a": "Article 65",
+     "no": "coeficient màxim d’edificabilitat de la Zona Residencial és de 0,8 m²sostre",
+     "pl": "Multiplica els m² de la teva parcel·la per 0,8 i tindràs els m² de sostre màxims. Aquest número serveix només per calcular el sostre; com ha de ser l'edifici ho marca la subzona."
+    },
+    {
+     "p": "Apartat 1",
+     "a": "Article 65",
+     "no": "El coeficient màxim d’edificabilitat de la Zona Residencial és de 0,8 m²sostre/m²sòl aplicables a la parcel·la neta.",
+     "lletra": "1"
+    }
+   ]
+  },
+  "ZP": {
+   "n": "Zona Urbana del Pas de la Casa",
+   "nom_oficial": "Zona Urbana del Pas de la Casa",
+   "t": "zona",
+   "a": "Article 66",
+   "f": "Zona Urbana del Pas de la Casa",
+   "f_planer": "La zona urbana del Pas de la Casa. El sostre màxim surt de multiplicar els m² de parcel·la per 7,0.",
+   "coef": "7,0",
+   "valors": [
+    {
+     "p": "Coeficient màxim d'edificabilitat",
+     "a": "Article 66",
+     "no": "Coeficient màxim d’edificabilitat de 7,0 m²sostre",
+     "pl": "Multiplica els m² de la teva parcel·la per 7,0 i tindràs els m² de sostre màxims. Aquest número serveix només per calcular el sostre; com ha de ser l'edifici ho marca la subzona."
+    },
+    {
+     "p": "Apartat 1",
+     "a": "Article 66",
+     "no": "Tots els paràmetres d’ordenació i edificació establerts en aquest article, única i exclusivament serveixen per calcular l’edificabilitat màxima de cada parcel·la de la Zona del Pas de la Casa (antiga Zona Urbana – Urbanització Sant Pere del Pas de la Casa, Fra Miquel). Els paràmetres d’ordenació i edificació que regularan el projecte i la construcció de l’edifici són els establerts a cada subzona (Capítol setè de la present normativa).",
+     "lletra": "1"
+    }
+   ]
+  },
+  "1": {
+   "n": "Subzona 1",
+   "nom_oficial": "Subzona 1",
+   "t": "subzona",
+   "a": "Article 67",
+   "f": "Subzona 1",
+   "f_planer": "Subzona dels nuclis tradicionals: es construeix sobre la parcel·la existent, amb façanes de pedra i l'estètica del nucli.",
+   "valors": [
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 67",
+     "no": "correspon a l’existent de cada solar sempre i quan no es modifiqui la dimensió de la mateixa. Si es reparcel·la per dividir, la superfície mínima de cada parcel·la és de 100 m2.",
+     "pl": "Es manté la parcel·la que ja existeix, mentre no en canviïs la mida. Si la divideixes, cada parcel·la resultant ha de tenir 100 m² com a mínim.",
+     "lletra": "a"
+    },
+    {
+     "p": "Front mínim de parcel·la",
+     "a": "Article 67",
+     "no": "correspon a l’existent de cada solar sempre i quan no es modifiqui la dimensió de la parcel·la. Si es reparcel·la per dividir, el front mínim de parcel·la és de 6 m de longitud sense discontinuïtats.",
+     "pl": "Es manté el front que ja existeix. Si divideixes la parcel·la, cada una ha de tocar el carrer amb 6 m seguits com a mínim.",
+     "lletra": "b"
+    },
+    {
+     "p": "Ocupació màxima de la parcel·la",
+     "a": "Article 67",
+     "no": "l’ocupació màxima de l’edificació en la parcel·la és del 100 % de la superfície neta de la parcel·la.",
+     "pl": "L'edificació pot ocupar tot el terreny (100%).",
+     "lletra": "c"
+    },
+    {
+     "p": "Acabats de la parcel·la lliure d’edificació",
+     "a": "Article 67",
+     "no": "els acabats per a la parcel·la lliure d’edificació poden ser enjardinats o pavimentats.",
+     "pl": "La part del terreny que no s'edifica pot quedar enjardinada o pavimentada.",
+     "lletra": "d"
+    },
+    {
+     "p": "Separació a vial",
+     "a": "Article 67",
+     "no": "es mantenen les alineacions al sistema viari tradicional. En cas que estigui afectat pel traçat viari de la planificació, l’edificació s’ha d’adaptar a les alineacions del planejament.",
+     "pl": "Es mantenen les alineacions del carrer tradicional. Si el planejament preveu un traçat nou, l'edifici s'hi ha d'adaptar.",
+     "lletra": "e"
+    },
+    {
+     "p": "Separacions a veïns",
+     "a": "Article 67",
+     "no": "correspon a l’existent.",
+     "pl": "Es manté la separació que ja hi ha.",
+     "lletra": "f"
+    },
+    {
+     "p": "Dimensió màxima en planta",
+     "a": "Article 67",
+     "no": "l’edificació s’ha d’inscriure dintre d’un quadrat de 20 m de costat.",
+     "pl": "L'edifici ha de cabre dins d'un quadrat de 20 m de costat.",
+     "lletra": "g"
+    },
+    {
+     "p": "Alçades reguladores",
+     "a": "Article 67",
+     "no": "les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "L'alçada màxima no la fixa la subzona: la trobaràs a la fitxa de la teva unitat d'actuació.",
+     "lletra": "h"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Article 67",
+     "no": "l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa.",
+     "pl": "Com es mesura l'alçada (des d'on i fins on) s'explica a l'article 30 i als dibuixos de l'annex 01.",
+     "lletra": "i"
+    },
+    {
+     "p": "Modificació del terreny",
+     "a": "Article 67",
+     "no": "l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa.",
+     "pl": "Els desmunts i terraplens es regulen a l'article 24.",
+     "lletra": "j"
+    },
+    {
+     "p": "Cossos volats sobre la via pública",
+     "a": "Article 67",
+     "no": "s’admeten els cossos volats d’acord amb el que s’estableix a l’article 32 de la present normativa.",
+     "pl": "Es permeten balcons i voladissos sobre el carrer, amb les condicions de l'article 32.",
+     "lletra": "k"
+    },
+    {
+     "p": "Edificacions auxiliars",
+     "a": "Article 67",
+     "no": "s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa.",
+     "pl": "Es permeten construccions auxiliars (garatges, coberts...) amb les condicions de l'article 28.",
+     "lletra": "l"
+    },
+    {
+     "p": "Planta soterrani",
+     "a": "Article 67",
+     "no": "la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta.",
+     "pl": "El soterrani pot ocupar el 100% de la parcel·la neta.",
+     "lletra": "m"
+    },
+    {
+     "p": "Planta sota coberta",
+     "a": "Article 67",
+     "no": "no s’estableix cap alçada màxima en la planta sota coberta.",
+     "pl": "No hi ha alçada màxima per a la planta sota coberta.",
+     "lletra": "n"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Article 67",
+     "no": "les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa.",
+     "pl": "Les cobertes es regulen a l'article 37.",
+     "lletra": "o"
+    },
+    {
+     "p": "Composició i acabats de façanes",
+     "a": "Article 67",
+     "no": "en el cas de nous edificis, les façanes de l’edificació han de tenir, com a mínim, un acabat de pedra rústica natural no tractada en un 50% de la seva superfície de cada façana, la resta es poden acabat amb els següents materials, fusta natural o materials sintètic imitació fusta (sempre amb tonalitats fosques i seguint l’estètica existents als nuclis tradicionals), formigó texturitzat, acer corten, ferro, bronze i coure amb acabats naturals, oxidats o obscurs mate i arrebossats amb acabat manual de gra fi arremolinat texturitzat amb pintura al Silicat seguint els colors establerts a la Carta de Colors de l’Annex 03 de la present normativa; descomptant la superfície de les obertures. En els edificis existents es poden mantenir l’acabat original de l’edifici, en el cas de tornar a pintar cal fer-ho amb pintura al Silicat seguint els colors establerts a la Carta de Colors de l’Annex 03 de la present normativa. Si els edificis existents es volen modificar els acabats existents, han de complir amb els mateixos acabats que per al cas dels edificis de nova construcció. En cap cas es permeten els colors llampants.",
+     "pl": "En obra nova, com a mínim el 50% de cada façana ha de ser pedra rústica natural sense tractar (sense comptar les obertures). La resta pot ser fusta natural o imitació fusta en tons foscos, formigó texturitzat, acer corten, ferro, bronze o coure en acabats naturals, oxidats o foscos mats, i arrebossat de gra fi amb pintura al silicat seguint la carta de colors de l'annex 03. Els edificis existents poden conservar el seu acabat; si els repinten, ha de ser amb pintura al silicat i aquells colors. Si en canvien l'acabat, han de complir el mateix que l'obra nova. Els colors llampants no es permeten en cap cas.",
+     "lletra": "p"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Article 67",
+     "no": "no s’estableix nombre màxim d’habitatges.",
+     "pl": "No hi ha límit de nombre d'habitatges.",
+     "lletra": "q"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 67",
+     "no": "s’admeten els usos d’habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament i aparcament. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació. s) En aquesta subzona, si els edificis existents acabats amb pedra volen aïllar tèrmicament les façanes, ho han de fer per l’interior, no està permès realitzar-ho per l’exterior.",
+     "pl": "S'hi admeten: habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament i aparcament. La fitxa d'aquesta unitat en pot excloure algun. En aquesta subzona, els edificis existents acabats amb pedra que es vulguin aïllar tèrmicament ho han de fer per dins: per fora no es permet.",
+     "lletra": "r"
+    }
+   ]
+  },
+  "2": {
+   "n": "Subzona 2",
+   "nom_oficial": "Subzona 2",
+   "t": "subzona",
+   "a": "Article 68",
+   "f": "Subzona 2",
+   "f_planer": "Subzona d'edificació aïllada de densitat mitjana: parcel·les de 300 m², ocupació màxima del 60% i un habitatge per cada 100 m².",
+   "valors": [
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 68",
+     "no": "la superfície mínima de la parcel·la és de 300 m2.",
+     "pl": "Per construir-hi, la parcel·la ha de tenir 300 m² com a mínim.",
+     "lletra": "a"
+    },
+    {
+     "p": "Front mínim de parcel·la",
+     "a": "Article 68",
+     "no": "el front mínim de parcel·la és de 15 m de longitud sense discontinuïtats.",
+     "pl": "Cada edificació ha de tocar el carrer amb 15 m seguits com a mínim.",
+     "lletra": "b"
+    },
+    {
+     "p": "Ocupació màxima de la parcel·la",
+     "a": "Article 68",
+     "no": "l’ocupació màxima de l’edificació en la parcel·la és del 60 % de la superfície neta de la parcel·la.",
+     "pl": "L'edificació pot ocupar com a màxim el 60% del terreny.",
+     "lletra": "c"
+    },
+    {
+     "p": "Acabats de la parcel·la lliure d’edificació",
+     "a": "Article 68",
+     "no": "com a mínim el 60% del sòl lliure d’edificació ha de ser enjardinat.",
+     "pl": "Com a mínim el 60% del terreny que no s'edifica ha de quedar enjardinat.",
+     "lletra": "d"
+    },
+    {
+     "p": "Separació a vial",
+     "a": "Article 68",
+     "no": "es poden alinear amb el vial.",
+     "pl": "L'edifici es pot posar tocant al carrer, sense deixar-hi reculada.",
+     "lletra": "e"
+    },
+    {
+     "p": "Separacions a veïns",
+     "a": "Article 68",
+     "no": "la separació de les edificacions respecte al límit de la parcel·la amb el veí, ha de ser mínim de 3 m.",
+     "pl": "L'edificació s'ha de separar 3 m com a mínim del límit amb la parcel·la veïna.",
+     "lletra": "f"
+    },
+    {
+     "p": "Dimensió màxima en planta",
+     "a": "Article 68",
+     "no": "l’edificació s’ha d’inscriure dintre d’un quadrat de 40 m de costat.",
+     "pl": "L'edifici ha de cabre dins d'un quadrat de 40 m de costat.",
+     "lletra": "g"
+    },
+    {
+     "p": "Alçades reguladores",
+     "a": "Article 68",
+     "no": "les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "L'alçada màxima no la fixa la subzona: la trobaràs a la fitxa de la teva unitat d'actuació.",
+     "lletra": "h"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Article 68",
+     "no": "l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa.",
+     "pl": "Com es mesura l'alçada (des d'on i fins on) s'explica a l'article 30 i als dibuixos de l'annex 01.",
+     "lletra": "i"
+    },
+    {
+     "p": "Modificació del terreny",
+     "a": "Article 68",
+     "no": "l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa.",
+     "pl": "Els desmunts i terraplens es regulen a l'article 24.",
+     "lletra": "j"
+    },
+    {
+     "p": "Cossos volats sobre la via pública",
+     "a": "Article 68",
+     "no": "s’admeten els cossos volats d’acord amb el que s’estableix a l’article 32 de la present normativa.",
+     "pl": "Es permeten balcons i voladissos sobre el carrer, amb les condicions de l'article 32.",
+     "lletra": "k"
+    },
+    {
+     "p": "Edificacions auxiliars",
+     "a": "Article 68",
+     "no": "s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa.",
+     "pl": "Es permeten construccions auxiliars (garatges, coberts...) amb les condicions de l'article 28.",
+     "lletra": "l"
+    },
+    {
+     "p": "Planta soterrani",
+     "a": "Article 68",
+     "no": "la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta.",
+     "pl": "El soterrani pot ocupar el 100% de la parcel·la neta.",
+     "lletra": "m"
+    },
+    {
+     "p": "Planta sota coberta",
+     "a": "Article 68",
+     "no": "no s’estableix cap alçada màxima en la planta sota coberta.",
+     "pl": "No hi ha alçada màxima per a la planta sota coberta.",
+     "lletra": "n"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Article 68",
+     "no": "les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa.",
+     "pl": "Les cobertes es regulen a l'article 37.",
+     "lletra": "o"
+    },
+    {
+     "p": "Composició i acabats de façanes",
+     "a": "Article 68",
+     "no": "les façanes de l’edificació han de tenir, com a mínim, un acabat de pedra rústica natural no tractada en un 40% de la superfície de cada façana, descomptant la superfície de les obertures. Únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. No s’admeten acabats d’arrebossat i pintat, exceptuant en els casos dels edificis existents que es realitzi un aïllament tèrmic per la cara exterior de l’edifici, únicament en aquest cas, es permet l’arrebossat i acabat amb pintura, seguint els mateixos colors definits en aquest punt.",
+     "pl": "Com a mínim el 40% de cada façana ha de ser pedra rústica natural sense tractar, sense comptar les obertures. Els colors han de ser negre, gris, verd fosc o de la família del marró. No s'admet arrebossat pintat, tret d'un edifici existent que s'aïlli tèrmicament per fora: només en aquest cas s'hi permet, amb aquests mateixos colors.",
+     "lletra": "p"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Article 68",
+     "no": "el nombre màxim d’habitatges s’estableix en 1 unitats per cada 100 m2 de parcel·la neta.",
+     "pl": "Es pot fer 1 habitatge per cada 100 m² de parcel·la neta.",
+     "lletra": "q"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 68",
+     "no": "per a cada edificació, s’admeten els usos d’habitatge i hotel com a mínim en un 75% de la superfície edificada computable. Per la resta de l’edifici també s’admeten els usos de residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament i aparcament. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "Com a mínim el 75% de la superfície edificable de cada edifici ha de ser habitatge o hotel. La resta pot ser residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament o aparcament. La fitxa d'aquesta unitat en pot excloure algun.",
+     "lletra": "r"
+    }
+   ]
+  },
+  "3": {
+   "n": "Subzona 3",
+   "nom_oficial": "Subzona 3",
+   "t": "subzona",
+   "a": "Article 69",
+   "f": "Subzona 3",
+   "f_planer": "Subzona d'edificació entre mitgeres, pròpia del Pas de la Casa: es construeix tocant al carrer i alineat amb els veïns.",
+   "valors": [
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 69",
+     "no": "correspon a l’existent de cada solar sempre i quan no es modifiqui la dimensió de la mateixa. Si es reparcel·la, la superfície mínima de cada parcel·la és de 400 m2.",
+     "pl": "Es manté la parcel·la que ja existeix, mentre no en canviïs la mida. Si la reparcel·les, cada parcel·la ha de tenir 400 m² com a mínim.",
+     "lletra": "a"
+    },
+    {
+     "p": "Front mínim de parcel·la",
+     "a": "Article 69",
+     "no": "correspon a l’existent de cada solar sempre i quan no es modifiqui la dimensió de la parcel·la. Si es reparcel·la, el front mínim de parcel·la és de 12 m de longitud sense discontinuïtats.",
+     "pl": "Es manté el front que ja existeix. Si reparcel·les, cal que cada parcel·la toqui el carrer amb 12 m seguits.",
+     "lletra": "b"
+    },
+    {
+     "p": "Ocupació màxima de la parcel·la",
+     "a": "Article 69",
+     "no": "es pot ocupar el 100% de la parcel·la.",
+     "pl": "L'edificació pot ocupar tot el terreny (100%).",
+     "lletra": "c"
+    },
+    {
+     "p": "Acabats de la parcel·la lliure d’edificació",
+     "a": "Article 69",
+     "no": "els acabats per a la parcel·la lliure d’edificació poden ser enjardinats o pavimentats.",
+     "pl": "La part del terreny que no s'edifica pot quedar enjardinada o pavimentada.",
+     "lletra": "d"
+    },
+    {
+     "p": "Separació a vial",
+     "a": "Article 69",
+     "no": "ha de limitar amb el vial.",
+     "pl": "L'edifici ha de tocar el carrer.",
+     "lletra": "e"
+    },
+    {
+     "p": "Separacions a veïns",
+     "a": "Article 69",
+     "no": "les edificacions s’han d’alinear a la paret veïna de les altres edificacions.",
+     "pl": "L'edifici s'ha d'alinear amb la paret dels edificis veïns.",
+     "lletra": "f"
+    },
+    {
+     "p": "Dimensió màxima en planta",
+     "a": "Article 69",
+     "no": "l’edificació no pot tenir més de 22 metres de profunditat mesurat equidistantment del límit de l’edificació. En el cas de Urbanització Sant Pere del Pas de la Casa, l’edificació no pot tenir més de 30 metres de profunditat mesurat equidistantment del límit de l’edificació.",
+     "pl": "L'edifici no pot tenir més de 22 m de fondària, mesurats equidistantment del límit de l'edificació. A la Urbanització Sant Pere del Pas de la Casa el màxim és de 30 m.",
+     "lletra": "g"
+    },
+    {
+     "p": "Alçades reguladores",
+     "a": "Article 69",
+     "no": "les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "L'alçada màxima no la fixa la subzona: la trobaràs a la fitxa de la teva unitat d'actuació.",
+     "lletra": "h"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Article 69",
+     "no": "l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa",
+     "pl": "Com es mesura l'alçada (des d'on i fins on) s'explica a l'article 30 i als dibuixos de l'annex 01.",
+     "lletra": "i"
+    },
+    {
+     "p": "Modificació del terreny",
+     "a": "Article 69",
+     "no": "l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa.",
+     "pl": "Els desmunts i terraplens es regulen a l'article 24.",
+     "lletra": "j"
+    },
+    {
+     "p": "Cossos volats sobre la via pública",
+     "a": "Article 69",
+     "no": "s’admeten els cossos volats d’acord amb el que s’estableix a l’article 32 de la present normativa.",
+     "pl": "Es permeten balcons i voladissos sobre el carrer, amb les condicions de l'article 32.",
+     "lletra": "k"
+    },
+    {
+     "p": "Edificacions auxiliars",
+     "a": "Article 69",
+     "no": "s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa.",
+     "pl": "Es permeten construccions auxiliars (garatges, coberts...) amb les condicions de l'article 28.",
+     "lletra": "l"
+    },
+    {
+     "p": "Planta soterrani",
+     "a": "Article 69",
+     "no": "la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta.",
+     "pl": "El soterrani pot ocupar el 100% de la parcel·la neta.",
+     "lletra": "m"
+    },
+    {
+     "p": "Planta sota coberta",
+     "a": "Article 69",
+     "no": "no s’estableix cap alçada màxima en la planta sota coberta.",
+     "pl": "No hi ha alçada màxima per a la planta sota coberta.",
+     "lletra": "n"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Article 69",
+     "no": "les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa.",
+     "pl": "Les cobertes es regulen a l'article 37.",
+     "lletra": "o"
+    },
+    {
+     "p": "Composició i acabats de façanes",
+     "a": "Article 69",
+     "no": "en aquest cas es diferencien el acabats de l’edificació segons la cota altimètrica on estigui situat l’edifici: I. Per als edificis que estiguin situats a una cota altimètrica inferior als 1.900m, es permeten tots els materials, únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. II. Per als edificis que estiguin situats a una cota altimètrica superior als 1.900m, es prohibeix la pedra rústica natural no tractada exceptuant els primers 3,50 m de cada façana, a comptabilitzar des del punt més alt d’intersecció de l’edifici amb cada vial, aquesta alçada és màxima per a cada façana de forma independent, aquesta superfície també pot ser acabat amb aplacat ceràmic imitació pedra. La resta de la façana, un cop descomptat la superfície de pedra rústica natural no tractada col·locada i la superfície de les obertures, s’ha d’acabat amb un 80% amb fusta natural o materials sintètic imitació fusta de cada façana, i la resta del 20% es permet qualsevol material exceptuant la pedra rústica natural, únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró.",
+     "pl": "Depèn de l'altitud on és l'edifici. Per sota dels 1.900 m: tots els materials, amb colors negre, gris, verd fosc o de la família del marró. Per sobre dels 1.900 m: es prohibeix la pedra rústica natural sense tractar excepte als primers 3,50 m de cada façana, comptats des del punt més alt on l'edifici troba el carrer; aquesta franja també es pot acabar amb aplacat ceràmic imitació pedra. La resta de façana ha de ser un 80% fusta natural o imitació fusta, i el 20% restant qualsevol material excepte pedra rústica, amb els mateixos colors.",
+     "lletra": "p"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Article 69",
+     "no": "no s’estableix nombre màxim d’habitatges.",
+     "pl": "No hi ha límit de nombre d'habitatges.",
+     "lletra": "q"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 69",
+     "no": "s’admeten els usos d’habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament, aparcament, tallers de reparació de vehicles, estacions de servei i rural. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "S'hi admeten: habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament, aparcament, tallers de reparació de vehicles, estacions de servei i rural. La fitxa d'aquesta unitat en pot excloure algun.",
+     "lletra": "r"
+    }
+   ]
+  },
+  "4": {
+   "n": "Subzona 4",
+   "nom_oficial": "Subzona 4",
+   "t": "subzona",
+   "a": "Article 70",
+   "f": "Subzona 4",
+   "f_planer": "Subzona urbana entre mitgeres: la planta baixa pot ocupar tot el solar i els pisos de sobre fins al 75%.",
+   "valors": [
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 70",
+     "no": "la superfície mínima de la parcel·la és de 600 m2.",
+     "pl": "Per construir-hi, la parcel·la ha de tenir 600 m² com a mínim.",
+     "lletra": "a"
+    },
+    {
+     "p": "Front mínim de parcel·la",
+     "a": "Article 70",
+     "no": "el front mínim de parcel·la és de 10 m de longitud sense discontinuïtats per cada edificació de la parcel·la.",
+     "pl": "Cada edificació ha de tenir 10 m seguits de parcel·la tocant al carrer, sense interrupcions.",
+     "lletra": "b"
+    },
+    {
+     "p": "Ocupació màxima de la parcel·la",
+     "a": "Article 70",
+     "no": "l’ocupació màxima de l’edificació en la parcel.la és del 100 % de la superfície neta de la parcel·la per a la planta baixa fins a una alçada màxima de 4 m des del punt més baix d’intersecció de l’edifici amb el vial (en el cas d’edificis que tinguin dos vials, la regulació s’estableix a les diferents figures 10-13 de l’annex 01 de la present normativa) i del 75 % de la superfície neta de la parcel·la per a les plantes per sobre de la planta baixa. Per als edificis que s’inscriguin en un rectangle de 75x50m l’ocupació màxima és del 50% de la superfície neta de la parcel·la des de planta baixa.",
+     "pl": "La planta baixa pot ocupar tot el terreny (100%) fins a 4 m d'alçada, comptats des del punt més baix on l'edifici troba el carrer. Els pisos de sobre, com a màxim el 75% del terreny. Si l'edifici s'inscriu en un rectangle de 75×50 m, el màxim és el 50% ja des de la planta baixa. Si la parcel·la dona a dos vials, el càlcul es fa segons les figures 10 a 13 de l'annex 01.",
+     "lletra": "c"
+    },
+    {
+     "p": "Acabats de la parcel·la lliure d’edificació",
+     "a": "Article 70",
+     "no": "els acabats per a la parcel·la lliure d’edificació poden ser enjardinats o pavimentats.",
+     "pl": "La part del terreny que no s'edifica pot quedar enjardinada o pavimentada.",
+     "lletra": "d"
+    },
+    {
+     "p": "Separació a vial",
+     "a": "Article 70",
+     "no": "es poden alinear amb el vial.",
+     "pl": "L'edifici es pot posar tocant al carrer, sense deixar-hi reculada.",
+     "lletra": "e"
+    },
+    {
+     "p": "Separacions a veïns",
+     "a": "Article 70",
+     "no": "no s’estableix separació mínima a veïns per les plantes soterrani i la planta baixa, la resta de plantes, la separació de les edificacions respecte al límit de la parcel·la amb el veí, ha de ser mínim de 3 m, excepte les parcel·les que limiten amb la Subzona 3 (Clau 3). En aquest cas les edificacions s’han d’alinear al límit de la parcel·la amb el veí de la Subzona 3 (Clau 3).",
+     "pl": "El soterrani i la planta baixa poden arribar fins al límit amb el veí. La resta de plantes s'han de separar 3 m com a mínim. Excepció: si toques amb una parcel·la de Subzona 3, t'hi has d'alinear.",
+     "lletra": "f"
+    },
+    {
+     "p": "Dimensió màxima en planta",
+     "a": "Article 70",
+     "no": "la dimensió màxima en planta de l’edificació s’estableix d’acord amb l’article 29 de la present normativa.",
+     "pl": "La longitud màxima de l'edifici en planta es determina segons l'article 29.",
+     "lletra": "g"
+    },
+    {
+     "p": "Alçades reguladores",
+     "a": "Article 70",
+     "no": "les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "L'alçada màxima no la fixa la subzona: la trobaràs a la fitxa de la teva unitat d'actuació.",
+     "lletra": "h"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Article 70",
+     "no": "l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa.",
+     "pl": "Com es mesura l'alçada (des d'on i fins on) s'explica a l'article 30 i als dibuixos de l'annex 01.",
+     "lletra": "i"
+    },
+    {
+     "p": "Modificació del terreny",
+     "a": "Article 70",
+     "no": "l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa.",
+     "pl": "Els desmunts i terraplens es regulen a l'article 24.",
+     "lletra": "j"
+    },
+    {
+     "p": "Cossos volats sobre la via pública",
+     "a": "Article 70",
+     "no": "s’admeten els cossos volats d’acord amb el que s’estableix a l’article 32 de la present normativa.",
+     "pl": "Es permeten balcons i voladissos sobre el carrer, amb les condicions de l'article 32.",
+     "lletra": "k"
+    },
+    {
+     "p": "Edificacions auxiliars",
+     "a": "Article 70",
+     "no": "s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa.",
+     "pl": "Es permeten construccions auxiliars (garatges, coberts...) amb les condicions de l'article 28.",
+     "lletra": "l"
+    },
+    {
+     "p": "Planta soterrani",
+     "a": "Article 70",
+     "no": "la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta.",
+     "pl": "El soterrani pot ocupar el 100% de la parcel·la neta.",
+     "lletra": "m"
+    },
+    {
+     "p": "Planta sota coberta",
+     "a": "Article 70",
+     "no": "no s’estableix cap alçada màxima en la planta sota coberta.",
+     "pl": "No hi ha alçada màxima per a la planta sota coberta.",
+     "lletra": "n"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Article 70",
+     "no": "les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa.",
+     "pl": "Les cobertes es regulen a l'article 37.",
+     "lletra": "o"
+    },
+    {
+     "p": "Composició i acabats de façanes",
+     "a": "Article 70",
+     "no": "s’admeten tots els materials exceptuant l’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. Excepcionalment, s’admeten acabats d’arrebossat i pintat, únicament en els casos dels edificis existents que es realitzi un aïllament tèrmic per la cara exterior de l’edifici, i seguint els mateixos colors definits en aquest punt.",
+     "pl": "S'admeten tots els materials excepte l'arrebossat pintat. Els colors han de ser negre, gris, verd fosc o de la família del marró. Només s'admet arrebossat i pintat si es tracta d'aïllar tèrmicament per fora un edifici ja existent, i amb aquests mateixos colors.",
+     "lletra": "p"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Article 70",
+     "no": "no s’estableix nombre màxim d’habitatges.",
+     "pl": "No hi ha límit de nombre d'habitatges.",
+     "lletra": "q"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 70",
+     "no": "s’admeten els usos d’habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament, aparcament, tallers de reparació de vehicles, estacions de servei i rural. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "S'hi admeten: habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament, aparcament, tallers de reparació de vehicles, estacions de servei i rural. La fitxa d'aquesta unitat en pot excloure algun.",
+     "lletra": "r"
+    }
+   ]
+  },
+  "5": {
+   "n": "Subzona 5 — activitats primàries",
+   "nom_oficial": "Subzona 5",
+   "t": "subzona",
+   "a": "Article 71",
+   "f": "Subzona 5",
+   "f_planer": "Sòl d'activitat agrícola, ramadera o forestal (subzones 5A, 5B i 5C). No té taula de paràmetres d'edificació: el que s'hi pot fer ve de les condicions d'ús i de la fitxa.",
+   "valors": [
+    {
+     "p": "Apartat 1",
+     "a": "Article 71",
+     "no": "Les activitats econòmiques primàries corresponen a una zona no específica.",
+     "lletra": "1"
+    },
+    {
+     "p": "Apartat 2",
+     "a": "Article 71",
+     "no": "S’identifica en els plànols d’ordenació amb la clau 5.",
+     "lletra": "2"
+    },
+    {
+     "p": "Apartat 5",
+     "a": "Article 71",
+     "no": "S’estableixen les següents subzones: Subzona agrícola 5A Subzona ramadera 5B Subzona forestal 5C",
+     "lletra": "5"
+    },
+    {
+     "p": "Apartat 3",
+     "a": "Article 71",
+     "no": "Condicions d’ús a) L’activitat agrícola és compatible amb totes les altres zones establertes en qualsevol tipus de sòl. b) L’activitat ramadera és compatible en qualsevol tipus de sòl llevat del sòl urbà consolidat. c) L’activitat forestal és compatible amb les zones del sòl urbanitzable i de tot el sòl no urbanitzable.",
+     "lletra": "3"
+    }
+   ]
+  },
+  "6": {
+   "n": "Subzona 6",
+   "nom_oficial": "Subzona 6",
+   "t": "subzona",
+   "a": "Article 72",
+   "f": "Subzona 6",
+   "f_planer": "Subzona industrial i logística. S'hi admeten activitats industrials i de magatzem, i com a màxim un habitatge per edifici.",
+   "valors": [
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 72",
+     "no": "la superfície mínima de la parcel·la és de 600 m2.",
+     "pl": "Per construir-hi, la parcel·la ha de tenir 600 m² com a mínim.",
+     "lletra": "a"
+    },
+    {
+     "p": "Front mínim de parcel·la",
+     "a": "Article 72",
+     "no": "el front mínim de parcel·la és de 20 m de longitud sense discontinuïtats per cada edificació de la parcel·la.",
+     "pl": "Cada edificació ha de tenir 20 m seguits de parcel·la tocant al carrer, sense interrupcions.",
+     "lletra": "b"
+    },
+    {
+     "p": "Ocupació màxima de la parcel·la",
+     "a": "Article 72",
+     "no": "es pot ocupar el 75% de la parcel·la.",
+     "pl": "L'edificació pot ocupar com a màxim el 75% del terreny.",
+     "lletra": "c"
+    },
+    {
+     "p": "Acabats de la parcel·la lliure d’edificació",
+     "a": "Article 72",
+     "no": "els acabats per a la parcel·la lliure d’edificació poden ser enjardinats o pavimentats.",
+     "pl": "La part del terreny que no s'edifica pot quedar enjardinada o pavimentada.",
+     "lletra": "d"
+    },
+    {
+     "p": "Separació a vial",
+     "a": "Article 72",
+     "no": "es poden alinear amb el vial.",
+     "pl": "L'edifici es pot posar tocant al carrer, sense deixar-hi reculada.",
+     "lletra": "e"
+    },
+    {
+     "p": "Separacions a veïns",
+     "a": "Article 72",
+     "no": "la separació de les edificacions respecte al límit de la parcel·la amb el veí, ha de ser mínim de 3 m. Excepcionalment, s’accepta que les edificacions es puguin alinear al límit de la parcel·la veïna en el cas que aquesta estigui ja edificada i l’edificació existent estigui alineada al límit de la parcel·la; i en el cas de les parcel·les que limiten amb la Subzona 3 (Clau 3), les edificacions s’han d’alinear al límit de la parcel·la amb el veí de la Subzona 3 (Clau 3).",
+     "pl": "L'edificació s'ha de separar 3 m com a mínim del límit amb la parcel·la veïna. Pots construir tocant al límit si l'edifici del veí ja hi és alineat, i ho has de fer si la parcel·la limita amb la subzona 3.",
+     "lletra": "f"
+    },
+    {
+     "p": "Dimensió màxima en planta",
+     "a": "Article 72",
+     "no": "la dimensió màxima en planta de l’edificació s’estableix d’acord amb l’article 29 de la present normativa.",
+     "pl": "La longitud màxima de l'edifici en planta es determina segons l'article 29.",
+     "lletra": "g"
+    },
+    {
+     "p": "Alçades reguladores",
+     "a": "Article 72",
+     "no": "les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "L'alçada màxima no la fixa la subzona: la trobaràs a la fitxa de la teva unitat d'actuació.",
+     "lletra": "h"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Article 72",
+     "no": "l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa.",
+     "pl": "Com es mesura l'alçada (des d'on i fins on) s'explica a l'article 30 i als dibuixos de l'annex 01.",
+     "lletra": "i"
+    },
+    {
+     "p": "Modificació del terreny",
+     "a": "Article 72",
+     "no": "l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa.",
+     "pl": "Els desmunts i terraplens es regulen a l'article 24.",
+     "lletra": "j"
+    },
+    {
+     "p": "Cossos volats sobre la via pública",
+     "a": "Article 72",
+     "no": "s’admeten els cossos volats d’acord amb el que s’estableix a l’article 32 de la present normativa.",
+     "pl": "Es permeten balcons i voladissos sobre el carrer, amb les condicions de l'article 32.",
+     "lletra": "k"
+    },
+    {
+     "p": "Edificacions auxiliars",
+     "a": "Article 72",
+     "no": "s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa.",
+     "pl": "Es permeten construccions auxiliars amb les condicions de l'article 28.",
+     "lletra": "l"
+    },
+    {
+     "p": "Planta soterrani",
+     "a": "Article 72",
+     "no": "la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta.",
+     "pl": "El soterrani pot ocupar el 100% de la parcel·la neta.",
+     "lletra": "m"
+    },
+    {
+     "p": "Planta sota coberta",
+     "a": "Article 72",
+     "no": "no s’estableix cap alçada màxima en la planta sota coberta.",
+     "pl": "No hi ha alçada màxima per a la planta sota coberta.",
+     "lletra": "n"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Article 72",
+     "no": "les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa.",
+     "pl": "Les cobertes es regulen a l'article 37.",
+     "lletra": "o"
+    },
+    {
+     "p": "Composició i acabats de façanes",
+     "a": "Article 72",
+     "no": "s’admeten tots els materials exceptuant el formigó vist i els seus derivat així com l’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró.",
+     "pl": "S'admeten tots els materials excepte el formigó vist i derivats i l'arrebossat pintat. Els colors han de ser negre, gris, verd fosc o de la família del marró.",
+     "lletra": "p"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Article 72",
+     "no": "el nombre màxim d’habitatges s’estableix en 1 unitats per edificació.",
+     "pl": "Com a màxim 1 habitatge per edificació.",
+     "lletra": "q"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 72",
+     "no": "s’admeten els usos d’industrial lleugera, magatzem, oficines, comercial, recreatiu, energètic (exceptuant els parcs solars, que es prohibeixen a excepció de la construcció de parcs solars executats en terreny comunal per entitats de dret públic o per entitats amb participació pública ) i restauració. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació. s) Tots els edificis d’aquesta Subzona que limitin amb la Carretera General no poden tenir accés directe a aquesta. Per a accedir a aquests edificis s’ha de fer des d’un vial local o un carril d’accés privat en cas que limitin directament amb la Carretera General. Aquest vial d’accés privat tindrà una amplada mínima de 5 metres, serà d’un sol sentit de circulació i només podrà connectar amb la Carretera General per un punt d’accés i un de sortida per cada unitat d’actuació.",
+     "pl": "S'hi admeten: industrial lleugera, magatzem, oficines, comercial, recreatiu, energètic i restauració. Els parcs solars estan prohibits, excepte els executats en terreny comunal per entitats de dret públic o amb participació pública. A més, els edificis que limiten amb la Carretera General no hi poden tenir accés directe: s'hi ha d'entrar des d'un vial local o un carril privat.",
+     "lletra": "r"
+    }
+   ]
+  },
+  "7": {
+   "n": "Subzona 7 — activitats terciàries",
+   "nom_oficial": "Subzona 7",
+   "t": "subzona",
+   "a": "Article 73",
+   "f": "Subzona 7",
+   "f_planer": "Sòl de serveis privats: serveis, arrendaments, concessions i domini esquiable o lúdico-esportiu (7A a 7E). No té taula de paràmetres d'edificació.",
+   "valors": [
+    {
+     "p": "Apartat 1",
+     "a": "Article 73",
+     "no": "La subzona 7, d’activitats econòmiques terciàries comprèn aquelles activitats de serveis privats diversos, que tenen per objecte diversificar les opcions productives de la parròquia.",
+     "lletra": "1"
+    },
+    {
+     "p": "Apartat 2",
+     "a": "Article 73",
+     "no": "S’identifica en els plànols d’ordenació amb la clau 7.",
+     "lletra": "2"
+    },
+    {
+     "p": "Apartat 7",
+     "a": "Article 73",
+     "no": "S’estableixen les següents subzones: Serveis 7A Arrendaments 7B Concessions administratives 7C Subzona de domini esquiable o lúdico-esportiu d’hivern 7D Subzona de domini lúdico-esportiu d’estiu 7E",
+     "lletra": "7"
+    },
+    {
+     "p": "Apartat 3",
+     "a": "Article 73",
+     "no": "Condicions d’ús a) Les activitats econòmiques terciàries són compatibles amb les altres zones en el sòl urbà i urbanitzable llevat de la indústria intensa. b) El domini esquiable és compatible amb les altres zones pròpies del sòl no urbanitzable.",
+     "lletra": "3"
+    }
+   ]
+  },
+  "8": {
+   "n": "Subzona 8 — protecció",
+   "nom_oficial": "Subzona 8",
+   "t": "subzona",
+   "a": "Article 74",
+   "f": "Subzona 8",
+   "f_planer": "Sòl protegit: protecció natural, cultural, d'aigües, de serveis o de riscos naturals (8A a 8E). El que s'hi pot fer ve de la protecció que li toca.",
+   "valors": [
+    {
+     "p": "Apartat 1",
+     "a": "Article 74",
+     "no": "La subzona 8, comprèn la zona de protecció.",
+     "lletra": "1"
+    },
+    {
+     "p": "Apartat 2",
+     "a": "Article 74",
+     "no": "S’identifica en els plànols d’ordenació amb la clau 8.",
+     "lletra": "2"
+    },
+    {
+     "p": "Apartat 8",
+     "a": "Article 74",
+     "no": "S’estableixen les següents subzones: Protecció natural 8A Protecció cultura 8C Protecció d’aigües 8D Protecció de serveis 8D Protecció de riscos naturals 8E",
+     "lletra": "8"
+    }
+   ]
+  },
+  "9": {
+   "n": "Subzona 9 — edificació pública",
+   "nom_oficial": "Subzona 9",
+   "t": "subzona",
+   "a": "Article 75",
+   "f": "Subzona 9",
+   "f_planer": "Sòl d'edificació de titularitat pública.",
+   "valors": [
+    {
+     "p": "Apartat 1",
+     "a": "Article 75",
+     "no": "La subzona 9, comprèn la zona d’edificació de titularitat pública.",
+     "lletra": "1"
+    },
+    {
+     "p": "Apartat 2",
+     "a": "Article 75",
+     "no": "S’identifica en els plànols d’ordenació amb la clau 9.",
+     "lletra": "2"
+    }
+   ]
+  },
+  "9A": {
+   "n": "Subzona 9A — futura edificació pública",
+   "nom_oficial": "Subzona 9A",
+   "t": "subzona",
+   "a": "Article 76",
+   "f": "Subzona 9A",
+   "f_planer": "Sòl d'edificació amb previsió de passar a titularitat pública.",
+   "valors": [
+    {
+     "p": "Apartat 1",
+     "a": "Article 76",
+     "no": "La subzona 9A, comprèn la zona d’edificació amb previsió de futura titularitat pública.",
+     "lletra": "1"
+    },
+    {
+     "p": "Apartat 2",
+     "a": "Article 76",
+     "no": "S’identifica en els plànols d’ordenació amb la clau 9A.",
+     "lletra": "2"
+    }
+   ]
+  },
+  "10": {
+   "n": "Subzona 10",
+   "nom_oficial": "Subzona 10",
+   "t": "subzona",
+   "a": "Article 77",
+   "f": "Subzona 10",
+   "f_planer": "Subzona residencial de baixa densitat: parcel·les de 300 m², ocupació màxima del 40% i 70% del terreny lliure enjardinat.",
+   "valors": [
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 77",
+     "no": "la superfície mínima de la parcel·la és de 300 m2.",
+     "pl": "Per construir-hi, la parcel·la ha de tenir 300 m² com a mínim.",
+     "lletra": "a"
+    },
+    {
+     "p": "Front mínim de parcel·la",
+     "a": "Article 77",
+     "no": "el front mínim de parcel·la és de 15 m de longitud sense discontinuïtats.",
+     "pl": "Cada edificació ha de tocar el carrer amb 15 m seguits com a mínim.",
+     "lletra": "b"
+    },
+    {
+     "p": "Ocupació màxima de la parcel·la",
+     "a": "Article 77",
+     "no": "l’ocupació màxima de l’edificació en la parcel.la és del 40 % de la superfície neta de la parcel·la.",
+     "pl": "L'edificació pot ocupar com a màxim el 40% del terreny.",
+     "lletra": "c"
+    },
+    {
+     "p": "Acabats de la parcel·la lliure d’edificació",
+     "a": "Article 77",
+     "no": "com a mínim el 70% del sòl lliure d’edificació ha de ser enjardinat.",
+     "pl": "Com a mínim el 70% del terreny que no s'edifica ha de quedar enjardinat.",
+     "lletra": "d"
+    },
+    {
+     "p": "Separació a vial",
+     "a": "Article 77",
+     "no": "es poden alinear amb el vial.",
+     "pl": "L'edifici es pot posar tocant al carrer, sense deixar-hi reculada.",
+     "lletra": "e"
+    },
+    {
+     "p": "Separacions a veïns",
+     "a": "Article 77",
+     "no": "la separació de les edificacions respecte al límit de la parcel·la amb el veí, ha de ser mínim de 3 m.",
+     "pl": "L'edificació s'ha de separar 3 m com a mínim del límit amb la parcel·la veïna.",
+     "lletra": "f"
+    },
+    {
+     "p": "Dimensió màxima en planta",
+     "a": "Article 77",
+     "no": "l’edificació s’ha d’inscriure dintre d’un quadrat de 40 m de costat.",
+     "pl": "L'edifici ha de cabre dins d'un quadrat de 40 m de costat.",
+     "lletra": "g"
+    },
+    {
+     "p": "Alçades reguladores",
+     "a": "Article 77",
+     "no": "les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "L'alçada màxima no la fixa la subzona: la trobaràs a la fitxa de la teva unitat d'actuació.",
+     "lletra": "h"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Article 77",
+     "no": "l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa.",
+     "pl": "Com es mesura l'alçada (des d'on i fins on) s'explica a l'article 30 i als dibuixos de l'annex 01.",
+     "lletra": "i"
+    },
+    {
+     "p": "Modificació del terreny",
+     "a": "Article 77",
+     "no": "l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa.",
+     "pl": "Els desmunts i terraplens es regulen a l'article 24.",
+     "lletra": "j"
+    },
+    {
+     "p": "Cossos volats sobre la via pública",
+     "a": "Article 77",
+     "no": "no s’admeten els cossos volats sobre la via pública.",
+     "pl": "No es permeten balcons ni voladissos sobre el carrer.",
+     "lletra": "k"
+    },
+    {
+     "p": "Edificacions auxiliars",
+     "a": "Article 77",
+     "no": "s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa.",
+     "pl": "Es permeten construccions auxiliars (garatges, coberts...) amb les condicions de l'article 28.",
+     "lletra": "l"
+    },
+    {
+     "p": "Planta soterrani",
+     "a": "Article 77",
+     "no": "la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta.",
+     "pl": "El soterrani pot ocupar el 100% de la parcel·la neta.",
+     "lletra": "m"
+    },
+    {
+     "p": "Planta sota coberta",
+     "a": "Article 77",
+     "no": "no s’estableix cap alçada màxima en la planta sota coberta.",
+     "pl": "No hi ha alçada màxima per a la planta sota coberta.",
+     "lletra": "n"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Article 77",
+     "no": "les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa.",
+     "pl": "Les cobertes es regulen a l'article 37.",
+     "lletra": "o"
+    },
+    {
+     "p": "Composició i acabats de façanes",
+     "a": "Article 77",
+     "no": "les façanes de l’edificació han de tenir, com a mínim, un acabat de pedra rústica natural no tractada en un 50% de la seva superfície de cada façana, la resta es poden acabat amb els següents materials, vegetació, fusta natural o materials sintètic imitació fusta, formigó texturitzat, acer corten, ferro, bronze i coure amb acabats naturals, oxidats o obscurs mate; descomptant la superfície de les obertures. No s’admeten acabats d’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró.",
+     "pl": "Com a mínim el 50% de cada façana ha de ser pedra rústica natural sense tractar, sense comptar les obertures. La resta pot ser vegetació, fusta natural o imitació fusta, formigó texturitzat, acer corten, ferro, bronze o coure en acabats naturals, oxidats o foscos mats. No s'admet arrebossat pintat, i els colors han de ser negre, gris, verd fosc o de la família del marró.",
+     "lletra": "p"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Article 77",
+     "no": "el nombre màxim s’estableix en 1 unitat d’habitatge i d’edifici per parcel·la neta inferior als 1.500 m2. En el cas de voler realitzar 2 o 3 unitats d’habitatge en una mateixa parcel·la, és necessari una parcel·la mínima de 1.500 m2 i únicament es podrà fer en un sol edifici.",
+     "pl": "En parcel·les de menys de 1.500 m²: 1 habitatge i 1 edifici. Per fer-ne 2 o 3, cal una parcel·la de 1.500 m² com a mínim i han d'anar en un sol edifici.",
+     "lletra": "q"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 77",
+     "no": "per a cada parcel·la, s’admeten els usos d’unihabitatge, plurihabitatge limitat a 3 unitats i hoteler com a mínim en un 75% de la superfície edificada computable. Per la resta de l’edifici també s’admeten els usos de residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament i aparcament. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "Com a mínim el 75% de la superfície edificable ha de ser habitatge unifamiliar, plurifamiliar de fins a 3 unitats o hotel. La resta pot ser residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament o aparcament. La fitxa d'aquesta unitat en pot excloure algun.",
+     "lletra": "r"
+    }
+   ]
+  },
+  "11": {
+   "n": "Subzona 11",
+   "nom_oficial": "Subzona 11",
+   "t": "subzona",
+   "a": "Article 78",
+   "f": "Subzona 11",
+   "f_planer": "La subzona 11 té dos règims: el general (11-A) i el dels hotels de natura (11B). Tria el que et toca.",
+   "valors": []
+  },
+  "12": {
+   "n": "Subzona 12",
+   "nom_oficial": "Subzona 12",
+   "t": "subzona",
+   "a": "Article 79",
+   "f": "Subzona 12",
+   "f_planer": "Subzona de la Urbanització de Sant Pere del Pas de la Casa: molts paràmetres els fixa el cens emfitèutic de cada parcel·la.",
+   "valors": [
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 79",
+     "no": "la superfície mínima de la parcel·la és de 50 m2, tot i això, mai pot ser inferior a la superfície mínima de parcel·la que es defineix a cada parcel·la del cens emfitèutic de la Urbanització de Sant Pere del Pas de la Casa.",
+     "pl": "La parcel·la ha de tenir 50 m² com a mínim, i mai menys del que fixi el cens emfitèutic de la Urbanització de Sant Pere del Pas de la Casa per a aquella parcel·la.",
+     "lletra": "a"
+    },
+    {
+     "p": "Front mínim de parcel·la",
+     "a": "Article 79",
+     "no": "el front mínima de parcel·la és la que es defineix a cada parcel·la del cens emfitèutic de la Urbanització de Sant Pere del Pas de la Casa.",
+     "pl": "El front mínim és el que fixa el cens emfitèutic de la Urbanització de Sant Pere del Pas de la Casa per a cada parcel·la.",
+     "lletra": "b"
+    },
+    {
+     "p": "Ocupació màxima de la parcel·la",
+     "a": "Article 79",
+     "no": "l’ocupació màxima de l’edificació en la parcel·la és del 100% de la superfície neta de la parcel·la, no obstant això, mai es pot excedir l’ocupació màxima de la parcel·la que es defineix a cada parcel·la del cens emfitèutic de la Urbanització de Sant Pere del Pas de la Casa.",
+     "pl": "L'edificació pot ocupar tot el terreny (100%), però mai més del que fixi el cens emfitèutic de la Urbanització de Sant Pere del Pas de la Casa per a aquella parcel·la.",
+     "lletra": "c"
+    },
+    {
+     "p": "Acabats de la parcel·la lliure d’edificació",
+     "a": "Article 79",
+     "no": "els acabats per a la parcel·la lliure d’edificació poden ser enjardinats o pavimentats.",
+     "pl": "La part del terreny que no s'edifica pot quedar enjardinada o pavimentada.",
+     "lletra": "d"
+    },
+    {
+     "p": "Separació a vial",
+     "a": "Article 79",
+     "no": "es poden alinear amb el vial.",
+     "pl": "L'edifici es pot posar tocant al carrer, sense deixar-hi reculada.",
+     "lletra": "e"
+    },
+    {
+     "p": "Separacions a veïns",
+     "a": "Article 79",
+     "no": "les edificacions es poden alinear a la paret veïna de les altres edificacions o es poden separar respecte al límit de la parcel·la amb el veí, en aquesta segona opció la separació mínima ha de ser de 1,5 m. En aquest cas que alguna de les parcel·les veïnes estiguin construïda, la nova edificació ha d’aplicar les mateixes condicions, si el veí està separat es tindrà que separar i en cas que estigui al límit de la parcel·la la nova construcció tindrà que ser amb paret veïna.",
+     "pl": "Pots adossar-te a la paret veïna o separar-te'n 1,5 m com a mínim. Si la parcel·la del costat ja està construïda, has de fer el mateix que ella: si el veí està separat, t'has de separar; si està al límit, t'hi has d'adossar.",
+     "lletra": "f"
+    },
+    {
+     "p": "Dimensió màxima en planta",
+     "a": "Article 79",
+     "no": "l’edificació no pot tenir més de 30 metres de profunditat mesurat equidistantment del límit de l’edificació, no obstant això, mai es pot excedir la dimensió màxima en planta que es defineix a cada parcel·la del cens emfitèutic de la Urbanització de Sant Pere del Pas de la Casa.",
+     "pl": "L'edifici no pot tenir més de 30 m de fondària, mesurats equidistantment del límit de l'edificació, i mai més del que fixi el cens emfitèutic de la Urbanització de Sant Pere del Pas de la Casa.",
+     "lletra": "g"
+    },
+    {
+     "p": "Alçades reguladores",
+     "a": "Article 79",
+     "no": "les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "L'alçada màxima no la fixa la subzona: la trobaràs a la fitxa de la teva unitat d'actuació.",
+     "lletra": "h"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Article 79",
+     "no": "l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa.",
+     "pl": "Com es mesura l'alçada (des d'on i fins on) s'explica a l'article 30 i als dibuixos de l'annex 01.",
+     "lletra": "i"
+    },
+    {
+     "p": "Modificació del terreny",
+     "a": "Article 79",
+     "no": "l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa.",
+     "pl": "Els desmunts i terraplens es regulen a l'article 24.",
+     "lletra": "j"
+    },
+    {
+     "p": "Cossos volats sobre la via pública",
+     "a": "Article 79",
+     "no": "s’admeten els cossos volats d’acord amb el que s’estableix a l’article 32 de la present normativa.",
+     "pl": "Es permeten balcons i voladissos sobre el carrer, amb les condicions de l'article 32.",
+     "lletra": "k"
+    },
+    {
+     "p": "Edificacions auxiliars",
+     "a": "Article 79",
+     "no": "s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa.",
+     "pl": "Es permeten construccions auxiliars (garatges, coberts...) amb les condicions de l'article 28.",
+     "lletra": "l"
+    },
+    {
+     "p": "Planta soterrani",
+     "a": "Article 79",
+     "no": "la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta.",
+     "pl": "El soterrani pot ocupar el 100% de la parcel·la neta.",
+     "lletra": "m"
+    },
+    {
+     "p": "Planta sota coberta",
+     "a": "Article 79",
+     "no": "no s’estableix cap alçada màxima en la planta sota coberta.",
+     "pl": "No hi ha alçada màxima per a la planta sota coberta.",
+     "lletra": "n"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Article 79",
+     "no": "les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa.",
+     "pl": "Les cobertes es regulen a l'article 37.",
+     "lletra": "o"
+    },
+    {
+     "p": "Composició i acabats de façanes",
+     "a": "Article 79",
+     "no": "es prohibeix la pedra rústica natural no tractada exceptuant els primers 3,50 m de cada façana, a comptabilitzar des del punt més alt d’intersecció de l’edifici amb cada vial, aquesta alçada és màxima per a cada façana de forma independent, aquesta superfície també pot ser acabat amb aplacat ceràmic imitació pedra. La resta de la façana, un cop descomptat la superfície de pedra rústica natural no tractada col·locada i la superfície de les obertures, s’ha d’acabar amb un 80% amb fusta natural o materials sintètic imitació fusta de cada façana, i la resta del 20% es permet qualsevol material exceptuant la pedra rústica natural i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró.",
+     "pl": "Es prohibeix la pedra rústica natural sense tractar, excepte als primers 3,50 m de cada façana comptats des del punt més alt on l'edifici troba el carrer; aquesta franja també es pot acabar amb aplacat ceràmic imitació pedra. La resta de façana, descomptades aquella franja i les obertures, ha de ser un 80% fusta natural o imitació fusta, i el 20% restant qualsevol material excepte pedra rústica, en negre, gris, verd fosc o colors de la família del marró.",
+     "lletra": "p"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Article 79",
+     "no": "no s’estableix nombre màxim d’habitatges.",
+     "pl": "No hi ha límit de nombre d'habitatges.",
+     "lletra": "q"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 79",
+     "no": "s’admeten els usos d’habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament, aparcament, tallers de reparació de vehicles, estacions de servei i rural. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "S'hi admeten: habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament, aparcament, tallers de reparació de vehicles, estacions de servei i rural. La fitxa d'aquesta unitat en pot excloure algun.",
+     "lletra": "r"
+    }
+   ]
+  },
+  "13": {
+   "n": "Subzona 13",
+   "nom_oficial": "Subzona 13",
+   "t": "subzona",
+   "a": "Article 80",
+   "f": "Subzona 13",
+   "f_planer": "Subzona d'ordenació per definició volumètrica: els paràmetres els fixa la fitxa de cada unitat d'actuació. A les façanes només s'accepten el negre, el gris, el verd fosc i els colors de la família del marró.",
+   "valors": [
+    {
+     "p": "Apartat 1",
+     "a": "Article 80",
+     "no": "Aquesta zona té per objecte millorar les condicions urbanes, dinamitzar i crear el nou teixit a la parròquia. S’ubica principalment a la part central de la població.",
+     "lletra": "1"
+    },
+    {
+     "p": "Apartat 2",
+     "a": "Article 80",
+     "no": "La subzona 13, correspon a l’edificació amb un sistema d’ordenació per definició volumètrica.",
+     "lletra": "2"
+    },
+    {
+     "p": "Apartat 3",
+     "a": "Article 80",
+     "no": "S’identifica en els plànols d’ordenació amb la clau 13.",
+     "lletra": "3"
+    },
+    {
+     "p": "Apartat 4",
+     "a": "Article 80",
+     "no": "Els paràmetres d’ordenació de l’edificació es defineixen a cada una de les fitxes de les Ordinacions reguladores de la normativa subsidiària de cada unitat d’actuació que estigui regulada per aquesta Subzona. Per el que fa als acabats de façana, únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. Títol VII. Proteccions urbanístiques Capítol primer. Disposicions generals",
+     "lletra": "4"
+    }
+   ]
+  },
+  "C": {
+   "n": "Carrers i carreteres",
+   "nom_oficial": "Sistema viari",
+   "t": "sistema",
+   "a": "Article 49",
+   "f": "Sistema viari",
+   "f_planer": "Sòl destinat a la xarxa viària. És d'interès general: no genera aprofitament privat.",
+   "valors": []
+  },
+  "P": {
+   "n": "Espais lliures",
+   "nom_oficial": "Sistema d’espais lliures",
+   "t": "sistema",
+   "a": "Article 49",
+   "f": "Sistema d’espais lliures",
+   "f_planer": "Places, parcs i zones verdes. És d'interès general: no genera aprofitament privat.",
+   "valors": []
+  },
+  "I": {
+   "n": "Infraestructures",
+   "nom_oficial": "Sistema d’infraestructures",
+   "t": "sistema",
+   "a": "Article 49",
+   "f": "Sistema d’infraestructures",
+   "f_planer": "Sòl per a infraestructures. És d'interès general: no genera aprofitament privat.",
+   "valors": []
+  },
+  "E": {
+   "n": "Equipaments",
+   "nom_oficial": "Sistema d’equipaments",
+   "t": "sistema",
+   "a": "Article 49",
+   "f": "Sistema d’equipaments",
+   "f_planer": "Escoles, centres esportius, sanitaris, administratius i similars. És d'interès general: no genera aprofitament privat.",
+   "valors": []
+  },
+  "Ap": {
+   "n": "Aparcaments",
+   "nom_oficial": "Sistema d’aparcaments",
+   "t": "sistema",
+   "a": "Article 49",
+   "f": "Sistema d’aparcaments",
+   "f_planer": "Sòl destinat a aparcament. És d'interès general: no genera aprofitament privat.",
+   "valors": []
+  },
+  "S": {
+   "n": "Serveis tècnics",
+   "nom_oficial": "Sistema de serveis tècnics",
+   "t": "sistema",
+   "a": "Article 49",
+   "f": "Sistema de serveis tècnics",
+   "f_planer": "Dipòsits, depuradores, centres de transformació i similars. És d'interès general: no genera aprofitament privat.",
+   "valors": []
+  },
+  "H": {
+   "n": "Rius i lleres",
+   "nom_oficial": "Sistema urbanístic hidrològic",
+   "t": "sistema",
+   "a": "Article 49",
+   "f": "Sistema urbanístic hidrològic",
+   "f_planer": "Sistema hidrològic: rius, rieres i les seves lleres. És d'interès general: no genera aprofitament privat.",
+   "valors": []
+  },
+  "Ca": {
+   "n": "Via arterial",
+   "nom_oficial": "Sistema viari arterial",
+   "t": "sistema",
+   "a": "Article 53",
+   "f": "Sistema viari arterial",
+   "f_planer": "Carretera principal. És d'interès general: no genera aprofitament privat.",
+   "valors": []
+  },
+  "Cc": {
+   "n": "Via col·lectora",
+   "nom_oficial": "Sistema viari col·lector",
+   "t": "sistema",
+   "a": "Article 53",
+   "f": "Sistema viari col·lector",
+   "f_planer": "Via que recull el trànsit del barri cap a la xarxa principal. És d'interès general.",
+   "valors": []
+  },
+  "Cl": {
+   "n": "Via local",
+   "nom_oficial": "Sistema viari local",
+   "t": "sistema",
+   "a": "Article 53",
+   "f": "Sistema viari local",
+   "f_planer": "Carrer de barri. És d'interès general: no genera aprofitament privat.",
+   "valors": []
+  },
+  "Ct": {
+   "n": "Via tradicional",
+   "nom_oficial": "Sistema viari tradicional",
+   "t": "sistema",
+   "a": "Article 53",
+   "f": "Sistema viari tradicional",
+   "f_planer": "Carrer dels nuclis antics. És d'interès general: no genera aprofitament privat.",
+   "valors": []
+  },
+  "Ccc": {
+   "n": "Camins comunals",
+   "nom_oficial": "Sistema viari de camins comunals",
+   "t": "sistema",
+   "a": "Article 53",
+   "f": "Sistema viari de camins comunals",
+   "f_planer": "Camins de titularitat comunal. És d'interès general: no genera aprofitament privat.",
+   "valors": []
+  },
+  "5A": {
+   "n": "Subzona agrícola",
+   "nom_oficial": "Subzona agrícola",
+   "t": "subclau",
+   "a": "Article 71",
+   "f": "Subzona agrícola",
+   "f_planer": "Terreny d'activitat agrícola. És compatible amb qualsevol altra zona i amb qualsevol tipus de sòl.",
+   "valors": []
+  },
+  "5B": {
+   "n": "Subzona ramadera",
+   "nom_oficial": "Subzona ramadera",
+   "t": "subclau",
+   "a": "Article 71",
+   "f": "Subzona ramadera",
+   "f_planer": "Terreny d'activitat ramadera. És compatible amb qualsevol tipus de sòl excepte el sòl urbà consolidat.",
+   "valors": []
+  },
+  "5C": {
+   "n": "Subzona forestal",
+   "nom_oficial": "Subzona forestal",
+   "t": "subclau",
+   "a": "Article 71",
+   "f": "Subzona forestal",
+   "f_planer": "Terreny d'activitat forestal. És compatible amb el sòl urbanitzable i amb tot el sòl no urbanitzable.",
+   "valors": []
+  },
+  "7A": {
+   "n": "Serveis",
+   "nom_oficial": "Serveis",
+   "t": "subclau",
+   "a": "Article 73",
+   "f": "Serveis",
+   "f_planer": "Subzona d'activitats de serveis privats.",
+   "valors": []
+  },
+  "7B": {
+   "n": "Arrendaments",
+   "nom_oficial": "Arrendaments",
+   "t": "subclau",
+   "a": "Article 73",
+   "f": "Arrendaments",
+   "f_planer": "Subzona d'activitats terciàries en règim d'arrendament.",
+   "valors": []
+  },
+  "7C": {
+   "n": "Concessions administratives",
+   "nom_oficial": "Concessions administratives",
+   "t": "subclau",
+   "a": "Article 73",
+   "f": "Concessions administratives",
+   "f_planer": "Subzona d'activitats terciàries en règim de concessió administrativa.",
+   "valors": []
+  },
+  "7D": {
+   "n": "Domini esquiable",
+   "nom_oficial": "Subzona de domini esquiable o lúdico-esportiu d’hivern",
+   "t": "subclau",
+   "a": "Article 73",
+   "f": "Subzona de domini esquiable o lúdico-esportiu d’hivern",
+   "f_planer": "Subzona de domini esquiable o lúdico-esportiu d'hivern.",
+   "valors": []
+  },
+  "7E": {
+   "n": "Domini lúdico-esportiu d'estiu",
+   "nom_oficial": "Subzona de domini lúdico-esportiu d’estiu",
+   "t": "subclau",
+   "a": "Article 73",
+   "f": "Subzona de domini lúdico-esportiu d’estiu",
+   "f_planer": "Subzona d'activitats lúdiques i esportives d'estiu.",
+   "valors": []
+  },
+  "8A": {
+   "n": "Protecció natural",
+   "nom_oficial": "Protecció natural",
+   "t": "subclau",
+   "a": "Article 74",
+   "f": "Protecció natural",
+   "f_planer": "Sòl protegit pel seu valor natural.",
+   "valors": []
+  },
+  "8C": {
+   "n": "Protecció cultural",
+   "nom_oficial": "Protecció cultura",
+   "t": "subclau",
+   "a": "Article 74",
+   "f": "Protecció cultura",
+   "f_planer": "Sòl protegit pel seu valor cultural.",
+   "valors": []
+  },
+  "8D": {
+   "n": "Protecció de serveis",
+   "nom_oficial": "D Protecció de serveis",
+   "t": "subclau",
+   "a": "Article 74",
+   "f": "D Protecció de serveis",
+   "f_planer": "Sòl protegit per la presència de serveis.",
+   "valors": []
+  },
+  "8E": {
+   "n": "Protecció de riscos naturals",
+   "nom_oficial": "Protecció de riscos naturals",
+   "t": "subclau",
+   "a": "Article 74",
+   "f": "Protecció de riscos naturals",
+   "f_planer": "Sòl protegit per riscos naturals: allaus, esllavissades o inundacions.",
+   "valors": []
+  },
+  "6A": {
+   "n": "Industrial lleugera i logística",
+   "nom_oficial": "Industrial lleugera i logística",
+   "t": "subclau",
+   "a": "Article 72",
+   "f": "Industrial lleugera i logística",
+   "f_planer": "Subzona d'indústria lleugera i logística.",
+   "valors": []
+  },
+  "6B": {
+   "n": "Industrial intensa",
+   "nom_oficial": "Industrial intensa",
+   "t": "subclau",
+   "a": "Article 72",
+   "f": "Industrial intensa",
+   "f_planer": "Subzona d'indústria intensa.",
+   "valors": [
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 72",
+     "no": "la superfície mínima de la parcel·la és de 600 m2.",
+     "pl": "Per construir-hi, la parcel·la ha de tenir 600 m² com a mínim.",
+     "lletra": "a"
+    },
+    {
+     "p": "Front mínim de parcel·la",
+     "a": "Article 72",
+     "no": "el front mínim de parcel·la és de 20 m de longitud sense discontinuïtats per cada edificació de la parcel·la.",
+     "pl": "Cada edificació ha de tenir 20 m seguits de parcel·la tocant al carrer, sense interrupcions.",
+     "lletra": "b"
+    },
+    {
+     "p": "Ocupació màxima de la parcel·la",
+     "a": "Article 72",
+     "no": "es pot ocupar el 80% de la parcel·la.",
+     "pl": "L'edificació pot ocupar com a màxim el 80% del terreny.",
+     "lletra": "c"
+    },
+    {
+     "p": "Acabats de la parcel·la lliure d’edificació",
+     "a": "Article 72",
+     "no": "els acabats per a la parcel·la lliure d’edificació poden ser enjardinats o pavimentats.",
+     "pl": "La part del terreny que no s'edifica pot quedar enjardinada o pavimentada.",
+     "lletra": "d"
+    },
+    {
+     "p": "Separació a vial",
+     "a": "Article 72",
+     "no": "es poden alinear amb el vial.",
+     "pl": "L'edifici es pot posar tocant al carrer, sense deixar-hi reculada.",
+     "lletra": "e"
+    },
+    {
+     "p": "Separacions a veïns",
+     "a": "Article 72",
+     "no": "la separació de les edificacions respecte al límit de la parcel·la amb el veí, ha de ser mínim de 3 m. Excepcionalment, s’accepta que les edificacions es puguin alinear al límit de la parcel·la veïna en el cas que aquesta estigui ja edificada i l’edificació existent estigui alineada al límit de la parcel·la; i en el cas de les parcel·les que limiten amb la Subzona 3 (Clau 3), les edificacions s’han d’alinear al límit de la parcel·la amb el veí de la Subzona 3 (Clau 3).",
+     "pl": "L'edificació s'ha de separar 3 m com a mínim del límit amb la parcel·la veïna. Pots construir tocant al límit si l'edifici del veí ja hi és alineat, i ho has de fer si la parcel·la limita amb la subzona 3.",
+     "lletra": "f"
+    },
+    {
+     "p": "Dimensió màxima en planta",
+     "a": "Article 72",
+     "no": "la dimensió màxima en planta de l’edificació s’estableix d’acord amb l’article 29 de la present normativa.",
+     "pl": "La longitud màxima de l'edifici en planta es determina segons l'article 29.",
+     "lletra": "g"
+    },
+    {
+     "p": "Alçades reguladores",
+     "a": "Article 72",
+     "no": "les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "L'alçada màxima no la fixa la subzona: la trobaràs a la fitxa de la teva unitat d'actuació.",
+     "lletra": "h"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Article 72",
+     "no": "l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa.",
+     "pl": "Com es mesura l'alçada (des d'on i fins on) s'explica a l'article 30 i als dibuixos de l'annex 01.",
+     "lletra": "i"
+    },
+    {
+     "p": "Modificació del terreny",
+     "a": "Article 72",
+     "no": "l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa.",
+     "pl": "Els desmunts i terraplens es regulen a l'article 24.",
+     "lletra": "j"
+    },
+    {
+     "p": "Cossos volats sobre la via pública",
+     "a": "Article 72",
+     "no": "s’admeten els cossos volats d’acord amb el que s’estableix a l’article 32 de la present normativa.",
+     "pl": "Es permeten balcons i voladissos sobre el carrer, amb les condicions de l'article 32.",
+     "lletra": "k"
+    },
+    {
+     "p": "Edificacions auxiliars",
+     "a": "Article 72",
+     "no": "s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa.",
+     "pl": "Es permeten construccions auxiliars amb les condicions de l'article 28.",
+     "lletra": "l"
+    },
+    {
+     "p": "Planta soterrani",
+     "a": "Article 72",
+     "no": "la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta.",
+     "pl": "El soterrani pot ocupar el 100% de la parcel·la neta.",
+     "lletra": "m"
+    },
+    {
+     "p": "Planta sota coberta",
+     "a": "Article 72",
+     "no": "no s’estableix cap alçada màxima en la planta sota coberta.",
+     "pl": "No hi ha alçada màxima per a la planta sota coberta.",
+     "lletra": "n"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Article 72",
+     "no": "les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa.",
+     "pl": "Les cobertes es regulen a l'article 37.",
+     "lletra": "o"
+    },
+    {
+     "p": "Composició i acabats de façanes",
+     "a": "Article 72",
+     "no": "s’admeten tots els materials exceptuant el formigó vist i els seus derivat així com l’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró.",
+     "pl": "S'admeten tots els materials excepte el formigó vist i derivats i l'arrebossat pintat. Els colors han de ser negre, gris, verd fosc o de la família del marró.",
+     "lletra": "p"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Article 72",
+     "no": "el nombre màxim d’habitatges s’estableix en 1 unitats per edificació.",
+     "pl": "Com a màxim 1 habitatge per edificació.",
+     "lletra": "q"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 72",
+     "no": "s’admeten els usos d’industrial lleugera i intensa, magatzem, oficines, comercial, recreatiu, energètic (exceptuant els parcs solars, que es prohibeixen a excepció de la construcció de parcs solars executats en terreny comunal per entitats de dret públic o per entitats amb participació pública ) i restauració. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "S'hi admeten: industrial lleugera i intensa, magatzem, oficines, comercial, recreatiu, energètic i restauració. Els parcs solars estan prohibits, excepte els executats en terreny comunal per entitats de dret públic o amb participació pública.",
+     "lletra": "r"
+    }
+   ]
+  },
+  "6C": {
+   "n": "Industrial",
+   "nom_oficial": "Industrial",
+   "t": "subclau",
+   "a": "Article 72",
+   "f": "Industrial",
+   "f_planer": "Subzona industrial.",
+   "valors": []
+  },
+  "8B": {
+   "n": "Protecció",
+   "nom_oficial": "Protecció",
+   "t": "subclau",
+   "a": "Article 74",
+   "f": "Protecció",
+   "f_planer": "Sòl protegit.",
+   "valors": []
+  },
+  "11A": {
+   "n": "Subzona d'unihabitatge i hotels 11-A",
+   "nom_oficial": "Subzona 11-A",
+   "t": "subzona",
+   "a": "Article 78",
+   "f": "Subzona 11-A",
+   "f_planer": "Règim general de la subzona 11: parcel·les de 1.500 m² com a mínim, fins a 3 habitatges en un sol edifici o ús hoteler, i un 70% del terreny lliure enjardinat.",
+   "valors": [
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 78",
+     "no": "la superfície mínima de la parcel·la és de 1.500 m2.",
+     "pl": "Per construir-hi, la parcel·la ha de tenir 1.500 m² com a mínim.",
+     "lletra": "a"
+    },
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 78",
+     "no": "el front mínim de parcel·la és de 20 m de longitud sense discontinuïtats.",
+     "pl": "La parcel·la ha de tocar el carrer amb 20 m seguits com a mínim.",
+     "lletra": "b"
+    },
+    {
+     "p": "Front mínim de parcel·la",
+     "a": "Article 78",
+     "no": "l’ocupació màxima de l’edificació en la parcel.la és del 40 % de la superfície neta de la parcel·la.",
+     "pl": "L'edificació pot ocupar com a màxim el 40% del terreny net de la parcel·la.",
+     "lletra": "c"
+    },
+    {
+     "p": "Ocupació màxima de la parcel·la",
+     "a": "Article 78",
+     "no": "com a mínim el 70% del sòl lliure d’edificació ha de ser enjardinat.",
+     "pl": "Com a mínim el 70% del terreny que no s'edifica ha de quedar enjardinat.",
+     "lletra": "d"
+    },
+    {
+     "p": "Acabats de la parcel·la lliure d’edificació",
+     "a": "Article 78",
+     "no": "es poden alinear amb el vial.",
+     "pl": "L'edifici es pot posar tocant al carrer, sense deixar-hi reculada.",
+     "lletra": "e"
+    },
+    {
+     "p": "Separació a vial",
+     "a": "Article 78",
+     "no": "la separació de les edificacions respecte al límit de la parcel·la amb el veí, ha de ser mínim de 6 m.",
+     "pl": "L'edificació s'ha de separar 6 m com a mínim del límit amb la parcel·la veïna.",
+     "lletra": "f"
+    },
+    {
+     "p": "Separacions a veïns",
+     "a": "Article 78",
+     "no": "l’edificació s’ha d’inscriure dintre d’un quadrat de 40 m de costat.",
+     "pl": "L'edifici ha de cabre dins d'un quadrat de 40 m de costat.",
+     "lletra": "g"
+    },
+    {
+     "p": "Dimensió màxima en planta",
+     "a": "Article 78",
+     "no": "les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "L'alçada màxima no la fixa la subzona: la trobaràs a la fitxa de la teva unitat d'actuació.",
+     "lletra": "h"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Article 78",
+     "no": "l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa.",
+     "pl": "Com es mesura l'alçada (des d'on i fins on) s'explica a l'article 30 i als dibuixos de l'annex 01.",
+     "lletra": "i"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Article 78",
+     "no": "l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa.",
+     "pl": "Els desmunts i terraplens es regulen a l'article 24.",
+     "lletra": "j"
+    },
+    {
+     "p": "Modificació del terreny",
+     "a": "Article 78",
+     "no": "no s’admeten els cossos volats sobre la via pública.",
+     "pl": "No es permeten balcons ni voladissos sobre el carrer.",
+     "lletra": "k"
+    },
+    {
+     "p": "Cossos volats sobre la via pública",
+     "a": "Article 78",
+     "no": "s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa.",
+     "pl": "Es permeten construccions auxiliars (garatges, coberts...) amb les condicions de l'article 28.",
+     "lletra": "l"
+    },
+    {
+     "p": "Edificacions auxiliars",
+     "a": "Article 78",
+     "no": "la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta.",
+     "pl": "El soterrani pot ocupar el 100% de la parcel·la neta.",
+     "lletra": "m"
+    },
+    {
+     "p": "Planta soterrani",
+     "a": "Article 78",
+     "no": "no s’estableix cap alçada màxima en la planta sota coberta.",
+     "pl": "No hi ha cap alçada màxima a la planta sota coberta.",
+     "lletra": "n"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Article 78",
+     "no": "les cobertes de l’edificació s’estableixen a l’article 37 de la present normativa.",
+     "pl": "La teulada es regula a l'article 37.",
+     "lletra": "o"
+    },
+    {
+     "p": "Cobertes. L’ordenació específica per a cada tipus de nucli és",
+     "a": "Article 78",
+     "no": "les façanes de l’edificació han de tenir, com a mínim, un acabat de pedra rústica natural no tractada en un 50% de la seva superfície de cada façana, la resta es poden acabat amb els següents materials, vegetació, fusta natural o materials sintètic imitació fusta, formigó texturitzat, acer corten, ferro, bronze i coure amb acabats naturals, oxidats o obscurs mate; descomptant la superfície de les obertures. No s’admeten acabats d’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró.",
+     "pl": "com a mínim el 50% de cada façana ha de ser pedra rústica natural sense tractar; la resta pot ser vegetació, fusta natural o imitació de fusta, formigó texturitzat, acer corten, ferro, bronze o coure amb acabats naturals, oxidats o foscos mats (les obertures no compten). No s'admet l'arrebossat pintat, i els colors només poden ser negre, gris, verd fosc o de la família del marró.",
+     "lletra": "p"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Article 78",
+     "no": "el nombre màxim d’habitatges s’estableix en 3 unitats d’habitatge en un sol edifici per parcel·la neta igual als 1.500 m2.",
+     "pl": "Fins a 3 habitatges, en un sol edifici, per parcel·la de 1.500 m².",
+     "lletra": "q"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Article 78",
+     "no": "per a cada parcel·la, s’admeten els usos d’unihabitatge, de plurihabitatge limitat a 3 unitats i hotel, com a mínim en un 75% de la superfície edificada computable. Per la resta de l’edifici també s’admeten els usos de residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament i aparcament. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "Com a mínim el 75% de la superfície edificada computable ha de ser habitatge unifamiliar, plurihabitatge de fins a 3 habitatges o hotel. A la resta de l'edifici també s'admeten els usos residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament i aparcament, tret dels que la fitxa de la unitat exclogui expressament.",
+     "lletra": "r"
+    }
+   ]
+  },
+  "11B": {
+   "n": "Subzona d'hotel de natura 11-B",
+   "nom_oficial": "Subzona 11B",
+   "t": "subzona",
+   "a": "Article 78",
+   "f": "Subzona 11B",
+   "f_planer": "Règim dels hotels de natura: un edifici format per un nucli principal, nuclis d'habitacions disgregats i els passadissos que els connecten. Cada tipus de nucli té els seus propis paràmetres.",
+   "valors": [
+    {
+     "p": "Parcel·la mínima",
+     "a": "Article 78",
+     "no": "la superfície mínima de la parcel·la és de 1.500 m2.",
+     "pl": "Per construir-hi, la parcel·la ha de tenir 1.500 m² com a mínim.",
+     "lletra": "b"
+    },
+    {
+     "p": "Front mínim de parcel·la",
+     "a": "Article 78",
+     "no": "el front mínim de parcel·la és de 20 m de longitud sense discontinuïtats.",
+     "pl": "La parcel·la ha de tocar el carrer amb 20 m seguits com a mínim.",
+     "lletra": "c"
+    },
+    {
+     "p": "Ocupació màxima de la parcel·la",
+     "a": "Article 78",
+     "no": "l’ocupació màxima de l’edificació en la parcel.la és del 40 % de la superfície neta de la parcel·la.",
+     "pl": "L'edificació pot ocupar com a màxim el 40% del terreny net de la parcel·la.",
+     "lletra": "d"
+    },
+    {
+     "p": "Acabats de la parcel·la lliure d’edificació",
+     "a": "Article 78",
+     "no": "com a mínim el 70% del sòl lliure d’edificació ha de ser enjardinat.",
+     "pl": "Com a mínim el 70% del terreny que no s'edifica ha de quedar enjardinat.",
+     "lletra": "e"
+    },
+    {
+     "p": "Separació a vial",
+     "a": "Article 78",
+     "no": "es poden alinear a vial.",
+     "pl": "L'edifici es pot posar tocant al carrer, sense deixar-hi reculada.",
+     "lletra": "f"
+    },
+    {
+     "p": "Separacions a veïns",
+     "a": "Article 78",
+     "no": "la separació de les edificacions respecte al límit de la parcel·la amb el veí, ha de ser mínim de 6 m.",
+     "pl": "L'edificació s'ha de separar 6 m com a mínim del límit amb la parcel·la veïna.",
+     "lletra": "g"
+    },
+    {
+     "p": "Dimensió màxima en planta",
+     "a": "Article 78",
+     "no": "l’edifici format pel conjunt dels nuclis s’ha d’inscriure dintre d’un rectangle de 60x40 m. L’ordenació específica per a cada tipus de nucli és: I. Nucli principal: l’edificació s’ha d’inscriure dintre d’un quadrat de 40 m de costat. II. Nuclis d’habitacions: l’edificació no pot tenir més de 250m2 per planta. III. Nuclis de connexió: els passatges o passadissos no poden tenir més de 4 m d’amplada.",
+     "pl": "Tot el conjunt ha de cabre dins d'un rectangle de 60 × 40 m. A més: el nucli principal ha de cabre dins d'un quadrat de 40 m de costat, cada nucli d'habitacions no pot passar de 250 m² per planta, i els passadissos de connexió no poden fer més de 4 m d'amplada.",
+     "lletra": "h"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Article 78",
+     "no": "L’ordenació específica per a cada tipus de nucli és: I. Nucli principal: les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació. II. Nuclis d’habitacions: les alçades reguladores màximes s’estableixen d’acord a les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació. III. Nuclis de connexió: l’alçada reguladora màxima (ARM) de l’edificació fins a carener és de 4,00m.",
+     "pl": "L'alçada del nucli principal i dels nuclis d'habitacions no la fixa la subzona: la trobaràs a la fitxa de la teva unitat d'actuació. Els passadissos de connexió no poden passar de 4,00 m fins al carener.",
+     "lletra": "i"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Article 78",
+     "no": "l’aplicació de les alçades reguladores s’estableix d’acord amb l’article 30 i les figures de l’annex 01 de la present normativa.",
+     "pl": "Com es mesura l'alçada (des d'on i fins on) s'explica a l'article 30 i als dibuixos de l'annex 01.",
+     "lletra": "j"
+    },
+    {
+     "p": "Modificació del terreny",
+     "a": "Article 78",
+     "no": "l’aplicació de la modificació del terreny s’estableix d’acord amb l’article 24 de la present normativa.",
+     "pl": "Els desmunts i terraplens es regulen a l'article 24.",
+     "lletra": "k"
+    },
+    {
+     "p": "Cossos volats sobre la via pública",
+     "a": "Article 78",
+     "no": "no s’admeten els cossos volats sobre la via pública.",
+     "pl": "No es permeten balcons ni voladissos sobre el carrer.",
+     "lletra": "l"
+    },
+    {
+     "p": "Edificacions auxiliars",
+     "a": "Article 78",
+     "no": "s’admeten les edificacions auxiliars d’acord amb el que s’estableix a l’article 28 de la present normativa.",
+     "pl": "Es permeten construccions auxiliars (garatges, coberts...) amb les condicions de l'article 28.",
+     "lletra": "m"
+    },
+    {
+     "p": "Planta soterrani",
+     "a": "Article 78",
+     "no": "la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta.",
+     "pl": "El soterrani pot ocupar el 100% de la parcel·la neta.",
+     "lletra": "n"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Article 78",
+     "no": "L’ordenació específica per a cada tipus de nucli és: I. Nucli principal: no s’estableix cap alçada màxima en la planta sota coberta. II. Nuclis d’habitacions: no s’estableix cap alçada màxima en la planta sota coberta. III. Nuclis de connexió: la planta sota el carener de la coberta ha de tenir, com a màxim, 3,50 m, mesurat de terra acabat a sostre acabat, en el punt més alt.",
+     "pl": "Al nucli principal i als nuclis d'habitacions no hi ha alçada màxima sota coberta. Als passadissos de connexió, l'espai sota el carener pot fer com a màxim 3,50 m de terra acabat a sostre acabat, al punt més alt.",
+     "lletra": "o"
+    },
+    {
+     "p": "Cobertes. L’ordenació específica per a cada tipus de nucli és",
+     "a": "Article 78",
+     "no": "L’ordenació específica per a cada tipus de nucli és: I. Nucli principal: les cobertes de l’edificació s’estableixen a l’article 36 de la present normativa. II. Nuclis d’habitacions: es permet la coberta inclinada, plana, de forma corbada o de configuració singular en el 100% de la superfície. No s’estableix cap tipus d’acabat per a la coberta. III. Nuclis de connexió: es permet la coberta inclinada, plana, de forma corbada o de configuració singular en el 100% de la superfície. No s’estableix cap tipus d’acabat per a la coberta.",
+     "pl": "La teulada del nucli principal es regula a l'article 36. Als nuclis d'habitacions i als passadissos la coberta pot ser inclinada, plana, corbada o de forma singular, i no s'hi exigeix cap acabat concret.",
+     "lletra": "p"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Article 78",
+     "no": "L’ordenació específica per a cada tipus de nucli és: I. Nucli principal: les façanes de l’edificació han de tenir, com a mínim, un acabat de pedra rústica natural no tractada en un 50% de la seva superfície de cada façana, la resta es poden acabat amb els següents materials, vegetació, fusta natural o materials sintètic imitació fusta , formigó texturitzat, acer corten, ferro, bronze i coure amb acabats naturals, oxidats o obscurs mate; descomptant la superfície de les obertures. No s’admeten acabats d’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. II. Nuclis d’habitacions: s’admeten tots el materials exceptuant els acabats d’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. III. Nuclis de connexió: s’admeten tots el materials exceptuant els acabats d’arrebossat i pintat, i únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró.",
+     "pl": "Al nucli principal, com a mínim el 50% de cada façana ha de ser pedra rústica natural sense tractar; la resta pot ser vegetació, fusta natural o imitació de fusta, formigó texturitzat, acer corten, ferro, bronze o coure amb acabats naturals, oxidats o foscos mats (les obertures no compten). No s'admet l'arrebossat pintat, i els colors només poden ser negre, gris, verd fosc o de la família del marró. Als nuclis d'habitacions i als passadissos s'admet qualsevol material, amb les mateixes restriccions d'arrebossat i de color.",
+     "lletra": "q"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Article 78",
+     "no": "el nombre màxim d’edificacions s’estableix en 1 unitat per parcel·la neta.",
+     "pl": "Només s'admet una edificació per parcel·la neta.",
+     "lletra": "r"
+    },
+    {
+     "p": "Usos",
+     "a": "Article 78",
+     "no": "per a cada parcel·la, s’admet l’ús d’hoteler, com a mínim en un 75% de la superfície edificada computable. Per la resta de l’edifici també s’admeten els usos de residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament i aparcament. A excepció dels usos que no s’admeten explícitament en les fitxes urbanístiques de les ordinacions reguladores de la normativa subsidiària de les unitats d’actuació.",
+     "pl": "Com a mínim el 75% de la superfície edificada computable ha de ser ús hoteler. A la resta de l'edifici també s'admeten els usos residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, recreatiu, esportiu, sanitari, sociosanitari, social, religiós, magatzem, estacionament i aparcament, tret dels que la fitxa de la unitat exclogui expressament.",
+     "lletra": "s"
+    }
+   ]
+  },
+  "1-1": {
+   "n": "Subzona 1-1 · les Bons",
+   "nom_oficial": "Subzona nucli tradicional de Les Bons 1-1",
+   "t": "subzona",
+   "a": "Article 67",
+   "f": "Subzona nucli tradicional de Les Bons 1-1",
+   "f_planer": "El nucli tradicional de les Bons té subzona pròpia. Els paràmetres surten de l'annex 04 i prevalen sobre els generals: es manté el que ja hi ha (parcel·la, alineacions, ocupació) i l'alçada de cada edifici la diu la fitxa de la seva illa.",
+   "valors": [
+    {
+     "p": "Parcel·la mínima",
+     "a": "Annex 04",
+     "no": "correspon a l’existent de cada solar, no es permet reparcel·lar.",
+     "pl": "La parcel·la és la que ja hi ha. No es pot reparcel·lar.",
+     "lletra": "a"
+    },
+    {
+     "p": "Front mínim de parcel·la",
+     "a": "Annex 04",
+     "no": "correspon a l’existent de cada solar.",
+     "pl": "El front de parcel·la és el que ja hi ha.",
+     "lletra": "b"
+    },
+    {
+     "p": "Ocupació màxima de la parcel·la",
+     "a": "Annex 04",
+     "no": "l’ocupació màxima de l’edificació en la parcel·la correspon a l’ocupació existent. En cas que una parcel·la estigui regulada per una ordenació volumètrica, cal seguir l’ocupació màxima establerta a cada ordenació.",
+     "pl": "S'ocupa el mateix que ja s'ocupa. Si la parcel·la té ordenació volumètrica, mana l'ocupació d'aquella ordenació.",
+     "lletra": "c"
+    },
+    {
+     "p": "Acabats de la parcel·la lliure d’edificació",
+     "a": "Annex 04",
+     "no": "els acabats per a la parcel·la lliure d’edificació poden ser enjardinats o pavimentats.",
+     "pl": "El tros de parcel·la sense edificar pot ser enjardinat o pavimentat.",
+     "lletra": "d"
+    },
+    {
+     "p": "Separació a vial",
+     "a": "Annex 04",
+     "no": "a les edificacions existents es mantenen les alineacions al sistema viari tradicional existent. En cas que una parcel·la estigui regulada per una ordenació volumètrica, cal seguir les alineacions establertes a cada ordenació.",
+     "pl": "Es mantenen les alineacions actuals al carrer tradicional. Si hi ha ordenació volumètrica, manen les seves.",
+     "lletra": "e"
+    },
+    {
+     "p": "Separacions a veïns",
+     "a": "Annex 04",
+     "no": "correspon a l’existent. En cas que una parcel·la estigui regulada per una ordenació volumètrica, cal seguir les separacions establertes a cada ordenació.",
+     "pl": "La separació als veïns és l'actual. Si hi ha ordenació volumètrica, manen les seves.",
+     "lletra": "f"
+    },
+    {
+     "p": "Dimensió màxima en planta",
+     "a": "Annex 04",
+     "no": "correspon a la dimensió existent. En cas que una parcel·la estigui regulada per una ordenació volumètrica, cal seguir les dimensions màximes establertes a cada ordenació.",
+     "pl": "La dimensió en planta és l'actual. Si hi ha ordenació volumètrica, manen les seves.",
+     "lletra": "g"
+    },
+    {
+     "p": "Alçades reguladores",
+     "a": "Annex 04",
+     "no": "les alçades reguladores màximes s’estableixen d’acord a les fitxes adjuntes de cada illa, on cada edificació tindrà una alçada determinada, sigui l’actual o una nova alçada on es podrà augmentar el volum. Les ordenacions volumètriques tenen les seves alçades específiques.",
+     "pl": "L'alçada de cada edifici surt de la fitxa de la seva illa: pot ser l'actual o una de nova que permeti créixer.",
+     "lletra": "h"
+    },
+    {
+     "p": "Aplicació de les alçades reguladores",
+     "a": "Annex 04",
+     "no": "l’aplicació de les alçades reguladores s’estableix en cada ordenació volumètrica. Per a les edificacions que puguin augmentar el seu volum, la nova alçada es mesura des de la coberta actual de cada edificació.",
+     "pl": "L'alçada es mesura segons cada ordenació volumètrica. Si l'edifici pot créixer, es mesura des de la coberta d'ara.",
+     "lletra": "i"
+    },
+    {
+     "p": "Modificació del terreny",
+     "a": "Annex 04",
+     "no": "no es permet la modificació del terreny motivada per la implantació de les edificacions",
+     "lletra": "j"
+    },
+    {
+     "p": "Cossos volats sobre la via pública",
+     "a": "Annex 04",
+     "no": "s’admeten els cossos volats d’acord amb l’establert a continuació. · Únicament s’accepten cossos volats oberts, no s’accepten els cossos volats semitancats ni tancats. · La distància del nous cossos volats respecte al límit de la parcel·la que limita amb les parcel·les o terrenys veïns no podrà ser inferior a 1 m. · L’alçada lliure respecte a la cota del nivell de la rasant del paviment acabat dels sistemes viaris i de l’espai públic no pot ser inferior a 3,50 m · La longitud màxima de volada respecte al pla de façana que limiti amb el sistema viari i amb el límit d’edificació de la xarxa viària no pot ser superior a 0,60 m, i sempre ha de respectar un espai lliure de com a mínim 1,40 metres des de l’eix del vial o carrer fins al cos volat. Tots els cossos volats han de tenir una estructura i uns acabats conforme al següent detall: Paviment amb acabat de fusta, pissarra, basalt o granet fosc. Acabat de roure, avet o pi de 30 o 40 mm de gruix, acabat tradicional color fosc. Cabiró de roure, avet o pi cada 600mm a eix, acabat tradicional color fosc.",
+     "pl": "Només s'admeten cossos volats oberts. Com a molt 0,60 m de volada, a 3,50 m d'alçada lliure com a mínim, a 1 m dels veïns i deixant 1,40 m des de l'eix del carrer.",
+     "lletra": "k"
+    },
+    {
+     "p": "Edificacions auxiliars",
+     "a": "Annex 04",
+     "no": "no s’admeten les edificacions auxiliars.",
+     "pl": "No s'admeten edificacions auxiliars.",
+     "lletra": "l"
+    },
+    {
+     "p": "Planta soterrani",
+     "a": "Annex 04",
+     "no": "la planta soterrani de l’edificació pot ocupar el 100% de la parcel·la neta.",
+     "pl": "El soterrani pot ocupar el 100% de la parcel·la neta.",
+     "lletra": "m"
+    },
+    {
+     "p": "Planta sota coberta",
+     "a": "Annex 04",
+     "no": "no s’estableix cap alçada màxima en la planta sota coberta.",
+     "pl": "La planta sota coberta no té alçada màxima.",
+     "lletra": "n"
+    },
+    {
+     "p": "Cobertes",
+     "a": "Annex 04",
+     "no": "les cobertes de l’edificació han de complir amb els següents requeriments: I. Cobertes: es prohibeixen les cobertes planes. Totes les cobertes han de ser inclinades amb una pendent entre el 30 i el 40% i acabades al 100% amb llosat de pissarra natural formant escames. Les pendents han de complir dues vessants i mantenir el sentit de caiguda de les aigües que tenen actualment les edificacions. A les parcel·les regulades per ordenació volumètrica han de seguir les pendents definides a l’ordenació volumètrica. II. Xemeneies: totes les xemeneies han de ser revestides amb la mateixa pedra de la façana, i per la formació de la ventilació de la mateixa es realitzarà amb una pedra a cada cantonada i amb una llosa de pissarra plana a la part superior. Queda prohibit qualsevol altre acabat o material per fer la xemeneia. Es permet un màxim de 2 xemeneies per cada casa amb opció d’afegir una xemeneia més sempre i quan estigui justificat. III. Elements per sobre de llosat de pissarra. Per sobre del llosat només es permet que sobresurtin les xemeneies i els trencaneus. Queda prohibit qualsevol altre element com ara badalots de l’ascensor, antenes, màquines d’aerotèrmia, plaques solars, acumuladors d’aigua, etc. IV. Totes les canals de recollida d’aigua de les cobertes, els baixant i els remats del carener, han de ser de coure o metàl·lics i acabats amb un color fosc integrat amb la façana i la coberta. V. Ràfecs de les cobertes han de sobresortir un mínim de 10 cm respecte al pla de façana i el vol màxim dependrà de l’alçada a que es trobi el punt més baix del ràfec respecte a la cota del carrer. · Si el ràfec es troba a una alçada igual o superior a 3,50m des de la voravia. Acabat de roure, avet o pi de 30mm de gruix, acabat tradicional color fosc. Biga longitudinal de roure, avet o pi, acabat tradicional color fosc, sobre bucs estructurals tradicionals de roure, avet o pi, acabat tradicional color fosc. · Si el ràfec es troba a una alçada inferior a 3,50m des de la voravia. Acabat de roure, avet o pi de 30mm de gruix, acabat tradicional color fosc. Biga longitudinal de roure, avet o pi, acabat tradicional color fosc, sobre bucs estructurals tradicionals de roure, avet o pi, acabat tradicional color fosc. VI. A mode excepcional, s’accepten les finestres de coberta tipus Velux o similar, sempre que es requereixin per complir les normatives referents a superfície d’il·luminació i ventilació d’una estança que no tingui contacte amb la façana. Cadascuna d’aquestes finestres podrà tenir una dimensió màxima de 1,00 x 1,20 metres, i es permet un màxim de dues finestres per parcel·la.",
+     "pl": "Es prohibeixen les cobertes planes. Els ràfecs i els acabats segueixen els detalls de l'annex 04.",
+     "lletra": "o"
+    },
+    {
+     "p": "Composició i acabats de façanes",
+     "a": "Annex 04",
+     "no": "les façanes han de ser 100% homogènies amb el mateix material d’acabat. I. Per a noves edificacions, és obligatori el tractament exterior de les façanes amb pedra de les mateixes característiques, textures i tonalitat que les existents a les edificacions de Les Bons, així com la seva col·locació de manera similar a l’existent. Només es permet una tipologia de pedra per edificació, quedant prohibida la combinació de diferents tipologies de pedra. També queda prohibida la pedra natural en forma de panells o llosetes on hi ha diferents pedres formant un conjunt. Abans de col·locar la pedra s’haurà de realitzar una mostra i aquesta haurà de ser validada per part del departament del Comú d’Encamp competent en matèria d’urbanisme. En cas d’augment de volumetria d’una edificació, la nova façana ha de tenir una pedra idèntica a l’existent a l’edifici, quant a colors, homogeneïtat de color, dimensions, proporcions i sistema de col·locació. Queda prohibida la pedra natural en forma de panells o llosetes on hi ha diferents pedres formant un conjunt. Abans de col·locar la pedra s’haurà de fer una mostra i aquesta haurà de ser validada per part del departament del Comú d’Encamp competent en matèria d’urbanisme. Únicament en cas que l’edificació tingui la consideració de Casa, es permet l’arrebossat amb acabat manual de gra fi arremolinat texturitzat amb pintura al Silicat o a la Calç, seguint els colors número 02, 05, 10, 12, 14, 24 i 27 o similars, dels establerts a la Carta de Colors de l’Annex 03 de la present normativa, únicament es permet un color per cada edifici. Aquest tractament de la façana queda prohibit per a les Corts i les Eres, que únicament poden tenir un acabat de pedra natural. Tots els brancals de finestres, balconeres, gaials, portes i elements que entrin de la façana, han de ser del mateix material que la façana, l’ampit d’aquests elements ha de ser de llosa de pissarra i les llindes de fusta amb acabat tradicional de color fosc en el cas de les façanes de pedra, en cas de les façanes arrebossades les llindes també poden ser arrebossades. Tot envolupant que estigui en contacte amb l’exterior es considera façana",
+     "lletra": "p"
+    },
+    {
+     "p": "Densitat màxima habitatges",
+     "a": "Annex 04",
+     "no": "no s’estableix nombre màxim d’habitatges.",
+     "pl": "No hi ha nombre màxim d'habitatges.",
+     "lletra": "q"
+    },
+    {
+     "p": "Usos",
+     "a": "Annex 04",
+     "no": "s’admeten els usos d’habitatge, residencial, hoteler, oficines, comercial, restauració, educatiu, cultural, esportiu, sanitari, sociosanitari, social, religiós, magatzem i rural. Es prohibeixen els usos recreatius, d’estacionament, d’aparcament, de taller de reparació de vehicles, estacions de servei, industrial i energètic. s) En aquesta subzona, si els edificis existents es volen aïllar tèrmicament, ho han de fer per l’interior, no està permès realitzar-ho per l’exterior. t) Tancat de terrenys i parcel·les. En cas que es vulgui realitzar un tancat del terreny o de la parcel·la es pot fer de qualsevol de les dues opcions que s’indiquen a continuació. La barana s’ha d’ajustar a les alineacions del límit de parcel·la. I. Tanca fins a 1,00 metre d’alçada. II. Tanca de més d’1,00 metre d’alçada amb un màxim de 1,80 metres. La barana de ferro ha de seguir les indicacions establertes al punt- p)x. del present article. u) Es permet la connexió d’edificis entre ells, sempre i quan sigui de forma interior i es guardi la volumetria exterior com a diferents edificis. Un cop realitzada l’actuació, des de l’exterior s’ha de seguir mantenint la mateixa estructura d’edificis independents que hi havia abans de l’actuació. v) Els terrenys o parcel·les que actualment estiguin buits de qualsevol edificació i que no estiguin regulats per una ordenació volumètrica, no es podran edificar. Per tal de poder fer efectiva la llicència urbanística, a la documentació del projecte administratiu cal incloure, a dintre de la documentació a presentar, la definició de tots els apartats continguts en el present article, incloent detalls específics, marques i models, per tal que el departament del Comú d’Encamp competent en matèria d’urbanisme, puguin avaluar i aprovar el projecte. Dintre de la documentació, cal aportar un aixecament real i acurat de les plantes i façanes existents abans del projecte i un aixecament topogràfic de la coberta, amb cotes altimètriques de tot el perímetre, dels ràfecs, del carener, de les xemeneies, etc... tot amb format paper, PDF i DWG. Totes les edificacions construïdes abans de l’any 1950 que siguin objecte de rehabilitació, de reforma i de canvi d’ús de l’edificació, es poden acollir a la “Disposició addicional tercera”, publicada a la Llei 31/2022 del 21 de juliol, per al desenvolupament i la diversificació dels sectors ramader i agrícola, publicada al BOPA número 98 del 17 d’agost del 2022, sempre i quan es compleixin les condicions establertes en la disposició. Mentre no s'aprovi l'entorn de protecció de l'església de Sant Romà de Les Bons i la torre dels Moros, les sol·licituds de llicència d'obra situades en l'àmbit de la Subzona 1-1 (Clau 1-1) necessiten un informe previ del departament competent en matèria de patrimoni cultural del Govern d'Andorra. Aquest informe serà preceptiu i vinculant, i s’haurà d’emetre en el termini màxim d’1 mes a comptar de la data de recepció de la documentació del projecte per part del ministeri responsable de l’ordenament territorial i l’urbanisme. En el cas que el Comú d'Encamp vulgui modificar les normes urbanístiques a la Subzona 1-1 (Clau 1-1), necessita un informe previ del departament competent en matèria de patrimoni cultural del Govern d'Andorra. Aquest informe serà preceptiu i vinculant.",
+     "pl": "Els usos admesos són els de la subzona",
+     "lletra": "r"
+    }
+   ]
+  }
+ }
+}

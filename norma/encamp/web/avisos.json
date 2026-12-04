@@ -1,0 +1,14 @@
+{
+ "columnes": ["id_avis","condicio","to","text","visible"],
+ "files": [
+  {"id_avis":"AV1","condicio":"classificacio = SUBLE","to":"atencio","text":"Aquesta unitat és sòl urbanitzable: abans de poder construir-hi cal aprovar un pla parcial.","visible":"SÍ"},
+  {"id_avis":"AV2","condicio":"classificacio = SUNC","to":"atencio","text":"Aquesta unitat és sòl urbà no consolidat: cal completar la urbanització i les cessions abans d'edificar.","visible":"SÍ"},
+  {"id_avis":"AV3","condicio":"classificacio = SNUBLE","to":"atencio","text":"Aquesta unitat és sòl no urbanitzable: només s'hi admeten les actuacions que la norma preveu expressament.","visible":"SÍ"},
+  {"id_avis":"AV4","condicio":"tipus_fitxa = àrea diferenciada","to":"info","text":"És una àrea diferenciada: es tracta a part, sovint per un risc natural o per ser terreny comunal. Si el Govern retira l'afectació, s'integra a la unitat del mateix nom.","visible":"SÍ"},
+  {"id_avis":"AV5","condicio":"tipus_fitxa = UA definició volumètrica","to":"info","text":"En aquesta unitat el sostre no surt d'un coeficient: el POUPE l'assigna directament a la fitxa.","visible":"SÍ"},
+  {"id_avis":"AV6","condicio":"te patrimoni","to":"atencio","text":"Dins d'aquesta unitat hi ha béns protegits. Qualsevol intervenció s'ha d'ajustar a la legislació de patrimoni cultural.","visible":"SÍ"},
+  {"id_avis":"AV7","condicio":"versions > M00","to":"info","text":"Aquesta fitxa ha estat modificada. Es mostra la versió vigent; les anteriors les tens més avall.","visible":"SÍ"},
+  {"id_avis":"AV8","condicio":"sense aprofitament privat","to":"info","text":"Aquesta unitat és sòl de sistemes d'interès general: no genera dret a edificar per a particulars.","visible":"SÍ"},
+  {"id_avis":"AV9","condicio":"sempre","to":"info","text":"Aquesta informació és orientativa. El text que preval és el publicat al BOPA.","visible":"SÍ"}
+ ]
+}

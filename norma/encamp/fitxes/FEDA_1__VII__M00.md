@@ -1,0 +1,21 @@
+---
+parroquia: encamp
+id: "FEDA_1__VII__M00"
+generat: scripts/norma/genera.py (no editar a mà)
+---
+
+# Feda 1
+
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE) · POUPE 2021 consolidat amb les modificacions fins a la M05*
+
+- **ua**: FEDA_1
+- **volum**: VII
+- **modificacio**: M00
+- **vigent_des_de**: 2 de juny del 2021
+- **tipus_fitxa**: àrea diferenciada
+- **Classificació**: SNUBLE
+- **Superfície (m²)**: 969
+- **subzones**: 5A/B (Clau 5A/B)
+- **cobertura**: àrea diferenciada
+- **pdf_drive_id**: 1UMqDG5pE5I4an0S2IIngV9QsxHK2sMcn
+- **Claus**: 5A/B

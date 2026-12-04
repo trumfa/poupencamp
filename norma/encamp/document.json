@@ -1,0 +1,73 @@
+{
+ "parroquia": "Encamp",
+ "nom": "Pla d'Ordenació i Urbanisme de la Parròquia d'Encamp (POUPE)",
+ "pla": "POUPE",
+ "versio": "POUPE 2021 consolidat amb les modificacions fins a la M05",
+ "vigent_des_de": "2021-06-02",
+ "normes_pdf": null,
+ "desfasament_pagines": 0,
+ "dades": {
+  "font": "taules/ i web/ (abans, el full de càlcul de Google): les llegeix scripts/build-data.mjs",
+  "vistes": "articles.json, claus.json, fitxes.json i document.json: generats per scripts/encamp/norma.py"
+ },
+ "guions": {
+  "migracio": "scripts/encamp/full-a-json.mjs",
+  "vistes": "scripts/encamp/norma.py"
+ },
+ "fonts": [
+  {
+   "id": "M00",
+   "titol": "POUPE 2021 — Aprovació definitiva",
+   "tipus": "normes",
+   "bopa": {
+    "num": "62",
+    "data": "2 de juny del 2021"
+   }
+  },
+  {
+   "id": "M01",
+   "titol": "POUPE 2021 — Aprovació definitiva",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "129",
+    "data": "2 de novembre del 2022"
+   }
+  },
+  {
+   "id": "M02",
+   "titol": "Modificació 02 — Aprovació definitiva",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "96",
+    "data": "2 d'agost del 2023"
+   }
+  },
+  {
+   "id": "M03",
+   "titol": "Modificació 03 — Aprovació definitiva",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "147",
+    "data": "6 de desembre del 2023"
+   }
+  },
+  {
+   "id": "M04",
+   "titol": "POUPE 2021 — Aprovació definitiva",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "135",
+    "data": "12 de novembre del 2025"
+   }
+  },
+  {
+   "id": "M05",
+   "titol": "Modificació 05 — Aprovació definitiva",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "111",
+    "data": "30 de setembre del 2026"
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "columnes": ["clau","valor","notes"],
+ "files": [
+  {"clau":"idioma","valor":"ca","notes":"Idioma de la web."},
+  {"clau":"mostrar_tributs","valor":"NO","notes":"Impostos i taxes. Desactivat a la v2."},
+  {"clau":"mostrar_cessio","valor":"NO","notes":"Costos i càlcul de cessió urbanística. Desactivat a la v2."},
+  {"clau":"mostrar_calculadora","valor":"NO","notes":"Calculadora d'edificabilitat. Activar quan estigui validada."},
+  {"clau":"ua_publicades","valor":"totes","notes":"Quines UA surten a la web: «nomes_les_de_ua_public» (fase pilot) o «totes» (les que no tinguin fila fan servir el text automàtic)."},
+  {"clau":"mostrar_text_literal","valor":"SÍ","notes":"Mostrar el text literal de la norma dins del desplegable «Font» de cada punt."},
+  {"clau":"mostrar_historic_fitxes","valor":"SÍ","notes":"Mostrar les modificacions anteriors (M00, M01...) plegades."},
+  {"clau":"cerca_per","valor":"nom_ua","notes":"De moment només per nom d'UA. Quan hi hagi el DWG: nom_ua,mapa."},
+  {"clau":"mapa_actiu","valor":"NO","notes":"Pendent del plànol DWG de les UA convertit a GeoJSON."},
+  {"clau":"versio_contingut","valor":"2.3","notes":"Puja el número quan facis un canvi important de redactat."},
+  {"clau":"contacte","notes":"Adreça o formulari per a dubtes."}
+ ]
+}

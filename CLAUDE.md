@@ -5,6 +5,8 @@ El pla urbanístic (POUP) i el cadastre de les parròquies d'Andorra, en llengua
 - **La norma** (articles, claus, fitxes de totes les parròquies i normes generals) és a `norma/`. Per
   carregar una norma nova, aplicar una modificació o corregir-la, segueix **`norma/INSTRUCCIONS.md`**
   pas a pas.
+- **Encamp:** la normativa i els textos de la web són JSON a `norma/encamp/taules/` i `norma/encamp/web/` (abans eren al full
+  de càlcul de Google, que ja no es fa servir). `scripts/encamp/norma.py` en genera les vistes comunes.
 - **La web** es construeix amb `npm run build:cf` (genera `dist/`) i la publica Cloudflare Workers Builds
   quan es fa merge a `main`. El worker és a `src/worker.mjs` i la configuració a `wrangler.jsonc`.
 - **La documentació tècnica** és al `README.md` de l'arrel: Encamp (full de càlcul), Canillo, Ordino,
