@@ -1,0 +1,9 @@
+{
+ "columnes": ["id_pp","id_ua","ua","ambit","classificacio","tipus","estat","decret","bopa_num","bopa_data","url","nota"],
+ "files": [
+  {"id_pp":"PP-F8.4","ua":"SUNC F8.4","ambit":"Carretera de la Vall d’Incles","tipus":"aprovació","estat":"aprovat","decret":"30-4-2026","bopa_num":"45","bopa_data":"6 de maig del 2026","url":"https://drive.google.com/file/d/1D_jKlBQddDcEko9mue1Nq3xLs-OpmgbL/view","nota":"Informació pública acordada el 11-3-2026; sense al·legacions.","id_ua":"SUNC_F8_4","classificacio":"SUNC"},
+  {"id_pp":"PP-39.5","ua":"SUBLE 39.5","ambit":"Carretera del Forn, al Forn","tipus":"aprovació","estat":"aprovat","decret":"16-9-2026","bopa_num":"107","bopa_data":"23 de setembre del 2026","url":"https://drive.google.com/file/d/1CBzgklUW3XRCfgFO1D9IqsheeEULDOK5/view","nota":"Informació pública: edicte del 9-7-2026 (BOPA núm. 78); sense al·legacions. Propietari únic: no cal associació de promoció urbanística.","id_ua":"SUBLE_39_5","classificacio":"SUBLE"},
+  {"id_pp":"PP-49.2","ua":"SUBLE 49.2","ambit":"Prat de Furest, a Canillo","tipus":"informació pública","estat":"en tràmit","decret":"6-11-2026","bopa_num":"128","bopa_data":"11 de novembre del 2026","url":"https://drive.google.com/file/d/1ZZlURW5cUwy-QD0dp2-p_GJOWAKsQGlm/view","nota":"Edicte de sotmetiment a informació pública durant 20 dies hàbils; encara no és aprovat.","id_ua":"SUBLE_49_2","classificacio":"SUBLE"},
+  {"id_pp":"PP-136","ua":"SUBLE 136","ambit":"Incles","tipus":"informació pública","estat":"en tràmit","decret":"11-11-2026","bopa_num":"130","bopa_data":"12 de novembre del 2026","url":"https://drive.google.com/file/d/1f_UrEgrmcxPnjccKJgd97ScOehR3_ihj/view","nota":"Edicte de sotmetiment a informació pública durant 20 dies hàbils; encara no és aprovat.","id_ua":"SUBLE_136","classificacio":"SUBLE"}
+ ]
+}

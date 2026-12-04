@@ -2,6 +2,20 @@
 
 Una entrada per modificació, de la més nova a la més antiga. Vegeu `../INSTRUCCIONS.md` (procediment B).
 
+## 2026-12-04 · Ordinació de la clau 7 i gestió
+- **Ordinació del 26-3-2026** de les construccions provisionals en sòl urbanitzable amb clau 7 (BOPA núm. 33 de
+  l'1-4-2026), que substitueix la del 14-10-2024 (BOPA núm. 112) i la seva modificació del 17-4-2025:
+  `ordinacio-clau-7/` (articles 1-6, quatre disposicions i els 11 croquis), de `scripts/canillo/ordinacio-clau-7.py`.
+  - A la web: resum a les unitats SUBLE amb clau 7 i els articles com a font citada.
+- **Taules de gestió** (`taules/`, de `scripts/canillo/gestio.py`), amb el format de les d'Encamp i sense noms:
+  - `plans_parcials.json`: SUNC F8.4 (aprovat, BOPA núm. 45/2026), SUBLE 39.5 (aprovat, BOPA núm. 107/2026),
+    SUBLE 49.2 i SUBLE 136 (en informació pública, BOPA núm. 128 i 130/2026);
+  - `gestio.json`: reparcel·lació econòmica de PA-F2.1 i PA-F2.2 (BOPA núm. 86/2026) i conveni de cessió anticipada
+    per a vialitat de la parcel·la 1P00041 (BOPA núm. 56/2026; no s'ha pogut lligar a cap unitat);
+  - `equivalents.json`: equivalent econòmic de la cessió per m² de sostre (decret del 8-2-2024, BOPA núm. 19), 113
+    valors. Les claus són les de la revisió del 2023. PA-F1, PA-F3 i SUC F9 ja no tenen fitxa a la M05.
+  - A la web: apartats «Pla parcial», «Reparcel·lació econòmica» i «Equivalent econòmic de la cessió» de cada unitat.
+
 ## 2026-12-04 · Modificació 6 en tràmit i correccions
 - Font: M06, aprovació provisional (decret del 8-10-2026, BOPA núm. 116 del 14-10-2026). No és definitiva: el text vigent
   continua sent el de la M05.

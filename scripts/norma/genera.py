@@ -190,7 +190,8 @@ def normes(pq, doc, articles, figs):
             if a.get('subseccio') and a['subseccio'] != sub:
                 sub = a['subseccio']
                 cos.append(f'**{sub}**\n')
-            cos.append(f'<a id="{ancora(a["n"])}"></a>\n#### Article {a["n"]}. {a["titol"]}\n')
+            cap_art = a['titol'] if re.match(r'Disposició ', a['titol']) else f'Article {a["n"]}. {a["titol"]}'
+            cos.append(f'<a id="{ancora(a["n"])}"></a>\n#### {cap_art}\n')
             if a.get('nota'):
                 cos.append(f'> Nota: {a["nota"]}\n')
             if a.get('derogat'):

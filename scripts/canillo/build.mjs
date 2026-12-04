@@ -58,6 +58,14 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   // modificacions en tràmit (norma/canillo/document.json, estat_tramit): avís a les fitxes i claus afectades
   const DOCJ = JSON.parse(await readFile(join(ARREL, 'norma', 'canillo', 'document.json'), 'utf8'));
   const TRAMIT = DOCJ.estat_tramit || [];
+  // plans parcials, reparcel·lacions, convenis i equivalents de la cessió (norma/canillo/taules/, scripts/canillo/gestio.py)
+  const taula = async n => { const f = join(ARREL, 'norma', 'canillo', 'taules', n + '.json'); return existsSync(f) ? JSON.parse(await readFile(f, 'utf8')).files : []; };
+  const perUA = rows => rows.reduce((m, r) => { if (r.id_ua) (m[r.id_ua] ||= []).push(r); return m; }, {});
+  const PPS = perUA(await taula('plans_parcials')), GEST = perUA(await taula('gestio')), EQUIV = perUA(await taula('equivalents'));
+  // l'ordinació de la clau 7 (construccions provisionals en sòl urbanitzable), norma/canillo/ordinacio-clau-7/
+  const D7 = join(ARREL, 'norma', 'canillo', 'ordinacio-clau-7');
+  const ORD7 = existsSync(join(D7, 'articles.json')) ? JSON.parse(await readFile(join(D7, 'articles.json'), 'utf8')) : [];
+  const ORD7_DOC = ORD7.length ? JSON.parse(await readFile(join(D7, 'document.json'), 'utf8')) : null;
   const refTramit = t => { const f = DOCJ.fonts.find(x => x.id === t.per) || {}; const b = f.bopa || {};
     return `La modificació ${t.per.replace(/^M0?/, '')} del POUPC, en tràmit (BOPA núm. ${b.num} del ${b.data ? b.data.split('-').reverse().map(Number).join('-') : ''})`; };
   const recintes = existsSync(D_('recintes.geojson')) ? await llegeix('recintes.geojson') : { features: [] };
@@ -88,6 +96,9 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   // ---------------------------------------------------------------- normes
   const arts = {};
   for (const a of articles) arts['Article ' + a.n] = { t: a.titol, d: DOC, b: BOPA, u: '', p: String(a.pagina - 5), x: a.apartats };
+  const artOrd7 = n => typeof n === 'number' ? `Ordinació clau 7, art. ${n}` : `Ordinació clau 7, ${n}`;
+  for (const a of ORD7) arts[artOrd7(a.n)] = { t: a.titol, d: "Ordinació de les construccions provisionals en clau 7 (26-3-2026)",
+    b: "BOPA núm. 33, 1 d'abril del 2026", u: ORD7_DOC.fonts[0].url, p: String(a.pagina), x: a.apartats };
   const claus = {}, valors = {};
   for (const [c, k] of Object.entries(CLAUS)) {
     const coef = (k.valors.find(v => v.p === "Coeficient màxim d'edificabilitat" && /0,80/.test(v.pl)) ? '0,80' : '');
@@ -127,8 +138,29 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
     if (cls === 'SUNC') av.push({ to: 'atencio', x: "Sòl urbà no consolidat: abans d'edificar cal completar la urbanització i les cessions de la unitat (normalment, amb un pla parcial)." });
     if (f.cls === 'PA') av.push({ to: 'info', x: "Polígon d'actuació: les parcel·les ja són sòl urbà, però cal completar la urbanització i fer les cessions que diu la fitxa." });
     if (/gran moviment del Forn/i.test(JSON.stringify(f.apartats || {}))) av.push({ to: 'atencio', x: "Dins de l'àmbit de l'estudi del gran moviment del Forn: cal tenir-ne en compte les restriccions per edificar." });
-    if (f.pla_parcial) av.push({ to: 'info', x: 'La unitat ja té un pla parcial aprovat: valen les condicions més restrictives entre el pla parcial i la clau.' });
+    if (f.pla_parcial && !(PPS[f.id] || []).some(p => p.estat === 'aprovat')) av.push({ to: 'info', x: 'La unitat ja té un pla parcial aprovat: valen les condicions més restrictives entre el pla parcial i la clau.' });
     if (f.superficie_nota) av.push({ to: 'info', x: f.superficie_nota });
+    // gestió: plans parcials, reparcel·lacions i convenis publicats al BOPA
+    for (const p of PPS[f.id] || []) {
+      const aprovat = p.estat === 'aprovat';
+      pr.push({ b: 'B7', o: 9, et: 'Pla parcial', aj: '', nk: null, c: '', niv: 'fitxa',
+        pl: `${aprovat ? `Pla parcial aprovat pel decret del ${p.decret}` : `Pla parcial en informació pública (edicte del ${p.decret})`} (BOPA núm. ${p.bopa_num}, ${p.bopa_data}), ${p.ambit}. ${p.nota || ''}`.trim() });
+      av.push(aprovat ? { to: 'info', x: `Aquesta unitat ja té el pla parcial aprovat (BOPA núm. ${p.bopa_num}, ${p.bopa_data}). Abans d'edificar cal la reparcel·lació i la urbanització que preveu el pla.` }
+                      : { to: 'atencio', x: `El pla parcial d'aquesta unitat és en informació pública (BOPA núm. ${p.bopa_num}, ${p.bopa_data}): encara no és aprovat.` });
+    }
+    for (const g of GEST[f.id] || [])
+      pr.push({ b: 'B7', o: 10, et: g.tipus[0].toUpperCase() + g.tipus.slice(1), aj: '', nk: null, c: '', niv: 'fitxa',
+        pl: `${g.que} ${/conveni/.test(g.tipus) ? `Edicte d'informació pública del ${g.decret}` : `Aprovada pel decret del ${g.decret}`} (BOPA núm. ${g.bopa_num}, ${g.bopa_data}). ${g.obligacions || ''}`.trim() });
+    const eq = EQUIV[f.id] || [];
+    if (eq.length) pr.push({ b: 'B7', o: 11, et: 'Equivalent econòmic de la cessió', aj: "Quan el Comú accepta que la cessió es pagui en diners en lloc de terreny, aquest és el preu per m² de sostre.", nk: null, c: '', niv: 'fitxa', art: 'Article 124',
+      pl: (eq.some(e => e.nom_2024 !== f.nom) ? `Al decret hi surt com a «${[...new Set(eq.map(e => e.nom_2024))].join('», «')}». ` : '')
+        + eq.map(e => `${eq.length > 1 ? `clau ${e.clau_2024}: ` : ''}${e.eur_m2_sostre} €/m² de sostre`).join('; ')
+        + `. Decret del ${eq[0].decret} (BOPA núm. ${eq[0].bopa_num}, ${eq[0].bopa_data})${eq.length > 1 ? '; les claus són les de la revisió del 2023' : ''}.` });
+    // construccions provisionals en sòl urbanitzable amb clau 7: l'ordinació del 2026
+    if (ORD7.length && /^SUBLE/.test(cls) && (f.claus || []).some(c => /^7/.test(c))) {
+      pr.push({ b: 'B4', o: 9, et: 'Construccions provisionals (clau 7)', aj: "Regles de l'ordinació del 26-3-2026 per a les bordes i construccions provisionals en zona de protecció.", nk: null, c: '', niv: 'fitxa', art: artOrd7(5),
+        pl: "Parcel·la de 6.000 a 12.000 m²: fins a 100 m² d'ocupació (un volum, o principal i annex); de més de 12.000 m²: fins a 150 m². Alçada màxima de 7 m fins al carener, planta baixa i sota coberta (i un soterrani del tot enterrat). A 4 m de tots els límits de la parcel·la. Coberta de pissarra a dues aigües (40-45 %), façanes de pedra, fusteries de fusta. No es poden obrir accessos nous ni fer murs de tanca nous; el prat s'ha de mantenir. Les construccions anteriors al 1980 no es poden ampliar ni enderrocar." });
+    }
     for (const t of TRAMIT) {
       const kc = (f.claus || []).filter(c => (t.claus || []).includes(c));
       if ((t.fitxes || []).includes(f.nom)) av.push({ to: 'atencio', x: `${refTramit(t)}, canvia aquesta fitxa. Encara no és definitiva: fins aleshores val la fitxa vigent. ${t.suspensio || ''}`.trim() });
