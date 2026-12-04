@@ -5,7 +5,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Claus de zona · Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC)
 
-*Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026*
+*Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026)*
 
 <a id="clau-1"></a>
 ## Clau 1. Casc antic

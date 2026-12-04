@@ -1,7 +1,7 @@
 ---
 parroquia: canillo
 pla: POUPC
-versio: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026
+versio: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026)
 titol: "Títol II. Règim urbanístic"
 articles: 40-171
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol II. Règim urbanístic
 
-*Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC) · Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026*
+*Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC) · Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026)*
 
 ## Capítol I. Generalitats
 
@@ -18,7 +18,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 D'acord amb allò previst a l’[article 24 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-24) i a l’[article 6 del RU](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-6), es classifica el sòl del terme parroquial de Canillo en sòl urbà, sòl urbanitzable o sòl no urbanitzable. La delimitació de les tres classes de sòl s'especifica en la documentació gràfica del POUP.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 30*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 30*
 
 <a id="art-41"></a>
 #### Article 41. Destí del sòl en l'ordenació
@@ -39,7 +39,7 @@ Els destins que el POUP adjudica als diferents sòls del seu àmbit, en funció 
 
 **g)** Àrees edificables per aprofitaments privats, públics o col·lectius.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 30*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 30*
 
 <a id="art-42"></a>
 #### Article 42. Zonificació
@@ -50,7 +50,7 @@ Els destins que el POUP adjudica als diferents sòls del seu àmbit, en funció 
 
 **3.** Així mateix, els plans parcials o especials que s’han de desenvolupar en les unitats d’actuació previstes en el POUP també hauran d’ordenar el seu territori mitjançant la seva pròpia zonificació.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 30*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 30*
 
 <a id="art-43"></a>
 #### Article 43. Sistemes urbanístics
@@ -79,14 +79,14 @@ Els destins que el POUP adjudica als diferents sòls del seu àmbit, en funció 
 
 **d)** Aparcaments.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 30*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 30*
 
 <a id="art-44"></a>
 #### Article 44. Les zones
 
 Les zones estan integrades pels terrenys que el POUP i els plans parcials o especials destinen a la implantació dels usos i aprofitaments privats, de conformitat a les disposicions de l’[article 32 del RU](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-32).
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 31*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 31*
 
 <a id="art-45"></a>
 #### Article 45. Estructura general i orgànica del territori
@@ -101,7 +101,7 @@ D’acord amb l’article 40.e del RU, l'estructura general i orgànica del terr
 
 **d)** Sistema de serveis tècnics (S)
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 31*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 31*
 
 <a id="art-46"></a>
 #### Article 46. Determinació dels sistemes generals
@@ -110,7 +110,7 @@ D’acord amb l’article 40.e del RU, l'estructura general i orgànica del terr
 
 **2.** L'alteració de la seva situació, dimensions, característiques o de qualsevol altra de les previsions que determinen les presents normes només podrà efectuar-se a través de la modificació del POUP.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 32*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 32*
 
 <a id="art-47"></a>
 #### Article 47. Determinació dels sistemes locals
@@ -119,7 +119,7 @@ D’acord amb l’article 40.e del RU, l'estructura general i orgànica del terr
 
 **2.** El POUP conté les directrius bàsiques per a la configuració dels sistemes locals en sòl urbà no consolidat i sòl urbanitzable. En aquests tipus de sòl seran els plans parcials o els plans especials els que hauran de formalitzar els sistemes locals, d'acord amb allò disposat en la LGOTU, en el present Pla i en la seva documentació gràfica.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 32*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 32*
 
 <a id="art-48"></a>
 #### Article 48. Titularitat i afectació de sòl per sistemes
@@ -136,14 +136,14 @@ D’acord amb l’article 40.e del RU, l'estructura general i orgànica del terr
 
 **c)** Que es justifiqui la necessitat col·lectiva de l'equipament en l'àmbit territorial en el que s'inscriu i que es respecti, en el conjunt de les finalitats específiques per equipaments, la igualtat dels ciutadans quant al seu accés.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 32*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 32*
 
 <a id="art-49"></a>
 #### Article 49. Precisió dels límits de les zones
 
 Les zones queden determinades en els plànols d'ordenació, sens perjudici del sòl que, ubicat en l'interior físic d'una zona, estigui destinat a algun sistema urbanístic. Cada una de les zones ocupa una extensió de sòl, contínua o discontínua, sotmesa a un règim d’usos, intensitats i paràmetres edificatoris uniforme.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 32*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 32*
 
 <a id="art-50"></a>
 #### Article 50. Nomenclatura i codi d'identificació zonal
@@ -164,7 +164,7 @@ Les zones queden determinades en els plànols d'ordenació, sens perjudici del s
 
 **g)** Zona de protecció 7
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 33*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 33*
 
 <a id="art-51"></a>
 #### Article 51. Nomenclatura i codi de les qualificacions en sòl no urbanitzable
@@ -179,7 +179,7 @@ Les zones queden determinades en els plànols d'ordenació, sens perjudici del s
 
 **d)** Zona d’activitats esportives i recreatives 11
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 33*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 33*
 
 ## Capítol II. Sistemes urbanístics
 
@@ -192,7 +192,7 @@ Les zones queden determinades en els plànols d'ordenació, sens perjudici del s
 
 **2.** El règim establert serà també aplicable als corresponents sistemes locals, pels que els plans parcials o especials respectius podran completar i especificar la seva regulació, respectant les regles establertes en les presents normes.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 34*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 34*
 
 <a id="art-53"></a>
 #### Article 53. Obtenció de sòls qualificats com a sistemes urbanístics
@@ -201,7 +201,7 @@ Les zones queden determinades en els plànols d'ordenació, sens perjudici del s
 
 **2.** Els sòls destinats a sistemes generals que estiguin en unitats d’actuació de sòl urbà no consolidat i de sòl urbanitzable, se cediran gratuïtament a l'administració, sense perjudici de l'equitativa distribució de beneficis i càrregues entre tots els propietaris compresos en el sector.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 34*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 34*
 
 ### Secció 2. Sistema de comunicació i aparcaments (c)
 
@@ -214,7 +214,7 @@ Les zones queden determinades en els plànols d'ordenació, sens perjudici del s
 
 **3.** El sistema de comunicació i aparcaments també està format pels espais i per les instal·lacions destinades a medis de transport col·lectius i públics, que inclouen bàsicament les línies de telecadires i telecabines, amb les seves estacions terminals i les seves instal·lacions complementàries.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 34*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 34*
 
 <a id="art-55"></a>
 #### Article 55. Tipus de vies
@@ -237,7 +237,7 @@ Les zones queden determinades en els plànols d'ordenació, sens perjudici del s
 
 **3.** En els plans d’execució, s'ordenaran els espais per l'estacionament i aparcaments tenint en compte les necessitats del sector i d'acord amb les previsions de l’article 33.c del RU.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 34*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 34*
 
 <a id="art-56"></a>
 #### Article 56. Règim de les vies públiques i el seu entorn
@@ -268,14 +268,14 @@ Les zones queden determinades en els plànols d'ordenació, sens perjudici del s
 
 **10.** El POUP recull com a vies col·lectores (Art. 6.5.b RDU) les carreteres comunals següents: • CS N-230 CG-2 Meritxell • CS N-250 CG-2 Canillo-Prats • CS N-251 El Forn • CS N-155 CG-2 L’Aldosa • CS N-260 Ransol- La Coma de Ransol • CS N-261 Ransol-Els Plans de Ransol • CS N-265 CG-2 El Tarter • CS N-266 CG-2 Sant Pere del Tarter • CS N-270 CG-2 Vall d’Incles • CS N-240 Canillo- Coll d’Ordino • CS N-260 Entor
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 35*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 35*
 
 <a id="art-57"></a>
 #### Article 57. Disposicions sobre rotondes, cruïlles i baixadors.
 
 En els encreuaments entre vies de la xarxa viària bàsica, i sempre que no siguin de caràcter estatal, seran d’aplicació les disposicions dels articles 26, 34 i 35 del RDU.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 37*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 37*
 
 ### Secció 3. Sistema d'espais lliures (p)
 
@@ -284,7 +284,7 @@ En els encreuaments entre vies de la xarxa viària bàsica, i sempre que no sigu
 
 Constitueixen el sistema d'espais lliures els terrenys destinats pel POUP a parcs urbans i forestals, a jardins i zones verdes, a terrenys d’oci i d’esbarjo a l’aire lliure, a recorreguts de passeig urbà, a espais de relació ciutadana o a senders i vores de rius, tots ells de caràcter públic.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 37*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 37*
 
 <a id="art-59"></a>
 #### Article 59. Titularitat i usos
@@ -299,7 +299,7 @@ Constitueixen el sistema d'espais lliures els terrenys destinats pel POUP a parc
 
 **5.** S’admetran usos del subsòl per aparcaments o altres usos d’interès públic, que podran explotar-se per entitats privades, mitjançant concessió legalment constituïda.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 37*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 37*
 
 <a id="art-60"></a>
 #### Article 60. Condicions dels espais lliures públics
@@ -310,7 +310,7 @@ Constitueixen el sistema d'espais lliures els terrenys destinats pel POUP a parc
 
 **3.** L’edificació dels solars que limiten amb passeigs i espais cívics podrà tenir façana amb obertures directes sobre l’espai lliure públic. No obstant, els accessos rodats a l’edificació sobre aquestes façanes s’hauran de limitar, tant com sigui possible, per assegurar la màxima disponibilitat de l’espai lliure per als usos que li són propis.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 37*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 37*
 
 ### Secció 4. Sistema d'equipaments comunitaris (e)
 
@@ -319,7 +319,7 @@ Constitueixen el sistema d'espais lliures els terrenys destinats pel POUP a parc
 
 El sistema d’equipaments comunitaris comprèn les edificacions, instal·lacions i altres accessoris o serveis ⎯existents actualment o previstos⎯ destinats al servei de la comunitat per la naturalesa del servei que presten.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 38*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 38*
 
 <a id="art-62"></a>
 #### Article 62. Tipus d'equipaments comunitaris
@@ -340,7 +340,7 @@ El sistema d’equipaments comunitaris comprèn les edificacions, instal·lacion
 
 **2.** Els equipaments i dotacions qualificats com a tals i ja existents o que estiguin en execució quedaran afectats al mateix tipus d'equipament, existent o previst.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 38*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 38*
 
 <a id="art-63"></a>
 #### Article 63. Titularitat i règim urbanístic
@@ -353,7 +353,7 @@ El sistema d’equipaments comunitaris comprèn les edificacions, instal·lacion
 
 **4.** La titularitat pública dels equipaments no exclou la possibilitat de la concessió del domini públic quan aquesta forma de gestió sigui compatible amb la naturalesa de I'equipament, i dels objectius d'aquest Pla.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 38*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 38*
 
 <a id="art-64"></a>
 #### Article 64. Condicions d'edificació
@@ -368,7 +368,7 @@ El sistema d’equipaments comunitaris comprèn les edificacions, instal·lacion
 
 **c)** Donada la possible condició d’edificació singular dels equipaments comunitaris o edificació de titularitat pública, aquests podran ordenar-se amb increments d’edificabilitat amb acabats, volumetria i alçada o altres paràmetres diferents respecte a la Normativa, a través de l’aprovació d’un projecte, el qual deurà ser prèviament exposat al públic durant 13 dies hàbils per recollir les possibles al·legacions al mateix. Per tenir la consideració d’edifici singular la destinació d’aquest ha de ser per a usos d’infrastructures viàries i de comunicació, de política hidràulica, de sanejament i energètica, de lluita contra la contaminació, de protecció de la natura, i també a la dotació de serveis de caràcter sanitari, assistencial, educatiu, cultural, administratiu, de seguretat i protecció civil, social, esportiu, turístic o d’altres d’interès general, i haurà d’ésser aprovat prèviament pel Govern”.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 39*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 39*
 
 ### Secció 5. Sistema de serveis tècnics (s)
 
@@ -377,14 +377,14 @@ El sistema d’equipaments comunitaris comprèn les edificacions, instal·lacion
 
 **1.** El sistema de serveis tècnics està format pel conjunt infraestructures dels serveis tècnics, les reserves de sòl necessàries i la seva protecció. Pertanyen a aquest sistema les depuradores i centres de tractament de residus, les centrals elèctriques, els centres de producció i transformació d'energia, dipòsits, antenes de radiocomunicació i anàlegs.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 39*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 39*
 
 <a id="art-66"></a>
 #### Article 66. Reserves de sòl
 
 Queden incorporats al POUP els espais reservats per les infraestructures dels serveis d'electricitat, radiocomunicació, enllumenat, xarxa de clavegueres i aigua potable, amb tots els seus elements, així com els esquemes bàsics de traçat i distribució de xarxes, emanats de les legislacions sectorials que són d'aplicació.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 39*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 39*
 
 ### Secció 6. Sistema hidrològic
 
@@ -403,7 +403,7 @@ Queden incorporats al POUP els espais reservats per les infraestructures dels se
 
 **6.** La delimitació definitiva de les molleres s’efectuarà en detall en el tràmit d’avaluació d’impacte ambiental dels corresponents projectes d’edificació o planejament derivat.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 40*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 40*
 
 <a id="art-68"></a>
 #### Article 68. Regulació general
@@ -422,7 +422,7 @@ Queden incorporats al POUP els espais reservats per les infraestructures dels se
 
 **7.** De conformitat amb el que estableix la Llei 26/2021, del 25 d’octubre, de text consolidat de pesca i gestió del medi aquàtic i en compliment de les prescripcions del Reglament de protecció dels hàbitats aquàtics, del 2 de març del 2005, les captacions s'han d'equipar amb dispositius per garantir el cabal ecològic.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 40*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 40*
 
 <a id="art-69"></a>
 #### Article 69. Proteccions
@@ -441,7 +441,7 @@ Queden incorporats al POUP els espais reservats per les infraestructures dels se
 
 **5.** En els indrets i espais ocupats per brolladors o captacions d’aigües superficials o subterrànies, marges i riberes de rius, torrents o corrents d’aigua continus o discontinus, llits i fons de llacs, estanys, embassaments i aiguamolls, s’estableix un perímetre de protecció obligatòria. Els perímetres de protecció venen regulats per l’[article 45 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-45), i hi són aplicables les disposicions específiques contingudes a la Llei de policia i protecció de les aigües. S’incorporen en els plànols d’ordenació i en les fitxes urbanístiques de les unitats d’actuació els perímetres de protecció de les captacions d’aigua potable de la xarxa comunal de la parròquia de Canillo. Els nous perímetres de protecció es delimitaran, junt amb la identificació de les principals zones amb potencial de captació d'aigua, en l’Estudi hídric de la parròquia, i en els futurs estudis específics.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 41*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 41*
 
 ## Capítol III. Règim dels usos i de les activitats
 
@@ -452,7 +452,7 @@ Queden incorporats al POUP els espais reservats per les infraestructures dels se
 
 A efectes d’aquestes normes i en caràcter general, els usos es classificaran segons les determinacions dels articles 22, 23, 24 i 25 del RC, sense perjudici de les condicions restrcitives regulades en aquest POUP.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 43*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 43*
 
 <a id="art-71"></a>
 #### Article 71. Usos admesos i  Usos prohibits
@@ -463,14 +463,14 @@ El POUP estableix, per cada zona en què per raons d’ordenació divideix l’e
 
 **b)** Les activitats extractives privades de tot tipus, en qualsevol tipus de sòl; salvades aquelles que es justifiquin d’acord amb un interés públic a criteri del Comú.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 43*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 43*
 
 <a id="art-72"></a>
 #### Article 72. Usos provisionals
 
 Venen regulats per l’article 24 RC i per les disposicions establertes en el Capitol V de les presents normes.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 43*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 43*
 
 <a id="art-73"></a>
 #### Article 73. Usos temporals
@@ -493,7 +493,7 @@ Venen regulats per l’article 24 i 35 RC pel que es refereix als dipòsits temp
 
 **8.** Cas d’incompliment del termini de restitució del terreny a l’estat anterior, en qualsevol dels supòsits anteriors, es considerarà infracció urbanística greu d’acord amb l’article 155.3 de la LGOTU, podent-se establir addicionalment sancions coercitives cas d’incompliment del termini que s’assenyali per la restitució de la legalitat urbanística.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 43*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 43*
 
 <a id="art-74"></a>
 #### Article 74. Regulació de l’ús hoteler i de càmping
@@ -524,7 +524,7 @@ Venen regulats per l’article 24 i 35 RC pel que es refereix als dipòsits temp
 
 **d)** Així mateix en aquest cas s’admetrà, amb carácter d’instal·lació temporal a precari, la construcció de bungalous sota els següents condicionaments: − Podran ocupar un màxim del 30% del terreny ocupat per l’ús. − Tindran una superfície màxima de 50 m2, per unitat, en una única planta. − Hauran de separar-se uns dels altres un mínim de 3 metres.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 44*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 44*
 
 <a id="art-75"></a>
 #### Article 75. Regulació de l’ús d’habitatge
@@ -537,7 +537,7 @@ Venen regulats per l’article 24 i 35 RC pel que es refereix als dipòsits temp
 
 **2.** Resten exempts d’aquests mínims, els edificis situats en zona de Casc Antic en Sol Urbà Consolidat, sempre que justifiquin de forma fefaent i objectiva, una impossibilitat material de compliment dels anteriors paràmetres. En aquest cas, hauran de aproximar-se a dits paràmetres en la mesura del possible.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 45*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 45*
 
 <a id="art-76"></a>
 #### Article 76. Regulació de l’ús de producció energètica solar
@@ -550,7 +550,7 @@ Venen regulats per l’article 24 i 35 RC pel que es refereix als dipòsits temp
 
 **4.** Els panells solars seran de color negre en la totalitat de la seva superfície, en aquest sentit, els marcs dels panells seran també de color negre.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 46*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 46*
 
 <a id="art-77"></a>
 #### Article 77. Usos en soterrani
@@ -567,7 +567,7 @@ Venen regulats per l’article 24 i 35 RC pel que es refereix als dipòsits temp
 
 **6.** En caràcter general, en les plantes soterranis s’admetran els usos esportius com les piscines, el gimnàs o anàlegs complementaris als usos residencials i hotelers.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 46*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 46*
 
 <a id="art-78"></a>
 #### Article 78. Simultaneïtat d’usos
@@ -576,7 +576,7 @@ Venen regulats per l’article 24 i 35 RC pel que es refereix als dipòsits temp
 
 **2.** Allò disposat en el paràgraf anterior s’aplicarà també als usos que, per la seva mateixa naturalesa, no tan sols siguin compatibles sinó que a més complementin l’activitat considerada.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 46*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 46*
 
 ### Secció 2. Regulació de les activitats i de les instal·lacions
 
@@ -587,7 +587,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **a)** Amb caràcter general en tota la Parròquia • Contaminació atmosfèrica • Aigües residuals b) En funció de la localització • Emanacions, olors, fums • Soroll • Vibracions • Risc d’incendi • Risc d’explosió • Producció de residus • Càrrega i descàrrega
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 47*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 47*
 
 <a id="art-80"></a>
 #### Article 80. Classificació de les activitats
@@ -600,7 +600,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **b)** 2ª Categoria: Comprèn aquelles activitats que no produeixen efectes molestos greus sobre l’entorn, però que no s’admeten en promiscuïtat amb l’habitatge. En aquesta categoria s’inclouen els usos industrials urbans, els recreatius, els moviments de terres amb finalitats determinades en l’article 96 del RC i les estacions de servei. S’inclourien també tots aquells usos que, per la seva envergadura o per les molèsties o perillositat que puguin produir, no es puguin classificar de 1ª Categoria. Tot sense perjudici de les disposicions de l’Ordinació del 15-6-2007 de control ambiental de les activitats
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 47*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 47*
 
 <a id="art-81"></a>
 #### Article 81. Activitats de serveis i instal·lacions auxiliars
@@ -619,7 +619,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **7.** Les estacions de servei en local exclusiu per aquesta activitat o conjuntament amb garatge o aparcament públic es consideraran de segona categoria.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 48*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 48*
 
 <a id="art-82"></a>
 #### Article 82. Situació de les activitats segons la seva ubicació
@@ -636,7 +636,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **d)** Hauran d’ubicar-se en carrer d’amplada no inferior a deu metres (10 m).
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 48*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 48*
 
 <a id="art-83"></a>
 #### Article 83. Límits màxims en cada categoria
@@ -673,7 +673,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 ![Figura de la pàgina 50](../figures/p050-1.webp)
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 49*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 49*
 
 <a id="art-84"></a>
 #### Article 84. Consideració de la categoria quan s’apliquen mesures correctores
@@ -682,7 +682,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **2.** Si les categories tècniques correctores no aconseguissin l’efecte justificatiu de la inclusió en la categoria inferior i en el termini que s’atorgui a l’industrial per la correcció de deficiències o l'adopció d’altres mesures (que no podrà ser superior, en cap cas, a dos mesos) no garantís el seu eficaç funcionament, l’administració acordarà el tancament o clausura de l’activitat no permesa, segons les normes generals.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 51*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 51*
 
 <a id="art-85"></a>
 #### Article 85. Regulació de les activitats industrials
@@ -699,7 +699,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **4.** El Comú, dintre de les seves competències, podrà desenvolupar altres ordinacions reguladores dels usos industrials que aprofundeixin en les limitacions de les molèsties de les activitats.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 51*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 51*
 
 <a id="art-86"></a>
 #### Article 86. Regulació del moviment de terres
@@ -726,7 +726,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **7.** Per modificar l’estat actual del terreny es compliran els preceptes de la legislació sectorial aplicable sobre la realització de treballs o activitats que modifiquin l’estat del terreny, la resta de normativa sectorial sobre barrinades, mesures de precaució i condicions de seguretat, que siguin d’aplicació.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 52*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 52*
 
 ### Secció 3. Regulació de l'ús d' aparcament i estacions de servei.
 
@@ -737,7 +737,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **2.** Els espais d’aparcament s’ajustaran a les definicions determinades en l’article 26 RC.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 53*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 53*
 
 <a id="art-88"></a>
 #### Article 88. Previsió d’aparcaments a l’ordenació urbanística
@@ -748,7 +748,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **3.** Cada plaça d’aparcament exterior comprendrà com a mínim una superfície rectangular de 2,50 metres per 5 metres si es disposen en bateria o semibateria i de 2,00 metres per 5,00 metres si es disposen en cordó.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 53*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 53*
 
 <a id="art-89"></a>
 #### Article 89. Previsió d’aparcaments en els edificis
@@ -763,7 +763,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **5.** En la zona de casc antic i en els casos que no sigui possible complir amb la previsió d’aparcaments establerts en la present normativa, de manera justificada, podran substituir-se per d’altres situats dins d’un radi de 300 metres a l’entorn de l’edificació.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 53*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 53*
 
 <a id="art-90"></a>
 #### Article 90. Nombre mínim de places d’aparcament en els edificis
@@ -786,7 +786,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **h)** Usos culturals i recreatius –no d'espectacles–, sanitaris-assistencials, i esportius en locals tancats. • Una plaça cada 200 m² construïts.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 54*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 54*
 
 <a id="art-91"></a>
 #### Article 91. Exigència d’aparcament per ampliacions i canvi d’ús.
@@ -795,7 +795,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **2.** L’exigència d’aparcament per ampliacions i canvi d’ús es regularà segons les disposicions de l’article 30 RC, excepte allò disposat en aquestes normes.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 55*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 55*
 
 <a id="art-92"></a>
 #### Article 92. Condicions dels aparcaments
@@ -804,7 +804,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **2.** La resta de condicions dels aparcaments en relació a l’amplada dels accessos, carrils, rampes, accessos de vianants i totes aquelles característiques tècniques relatives a la seva funcionalitat hauran de complir amb les determinacions de l’article 31 RC.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 55*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 55*
 
 <a id="art-93"></a>
 #### Article 93. Aparcaments soterranis mancomunats
@@ -813,7 +813,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **2.** En tot cas, els aparcaments respectaran les mesures d’evacuació —nombre i distàncies de sortides i compartimentació d’aquests— contingudes en el reglament de protecció i seguretat contra incendis, així com qualsevol altre normativa que els pugui afectar.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 55*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 55*
 
 <a id="art-94"></a>
 #### Article 94. Edificis d’aparcament
@@ -822,7 +822,7 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **2.** El POUP admet que edificis que formin part de zones on s’admeten altres usos es destinin íntegrament a l’ús d’aparcament, respectant les condicions d’ordenació de l’edificació pròpies de la zona. En aquests casos caldrà que el projecte dels edificis tingui cura de la seva integració a la imatge urbana del lloc on s’ubiquin.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 55*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 55*
 
 <a id="art-95"></a>
 #### Article 95. Concentració d’aparcament
@@ -833,14 +833,14 @@ Les normes per al control ambiental de les activitats estableixen limitacions re
 
 **3.** En aparcaments de més de 40 places d’aparcament, en què l’entrada i la sortida de vehicles s’efectuï mitjançant aparell elevador, s’ha de dotar a l’edificació, com a mínim, amb dos aparells elevadors.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 56*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 56*
 
 <a id="art-96"></a>
 #### Article 96. Condicions per les estacions de servei
 
 Les estacions de servei podran ubicar-se d’acord amb la normativa específica a les zones o sistemes de sòl urbà o urbanitzable amb pla parcial aprovat on el POUP no ho prohibeixi, amb les condicions establertes per l’ús d’estacions de servei regulades a l’article 36 RC.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 56*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 56*
 
 ### Secció 4. Regulació de l’ús de restauració
 
@@ -867,7 +867,7 @@ Les estacions de servei podran ubicar-se d’acord amb la normativa específica 
 
 **10.** Quan el focus emissor de soroll sigui un aparell es podrà exigir, com a complement dels requisits referents als aïllaments acústics, la instal·lació d'un limitador de volum automàtic i calibrable. L'aparell serà fàcilment precintable i degudament homologat.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 56*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 56*
 
 ### Secció 5. Regulació de l'ús recreatiu d’espectacles
 
@@ -892,7 +892,7 @@ Les estacions de servei podran ubicar-se d’acord amb la normativa específica 
 
 ![Figura de la pàgina 57](../figures/p057-1.webp)
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 57*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 57*
 
 ## Capítol IV. Sistemes d'ordenació
 
@@ -903,7 +903,7 @@ Les estacions de servei podran ubicar-se d’acord amb la normativa específica 
 
 Els preceptes continguts en aquest Capítol són d’aplicació tant per a les noves edificacions en sòl urbà com per a les aixecades en les restants classes de sòl, i poden ser completades, però no modificades, en els documents urbanístics que desenvolupin el present Pla.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 59*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 59*
 
 <a id="art-100"></a>
 #### Article 100. Sistemes d'ordenació
@@ -920,7 +920,7 @@ Els preceptes continguts en aquest Capítol són d’aplicació tant per a les n
 
 **5.** En les ordinacions que desenvolupen cada zona, es determinen els sistemes d’ordenació que deuen o poden aplicar-se a cada una, així com els valors màxims o mínims que en cada cas prenen els paràmetres de cada tipus d’ordenació.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 59*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 59*
 
 ### Secció 2. Sistema d’ordenació d’edificació per alineacions de carrer
 
@@ -929,7 +929,7 @@ Els preceptes continguts en aquest Capítol són d’aplicació tant per a les n
 
 En el sistema d’ordenació d’edificació per alineacions de carrer, els edificis ajusten el pla de façana a l’alineació del carrer i ocupen tot l’ample de la parcel·la de forma que en els seus límits laterals es formen plans de mitgera.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 59*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 59*
 
 <a id="art-102"></a>
 #### Article 102. Paràmetres del sistema d’ordenació d’edificació per alineacions de carrer
@@ -1022,7 +1022,7 @@ Són els que es determinen a l’article 14 del RC, sense perjudici de les segü
 
 **10.** Tanques a) La part no edificada podrà tancar-se mitjançant una paret d’una alçada màxima de 2,00 metres acabada en pedra natural. La porta d’accés no superarà en cap cas l’alçada del tancament. SEPARAT DELS LÍMITS LATERALS
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 60*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 60*
 
 ### Secció 3. Sistema d'ordenació d’edificació per alineacions de carrer i
 
@@ -1033,14 +1033,14 @@ Són els que es determinen a l’article 14 del RC, sense perjudici de les segü
 
 **2.** Aquest sistema d’ordenació és l’apropiat en terrenys que disposen de desnivells importants, per sobre o per sota de la rasant del carrer, i en què l’aplicació de les distàncies a carrer de la tipologia aïllada produiria greus disfuncions entre l’edificació i els accessos. El sistema d’ordenació evita moviments de terres i obres addicionals innecessaris i dóna un resultat edificatori de caràcter obert, amb façanes a quatre vents i amb continuïtat edificatòria front als vials.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 66*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 66*
 
 <a id="art-104"></a>
 #### Article 104. Paràmetres del sistema d’ordenació d’edificació per alineacions de carrer i separat dels
 
 límits laterals Per tot el que fa referència a la regulació dels paràmetres d’ordenació del sistema d’ordenació per alineacions de carrer i separat dels límits laterals, s’estarà a totes les disposicions de l’ordenació per alineació de carrer, regulada a la Secció precedent (5.2c), excepte el que fa referència a les parets mitgeres. I en els conceptes relatius a l’índex d’edificabilitat, fondàries dels edificis, separacions i tanques, seran d’aplicació les disposicions per edificació aïllada segons parcel·lació, exposades a la següent Secció.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 66*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 66*
 
 ### Secció 4. Sistema d’ordenació d’edificació aïllada segons parcel·lació
 
@@ -1049,7 +1049,7 @@ límits laterals Per tot el que fa referència a la regulació dels paràmetres 
 
 En el sistema d’ordenació d’edificació aïllada segons parcel·lació els edificis se separen del carrer i dels altres límits de la parcel·la de forma que per damunt de la rasant del terreny tot el seu perímetre estaria constituït per façanes.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 66*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 66*
 
 <a id="art-106"></a>
 #### Article 106. Paràmetres del sistema d’ordenació d’edificació aïllada segons parcel·lació
@@ -1138,7 +1138,7 @@ Són els que es determinen a l’article 16 del RC sense perjudici de les següe
 
 **d)** Les barbacoes podran construir-se enganxades a l’edifici, i la xemeneia conduirà els fums per sobre del punt més elevat de la coberta, excepte ser que s’estableixi un pacte escrit entre veïns amb la fi de col·locar-les aparellades o enganxades en els límits comuns. En aquest cas, no excediran a una ocupació superior als 2 metres quadrats i a una alçada de 2,20 metres, que només podran ser superats per la xemeneia.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 66*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 66*
 
 ### Secció 5. Sistema d’ordenació d’edificació per definició volumètrica
 
@@ -1155,7 +1155,7 @@ Són els que es determinen a l’article 16 del RC sense perjudici de les següe
 
 **5.** El sistema d’Ordenació per definició volumètrica inclou la “ formació de pletes”.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 72*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 72*
 
 <a id="art-108"></a>
 #### Article 108. Paràmetres del sistema d’ordenació d’edificació per definició volumètrica
@@ -1246,7 +1246,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **c)** Tanques, construccions auxiliars i moviments de terres d) En aquests conceptes seran d’aplicació les disposicions de la tipologia aïllada.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 72*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 72*
 
 ## Capítol V. Disposicions comunes
 
@@ -1283,7 +1283,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **7.** En cap cas es permetrà d’introducció d’espècies vegetals no autòctones en proporcions significatives a criteri del servei tècnic del comú.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 78*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 78*
 
 <a id="art-110"></a>
 #### Article 110. Modificació del terreny
@@ -1304,7 +1304,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 ![Figura de la pàgina 80](../figures/p080-1.webp)
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 79*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 79*
 
 <a id="art-111"></a>
 #### Article 111. Plantes semisoterranis i soterranis
@@ -1313,7 +1313,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **2.** En edificacions en què per les característiques topogràfiques de la parcel·la i la situació dels sistemes urbanístics, part de la planta pugui tenir la consideració de soterrani, aquesta planta s’ha de considerar planta edificada en semisoterrani.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 81*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 81*
 
 <a id="art-112"></a>
 #### Article 112. Edificabilitat equivalent
@@ -1328,7 +1328,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **3.** El Pla defineix la limitació de l’edificació per edificabilitat equivalent, en referència a l’edificabilitat màxima sobre rasant, que resultaria de l'aplicació dels paràmetres (nombre de plantes, fondària, edificació en pati, o índex d’edificabilitat neta, a una parcel·la o illa de la mateixa configuració en planta, situada en un pla horitzontal.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 81*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 81*
 
 <a id="art-113"></a>
 #### Article 113. Alçades reguladores
@@ -1363,7 +1363,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 ![Figura de la pàgina 86](../figures/p086-1.webp)
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 82*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 82*
 
 <a id="art-114"></a>
 #### Article 114. Patis d’illa
@@ -1378,7 +1378,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 ![Figura de la pàgina 87](../figures/p087-1.webp)
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 87*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 87*
 
 <a id="art-115"></a>
 #### Article 115. Patis de parcel·la
@@ -1401,7 +1401,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 ![Figura de la pàgina 88](../figures/p088-1.webp)
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 88*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 88*
 
 <a id="art-116"></a>
 #### Article 116. Condicions d’habitabilitat i accessibilitat dels edificis
@@ -1418,7 +1418,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **5.** L’alçada lliure mínima en espais sota coberta s’ha de complir com a mínim en el 70% de la superfície útil de l’habitació o estança habitable.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 89*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 89*
 
 <a id="art-117"></a>
 #### Article 117. Condicions de construcció dels edificis
@@ -1449,7 +1449,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **10.** Mesures correctores en les obres Durant les obres de construccions i d’excavacions serà obligatori prendre les mesures correctores pel soroll amb la implantació de barreres acústiques, en els horaris permesos per aquests tipus de treballs i també de les mesures correctores per la pols i el fang resultat d’aquestes obres i les que determinin les ordenances comunals.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 89*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 89*
 
 <a id="art-118"></a>
 #### Article 118. Condicions de la coberta
@@ -1482,7 +1482,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **7.** Els panells solars seran de color negre en la totalitat de la seva superfície, en aquest sentit, els marcs dels panells seran també de color negre.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 91*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 91*
 
 <a id="art-119"></a>
 #### Article 119. Condicions de les façanes
@@ -1501,7 +1501,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **7.** Complementàriament seran d’aplicació els preceptes indicats en l’article 40 RC.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 92*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 92*
 
 <a id="art-120"></a>
 #### Article 120. Incidència de les obres particulars a la via pública
@@ -1516,7 +1516,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **5.** En la construcció dels edificis, a la vorera, s’hauran d’instal·lar els sistemes d’enllumenat homologats pel Comú seguint les instruccions dels seus serveis tècnics.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 93*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 93*
 
 <a id="art-121"></a>
 #### Article 121. Protecció volumètrica en edificacions històriques
@@ -1525,7 +1525,7 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **2.** En la resta de claus, a les construccions existents anteriors a l’any 1950 els hi aplica una protecció volumètrica exterior, en el sentit de que no es podran enderrocar, es podran reconstruir/recuperar elements constructius existents històrics documentats i només es podran autoritzar petites ampliacions (inferiors al 25% de la superfície construïda existent) que conservin la fesomia històrica de l’edificació quan els paràmetres de la zona ho permetin, sempre que es compleixi la resta de normativa urbanística aplicable. Si el Comú considera justificadament que el projecte presentat és discordant amb la fesomia històrica de l’edificació, podrà proposar esmenes i en cas de no ser implementades, podrà raonadament denegar l’autorització.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 93*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 93*
 
 ## Capítol VI. Sòl urbà
 
@@ -1548,14 +1548,14 @@ Són els que es determinen a l’article 18 del RC sense perjudici de les següe
 
 **b)** Sòl urbà no consolidat, que comprèn els terrenys inclosos en una unitat d’actuació de sòl urbà pel fet d’estar en àrees urbanitzades en el 40% o més de la seva superfície i no es classifiquin com a sòl urbà consolidat per no tenir definida l’ordenació i no tractar-se d’àrees consolidades per l’edificació.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 94*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 94*
 
 <a id="art-123"></a>
 #### Article 123. Àmbit d’aplicació
 
 Les disposicions referents al sòl urbà dictades en les presents normes són d’aplicació en els sòls delimitats com a sòl urbà en els plànols d'ordenació.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 95*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 95*
 
 <a id="art-124"></a>
 #### Article 124. Regulació dels sòls urbans
@@ -1570,7 +1570,7 @@ Les diverses regulacions quant a categories i intensitats, aspectes pormenoritza
 
 **4.** Totes les unitats d’actuació están obligades a conectar-se a la xarxa de sanejament públic.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 95*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 95*
 
 ### Secció 2. Qualificacions dels sòls urbans
 
@@ -1583,7 +1583,7 @@ El Pla qualifica els sòls urbans en les següents zones i subzones: Zones Clau 
 
 **5.** 2
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 97*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 97*
 
 ### Secció 3. ZONA DE CASC ANTIC (Clau 1)
 
@@ -1594,14 +1594,14 @@ El Pla qualifica els sòls urbans en les següents zones i subzones: Zones Clau 
 
 **2.** El Pla es proposa com a objectiu en aquesta zona el manteniment bàsic de la seva estructura urbana, tant orgànica com tipològica, amb l’establiment de mesures complementàries que permetin la millora, reforma i rehabilitació dels antics habitatges, així com una compatibilització d’usos que permeti el normal desplegament de les activitats existents.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 98*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 98*
 
 <a id="art-127"></a>
 #### Article 127. Sistema d’ordenació
 
 S‘estableix el sistema d’ordenació d’edificació per alineacions de carrer, sense possibilitats de modificació de terreny, i amb edificació contínua entre mitgeres o separats sempre i quan no es generin parets mitgeres vistes, conservant les característiques tipològiques del teixit propi dels nuclis històrics.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 98*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 98*
 
 <a id="art-128"></a>
 #### Article 128. Condicions estètiques
@@ -1614,7 +1614,7 @@ S‘estableix el sistema d’ordenació d’edificació per alineacions de carre
 
 **4.** Els tancaments exteriors seran de fusta, tot i que també es podran autoritzar altres materials que imitin la fusta, i les baranes exteriors seran de fusta o ferro forjat.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 98*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 98*
 
 <a id="art-129"></a>
 #### Article 129. Condicions d’edificació
@@ -1629,28 +1629,28 @@ S‘estableix el sistema d’ordenació d’edificació per alineacions de carre
 
 **5.** En cas d’implantar-se més d’un edifici dins la mateixa parcel·la, la separació entre edificacions serà mínim de 6 metre ; excepte quan en la parcel·la hi hagi bastida una edificació anterior a 1950 i es vulgui edificar un volum complementari a aquesta i integrat a l’entorn, amb el mateix ús, de màxim planta baixa, on la separació entre edificacions serà mínim de 3 metres. En cas que es divideixin les parcel·les inicials, la separació mínima de les edificacions serà de 3 metres als límits de les noves parcel·les.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 98*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 98*
 
 <a id="art-130"></a>
 #### Article 130. Nombre màxim de plantes
 
 El nombre màxim de plantes en la zona de Casc Antic serà de planta baixa i una planta pis més l’espai sotacoberta.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 99*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 99*
 
 <a id="art-131"></a>
 #### Article 131. Ocupació màxima
 
 Es fixa una ocupació màxima del 50% de la superfície de la parcel·la lliure d’edificació en el moment d’aprovació de la present Modificació. Les edificacions existents mantenen la seva ocupació i en cas de ser enderrocades (només edificacions posteriors a 1950), podran ocupar la mateixa planta de l’edificació enderrocada però amb el nombre de plantes establertes en l’article anterior.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 99*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 99*
 
 <a id="art-132"></a>
 #### Article 132. Cessions per a sistemes urbanístics
 
 S’estableix com a percentatge de terreny de cessió obligatòria i gratuïta un 5%.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 99*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 99*
 
 <a id="art-133"></a>
 #### Article 133. Condicions d’ús
@@ -1661,7 +1661,7 @@ Els usos que es permeten en aquesta zona són els següents:
 
 **d)** Petit comerç e) Oficines f) Sanitari-Assistencial g) Educatiu h) Cultural i) Social j) Recreatiu, excepte sales de festa, sales de ball, discoteques i anàlegs k) Aparcament l) Restauració
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 99*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 99*
 
 ### Secció 4. ZONA URBANA (Clau 2 i Clau 3)
 
@@ -1670,7 +1670,7 @@ Els usos que es permeten en aquesta zona són els següents:
 
 Comprèn els sectors urbans consolidats de desenvolupament dels nuclis, mitjançant ordenació segons alineacions de carrer i sotmesos a processos de densificació a través de tipologies edificatòries anàlogues.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 101*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 101*
 
 <a id="art-135"></a>
 #### Article 135. Subzones
@@ -1681,7 +1681,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **b)** Subzona B Clau 3
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 101*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 101*
 
 <a id="art-136"></a>
 #### Article 136. Condicions comunes
@@ -1700,7 +1700,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **5.** Condicions estètiques El tractament de façanes serà amb pedra rústica en almenys un cinquanta per cent (50%). L’altre cinquanta per cent (50%), es podrà tractar amb els següents materials: pedra, fusta o imitació de fusta, corten o similar, tosca, granit buixardat, coure, bronze, ferro, formigó buixardat, els grafiats tipus tirolesos i vidre. També es permetran els arrebossats sempre i quan els colors s’ajustin als criteris establerts en l’Article 119.Condicions de les façanes, i estiguin definits de forma clara en la memòria del projecte. Les xemeneies han de ser recobertes amb pedra rústica o llosa de pissarra.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 101*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 101*
 
 <a id="art-137"></a>
 #### Article 137. Paràmetres reguladors de l’edificació de la Subzona A (Clau 2)
@@ -1721,7 +1721,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **j)** Sanitari-assistencial k) Educatiu l) Cultural m) Social n) Restauració o) Recreatiu p) Esportiu q) Aparcament r) Estació de servei
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 102*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 102*
 
 <a id="art-138"></a>
 #### Article 138. Paràmetres reguladors de l’edificació de la subzona B (Clau 3)
@@ -1750,7 +1750,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **j)** Sanitari-assistencial k) Educatiu l) Cultural m) Social n) Restauració o) Recreatiu p) Esportiu q) Aparcament r) Estació de servei
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 103*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 103*
 
 ### Secció 5. ZONA D'EIXAMPLE URBÀ (Clau 4)
 
@@ -1759,7 +1759,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 Comprèn les àrees d’expansió dels sectors consolidats, de desenvolupament més recent, mitjançant el tipus d’ordenació, segons alineacions de carrer, separades dels límits laterals, o en edificació aïllada, i sotmesos a processos de densificació a través de tipologies edificatòries anàlogues.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 105*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 105*
 
 <a id="art-140"></a>
 #### Article 140. Paràmetres reguladors de l'edificació
@@ -1790,7 +1790,7 @@ Comprèn les àrees d’expansió dels sectors consolidats, de desenvolupament m
 
 **d)** Càmping e) Comerç amb un màxim de 400 m² de zona de venda al públic f) Oficines g) Industria compatible i urbana de 1ª i 2ª categoría - Superfície construïda : màxim 2.000 m² - Amb front a un carrer de 8 m mínim amplada h) Magatzems, fins a 250 metres quadrats i) Tallers de reparació de vehicles j) Sanitari-assistencial k) Educatiu l) Cultural m) Social n) Restauració o) Recreatiu p) Esportiu q) Aparcament r) Estació de servei
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 105*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 105*
 
 ### Secció 6. ZONA RESIDENCIAL (Clau 5)
 
@@ -1799,7 +1799,7 @@ Comprèn les àrees d’expansió dels sectors consolidats, de desenvolupament m
 
 La zona Residencial comprèn àrees de sòl urbà caracteritzades per l’ús d’unihabitatge i amb una disposició aïllada de l’edificació, vorejades d’espais lliures que es destinaran fonamentalment a jardins i esbarjo.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 107*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 107*
 
 <a id="art-142"></a>
 #### Article 142. Subzones
@@ -1810,7 +1810,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **b)** Subzona 5.2
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 107*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 107*
 
 <a id="art-143"></a>
 #### Article 143. Sistema d'ordenació
@@ -1823,7 +1823,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **b)** Subzona 5.2 Es permet l’ordenació en forma de pletes únicament amb tipologia d’habitatge unifamiliar.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 107*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 107*
 
 <a id="art-144"></a>
 #### Article 144. Condicions d'edificació
@@ -1860,7 +1860,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 ![Figura de la pàgina 108](../figures/p108-1.webp)
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 107*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 107*
 
 ## Capítol VII. Sòl urbanitzable
 
@@ -1873,7 +1873,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **2.** També tenen la classificació de sòls urbanitzables aquells terrenys que requereixin obres d’urbanització en més del seixanta per cent de la seva superfície, als quals fa esment l’[article 29 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-29).
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 111*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 111*
 
 <a id="art-146"></a>
 #### Article 146. Desplegament dels sòls urbanitzables
@@ -1892,7 +1892,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **e)** La qualificació urbanística i les observacions , que hauran de respectar els plans parcials o especials que hagin de concretar l’ordenació d’aquest sòl.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 111*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 111*
 
 <a id="art-147"></a>
 #### Article 147. Regulació dels sòls urbanitzables
@@ -1917,7 +1917,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **9.** Totes les unitats d’actuació están obligades a conectar-se a la xarxa de sanejament públic.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 111*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 111*
 
 ### Secció 2. Zona Suburbana(6)
 
@@ -1926,7 +1926,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 Comprèn comprèn aquells sòls urbanitzables, de caràcter eminentment residencial, que poden incorporar-se a través de plans parcials o especials als processos d’urbanització, com a previsió d’un creixement ordenat de la trama urbana
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 113*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 113*
 
 <a id="art-149"></a>
 #### Article 149. Subzones
@@ -1937,7 +1937,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **b)** Subzona Intensitat 6.2
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 113*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 113*
 
 <a id="art-150"></a>
 #### Article 150. Paràmetres reguladors de l'edificació
@@ -1974,7 +1974,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **b)** Càmping c) Restauració d) Oficines e) Educatiu f) Cultural g) Social h) Esportiu i) Aparcament j) Rural: Agrícola, Ramader i Forestal En algunes unitats es permetran altres usos, segons fitxa.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 113*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 113*
 
 ### Secció 3. Zona de Protecció (7)
 
@@ -1983,7 +1983,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 Comprèn comprèn aquells sòls urbanitzables, dels que cal realitzar una protecció en la implantació de noves edificacions, que poden incorporar-se a través de plans parcials o especials als processos d’urbanització, com a previsió d’un creixement limitat.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 117*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 117*
 
 <a id="art-152"></a>
 #### Article 152. Subzones
@@ -1994,7 +1994,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **b)** Subzona de Protecció màxima 7.2
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 117*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 117*
 
 <a id="art-153"></a>
 #### Article 153. Paràmetres reguladors de l'edificació
@@ -2037,7 +2037,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **d)** Càmping e) Rural: Agrícola/Ramader/Forestal
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 117*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 117*
 
 ## Capítol VIII. Sòl no urbanitzable
 
@@ -2054,7 +2054,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **4.** La delimitació gràfica d'aquest règim de sòl s'explicita en els plànols d'ordenació. la normativa desplegada en aquest capítol, serà d'aplicació en els sòls classificats, com a sòl no urbanitzable.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 120*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 120*
 
 <a id="art-155"></a>
 #### Article 155. Divisió del sòl no urbanitzable
@@ -2069,7 +2069,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **d)** zona d’activitats esportivo-recreatives 11
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 120*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 120*
 
 <a id="art-156"></a>
 #### Article 156. Desplegament del Pla en el sòl no urbanitzable
@@ -2090,7 +2090,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **d)** La protecció i adequació de les vies i camins rurals.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 120*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 120*
 
 <a id="art-157"></a>
 #### Article 157. Condicions estètiques
@@ -2101,7 +2101,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **3.** Les infraestructures i equipaments necessaris per l’obertura de pistes d’esquí que s'autoritzin en aquesta zona hauran d'adaptar-se al medi on s'emplacen, amb una l'alçada i composició volumètrica pròpia del medi natural, és a dir, composicions basades en l'agregació jeràrquica de volums purs, coberts amb pendents de lloses, amb una disposició d'obertures d'eixos verticals.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 121*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 121*
 
 <a id="art-158"></a>
 #### Article 158. Condicions de caràcter tècnic i higiènic
@@ -2110,7 +2110,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **2.** A tal efecte, el projecte contindrà les solucions adoptades respecte a cada una de les condicions higiènicosanitaries de la legislació aplicable i, en especial, a la necessitat d'obrir un període d'exposició pública, amb notificació als veïns immediats, en el temps de tràmit de llicències.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 121*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 121*
 
 <a id="art-159"></a>
 #### Article 159. Procediment de les autoritzacions en el sòl no urbanitzable
@@ -2119,7 +2119,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **2.** Les autoritzacions de treballs per protegir els terrenys dels riscos naturals es tramitaran segons les disposicions dels articles 84 al 87 del Reglament de Construcció.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 122*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 122*
 
 <a id="art-160"></a>
 #### Article 160. Prohibicions en el sòl no urbanitzable
@@ -2130,7 +2130,7 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **3.** Aquestes limitacions i prohibicions tenen un caràcter general, a resguard de les establertes en els règims de protecció de les diferents zones de sòl no urbanitzable.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 122*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 122*
 
 <a id="art-161"></a>
 #### Article 161. Actuacions excepcionals en sòl no urbanitzable
@@ -2153,14 +2153,14 @@ S’estableixen, en funció de les condicions i aprofitaments de l’edificació
 
 **3.** En relació a la construcció i restauració de cabanes i bordes de muntanya, seran d’aplicació la normativa sectorial aplicable, així com tota aquella legislació que la complementi o la derogui i sigui vigent.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 122*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 122*
 
 <a id="art-162"></a>
 #### Article 162. Actuacions no sotmeses a autorització
 
 Són actuacions permeses en sòls forestals, agrícoles i ramaders, sense necessitat d'obtenir autorització prèvia, la crema de vegetació i el desbrossament per aprofitar la llenya que no comporti la tala d'arbres, segons les disposicions de l’[article 52 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-52).
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 123*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 123*
 
 ### Secció 2. ZONA FORESTAL (Clau 8)
 
@@ -2169,7 +2169,7 @@ Són actuacions permeses en sòls forestals, agrícoles i ramaders, sense necess
 
 Aquesta zona s'estableix per ser suport de masses arbòries, que es preserven per tal d'assegurar- ne el manteniment en superfície i qualitat de tal forma que conservin llurs funcions ecològiques, protectores, productores i de creació del paisatge.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 124*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 124*
 
 <a id="art-164"></a>
 #### Article 164. Regulació general
@@ -2184,7 +2184,7 @@ Aquesta zona s'estableix per ser suport de masses arbòries, que es preserven pe
 
 **5.** Per qualsevol activitat, inclosa la tala d'arbres, s’haurà de justificar expressament la compatibilitat de l'activitat amb el respecte als valors protegits i les mesures que s’adoptaran per tal d'assegurar la preservació total d'aquests valors protegits.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 124*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 124*
 
 ### Secció 3. ZONA AGRÍCOLA I RAMADERA (Clau 9)
 
@@ -2193,7 +2193,7 @@ Aquesta zona s'estableix per ser suport de masses arbòries, que es preserven pe
 
 Aquesta zona s'estableix per preservar els terrenys de qualitat agrícola, avalada per llurs característiques edàfiques, o pel fet que hi ha prats i pastures aprofitables per a la ramaderia.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 125*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 125*
 
 <a id="art-166"></a>
 #### Article 166. Usos i aprofitaments
@@ -2204,7 +2204,7 @@ Aquesta zona s'estableix per preservar els terrenys de qualitat agrícola, avala
 
 **3.** Únicament podran aixecar-se edificacions destinades a explotacions agrícoles i forestals que guardin relació amb la naturalesa i destí de la finca.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 125*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 125*
 
 ### Secció 4. ZONA DE PROTECCIÓ NATURAL (Clau 10)
 
@@ -2213,7 +2213,7 @@ Aquesta zona s'estableix per preservar els terrenys de qualitat agrícola, avala
 
 Aquesta zona s'estableix per protegir les formacions físiques, geològiques, biològiques, o bé grups d'aquestes formacions que tenen un valor estètic o científic, i per protegir tots els espais que, per les seves condicions fisiogràfiques, construeixen l'hàbitat d'espècies animals o vegetals mereixedores de protecció.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 126*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 126*
 
 <a id="art-168"></a>
 #### Article 168. Regulació general
@@ -2230,14 +2230,14 @@ Aquesta zona s'estableix per protegir les formacions físiques, geològiques, bi
 
 **6.** En aquesta zona es podran redactar plans especials amb la finalitat de millorar el medi natural, la protecció de la flora, de la fauna i del paisatge, amb la declaració o no, d’espais protegits, de parcs i de reserves naturals.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 126*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 126*
 
 <a id="art-169"></a>
 #### Article 169. Usos
 
 Es mantindran els usos agrícoles i ramaders existents, admetent-se només canvis en relació a les disposicions de caràcter general establertes en aquest Pla. L’autorització d’altre usos admesos es farà mitjançant el tràmit de l’[article 139 de la LGOTU](../../andorra/lgotu/normes/09-titol-ix-regim-d-atorgament-de-llicencies.md#art-139).
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 126*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 126*
 
 ### Secció 5. ZONA D’ACTIVITATS ESPORTIVO-RECREATIVES (Clau 11)
 
@@ -2246,7 +2246,7 @@ Es mantindran els usos agrícoles i ramaders existents, admetent-se només canvi
 
 La zona d’activitats esportivorecreatives correspon als sòls no urbanitzables destinats a activitats de lleure i d’esport relacionades amb el medi natural, com són les pistes d’esquí, les escoles d’escalada, , escoles de natura, refugis de muntanya, etc.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 127*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 127*
 
 <a id="art-171"></a>
 #### Article 171. Regulació general
@@ -2259,4 +2259,4 @@ La zona d’activitats esportivorecreatives correspon als sòls no urbanitzables
 
 **4.** Aquestes activitats especials s’ajustaran a les disposicions sectorials de les lleis generals i ordinacions sobre estacions turístiques d’hivern i d’estiu. Disposició addicional 1a: en les parcel·les que provenen d’una unitat en sòl urbanitzable que ara han passat a sòl urbà en PA, podran ser edificables amb un mínim de 100 m² en planta. Disposició addicional 2a: en el cas de parcel·les que provenen de Plans Parcials aprovats que hagin esdevingut no edificables per parcel·la mínima de la 1a Revisió del POUP, les parcel·les mantindran la parcel·la mínima del planejament anterior (500 m²). Disposició addicional 3a: en les unitats d’actuació en sòl urbanitzable conformades per una única parcel·la, si la seva superfície és inferior a la parcel·la mínima determinada en la clau urbanística, podrà ser edificada. Disposició addicional 4a: Qualsevol referencia inclosa a les presents Normes Urbanístiques a preceptes legals de rang superior s’entendrà sempre efectuada respecte aquells que en el moment de la seva aplicació estiguin vigents o aquells que els substitueixin, en la seva literalitat. En cas de discrepància entre el contingut dels articles d’aquestes Normes Urbanístiques del POUP i qualsevol precepte legal o reglamentari de rang superior al qual es faci remissió, prevaldrà sempre la norma de rang superior, llevat que del contingut del present POUP es desprengui de manera expressa la voluntat d’establir una regulació mes restrictiva o especifica, sempre que aquesta sigui competència i potestat pròpia del POUP.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 127*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 127*

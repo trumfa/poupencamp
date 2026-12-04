@@ -1,7 +1,7 @@
 {
  "_nota": "Data i número del darrer BOPA tingut en compte a cada parròquia: surt a totes les pàgines de la parròquia com a «Última actualització: DD-MM-AAAA (BOPA núm. N)». S'ha d'actualitzar CADA COP que es carrega una norma o una modificació nova (vegeu norma/INSTRUCCIONS.md). Si no es coneix el BOPA, «num» i «data» queden a null i la web diu que està pendent.",
  "parroquies": {
-  "canillo": {"data": "2026-04-01", "num": "33", "que": "Modificació 5 del POUPC (text refós)"},
+  "canillo": {"data": "2026-10-14", "num": "116", "que": "Modificació 6 del POUPC en tràmit (aprovació provisional del 8-10-2026); la darrera definitiva és la modificació 5 (BOPA núm. 33 de l'1-4-2026)"},
   "encamp": {"data": "2026-12-02", "num": "141", "que": "Modificació 06 del POUPE (aprovació definitiva)"},
   "ordino": {"data": null, "num": null, "que": "1a modificació de la revisió excepcional (febrer del 2026)"},
   "massana": {"data": null, "num": null, "que": "Segona revisió, aprovació provisional (octubre del 2026)"},

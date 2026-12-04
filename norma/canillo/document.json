@@ -2,7 +2,7 @@
   "parroquia": "Canillo",
   "nom": "Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC)",
   "pla": "POUPC",
-  "versio": "Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026",
+  "versio": "Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026)",
   "vigent_des_de": "2026-04-01",
   "normes_pdf": "static/canillo/normes.pdf",
   "desfasament_pagines": 5,
@@ -15,12 +15,22 @@
         "num": "33",
         "data": "2026-04-01"
       },
-      "url": null,
+      "url": "https://drive.google.com/file/d/1wXiXEvHYTC1p7QzAYKSimPyLkRHGF8If/view",
       "extracte_local": {
         "fitxer": "static/canillo/normes.pdf",
         "sha256": "9d347eb14abdb8bd3b6f1212ddf525655525ce3c551d269a076a11043d28be28",
         "pagines_bopa": "14-129"
       }
+    },
+    {
+      "id": "M06",
+      "titol": "Modificació 6 del POUPC en tràmit (aprovació provisional, decret del 8-10-2026): marges dels rius, obres provisionals, aclariments, claus 1, 4, 6.1, 6.2 i 7, i 12 fitxes",
+      "tipus": "en tràmit",
+      "bopa": {
+        "num": "116",
+        "data": "2026-10-14"
+      },
+      "url": "https://drive.google.com/file/d/1CTBdfkTwz9zOR2nGFoiY1zAyVl6lVO-r/view"
     }
   ],
   "dades": {
@@ -33,5 +43,34 @@
     "articles": "scripts/canillo/normes.py",
     "fitxes": "scripts/canillo/fitxes.py",
     "actius": "scripts/canillo/actius.py"
-  }
+  },
+  "estat_tramit": [
+    {
+      "per": "M06",
+      "fitxes": [
+        "PA-C2.1",
+        "PA-C2.2",
+        "PA-R1",
+        "SUNC C13",
+        "PA-68.2",
+        "PA-69",
+        "PA-F15",
+        "SUC F15",
+        "SUBLE 92",
+        "SUBLE 95",
+        "SUBLE 139",
+        "SUNC S8"
+      ],
+      "claus": [
+        "1",
+        "4",
+        "6.1",
+        "6.2",
+        "7.1",
+        "7.2"
+      ],
+      "nota": "Modificació 6 del POUPC en tràmit (aprovació provisional, decret del 8-10-2026, BOPA núm. 116 del 14-10-2026). Canvia els marges dels rius, l'origen de l'alçada en les obres provisionals, l'ocupació al casc antic (clau 1), les separacions a l'eixample (clau 4) i a la zona suburbana (claus 6.1 i 6.2, on se suprimeix l'índex d'edificabilitat), les obres provisionals a la clau 7, diversos aclariments (soterranis, murs, cobertes, protecció volumètrica) i 12 fitxes. Encara no és definitiva.",
+      "suspensio": "Mentre es tramita, se suspenen les llicències que no s'ajustin a la modificació 6 en els àmbits afectats; les que s'hi ajusten es poden concedir. La suspensió s'acaba amb l'aprovació definitiva."
+    }
+  ]
 }

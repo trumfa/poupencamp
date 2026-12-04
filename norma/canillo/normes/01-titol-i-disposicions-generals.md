@@ -1,7 +1,7 @@
 ---
 parroquia: canillo
 pla: POUPC
-versio: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026
+versio: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026)
 titol: "Títol I. Disposicions generals"
 articles: 1-39
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol I. Disposicions generals
 
-*Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC) · Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026*
+*Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC) · Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026)*
 
 ## Capítol I. Àmbit i vigència del pla
 
@@ -26,7 +26,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5.** Totes les referències als articulats de les lleis, reglaments, ordinacions, acords, i altres preceptes legals, es fan en relació a la legislació vigent en el moment de la redacció o revisió del POUP i, per tant, estaran subjectes a les modificacions a que siguin sotmeses amb posterioritat i a les disposicions legals sectorials, actuals i futures.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 14*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 14*
 
 <a id="art-2"></a>
 #### Article 2. Vigència i revisió del Pla
@@ -35,21 +35,21 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2.** Segons les disposicions de l’[article 102 de la LGOTU](../../andorra/lgotu/normes/05-titol-v-redaccio-i-aprovacio-dels-plans-d-ordenacio-i-urbani.md#art-102), la vigència del POUP serà indefinida fins que no es procedeixi a la seva revisió, en el cas que es donin les circumstàncies anunciades en l’[article 103 de la LGOTU](../../andorra/lgotu/normes/05-titol-v-redaccio-i-aprovacio-dels-plans-d-ordenacio-i-urbani.md#art-103).
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 14*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 14*
 
 <a id="art-3"></a>
 #### Article 3. Modificació del Pla
 
 Les possibles modificacions del POUP, per fer correccions de caràcter tècnic —referents a ajustaments entre unitats d’actuació, disfuncions constatades de la pràctica, alineacions de vials, compatibilitat d'usos o altres esmenes que no suposin alteració de cap dels continguts essencials assenyalats en l’article anterior— s'ajustaran al que determinen els articles 105 i 106 de la LGOTU.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 14*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 14*
 
 <a id="art-4"></a>
 #### Article 4. Obligatorietat de l’observància del Pla
 
 De conformitat a les determinacions de l’[article 5 de la LGOTU](../../andorra/lgotu/normes/01-titol-i-disposicions-generals.md#art-5), el POUP és obligatori per als administrats i per l'administració, de tal forma que qualsevol actuació dins el terme de la Parròquia, ja sigui amb caràcter provisional o definitiu, ja sigui d'iniciativa pública o privada, ha d'ajustar-se als seus preceptes.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 14*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 14*
 
 <a id="art-5"></a>
 #### Article 5. Interpretació del Pla
@@ -60,7 +60,7 @@ De conformitat a les determinacions de l’[article 5 de la LGOTU](../../andorra
 
 **3.** En el cas de discrepància entre la normativa i la documentació gràfica, prevaldrà allò disposat a la normativa escrita.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 15*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 15*
 
 <a id="art-6"></a>
 #### Article 6. Regles gràfiques d’interpretació
@@ -73,14 +73,14 @@ De conformitat a les determinacions de l’[article 5 de la LGOTU](../../andorra
 
 **b)** No alterar la forma substancial de l’esmentada àrea, excepte les previsions dels seus límits c) Així mateix no es podrà realitzar un ajustament de la delimitació d’un sistema de Parcs i jardins públics i/o Equipaments Comunitaris que suposi disminució de la seva superfície.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 15*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 15*
 
 <a id="art-7"></a>
 #### Article 7. Claus d’identificació
 
 A l’enunciat de cada sistema, zona, subzona o unitat d’actuació, s’assenyala la clau d’identificació, que es correspon amb la col·lecció de plànols normatius. La identificació de les unitats d’actuació en sòl urbà i en el sòl urbanitzable s’identifiquen per codis alfanumèrics, en relació a la situació o al règim del sòl.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 15*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 15*
 
 ## Capítol II. Aplicació del pla
 
@@ -93,7 +93,7 @@ A l’enunciat de cada sistema, zona, subzona o unitat d’actuació, s’asseny
 
 **3.** Els propietaris privats podran promoure els plans parcials, previstos pel desplegament del POUP d’acord amb normativa urbanística general i el Comú facilitarà a les entitats, associacions i particulars, la participació i col·laboració convenient en els procediments d'elaboració i desplegament del planejament, i l'acció urbanística, assessorant i coadjuvant, amb vista a trobar les solucions i arribar als acords, tècnics i jurídics, que en permetin l’aprovació.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 16*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 16*
 
 <a id="art-9"></a>
 #### Article 9. Coherència entre el POUP i els plans d'execució
@@ -106,14 +106,14 @@ A l’enunciat de cada sistema, zona, subzona o unitat d’actuació, s’asseny
 
 **b)** Els ajustaments no produiran, en cap cas, distorsions morfològiques ni augments o disminucions de superfície de més d'un quinze per cent respecte de les delimitades en els plànols d'ordenació del Pla, en sintonia amb el disposat en aquestes Normes, en relació als sistemes d’espais lliures i d’equipaments comunitaris.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 16*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 16*
 
 <a id="art-10"></a>
 #### Article 10. Desplegament de les unitats d’actuació
 
 Pel desplegament de les unitats d’actuació delimitades en els plànols normatius, s'elaboraran plans parcials, plans especials i ordinacions i programes de Rehabilitació, Reforma Interior, Protecció i Sanejament, segons preveu l’[article 82 de la LGOTU](../../andorra/lgotu/normes/04-titol-iv-instruments-d-ordenacio-dels-comuns.md#art-82), d’acord amb les disposicions dels articles 44 al 50 del RU, en els termes establerts en les Normes urbanístiques i en les ordinacions de la normativa subsidiària, aplicable a cadascuna de les unitats d’actuació previstes en el POUP.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 16*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 16*
 
 <a id="art-11"></a>
 #### Article 11. Desplegament del planejament en el sòl urbà
@@ -138,7 +138,7 @@ Pel desplegament de les unitats d’actuació delimitades en els plànols normat
 
 **6.** El Comú també podrà efectuar actuacions aïllades d’execució de vials, equipaments, instal·lació de serveis, etc., a l’empara dels programes esmentats en el paràgraf anterior, segons disposa l’article 89.2 del RU.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 17*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 17*
 
 <a id="art-12"></a>
 #### Article 12. Desplegament del planejament en els sòls urbanitzables.
@@ -149,14 +149,14 @@ Pel desplegament de les unitats d’actuació delimitades en els plànols normat
 
 **3.** En el supòsit que es sol·liciti llicència d'edificació per tal de ser executada simultàniament amb les obres d'urbanització, s’haurà de donar compliment al contingut de l’article 103 del RC.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 17*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 17*
 
 <a id="art-13"></a>
 #### Article 13. Desplegament del planejament en el sòl no urbanitzable
 
 El sòl no urbanitzable es regularà segons les disposicions dels articles 38 al 52 de la LGOTU, i pel Títol II, Capítol 4 del RU. Les diferents administracions competents podran desenvolupar i completar les previsions del POUP en el sòl no urbanitzable, sobre protecció de la natura, riscos naturals, protecció d'aigües, entorns d'interès històric, artístic i cultural, tramitant ordinacions i programes de protecció i millora del medi rural i natural que, en qualsevol cas, tindran com a objectiu el manteniment, protecció i millora de les característiques del paisatge, l'entorn i la natura, d’acord amb les disposicions dels articles 73 i 74 del RU.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 18*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 18*
 
 <a id="art-14"></a>
 #### Article 14. Els plans parcials
@@ -177,7 +177,7 @@ El sòl no urbanitzable es regularà segons les disposicions dels articles 38 al
 
 **6.** En virtut de les disposicions de l’[article 114 de la LGOTU](../../andorra/lgotu/normes/06-titol-vi-actuacio-urbanistica-i-posada-en-execucio-de-la-pla.md#art-114), i dels articles 62 i 63 del RU, l'execució d'un Pla parcial es pot fer en una sola actuació o bé en fases, mitjançant la presentació i l'aprovació de projectes d'urbanització.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 18*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 18*
 
 <a id="art-15"></a>
 #### Article 15. Els plans especials
@@ -194,7 +194,7 @@ El sòl no urbanitzable es regularà segons les disposicions dels articles 38 al
 
 **6.** Els plans especials es desenvoluparan segons tot allò disposat en els articles de la LGOTU i del RU.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 19*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 19*
 
 <a id="art-16"></a>
 #### Article 16. Els projectes d’urbanització
@@ -225,7 +225,7 @@ El sòl no urbanitzable es regularà segons les disposicions dels articles 38 al
 
 **5.** Els projectes d’urbanització no poden modificar les determinacions del pla que desenvolupen, sense perjudici que puguin efectuar les adaptacions de detall exigides per les característiques del sòl i del subsòl en l’execució material de les obres. Si les adaptacions de detall requerides comporten una alteració de les determinacions del planejament que afectin l’ordenació, el règim del sòl o l’edificació de les finques afectades pel projecte d’urbanització, cal aprovar, prèviament o simultània, la corresponent modificació del pla que s’executa.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 20*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 20*
 
 <a id="art-17"></a>
 #### Article 17. Protecció d'edificis i elements d'interès
@@ -236,7 +236,7 @@ El sòl no urbanitzable es regularà segons les disposicions dels articles 38 al
 
 **3.** El patrimoni cultural i l’edificació a l’entorn de monuments es regularà per la legislació sectorial vigent, sobre la protecció del patrimoni cultural i natural d’Andorra.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 21*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 21*
 
 ## Capítol III. Execució del planejament
 
@@ -255,7 +255,7 @@ El sòl no urbanitzable es regularà segons les disposicions dels articles 38 al
 
 **6.** Correspon al Comú l’execució dels programes de Rehabilitació d’Edificis, de Reforma Interior Urbana, de Protecció i de Sanejament.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 21*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 21*
 
 <a id="art-19"></a>
 #### Article 19. Modalitats d’execució
@@ -268,7 +268,7 @@ El sòl no urbanitzable es regularà segons les disposicions dels articles 38 al
 
 **4.** El Comú també pot dur a terme actuacions aïllades per a l’execució d’elements isolats integrants dels sistemes d’ordenació, d’acord amb les determinacions del planejament i, si s’escau, dels programes Comunals de Rehabilitació d’Edificis, de Reforma Interior, de Protecció i de Sanejament.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 21*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 21*
 
 <a id="art-20"></a>
 #### Article 20. Execució dels sistemes urbanístics
@@ -279,14 +279,14 @@ Els sòls destinats, en virtut del POUP i els seus instruments de desenvolupamen
 
 **b)** En els altres casos, l'obtenció de sòl es realitzarà per adquisició directa, donació, permuta o qualsevol sistema legal així com per expropiació d’acord amb la Llei d’expropiació.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 22*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 22*
 
 <a id="art-21"></a>
 #### Article 21. Execució del planejament en unitats d’actuació
 
 L’execució de les unitats d’actuació s’ajustarà a les disposicions del RU, i l’instrument d’execució per la distribució justa i equitativa entre els propietaris dels beneficis i càrregues de l’ordenació urbanística serà la reparcel·lació, regulada pels articles 91 al 106 bis del RU.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 22*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 22*
 
 <a id="art-22"></a>
 #### Article 22. Condicionants de les unitats d’actuació
@@ -295,21 +295,21 @@ L’execució de les unitats d’actuació s’ajustarà a les disposicions del 
 
 **2.** En tant no s'aprovin els corresponents plans parcials o especials, els sòls estaran subjectes a les limitacions establertes en l’article 51.2 i concordants de la LGOTU.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 22*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 22*
 
 <a id="art-23"></a>
 #### Article 23. Transmissions de sòl de cessió obligatòria i gratuïta
 
 La reparcel·lació facilitarà la transmissió de sòls de cessió obligatòria a favor del Comú, i es produirà, d'acord amb allò previst en l’[article 122 de la LGOTU](../../andorra/lgotu/normes/06-titol-vi-actuacio-urbanistica-i-posada-en-execucio-de-la-pla.md#art-122).
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 22*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 22*
 
 <a id="art-24"></a>
 #### Article 24. Obres d'urbanització en les unitats d’actuació
 
 Les obres d’urbanització s’executaran segons les disposicions dels articles 108 al 115 del RU, en el cas de plans parcials, i dels 117 i 118 del RU, en els plans especials.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 23*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 23*
 
 ## Capítol IV. Vigilància del planejament
 
@@ -318,14 +318,14 @@ Les obres d’urbanització s’executaran segons les disposicions dels articles
 
 La vigilància del planejament tendirà tant a la defensa del manteniment de l'ordre urbanístic com a l'adequació del planejament als fins que persegueix, amb el propòsit de corregir les desviacions provocades per l'aparició de circumstàncies noves o pel canvi de les estimades.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 23*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 23*
 
 <a id="art-26"></a>
 #### Article 26. Seguiment del planejament
 
 En la vigilància directiva o d'adequació del planejament als fins establerts, el Comú promourà la revisió o la modificació del POUP quan es donin els supòsits contemplats en els articles 103 i 106 de la LGOTU.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 23*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 23*
 
 <a id="art-27"></a>
 #### Article 27. Defensa del Pla d'Ordenació i Urbanisme Parroquial
@@ -338,7 +338,7 @@ En la vigilància directiva o d'adequació del planejament als fins establerts, 
 
 **4.** Ordres d’execució. En cas que un propietari incomplís els deures de conservació i manteniment establerts a l’article anterior, el Comú podrà ordenar l’execució del treballs necessaris per al seu compliment. En el supòsit de que el propietari incomplís l’ordre d’execució els treballs podran ser executats subsidiàriament pel Comú amb càrrec al propietari infractor.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 23*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 23*
 
 ## Capítol V. Règim administratiu de les llicències
 
@@ -349,7 +349,7 @@ En la vigilància directiva o d'adequació del planejament als fins establerts, 
 
 **2.** La regulació del règim administratiu de les llicències es aquell previst al RC.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 23*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 23*
 
 <a id="art-29"></a>
 #### Article 29. Autoritzacions concurrents
@@ -360,14 +360,14 @@ En la vigilància directiva o d'adequació del planejament als fins establerts, 
 
 **3.** Quan l’atorgament d’una llicència o autorització sigui condició necessària per a l’atorgament d’una altra llicència, el còmput del termini per a la concessió d’aquesta s'inicia un cop atorgada la primera llicència.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 24*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 24*
 
 <a id="art-30"></a>
 #### Article 30. Llicències de parcel·lació
 
 Està subjecta a llicència de parcel·lació, la segregació i/o l’agregació, individual simultània o successivea, de finques. La llicència prèvia és exigible sempre que la parcel·lació de les finques doni lloc a la constitució de finques materialment i jurídicament independents, amb independència de qui en sigui el titular; i serà exigible en qualsevol tipus de sòl.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 24*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 24*
 
 <a id="art-31"></a>
 #### Article 31. Llicències d'ús i de modificació d’ús
@@ -376,7 +376,7 @@ Està subjecta a llicència de parcel·lació, la segregació i/o l’agregació
 
 **2.** Els objectius de les llicències d’ús de l’edificació i la modificació dels usos i la documentació que cal presentar s’ajustarà a allò determinat pels articles 123, 124 i 125 RC.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 24*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 24*
 
 <a id="art-32"></a>
 #### Article 32. Llicència d’enderroc
@@ -387,7 +387,7 @@ Està subjecta a llicència de parcel·lació, la segregació i/o l’agregació
 
 **3.** En el cas de voler computar els metres edificats com a sostre de substitució, d’acord amb l’[article 33 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-33), caldrà acompanyar la sol·licitud d’un aixecament detallat de l’edifici a enderrocar que justifiqui la superfície edificada existent.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 24*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 24*
 
 <a id="art-33"></a>
 #### Article 33. Llicència de moviments de terres
@@ -396,7 +396,7 @@ Està subjecta a llicència de parcel·lació, la segregació i/o l’agregació
 
 **2.** Les tipologies i condicions dels moviments de terra, la documentació que cal presentar acompanyant la sol·licitud, i les autoritzacions de treballs per protegir els terrenys dels riscos naturals s’ajustaran a les disposicions dels articles 96, 97 i 98 RC.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 24*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 24*
 
 <a id="art-34"></a>
 #### Article 34. Llicències d'obres d’urbanització
@@ -405,14 +405,14 @@ Està subjecta a llicència de parcel·lació, la segregació i/o l’agregació
 
 **2.** Les llicències d’obres d’urbanització i la documentació que cal presentar acompanyant la sol·licitud s’ajustaran a les disposicions dels articles 100, 101 i 102 RC.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 25*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 25*
 
 <a id="art-35"></a>
 #### Article 35. Llicència condicionada a l’execució simultània de la urbanització
 
 Els propietaris de terrenys inclosos en el sòl urbà consolidat de gestió directa que no tinguin tots els serveis urbanístics exigits per merèixer la condició de solar i ser edificats podran sol·licitar autorització per realitzar, simultàniament a l’edificació, les obres d’urbanització requerides per dotar les parcel·les dels serveis urbans que manquin. L’autorització de l‘execució simultània està condicionada a la prestació d’una garantia per un import equivalent al 15 % del cost de les obres d’urbanització pendents i a la resta de condicions indicades en l’article 103 RC.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 25*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 25*
 
 <a id="art-36"></a>
 #### Article 36. Autoritzacions en règim d’obres i actuacions provisionals d’ús no rural en Sòl Urbà No
@@ -445,7 +445,7 @@ Consolidat (SUNC) i unitats d’actuació amb clau 6 en sòl urbanitzable.
 
 **h)** Els tancaments exteriors seran de fusta, tot i que també es podran autoritzar altres materials que imitin la fusta, i les baranes exteriors seran de fusta o ferro forjat.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 25*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 25*
 
 <a id="art-37"></a>
 #### Article 37. Autoritzacions en règim d’obres i actuacions provisionals d’ús no rural en unitats
@@ -476,7 +476,7 @@ d’actuació amb clau 7 en sòl urbanitzable.
 
 **b)** Reconstruir l’edificació enrunada, d’acord amb els criteris de l’article 148.8 d’aquestes NNUU; i sempre que aquesta parcel·la compleixi amb la condició de superfície mínima establerta, - si aquesta ocupava en planta una superfície inferior a 100 m² en planta, es podrà ampliar fins a dita superfície màxima, si la parcel·la té una superfície igual o superior a 6.000 m². - si aquesta ocupava en planta una superfície inferior a 150 m² en planta, es podrà ampliar fins a dita superfície màxima, si la parcel·la té una superfície igual o superior a 12.000 m². La part ampliada haurà de ser harmònica amb la part reconstruïda i ho serà en règim d’obres i usos provisionals. En aquest cas no s’acceptarà la construcció de cap altre edificació.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 26*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 26*
 
 <a id="art-38"></a>
 #### Article 38. Autorització per activitats d’ús rural en sòl urbà no consolidat, urbanitzable i no urbanitzable
@@ -489,7 +489,7 @@ d’actuació amb clau 7 en sòl urbanitzable.
 
 **4.** Segons allò disposat en l’[article 52 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-52) i en l’article 18.3 del RU, no necessiten d'autorització, en els sòls no urbanitzables de tipus forestal, agrícola o ramader, la crema de vegetació i el desbrossament per aprofitar la llenya que no comporti tala d'arbres. La crema de vegetació s'ha d'ajustar a les condicions establertes en la reglamentació reguladora de la matèria.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 27*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 27*
 
 <a id="art-39"></a>
 #### Article 39. Autorització de treballs per protegir els terrenys dels riscos naturals
@@ -502,4 +502,4 @@ d’actuació amb clau 7 en sòl urbanitzable.
 
 **4.** Quan, d’acord amb la normativa sectorial esmentada, la naturalesa i el grau dels riscos naturals existents permetin dur a terme treballs de protecció que facin compatibles l’ocupació i l’edificació eventual dels terrenys afectats, l’atorgament de les llicències urbanístiques que en cada cas siguin procedents resta condicionada a l’autorització prèvia del treball de protecció, i també a la determinació prèvia de les característiques constructives de les edificacions, en els termes que disposi la reglamentació establerta pel Govern, d’acord amb l’article 38.3 de la Llei general d’ordenació del territori i urbanisme. Quan l’execució de treballs de protecció requereixi l’execució simultània de treballs d’urbanització o d’edificació, s’han de justificar en la documentació de la llicència urbanística els aspectes següents: - La impossibilitat de l’execució prèvia del treball de protecció. - Les fases d’execució dels treballs de protecció i dels treballs d’urbanització o d’edificació que es prevegin desenvolupar simultàniament, prioritzant en la planificació els que corresponen a treballs de protecció. - Les mesures que s’han d’adoptar per garantir la seguretat de l’execució simultània dels treballs. - Les mesures de seguretat que s’han d’adoptar en el supòsit d’aturada dels treballs en qualsevol fase de l’execució. Tant l’autorització comunal dels treballs de protecció com la llicència d’urbanització o d’edificació requereixen l’informe favorable previ del Govern.
 
-*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026, pàgina 28*
+*Font: Modificació 5 (text refós), BOPA núm. 33 de l'1 d'abril del 2026; modificació 6 en tràmit (BOPA núm. 116 del 14-10-2026), pàgina 28*

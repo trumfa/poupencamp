@@ -55,6 +55,11 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   const llegeix = async p => JSON.parse(await readFile(D_(p), 'utf8'));
   const fitxes = await llegeix('fitxes.json'), articles = await llegeix('articles.json');
   const { claus: CLAUS } = await llegeix('claus.json');
+  // modificacions en tràmit (norma/canillo/document.json, estat_tramit): avís a les fitxes i claus afectades
+  const DOCJ = JSON.parse(await readFile(join(ARREL, 'norma', 'canillo', 'document.json'), 'utf8'));
+  const TRAMIT = DOCJ.estat_tramit || [];
+  const refTramit = t => { const f = DOCJ.fonts.find(x => x.id === t.per) || {}; const b = f.bopa || {};
+    return `La modificació ${t.per.replace(/^M0?/, '')} del POUPC, en tràmit (BOPA núm. ${b.num} del ${b.data ? b.data.split('-').reverse().map(Number).join('-') : ''})`; };
   const recintes = existsSync(D_('recintes.geojson')) ? await llegeix('recintes.geojson') : { features: [] };
   // la correcció mesurada a mà sobre l'ortofoto (data/canillo/encaix.json, vegeu ajust.mjs): s'aplica
   // a tot el que es dibuixa; l'eina d'encaix treballa sobre les posicions originals
@@ -123,6 +128,12 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
     if (f.cls === 'PA') av.push({ to: 'info', x: "Polígon d'actuació: les parcel·les ja són sòl urbà, però cal completar la urbanització i fer les cessions que diu la fitxa." });
     if (/gran moviment del Forn/i.test(JSON.stringify(f.apartats || {}))) av.push({ to: 'atencio', x: "Dins de l'àmbit de l'estudi del gran moviment del Forn: cal tenir-ne en compte les restriccions per edificar." });
     if (f.pla_parcial) av.push({ to: 'info', x: 'La unitat ja té un pla parcial aprovat: valen les condicions més restrictives entre el pla parcial i la clau.' });
+    if (f.superficie_nota) av.push({ to: 'info', x: f.superficie_nota });
+    for (const t of TRAMIT) {
+      const kc = (f.claus || []).filter(c => (t.claus || []).includes(c));
+      if ((t.fitxes || []).includes(f.nom)) av.push({ to: 'atencio', x: `${refTramit(t)}, canvia aquesta fitxa. Encara no és definitiva: fins aleshores val la fitxa vigent. ${t.suspensio || ''}`.trim() });
+      else if (kc.length) av.push({ to: 'atencio', x: `${refTramit(t)}, canvia condicions ${kc.length > 1 ? 'de les claus' : 'de la clau'} ${kc.join(' i ')}. Encara no és definitiva. ${t.suspensio || ''}`.trim() });
+    }
     // els usos: els de la clau (o claus) de la unitat, més els que la fitxa hi afegeix
     const textUsos = sz.map(z => (CLAUS[z.c].valors.find(v => v.p === 'Usos') || {}).no || '').join(' ') + ' ' + ((f.condicions || {})['Condicions d’ús'] || '');
     const us = USOS.filter(([, rx]) => rx.test(textUsos)).map(([k]) => k);
@@ -191,13 +202,14 @@ export async function generaCanillo({ ARREL, DIST, SITE, plantilla, encampData, 
   // ---------------------------------------------------------------- textos
   const T = { ...encampData.T,
     home_titol: 'El POUP de Canillo',
-    home_subtitol: "Consulta què diu el Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC) sobre qualsevol unitat d'actuació, en llenguatge planer i amb l'article de la norma a cada punt.",
+    home_subtitol: "Consulta què diu el Pla d'Ordenació i Urbanisme Parroquial de Canillo (POUPC) sobre qualsevol unitat d'actuació, en llenguatge planer i amb l'article de la norma a cada punt."
+      + (TRAMIT.length ? ' La modificació 6 és en tràmit (aprovació provisional, BOPA núm. 116 del 14-10-2026) i comporta la suspensió de les llicències que no s\'hi ajustin en els àmbits afectats: es detalla a cada fitxa afectada.' : ''),
     cerca_placeholder: 'Unitat (PA, SUC, SUNC, SUBLE) o codi de parcel·la',
     cerca_ajuda: "Busca la unitat pel codi (per exemple «SUBLE 12» o «PA-22») o el codi cadastral de la parcel·la (1P…): el plànol t'hi portarà i et dirà de quina unitat és.",
     peu_credits: 'Projecte independent · Dades del POUP de Canillo (text refós de la modificació 5, BOPA núm. 33 del 2026)',
     ua_intro: '', avis_bopa: "L'únic text vàlid és el publicat al BOPA.",
     planol_nota: 'Plànol de la fitxa urbanística (modificació 5 del POUPC, BOPA núm. 33 del 2026).',
-    historic_nota: "El POUPC (revisió del 2023) s'ha modificat cinc vegades; la modificació 5 és un text refós que substitueix totes les anteriors." };
+    historic_nota: "El POUPC (revisió del 2023) s'ha modificat cinc vegades; la modificació 5 és un text refós que substitueix totes les anteriors. La modificació 6 és en tràmit (aprovació provisional del 8-10-2026, BOPA núm. 116)." };
   const nUA = ua.length, nDib = Object.keys(mapaUa).length;
   const titol = "POUP Canillo · Pla urbanístic de Canillo (POUPC): unitats d'actuació i plànol";
   const desc = `Consulta el POUPC, el pla d'ordenació i urbanisme de Canillo: què diu de cada una de les ${nUA} unitats d'actuació, amb el plànol, les claus i l'article de la norma a cada punt.`;
