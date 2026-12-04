@@ -33,4 +33,4 @@ integrar-se dins de la UA Envalira del Mig en SUC, amb les mateixes condicions d
 
 - **cobertura**: àrea diferenciada
 - **pdf_drive_id**: 1BCpl6uU4hiSVViYRO6nPK5bBG2n8NsGk
-- **Claus**: 5A/B
+- **Claus**: 5A, 5B

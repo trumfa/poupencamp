@@ -338,10 +338,13 @@ const ADMIN = [
   ['ordino/editor.html', 'ordino', 'Ordino · editor de perímetres', 'Redibuixar a mà el perímetre de les UA que surten malament, amb el plànol de la fitxa al costat.'],
   ['ordino/encaix.html', 'ordino', 'Ordino · encaix sobre l\'ortofoto', 'Arrossegar unes quantes UA fins que quadrin amb l\'ortofoto: la desviació mesurada corregeix les UA.'],
   ['canillo/editor.html', 'canillo', 'Canillo · editor de perímetres', 'Redibuixar a mà el perímetre de les UA que surten malament (vèrtexs, peces noves), amb el plànol de la fitxa al costat.'],
+  ['encamp/editor-taules.html', 'encamp', 'Encamp · editor de les taules', 'Editar els textos de la web i la normativa (claus, paràmetres, unitats, plans parcials, convenis…) i desar-los al repositori.'],
   ['canillo/encaix.html', 'canillo', 'Canillo · encaix sobre l\'ortofoto', 'Arrossegar unes quantes UA fins que quadrin amb l\'ortofoto: la desviació mesurada corregeix les UA i el cadastre.'],
 ];
 const NOM_PARR = { encamp: 'Encamp', canillo: 'Canillo', ordino: 'Ordino' };
 await mkdir(join(DIST, 'admin'), { recursive: true });
+await mkdir(join(DIST, 'encamp'), { recursive: true });
+await cp(join(ARREL, 'src', 'editor-taules.html'), join(DIST, 'encamp', 'editor-taules.html'));   // l'editor de les taules d'Encamp
 for (const [orig, par] of ADMIN) {
   let html;
   try { html = await readFile(join(DIST, orig), 'utf8'); } catch { console.warn(`  admin: ${orig} no hi és (parròquia desactivada?)`); continue; }

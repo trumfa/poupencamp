@@ -53,3 +53,15 @@ Ho fa `scripts/encamp/afegeix_pp_convenis_preus.py`.
 - **Figures** (`scripts/encamp/figures.py`, 25): annex 01, annex 03 i les làmines de l'annex 04 (les illes E i F, de la M05).
 - **Scripts:** `nova-modificacio.py`, `compara-planol-pdf.py` i `recintes-de-pdf.py` llegeixen les taules i ja no el full de càlcul.
 - **`valida.py`:** avisa dels patrons d'OCR típics («m7», «parcel l…», «parcel.l…», text d'índex colat, traços de plànol).
+
+## 2026-12-04 · Editor, illes de les Bons i claus planeres
+
+- **Editor de les taules** a `/admin/encamp/editor-taules` (`src/editor-taules.html`):
+  - edita els JSON de `taules/` i `web/` i els desa al repositori a través del worker;
+  - a les taules de la norma, «Versió nova» conserva la fila d'abans com a no vigent.
+- **Annex 04** (`scripts/encamp/illes_bons.py`): les regles per edifici i els estudis volumètrics (EV01 a EV05) de les
+  illes A, B, C, D, G, H, I i J, transcrits de les làmines de la M04. Amb les E i F de la M05, l'annex queda sencer.
+- **Claus** (`scripts/encamp/planer_claus.py`):
+  - versió planera dels 28 paràmetres que no en tenien;
+  - el valor de «13 · Apartat 4» duia enganxat el títol VII.
+- **«5A/B» a les fitxes:** són dues claus, la 5A i la 5B. `norma.py` ja les separa, com feia la web.

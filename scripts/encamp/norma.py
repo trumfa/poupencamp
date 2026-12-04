@@ -80,7 +80,9 @@ for f in totes:
         continue
     r = {'id': f['id_fitxa'], 'nom': noms.get(f['id_ua'], f['id_ua']), 'ua': f['id_ua'],
          **{k: f[k] for k in CAMPS if f.get(k)},
-         'claus': re.findall(r'\(Clau\s+([^)]+)\)', (f.get('zones', '') + ' ' + f.get('subzones', '')))}
+         # «(Clau 5A/B)» són dues claus, la 5A i la 5B (com fa build-data.mjs)
+         'claus': [c for x in re.findall(r'\(Clau\s+([^)]+)\)', (f.get('zones', '') + ' ' + f.get('subzones', '')))
+                   for c in ([x] if '/' not in x else [x.split('/')[0]] + [re.match(r'^\d*', x).group() + y for y in x.split('/')[1:]])]}
     ant = [g for g in totes if not vig(g) and g.get('substituida_per') == f['id_fitxa']]
     if ant:
         r['historial'] = [{'per': f.get('modificacio'), 'tipus': 'substituïda', 'abans': g['id_fitxa'], 'data': g.get('vigent_fins_a')} for g in ant]
