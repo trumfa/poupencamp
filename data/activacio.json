@@ -10,19 +10,19 @@
    "cadastre": true
   },
   "ordino": {
-   "poup": true,
-   "cadastre": true
+   "poup": false,
+   "cadastre": false
   },
   "massana": {
    "poup": true,
    "cadastre": true
   },
   "andorra-la-vella": {
-   "poup": true,
-   "cadastre": true
+   "poup": false,
+   "cadastre": false
   },
   "escaldes": {
-   "poup": true,
+   "poup": false,
    "cadastre": true
   },
   "sant-julia": {
