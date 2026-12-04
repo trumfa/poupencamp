@@ -6,7 +6,8 @@
  */
 import { writeFile, mkdir, readFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+const require_fs = { readFileSync };
 import { FULL, PESTANYES } from './config.mjs';
 import { aMercator, formesDeGeoJSON } from './geo.mjs';
 
@@ -311,6 +312,16 @@ for (const a of F.articles) arts[(a.article || '').trim()] = {
 const avisos = Object.fromEntries(C.avisos.filter(a => a.visible === 'SÍ')
   .map(a => [a.id_avis, { to: a.to, x: a.text }]));
 
+// Taules que no eren al full de càlcul (només a norma/encamp/taules/): els plans parcials aprovats i els preus de
+// repercussió del sòl (SUC i SUCc), per a l'equivalent econòmic de la cessió (art. 14.12 de les normes).
+const taulaJSON = nom => { try { const { readFileSync } = require_fs; const j = JSON.parse(readFileSync(`${ARREL}norma/encamp/taules/${nom}.json`, 'utf8'));
+  return j.files; } catch { return []; } };
+const PPs = {}, PREU = {};
+const nombre = t => parseFloat(String(t || '').replace(/\./g, '').replace(',', '.')) || 0;
+// un pla parcial que només ordena una part de la unitat (Casa Areny: àmbits 1 i 6 del sector S1) no la desenvolupa sencera
+const ppSencer = (pp, sup) => !nombre(sup) || nombre(pp.superficie_m2) >= 0.9 * nombre(sup);
+for (const r of taulaJSON('plans_parcials')) if (r.id_ua && r.visible !== 'NO') (PPs[r.id_ua] ||= []).push(r);
+for (const r of taulaJSON('preus_repercussio')) if (r.id_ua) PREU[r.id_ua] = r;
 const fitxes = {};
 for (const f of F.fitxes) if (f.id_ua) (fitxes[f.id_ua] ||= []).push(f);
 const prot = {};
@@ -498,14 +509,17 @@ for (const u of F.unitats) {
           : `Hi conviuen ${un}: el que pots fer depèn d'on és exactament la teva parcel·la.`;
       } else f2 = T.resum_zones_cap || '';
       const g = (p.gestio || '').toLowerCase();
-      const f3 = g.includes('pla parcial') ? T.gestio_pla_parcial : (g.includes('directa') ? T.gestio_directa : '');
+      const pp = (PPs[idu] || []).filter(x => ppSencer(x, p.superficie_m2)).at(-1);
+      const f3 = pp ? `Ja té el pla parcial ${pp.tipus === 'modificació' ? 'modificat i ' : ''}aprovat (decret del ${pp.decret}, BOPA núm. ${pp.bopa_num}). Per edificar-hi falta encara executar el que preveu el pla: la reparcel·lació i la urbanització.`
+        : g.includes('pla parcial') ? T.gestio_pla_parcial : (g.includes('directa') ? T.gestio_directa : '');
       part.res = [f1, f2, f3];
     }
 
     // avisos
     const idsAv = [];
     const mapa2 = { SUBLE: 'AV1', SUNC: 'AV2', SNUBLE: 'AV3', SNU: 'AV3' };
-    if (mapa2[part.cls]) idsAv.push(mapa2[part.cls]);
+    const ppA = PPs[idu] || [], ppTot = ppA.filter(x => ppSencer(x, p.superficie_m2));
+    if (mapa2[part.cls] && !(ppTot.length && ['AV1', 'AV2'].includes(mapa2[part.cls]))) idsAv.push(mapa2[part.cls]);
     if (part.tf === 'àrea diferenciada') idsAv.push('AV4');
     if (part.tf === 'UA definició volumètrica') idsAv.push('AV5');
     if (prot[idu]) idsAv.push('AV6');
@@ -513,6 +527,21 @@ for (const u of F.unitats) {
     if ((part.cob || '').includes('sense aprofitament privat')) idsAv.push('AV8');
     part.av = idsAv.filter(i => avisos[i]).map(i => ({ ...avisos[i] }));
     if (u.avis_propi) part.av.push({ to: 'atencio', x: u.avis_propi });
+    // el planejament derivat aprovat i el preu de repercussió (taules que no eren al full)
+    for (const pp of ppA) {
+      const txt = `${pp.tipus === 'modificació' ? 'Modificació del pla parcial' : 'Pla parcial'} aprovat pel decret del ${pp.decret} (BOPA núm. ${pp.bopa_num}, ${pp.bopa_data})` +
+        `${pp.ambit && !/^\s*$/.test(pp.ambit) ? `, per a l'àmbit «${pp.ambit}»` : ''}${pp.superficie_m2 ? ` de ${pp.superficie_m2} m²` : ''}.`;
+      part.pr.push({ b: 'B7', o: 2, et: 'Pla parcial', aj: "El pla parcial ordena la unitat (vials, cessions i on va l'edificació) dins del que permet el POUPE.",
+                     pl: txt, nk: 'o', c: '', niv: 'fitxa', src: 'fitxa', u: pp.url || '' });
+    }
+    if (ppTot.length && ['SUBLE', 'SUNC'].includes(part.cls))
+      part.av.unshift({ to: 'info', x: `Aquesta unitat ja té el pla parcial aprovat (BOPA núm. ${ppTot.at(-1).bopa_num}, ${ppTot.at(-1).bopa_data}). Abans d'edificar cal la reparcel·lació i la urbanització que preveu el pla.` });
+    else if (ppA.length)
+      part.av.push({ to: 'info', x: `Una part d'aquesta unitat («${ppA.at(-1).ambit}», ${ppA.at(-1).superficie_m2} m²) té pla parcial aprovat (BOPA núm. ${ppA.at(-1).bopa_num}, ${ppA.at(-1).bopa_data}).` });
+    if (PREU[idu]) part.pr.push({ b: 'B3', o: 6, et: 'Preu de repercussió (cessió)',
+      aj: "El preu amb què es calcula l'equivalent econòmic de la cessió obligatòria quan no es cedeix terreny (art. 14.12 de les normes).",
+      pl: `${PREU[idu].preu_eur_m2} € per m² de sostre edificat (decret del ${PREU[idu].decret}, BOPA núm. ${PREU[idu].bopa_num}).`,
+      nk: 'o', c: '', niv: 'fitxa', src: 'fitxa' });
 
     // punts propis de la fitxa
     for (const a of alcades(p.ordenacio, z)) {
