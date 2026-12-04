@@ -158,6 +158,8 @@ Els **plànols** no són aquí:
 8. **Plànols:** si canvien perímetres, es tornen a dibuixar les unitats afectades (amb
    `scripts/recintes-de-pdf.py` o a l'editor).
 9. Actualitzar `versio` i `vigent_des_de` de `document.json`.
+   **I sempre `norma/ultim-bopa.json`** (vegeu la secció 5 bis): data i número del BOPA de la modificació, si és el
+   més recent de la parròquia.
 10. Entrada a `historial.md`, amb:
     - la modificació, el BOPA i la data;
     - el resum dels canvis;
@@ -208,7 +210,27 @@ Abans del commit cal haver comprovat:
 - [ ] `valida.py` sense errors;
 - [ ] les vistes regenerades (`git status` mostra els `.md` canviats juntament amb els `.json`);
 - [ ] a la web, 2 o 3 fitxes i articles afectats es veuen bé;
-- [ ] `historial.md` actualitzat, si és una modificació.
+- [ ] `historial.md` actualitzat, si és una modificació;
+- [ ] `norma/ultim-bopa.json` actualitzat amb la data i el número del darrer BOPA de la parròquia (secció 5 bis).
+
+## 5 bis. «Última actualització» i avís d'entrada (obligatori a cada actualització)
+
+- Totes les pàgines de cada parròquia diuen **«Última actualització: DD-MM-AAAA (BOPA núm. N)»**: la data i el número
+  del **darrer BOPA tingut en compte** a la parròquia (una norma, una modificació, un text refós o una correcció
+  d'errades). Ho llegeix `scripts/cloudflare.mjs` de **`norma/ultim-bopa.json`**.
+- **Cada cop que es carrega un BOPA nou d'una parròquia** (procediments A, B, C o D amb BOPA), s'ha d'actualitzar
+  `norma/ultim-bopa.json`:
+  ```json
+  "escaldes": {"data": "2024-05-02", "num": "51", "que": "IX modificació del POUPEE (decret del 29-4-2024)"}
+  ```
+  - `data`: la data de publicació del BOPA (AAAA-MM-DD), no la de l'acord;
+  - `num`: el número del BOPA;
+  - `que`: què s'hi publica (surt en passar el ratolí per sobre).
+  Si una parròquia encara no té el BOPA registrat, `data` i `num` són `null` i la web diu «pendent de registrar el BOPA».
+- Abans del commit, comprovar a la web que la línia de la parròquia actualitzada diu la data nova.
+- L'**avís d'entrada** («projecte personal, no oficial…») l'afegeix `scripts/cloudflare.mjs` a totes les pàgines (no a
+  `/admin/`). Cal acceptar-lo per veure la web; es recorda amb una cookie de sessió (`urbacad_avis`), de manera que torna a
+  sortir cada cop que s'obre el navegador però no en navegar per dins. Si se'n canvia el text, s'ha de dir a l'usuari.
 
 ## 6. Els resums són generats
 

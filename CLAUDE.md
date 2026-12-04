@@ -13,5 +13,8 @@ El pla urbanístic (POUP) i el cadastre de les parròquies d'Andorra, en llengua
   través del worker. El token de GitHub és un secret del worker; no es demana ni s'escriu mai al xat.
 - **Fitxers grans:** no s'hi afegeixen PDF originals ni imatges a mida completa (vegeu
   `norma/INSTRUCCIONS.md`, principi 4).
+- **Última actualització:** cada cop que es carrega un BOPA nou d'una parròquia, s'actualitza `norma/ultim-bopa.json`
+  (data i número del BOPA): és la línia «Última actualització: DD-MM-AAAA (BOPA núm. N)» de totes les pàgines de la
+  parròquia. Vegeu `norma/INSTRUCCIONS.md`, secció 5 bis.
 - **Dades personals:** no es copien noms de propietaris ni de persones que surtin als documents, com els
   noms dels convenis.
