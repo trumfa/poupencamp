@@ -173,7 +173,7 @@ export async function generaSantJulia({ ARREL, DIST, SITE, plantilla, encampData
     .replace('</head>', ld(t, `${SITE}/${SLUG}${cami}`, d) + '\n</head>')
     .replace('<span>Urbacad <small>Encamp</small></span>', `<span>Urbacad <small>${NOM}</small></span>`)
     .replace('<b>Urbacad · Encamp</b>', `<b>Urbacad · ${NOM}</b>`)
-    .replace(/<a class="gran" href="esquema\.html">[\s\S]*?<\/a>/, '')
+    .replace(/<a class="gran" href="esquema\.html">[\s\S]*?<\/a>/, '<a class="gran" href="cataleg">Catàleg<span>Edificis, espais i elements d\'interès històric, cultural o natural</span></a>')
     .replace(/<div class="pre">[\s\S]*?<\/div><\/main>/, `<div class="pre">${pre}</div></main>`);
   const llista = ua.map(u => `<li><a href="ua/${encodeURIComponent(u.id)}">${esc(u.n)}</a></li>`).join('');
   await writeFile(join(OUT, 'index.html'), pagina(titol, desc, '/', `<h1>El POUPSJL de Sant Julià de Lòria</h1><p>${esc(T.home_subtitol)}</p>
@@ -193,10 +193,44 @@ ${Pp.pr.map(x => `<h2>${esc(x.et)}</h2><p>${esc(x.pl)}</p>`).join('\n')}
 <p><img src="planols/${esc(u.id)}.webp" alt="Fitxa original de la unitat ${esc(u.n)}" width="600" loading="lazy"></p>`;
     await writeFile(join(OUT, 'ua', `${u.id}.html`), pagina(t, d, '/ua/' + encodeURIComponent(u.id), cosU));
   }
+
+  // ---------------------------------------------------------------- el catàleg comunal (pàgina estàtica, sense l'aplicació)
+  const CAT = existsSync(N('cataleg.json')) ? (await llegeix(N('cataleg.json'))).elements : [];
+  if (CAT.length) {
+    const ETQ = { adreca: 'Adreça', lloc: 'Poble o lloc', acces: 'Accés', epoca: 'Època', estil: 'Estil', estat: 'Estat de conservació' };
+    const grups = [...new Set(CAT.map(e => e.grup))];
+    const item = e => {
+      const fx = e.fitxa ? Object.entries(ETQ).filter(([k]) => e.fitxa[k]).map(([k, et]) => `<dt>${esc(et)}</dt><dd>${esc(e.fitxa[k])}</dd>`).join('') : '';
+      const mod = (e.historial || []).map(h => `<p class="cat-mod">${esc(h.nota)}</p>`).join('');
+      const cap = `<span class="cat-codi">${esc(e.codi)}</span> ${esc(e.denominacio)} <small>(${esc(e.tipus.toLowerCase())})</small>`;
+      return `<li data-t="${esc((e.codi + ' ' + e.denominacio + ' ' + (e.fitxa?.adreca || '') + ' ' + (e.fitxa?.lloc || '')).toLowerCase())}">` +
+        (fx || mod ? `<details><summary>${cap}</summary>${mod}${fx ? `<dl>${fx}</dl>` : ''}</details>` : cap) + '</li>';
+    };
+    const cos = `<h1>Catàleg comunal</h1>
+<p>Els edificis, espais i elements d'interès històric, monumental, cultural, natural o ambiental de Sant Julià de Lòria que protegeix
+el POUPSJL: el catàleg del 2015 i les dues fàbriques de tabac que hi afegeix la modificació del 2025. ${CAT.length} elements.</p>
+<p><input id="cat-q" type="search" placeholder="Busca per nom, codi o lloc (p. ex. «església», «Nagol», «C-3»)" aria-label="Buscar al catàleg"></p>
+${grups.map(g => { const els = CAT.filter(e => e.grup === g);
+  return `<section class="cat-cl"><h2>${esc(g)} <small>(${els.length})</small></h2><p class="cat-prot">${esc(els[0].proteccio || '')}</p><ul class="cat">${els.map(item).join('')}</ul></section>`; }).join('\n')}
+<p class="cat-peu">Font: catàleg comunal del POUPSJL (document e, BOPA núm. 83 del 9-12-2015, llegit per OCR) i decret del 25-6-2025 (BOPA núm. 80). L'únic text vàlid és el publicat al BOPA.</p>
+<style>.cat{list-style:none;padding:0;margin:0 0 1.5em}.cat li{padding:.45em 0;border-bottom:1px solid #e6e9ee}.cat summary{cursor:pointer}
+.cat-codi{display:inline-block;min-width:4.5em;font:600 .85em/1.4 ui-monospace,monospace;color:#3B5B8C}.cat dl{display:grid;grid-template-columns:minmax(8em,14em) 1fr;gap:.3em 1em;margin:.6em 0 .4em 1em;font-size:.93em}
+.cat dt{color:#5b6573}.cat dd{margin:0}.cat-mod{margin:.5em 0 0 1em;padding:.4em .7em;background:#fdf3e3;border-left:3px solid #d08a1c;font-size:.92em}
+.cat-prot{color:#4a5360;font-size:.93em;margin:.2em 0 .6em}.cat-cl h2 small,.cat small{color:#7a8492;font-weight:400}#cat-q{width:100%;max-width:34em;padding:.6em .8em;font-size:1em;border:1px solid #c9d0d9;border-radius:8px}
+.cat-peu{color:#7a8492;font-size:.9em}.cat-pag{padding:1.5em 0 3em;line-height:1.5}.cat-pag h1{font-size:2em;margin:.2em 0 .5em}.cat-pag h2{margin:1.2em 0 .4em}.cat-pag p{margin:.6em 0}@media(max-width:640px){.cat dl{grid-template-columns:1fr}}</style>
+<script>(function(){const q=document.getElementById('cat-q');q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();
+for(const s of document.querySelectorAll('.cat-cl')){let n=0;for(const li of s.querySelectorAll('li')){const ok=!v||li.dataset.t.includes(v);li.hidden=!ok;if(ok)n++;}s.hidden=!n;}});})();</script>`;
+    const dC = `El catàleg comunal del POUPSJL de Sant Julià de Lòria: ${CAT.length} edificis, espais i elements protegits (monuments, zones arqueològiques, edificis i elements urbans).`;
+    const h = pagina('Catàleg comunal · POUPSJL Sant Julià de Lòria', dC, '/cataleg', cos)
+      .replace(/<script id="dades" type="application\/json">[\s\S]*?<\/script>/, '')
+      .replace(/<script src="app\.js[^"]*"><\/script>/, '')
+      .replace('<div class="pre">', '<div class="cat-pag">');
+    await writeFile(join(OUT, 'cataleg.html'), h);
+  }
   const url = c => `<url><loc>${SITE}/${SLUG}${c}</loc></url>`;
   await writeFile(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${[url('/'), url('/explora'), ...ua.map(u => url('/ua/' + encodeURIComponent(u.id)))].join('\n')}
+${[url('/'), url('/explora'), url('/cataleg'), ...ua.map(u => url('/ua/' + encodeURIComponent(u.id)))].join('\n')}
 </urlset>
 `);
   return { id: SLUG, nom: NOM, unitats: nUA, dibuixades: 0, parcelles: 0 };
