@@ -2,7 +2,7 @@
  "parroquia": "Escaldes-Engordany",
  "nom": "Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió",
  "pla": "POUPEE",
- "versio": "Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)",
+ "versio": "Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit",
  "vigent_des_de": "2018-07-18",
  "normes_pdf": "static/escaldes/normes.pdf",
  "desfasament_pagines": 0,
@@ -32,7 +32,7 @@
   },
   {
    "id": "M02",
-   "titol": "II modificació: fitxes modificades per resolucions de la CTU (UA-SUble-02, 10, 45, UA-SUC-01)",
+   "titol": "II modificació: fitxes modificades per resolucions de la CTU (UA-SUC-01, UA-SUble-10, UA-SUble-45, UA-SUble-04.2) i clau 5a de l'Hotel Panorama",
    "tipus": "modificació",
    "bopa": {
     "num": null,
@@ -50,26 +50,33 @@
   },
   {
    "id": "M04",
-   "titol": "IV modificació (acord provisional): article 172",
-   "tipus": "modificació en tràmit",
+   "titol": "IV modificació: article 172 (amplada dels camins)",
+   "tipus": "modificació",
    "bopa": {
-    "num": null,
-    "data": "2019-08-19"
-   }
+    "num": "102",
+    "data": "2019-11-27"
+   },
+   "nota": "Al Drive hi ha el text de l'acord provisional (BOPA del 12-9-2019); l'aprovació definitiva és al BOPA núm. 102 del 27-11-2019, que cita la VIII."
   },
   {
    "id": "M05",
-   "titol": "V modificació (acord provisional): PA-06, PA-14, UA-SUC-1.x, articles 19, 117, 118, 119, 127 i 174",
-   "tipus": "modificació en tràmit",
+   "titol": "V modificació: PA-06, PA-14 (suprimit), UA-SUC-1.x, articles 19, 117, 118, 119, 127 i 174",
+   "tipus": "modificació",
    "bopa": {
-    "num": null,
-    "data": "2019-08-19"
-   }
+    "num": "102",
+    "data": "2019-11-27"
+   },
+   "nota": "Text de l'acord provisional; aprovació definitiva publicada al BOPA núm. 102 del 27-11-2019 (citat al text de l'art. 118 de la VIII)."
   },
   {
    "id": "M06",
-   "titol": "VI modificació (acord provisional): article 124",
-   "tipus": "modificació en tràmit"
+   "titol": "VI modificació: articles 122, 124, 125 i 128 (zona 4a, adaptació topogràfica)",
+   "tipus": "modificació",
+   "bopa": {
+    "num": null,
+    "data": "2021-01-25"
+   },
+   "nota": "Text de l'acord provisional del 25-1-2021. No s'ha localitzat el BOPA de l'aprovació definitiva; es considera vigent per indicació de l'usuari."
   },
   {
    "id": "M07",
@@ -88,6 +95,33 @@
     "num": null,
     "data": "2023-03-20"
    }
+  },
+  {
+   "id": "M09",
+   "titol": "IX modificació: límits de la UA-SUble-28 i de la UA-SUC-1.4",
+   "tipus": "modificació",
+   "bopa": {
+    "num": "51",
+    "data": "2024-05-02"
+   }
+  },
+  {
+   "id": "M10",
+   "titol": "X modificació (acord provisional): suspensió de plans parcials, parcel·lacions, urbanitzacions i edificacions de nova planta fins als estudis de capacitat de càrrega (Llei 32/2022)",
+   "tipus": "modificació en tràmit",
+   "bopa": {
+    "num": "3",
+    "data": "2024-01-09"
+   }
+  },
+  {
+   "id": "VAL2023",
+   "titol": "Decret del 19-10-2023 sobre els valors unitaris tipus del sòl (valors de cessió per unitat d'actuació)",
+   "tipus": "altres",
+   "bopa": {
+    "num": "128",
+    "data": "2023-10-25"
+   }
   }
  ],
  "dades": {
@@ -102,5 +136,11 @@
   "fitxes": "scripts/escaldes/fitxes.py",
   "consolidacio_fitxes": "scripts/escaldes/fitxes_mod.py",
   "planols": "scripts/escaldes/planols.py"
- }
+ },
+ "estat_tramit": [
+  {
+   "per": "M10",
+   "nota": "Acord provisional del 9-1-2024 (BOPA núm. 3): se suspèn l'atorgament de llicències i la tramitació de plans parcials, projectes de parcel·lació, d'urbanització i d'edificació de nova planta fins que s'aprovin els estudis de capacitat de càrrega de la Llei 32/2022 (exclou les llicències en curs i els drets ja obtinguts). Cal confirmar si encara és vigent."
+  }
+ ]
 }

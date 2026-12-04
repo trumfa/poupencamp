@@ -6,7 +6,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # UA-SUble-04.2
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit*
 
 > **Modificada per M02** (2019-02-04): S'afegeix a les determinacions fonamentals de l'ordenació que els terrenys que havien format part de la urbanització només participaran en els costos proporcionals del vial urbanitzador (resolució de la CTU). Canvia: Determinacions.
 

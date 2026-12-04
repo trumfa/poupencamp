@@ -1,7 +1,7 @@
 ---
 parroquia: escaldes
 pla: POUPEE
-versio: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)
+versio: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit
 titol: "Títol VI. Proteccions urbanístiques"
 articles: 140-166
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol VI. Proteccions urbanístiques
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)*
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit*
 
 ## Capítol I. Disposicions generals
 
@@ -30,7 +30,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **-** Protecció del medi ambient.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 127*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 127*
 
 ## Capítol II. Proteccions del patrimoni cultural immoble
 
@@ -43,7 +43,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3.** El patrimoni cultural immoble es considera un dels testimonis físics més rellevants de la història, la identitat i la creativitat de la parròquia. La present normativa i el Catàleg tenen com a objectiu i permeten la protecció, la conservació-restauració, la conservació integrada, el coneixement, el foment i la prospecció i recerca continuades per tal d’incorporar aquells béns que es puguin identificar en el futur.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 127*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 127*
 
 ## Capítol III. Protecció dels paisatges, conjunts, edificis, espais o elements
 
@@ -58,7 +58,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **-** La protecció específica per a la resta d’elements catalogats, en funció de les seves característiques i dels motius que en justifiquen la inclusió en el Catàleg comunal. Si bé el Catàleg incorpora, des de l’inici, un nivell significatiu de precisió pel que fa al règim particular de protecció, la complexitat de la gestió del patrimoni immoble exigeix sovint precisions complementàries o interpretacions necessàries. En aquests casos seran els serveis tècnics comunals que determinaran les precisions, i podran sol·licitar un informe extern ja sigui a un expert o al Patrimoni Cultural d’Andorra, i a aquest últim en particular quan el cas estudiat tingui repercussions importants sobre el patrimoni cultural immoble. En cas de dificultat d’interpretació, la decisió final es fonamentarà sempre en el principi de prudència i prevaldrà l’interès comú i el de la conservació del patrimoni cultural. El present Pla promourà la redacció de plans especials de protecció, posada en valor i dinamització per tal de fer més precisa i efectiva l’aplicació del objectius d’aquestes normes i del Catàleg comunal.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 128*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 128*
 
 <a id="art-143"></a>
 #### Article 143. Formes d’actuació i procediment per a la intervenció
@@ -71,14 +71,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4.** Caldrà l’informe del Patrimoni Cultural en tots els casos en què la Llei del patrimoni cultural d’Andorra així ho estableixi.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 129*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 129*
 
 <a id="art-144"></a>
 #### Article 144. Competència
 
 Correspon tant a la iniciativa pública com a la privada el desenvolupament de les determinacions de protecció, sens perjudici de les atribucions comunals pel que fa a la tramitació i aprovació d’aquestes iniciatives.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 129*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 129*
 
 <a id="art-145"></a>
 #### Article 145. Instruments
@@ -101,28 +101,28 @@ Correspon tant a la iniciativa pública com a la privada el desenvolupament de l
 
 **3.** Així mateix es podran formular estudis de detall per parcel·la, amb la finalitat d’efectuar propostes d’una millor integració arquitectònica de les edificacions a l’element. Amb aquesta finalitat, se seguiran les determinacions establertes al Pla d’Ordenació i Urbanisme Parroquial i les propostes es mantindran dins de l’esperit i els objectius d’aquest Pla.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 129*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 129*
 
 <a id="art-146"></a>
 #### Article 146. Procediment en el cas de ruïna legal
 
 En cas de declaració de ruïna legal d’algun dels elements a conservar del Catàleg, el Comú podrà iniciar expedient d’expropiació, segons els termes legals vigents, a fi de traspassar la propietat de l’element al patrimoni comunal i procedir amb els mitjans necessaris a la seva salvaguarda física.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 130*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 130*
 
 <a id="art-147"></a>
 #### Article 147. Regulació d’usos
 
 La normativa d’usos es remet a la regulació d’usos del Pla d’Ordenació i Urbanisme Parroquial, al Catàleg i, en el seu moment, a la dels instruments i documents que puguin complementar el Catàleg.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 130*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 130*
 
 <a id="art-148"></a>
 #### Article 148. Activitats temporals
 
 Quan per portar a terme alguna activitat molt concreta, dins dels usos permesos, fos necessari dotar els elements a protegir o protegits d’equips o instal·lacions especials, es permetrà, sempre que sigui de forma temporal i que la seva autonomia respecte de l’element garanteixi la total integritat d’aquest i de totes les seves parts i el principi de reversibilitat quedi plenament garantit.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 130*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 130*
 
 ## Capítol IV. Protecció del paisatge urbà
 
@@ -131,7 +131,7 @@ Quan per portar a terme alguna activitat molt concreta, dins dels usos permesos,
 
 Els propietaris d’edificacions, urbanitzacions d’iniciativa particular, solars, jardins, cartells i instal·lacions han de conservar-les en un estat que en garanteixi la seguretat, la salubritat i el valor paisatgístic públic. És obligatori portar a terme les obres de manteniment, reparació o reposició que siguin necessàries, d’acord amb les ordinacions i altres normes específiques vigents i que permetin la integració paisatgística plena i de qualitat d’aquestes propietats al medi en el qual s’inscriuen, especialment les ubicades en àrees d’interès paisatgístic elevat, ja sigui urbà o rural. En aquest sentit, el Comú es reserva el dret de denegar una llicència urbanística per raons estètiques, de seguretat o paisatgístiques, entre d’altres.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 131*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 131*
 
 <a id="art-150"></a>
 #### Article 150. Ordre d’execució referida a l’obligatorietat de la conservació
@@ -142,7 +142,7 @@ Els propietaris d’edificacions, urbanitzacions d’iniciativa particular, sola
 
 **3.** Els espais verds lliures d’ocupació edificatòria pel seu paper fonamental en el manteniment del paisatge hauran de tenir un tractament específic i acurat de neteja i manteniment compatible amb la seva funció ambiental i paisatgística. En aquest sentit, cal complir les ordinacions i altres normes específiques aprovades pel Comú que regulin aquests aspectes, especialment els referents a la conservació de la vegetació i del mobiliari urbà.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 131*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 131*
 
 <a id="art-151"></a>
 #### Article 151. Incorporació de criteris paisatgístics a les noves construccions
@@ -161,7 +161,7 @@ Per tal de minimitzar l’impacte derivat de la incidència d’aquest Pla en el
 
 **e)** Totes les noves edificacions hauran d’adaptar, pel que fa a les seves condicions estètiques, el nivell d’integració i el respecte al medi en el qual s’insereixen, als criteris del Conveni Europeu de Paisatge d’octubre de l’any 2000.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 131*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 131*
 
 <a id="art-152"></a>
 #### Article 152. Elements significatius del paisatge
@@ -170,28 +170,28 @@ Per tal de minimitzar l’impacte derivat de la incidència d’aquest Pla en el
 
 **a)** La xarxa de camins i vials tradicionals es considera un conjunt de circuits de gran valor que compleixen tant la funció de testimoni històric com la de complement i recurs significatiu en les comunicacions urbanes de vianants i en la connectivitat entre el centre urbà i les corones més rurals i naturals. Per aquest motiu, el Comú vetllarà perquè les urbanitzacions, construccions, usos o activitats no en pertorbin les qualitats i la funcionalitat. D’altra banda, s’implementaran actuacions per revalorar i recuperar la qualitat d’aquells sectors o punts neuràlgics de la xarxa de camins tradicionals que no gaudeixin del nivell de qualitat paisatgística i mediambiental adequat, millorant-ne, sempre que la topografia ho permeti, l’accessibilitat als vianants i la seguretat.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 132*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 132*
 
 <a id="art-153"></a>
 #### Article 153. Soterrament de la xarxa elèctrica i d’altres serveis
 
 Els nous trams de xarxa elèctrica i altres serveis que habitualment són aeris que s’implantin en la Parròquia s’han de realitzar de forma soterrada, sempre que sigui tècnicament i econòmicament viable, especialment els trams que passen pels marges dels rius i a proximitat d’elements del Catàleg o d’interès paisatgístic. El Comú vetllarà perquè les línies i els serveis existents es vagin soterrant progressivament.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 132*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 132*
 
 <a id="art-154"></a>
 #### Article 154. Restauració paisatgística
 
 En qualsevol dels projectes derivats d’aquest Pla és obligatori dur a terme la restauració i la revegetació de tots els espais que s’han vist afectats, de forma total o parcial, durant la fase d’execució de qualsevol obra, així com tots aquells espais planers o atalussats de nova creació. La revegetació es farà amb espècies herbàcies, arbustives o arbòries autòctones.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 132*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 132*
 
 <a id="art-155"></a>
 #### Article 155. Agressions al patrimoni de la Parròquia
 
 Resta expressament prohibit desfer orris, pletes, cabanes de pastor, carboneres, cussols, parets de pedra seca tradicionals delimitadores de prats de dall, feixes i tarteres, així com malmetre qualsevol bé catalogat de la parròquia. Aquestes agressions, com també la destrucció de camins tradicionals, arbrat viari i mobiliari urbà, seran degudament sancionades. El responsable haurà de restituir el dany causat al seu càrrec.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 132*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 132*
 
 ## Capítol V. Protecció del medi ambient
 
@@ -202,7 +202,7 @@ Resta expressament prohibit desfer orris, pletes, cabanes de pastor, carboneres,
 
 **2.** Sens perjudici dels preceptes continguts en el present capítol, són d’obligat compliment les ordinacions i altres normes específiques que regulin aquests aspectes.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 133*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 133*
 
 <a id="art-157"></a>
 #### Article 157. Objectius de la protecció ambiental
@@ -231,7 +231,7 @@ Resta expressament prohibit desfer orris, pletes, cabanes de pastor, carboneres,
 
 **f)** La protecció d’espais amb especial interès ecològic
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 133*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 133*
 
 <a id="art-158"></a>
 #### Article 158. Desenvolupament de les mesures de protecció del medi ambient
@@ -240,7 +240,7 @@ Resta expressament prohibit desfer orris, pletes, cabanes de pastor, carboneres,
 
 **2.** Els criteris o bases que han d’informar el contingut d’aquestes ordinacions i l’actuació del Comú en tot allò que incideixi en el medi són els que es detallen als articles següents, l’abast dels quals és la conservació de la qualitat atmosfèrica, la protecció del patrimoni natural, la qualitat acústica, la qualitat lumínica i la sostenibilitat en l’ús dels recursos naturals.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 133*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 133*
 
 <a id="art-159"></a>
 #### Article 159. Protecció contra la contaminació atmosfèrica i lumínica
@@ -253,7 +253,7 @@ Resta expressament prohibit desfer orris, pletes, cabanes de pastor, carboneres,
 
 **4.** Pel que fa a la contaminació lumínica, les instal·lacions i els aparells d’il·luminació, tant públics com privats, s’han de dissenyar i instal·lar de manera que previnguin la contaminació lumínica i s’afavoreixi l’estalvi, l’ús adequat i l’aprofitament de l’energia, seguint els criteris bàsics que estableixi l’ordinació parroquial corresponent.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 133*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 133*
 
 <a id="art-160"></a>
 #### Article 160. Protecció dels hàbitats naturals, la biodiversitat i els elements naturals singulars
@@ -274,7 +274,7 @@ Resta expressament prohibit desfer orris, pletes, cabanes de pastor, carboneres,
 
 **8.** En els projectes comunals o d’iniciativa del Comú no s’admetrà l’ús de productes elaborats amb fustes tropicals que no disposin d’una garantia o certificació que la fusta utilitzada ha estat obtinguda amb criteris ambientalment correctes. Aquest criteri s’aplicarà igualment per a la utilització de qualsevol altre material.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 134*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 134*
 
 <a id="art-161"></a>
 #### Article 161. Connectivitat
@@ -289,7 +289,7 @@ Resta expressament prohibit desfer orris, pletes, cabanes de pastor, carboneres,
 
 **5.** Es prohibeix la circulació de maquinària, l’aplegament de materials, l’obertura de camins o qualsevol altra actuació que interrompi o afecti la continuïtat dels drenatges naturals. En el cas que s’intercepti algun drenatge natural, caldrà assegurar-se que es manté la seva continuïtat i capacitat de desguàs.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 134*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 134*
 
 <a id="art-162"></a>
 #### Article 162. Gestió dels recursos hidrològics
@@ -316,7 +316,7 @@ Resta expressament prohibit desfer orris, pletes, cabanes de pastor, carboneres,
 
 **11.** Les noves construccions i activitats derivades del Pla, hauran d’incorporar l’aplicació de sistemes d’instal·lacions de dipòsit d’acumulació d’aigua que en permetin l’aprofitament, en compliment de les ordinacions i altres normes específiques que regulin aquest aspecte.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 135*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 135*
 
 <a id="art-163"></a>
 #### Article 163. Eficiència de l’ús energètic
@@ -325,14 +325,14 @@ Resta expressament prohibit desfer orris, pletes, cabanes de pastor, carboneres,
 
 **2.** Cal prioritzar la concentració de l’edificabilitat de les unitats d’actuació on el grau d’insolació sigui més gran, per tal de minimitzar el consum energètic i aprofitar l’energia solar natural passiva. El planejament derivat que les desenvolupi integrarà el grau d’insolació com a aspecte rellevant a l’hora de plantejar l’ordenació de les edificacions dins de la unitat d’actuació.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 135*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 135*
 
 <a id="art-164"></a>
 #### Article 164. Protecció contra la contaminació acústica, les ones i les vibracions
 
 El Comú podrà examinar els nivells màxims d’emissió de les instal·lacions, aparells, antenes de comunicació, construccions, obres, activitats, actes i comportaments que produeixin sorolls i vibracions que puguin causar molèsties a les persones, puguin afectar la seva salut o modifiquin l’estat natural de l’ambient. En els nous projectes derivats del Pla es definirà un perímetre de protecció que no pot ser ocupat per usos residencials, permanents ni temporals, així com tampoc activitats culturals, d’oci o d’esport. Tot això sens perjudici de la regulació que determini Govern mitjançant la normativa corresponent.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 136*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 136*
 
 <a id="art-165"></a>
 #### Article 165. Gestió dels residus
@@ -359,7 +359,7 @@ El Comú podrà examinar els nivells màxims d’emissió de les instal·lacions
 
 **e)** Implantar suficients punts de recollida selectiva per als residus sòlids urbans (RSU) en contenidors específics i fer-ne una gestió acurada, amb l’objectiu d’iniciar la recollida de la fracció orgànica abans de la propera revisió del Pla.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 136*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 136*
 
 <a id="art-166"></a>
 #### Article 166. Àrees d’intervenció ambiental
@@ -370,4 +370,4 @@ El Comú podrà examinar els nivells màxims d’emissió de les instal·lacions
 
 **3.** Pel que fa a la intervenció ambiental en els marges dels llits de rius i cursos d’aigua, amb l’objectiu de netejar-los d’arbrat i de residus, adequar-ne l’accés i d’adequar-los paisatgísticament, el Comú tramitarà els corresponents plans especials de gestió del llit del riu, particularment en els casos dels rius Madriu, Valira d’Orient i Valira del Nord.
 
-*Font: Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació), pàgina 137*
+*Font: Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit, pàgina 137*

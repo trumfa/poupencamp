@@ -6,11 +6,13 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # UA-SUC-01
 
-*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions definitives I, II, III i VIII (articles, fitxes i plànols d'ordenació)*
-
-> **Modificació en tràmit (M05):** V modificació (acord provisional del 19-8-2019): canvis de límits (UA-SUC-1.3, 1.5 i 1.11). No aplicada: falta l'aprovació definitiva.
+*Pla d'Ordenació i Urbanisme de la Parròquia d'Escaldes-Engordany (POUPEE), primera revisió · Primera revisió (2018) consolidada amb les modificacions I a IX (articles, fitxes i plànols d'ordenació); la X és en tràmit*
 
 > **Modificada per M02** (2019-02-04): Una parcel·la del carrer del Pui es classifica com a sòl urbà consolidat (resolució de la CTU sobre un recurs). Canvia: Superfície (m²), Determinacions.
+
+> **Modificada per M05** (2019-11-27): V modificació, 1a, 2a, 6a i 8a (BOPA núm. 102, 27-11-2019): plànol amb la parcel·la exclosa del PA-06 dins la UA-SUC-1.5, els límits corregits de la UA-SUC-1.11 (es treu terreny comunal), els límits d'edificació d'una parcel·la de Can Diumenge i el terreny de l'antic PA-14 dins la UA-SUC-1.3 (annex 2). Canvia: plànol.
+
+> **Modificada per M09** (2024-04-29): IX modificació (decret del 29-4-2024, BOPA núm. 51): uns terrenys de vialitat de la UA-SUC-1.4 passen a la UA-SUble-28 (plànol de l'annex 1). Canvia: plànol.
 
 - **Nom**: Sòl Urbà Consolidat de Gestió Directa General
 - **Classificació (codi)**: SUC
@@ -194,4 +196,4 @@ Unitat d’actuació afectada per la delimitació de l’Espai de Presumpció Ar
 - En el cas que hi apareguessin restes arqueològiques se'n farà l'excavació o sostracció i la documentació d'aquestes (articles 24 i 25).
 - Caldrà comunicar l'inici de les obres amb un termini mínim de 3 setmanes d'antelació al tècnic arqueòleg de l'Àrea de Béns lmmobles del Departament de Patrimoni Cultural, al telèfon 844 141.
 
-- **Plànol vigent**: M02, m2c01.pdf
+- **Plànol vigent**: M05, m5a2.pdf

@@ -43,11 +43,26 @@ MODS = [
     ('M03', '2019-08-19', 'UA-SUble-30', ['m3a17.pdf'], 'Fitxa redactada de nou (annex 17 de la III modificació).'),
     ('M03', '2019-08-19', 'UA-SUble-13', ['m3a18.pdf'], 'Fitxa redactada de nou (annex 18 de la III modificació).'),
     ('M03', '2019-08-19', 'UA-SUble-08', ['m3a19.pdf'], 'Fitxa redactada de nou (annex 19 de la III modificació).'),
+    ('M05', '2019-11-27', 'PA-06', ['m5a1a.pdf', 'm5a1b.pdf'],
+     "V modificació, 1a (BOPA núm. 102, 27-11-2019): s'exclou del polígon una parcel·la amb tots els serveis, que passa a la "
+     'UA-SUC-1.5 (annex 1).'),
+    ('M05', '2019-11-27', 'UA-SUC-01', ['m5a2.pdf'],
+     'V modificació, 1a, 2a, 6a i 8a (BOPA núm. 102, 27-11-2019): plànol amb la parcel·la exclosa del PA-06 dins la UA-SUC-1.5, '
+     "els límits corregits de la UA-SUC-1.11 (es treu terreny comunal), els límits d'edificació d'una parcel·la de Can Diumenge "
+     "i el terreny de l'antic PA-14 dins la UA-SUC-1.3 (annex 2)."),
 ]
+# fitxes suprimides i canvis que només són de plànol (sense annex de fitxa)
+SUPRIMIDES = {'PA-14': ('M05', '2019-11-27', "V modificació, 8a (BOPA núm. 102, 27-11-2019): s'elimina el polígon d'actuació: "
+                                             "el terreny és una sola parcel·la amb tots els serveis i passa a la UA-SUC-1.3.")}
+NOMES_PLANOL = [('M09', '2024-04-29', 'UA-SUble-28', 'IX modificació (decret del 29-4-2024, BOPA núm. 51): s\'ajusta el límit de la '
+                 'unitat als de la propietat per incorporar uns terrenys de l\'extrem nord qualificats de vialitat pública, que eren '
+                 'a la UA-SUC-1.4 (plànol de l\'annex 1).'),
+                ('M09', '2024-04-29', 'UA-SUC-01', 'IX modificació (decret del 29-4-2024, BOPA núm. 51): uns terrenys de vialitat de '
+                 'la UA-SUC-1.4 passen a la UA-SUble-28 (plànol de l\'annex 1).')]
 # camps que es comparen i se substitueixen; la resta (id, nom, cls, vol, pàgines del 2018) es manté
 CAMPS = ['titol', 'superficie_m2', 'dades', 'desenvolupament', 'text', 'usos']
 
-TRAMIT = {'PA-06': 'V modificació (acord provisional del 19-8-2019): s\'exclou una parcel·la, que passa a la UA-SUC-1.5.',
+TRAMIT_ANTIC = {'PA-06': 'V modificació (acord provisional del 19-8-2019): s\'exclou una parcel·la, que passa a la UA-SUC-1.5.',
           'UA-SUC-01': 'V modificació (acord provisional del 19-8-2019): canvis de límits (UA-SUC-1.3, 1.5 i 1.11).',
           'PA-14': 'V modificació (acord provisional del 19-8-2019): s\'elimina el polígon d\'actuació, que passa a la UA-SUC-1.3.'}
 
@@ -76,13 +91,18 @@ for mod, data, codi, annexos, nota, nova in noves:
             f[k] = v
     f.setdefault('historial', []).append({'per': mod, 'data': data, 'tipus': 'modificada', 'nota': nota,
                                           'annexos': annexos, 'canvia': sorted(abans) or ['plànol'], 'abans': abans})
-    if nova.get('pagina_planol'):
+    if nova.get('pagina_planol') or any(not p.get_text().strip() for a in annexos for p in pymupdf.open(os.path.join(D, a))):
         f['planol_font'] = f'{mod}, {annexos[0]}'
     print(f'{mod} {codi}: canvia {sorted(abans) or "només el plànol"}')
 
-for codi, nota in TRAMIT.items():
-    per_id[codi.replace('-', '_').replace('.', '_')].setdefault('en_tramit', []).append(
-        {'per': 'M05', 'nota': nota + ' No aplicada: falta l\'aprovació definitiva.'})
+idf = lambda c: c.replace('-', '_').replace('.', '_')
+for codi, (mod, data, nota) in SUPRIMIDES.items():
+    f = per_id[idf(codi)]
+    f['estat'] = 'suprimida'
+    f.setdefault('historial', []).append({'per': mod, 'data': data, 'tipus': 'suprimida', 'nota': nota, 'canvia': ['estat']})
+for mod, data, codi, nota in NOMES_PLANOL:
+    per_id[idf(codi)].setdefault('historial', []).append({'per': mod, 'data': data, 'tipus': 'modificada', 'nota': nota, 'canvia': ['plànol']})
+TRAMIT = {}
 
 json.dump(F, open('norma/escaldes/fitxes.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f'{len(F)} fitxes; modificades: {sum(1 for f in F if f.get("historial"))}; en tràmit: {len(TRAMIT)}')
