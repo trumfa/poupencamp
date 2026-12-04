@@ -18,4 +18,4 @@ generat: scripts/norma/genera.py (no editar a mà)
 - **subzones**: 5A/B (Clau 5A/B)
 - **cobertura**: àrea diferenciada
 - **pdf_drive_id**: 10pI-5EO20jCH0QWqCmeNdt2u1PgI3rMu
-- **Claus**: 5A/B
+- **Claus**: 5A, 5B

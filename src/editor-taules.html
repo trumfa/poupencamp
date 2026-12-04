@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor de les taules · Encamp · Administració</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<!--
+  Editor de les taules d'Encamp (norma/encamp/taules/ i norma/encamp/web/): els JSON que abans eren el full de càlcul.
+  Llegeix i desa a través del worker (/admin/api/fitxer, protegit amb Cloudflare Access). Cada desada és un commit al
+  repositori i la web es torna a publicar sola en uns minuts.
+
+  Model no destructiu de la norma: a les taules amb la columna «vigent», per canviar el text d'una fila vigent es fa
+  «Versió nova» (la fila d'abans queda amb vigent = NO i vigent_fins_a) i no s'esborren files: es posen a vigent = NO.
+  El format de desada és el mateix que scripts/encamp/taules.py (una fila per línia, sense els camps buits).
+-->
+<style>
+:root{--fons:#F6F8FA;--text:#0D1B33;--card:#fff;--vora:#DDE3EA;--link:#1F71B8;--suau:#5B6B80;--ok:#1d7a46;--av:#b45400;--sel:#E6F1FA}
+@media (prefers-color-scheme:dark){:root{--fons:#0E141B;--text:#E6EDF5;--card:#151D26;--vora:#2A3542;--link:#6CB2F0;--suau:#9AA8B8;--ok:#5fc48c;--av:#f0a060;--sel:#1b2c40}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fons);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.adm-nav{height:34px;display:flex;align-items:center;gap:4px;padding:0 10px;overflow-x:auto;white-space:nowrap;background:#0D1B33;font:500 13px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.adm-nav a{color:#C9D6E8;text-decoration:none;padding:6px 9px;border-radius:7px}.adm-nav a:hover{background:#22324F;color:#fff}
+.adm-nav a[aria-current]{background:#2E4A75;color:#fff}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--vora);background:var(--card)}
+header h1{font-size:17px;margin:0 12px 0 0}
+select,input[type=search],input[type=text],textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--vora);border-radius:8px;padding:6px 9px}
+button{font:inherit;font-weight:600;padding:6px 12px;border-radius:8px;border:1px solid var(--vora);background:var(--card);color:var(--text);cursor:pointer}
+button.pri{background:#0b2a57;color:#fff;border-color:#0b2a57}button:disabled{opacity:.45;cursor:default}
+#estat{font-size:14px;color:var(--suau)}#estat.err{color:var(--av)}#estat.ok{color:var(--ok)}
+main{display:grid;grid-template-columns:minmax(260px,380px) 1fr;height:calc(100vh - 61px)}
+@media (max-width:820px){main{grid-template-columns:1fr;height:auto}}
+#llista{overflow:auto;border-right:1px solid var(--vora);background:var(--card)}
+#llista .f{padding:8px 12px;border-bottom:1px solid var(--vora);cursor:pointer}
+#llista .f:hover{background:var(--sel)}#llista .f.act{background:var(--sel);box-shadow:inset 3px 0 0 var(--link)}
+#llista .f b{display:block;font-size:13px}#llista .f span{display:block;font-size:12.5px;color:var(--suau);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#llista .f.vella{opacity:.55}#llista .f.canvi b::after{content:" ●";color:var(--av)}
+#llista .peu{padding:10px 12px;font-size:13px;color:var(--suau)}
+#fitxa{overflow:auto;padding:16px 20px 40px}
+#fitxa .camp{margin:0 0 12px}#fitxa label{display:block;font-size:12.5px;font-weight:600;color:var(--suau);margin-bottom:3px}
+#fitxa textarea{width:100%;min-height:38px;resize:vertical}#fitxa input[type=text]{width:100%}
+#fitxa .accions{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px}
+#fitxa .ajuda{font-size:13.5px;color:var(--suau);max-width:70ch}
+.av{background:#fdf3e3;color:#6b3d00;border-left:3px solid #d08a1c;padding:8px 10px;border-radius:6px;font-size:13.5px;margin:0 0 12px}
+@media (prefers-color-scheme:dark){.av{background:#3a2a12;color:#f3d6a8}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Editor de les taules d'Encamp</h1>
+  <select id="taula" aria-label="Taula"></select>
+  <input id="q" type="search" placeholder="Busca a la taula…" aria-label="Busca">
+  <label style="font-size:13.5px"><input type="checkbox" id="velles"> veure les no vigents</label>
+  <button id="nova">+ Fila nova</button>
+  <span style="flex:1"></span>
+  <input id="msg" type="text" placeholder="Què has canviat (missatge del commit)" style="min-width:240px">
+  <button id="desa" class="pri" disabled>Desa al repositori</button>
+  <span id="estat">Tria una taula.</span>
+</header>
+<main>
+  <div id="llista"></div>
+  <div id="fitxa"><p class="ajuda">Tria una taula i una fila per editar-la. Els canvis es guarden en memòria fins que premes
+  «Desa al repositori»: llavors es fa un commit i la web es torna a publicar en uns minuts.</p>
+  <p class="ajuda">A les taules de la norma (articles, apartats, claus, paràmetres de les claus, fitxes) no es reescriu el text
+  vigent ni s'esborren files: es fa <b>Versió nova</b>, i la d'abans queda com a no vigent amb la data. Les correccions
+  d'errors d'extracció (OCR, lletres) sí que es poden fer sobre la mateixa fila.</p></div>
+</main>
+<script>
+(function(){
+'use strict';
+// les taules: camí, columna clau, columnes que es mostren a la llista, i si és normativa (versionada)
+const T = [
+  ['Web · textos', 'norma/encamp/web/textos.json', 'id_text', ['text_ca']],
+  ['Web · avisos', 'norma/encamp/web/avisos.json', 'id_avis', ['text']],
+  ['Web · glossari', 'norma/encamp/web/glossari.json', 'terme', ['definicio_planera']],
+  ['Web · blocs de la fitxa', 'norma/encamp/web/blocs.json', 'id_bloc', ['titol_public']],
+  ['Web · paràmetres (etiquetes)', 'norma/encamp/web/parametres.json', 'parametre_bd', ['etiqueta_publica']],
+  ['Web · capes del plànol', 'norma/encamp/web/capes.json', 'id_capa', ['nom_public']],
+  ['Web · convenis', 'norma/encamp/web/convenis.json', 'id_conveni', ['titol']],
+  ['Web · configuració', 'norma/encamp/web/config.json', 'clau', ['valor']],
+  ['Norma · claus', 'norma/encamp/taules/claus.json', 'clau', ['nom_public', 'frase_planera']],
+  ['Norma · paràmetres de les claus', 'norma/encamp/taules/claus_parametres.json', 'id_valor', ['text_planer', 'valor_original']],
+  ['Norma · articles', 'norma/encamp/taules/articles.json', 'article', ['titol']],
+  ['Norma · apartats', 'norma/encamp/taules/apartats.json', 'id_apartat', ['text']],
+  ['Norma · unitats', 'norma/encamp/taules/unitats.json', 'id_ua', ['nom_oficial', 'resum_que_es']],
+  ['Norma · fitxes', 'norma/encamp/taules/fitxes.json', 'id_fitxa', ['descripcio']],
+  ['Norma · proteccions', 'norma/encamp/taules/proteccions.json', 'id_proteccio', ['nom']],
+  ['Norma · plans parcials', 'norma/encamp/taules/plans_parcials.json', 'id_pp', ['ambit']],
+  ['Norma · preus de repercussió', 'norma/encamp/taules/preus_repercussio.json', 'id_ua', ['nom', 'preu_eur_m2']],
+  ['Norma · documents (BOPA)', 'norma/encamp/taules/documents.json', 'id_document', ['modificacio', 'notes']],
+];
+const $ = id => document.getElementById(id);
+const sel = $('taula'), llista = $('llista'), fitxa = $('fitxa'), est = $('estat'), bt = $('desa');
+let act = null, dades = null, sha = null, brut = false, fila = -1, canviades = new Set();
+const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const estat = (t, c) => { est.textContent = t; est.className = c || ''; };
+const AVUI = () => { const d = new Date(), m = ['gener', 'febrer', 'març', 'abril', 'maig', 'juny', 'juliol', 'agost', 'setembre', 'octubre', 'novembre', 'desembre'][d.getMonth()];
+  return `${d.getDate()} ${/^[aeiouà]/.test(m) ? "d'" : 'de '}${m} del ${d.getFullYear()}`; };
+sel.innerHTML = '<option value="">— Tria una taula —</option>' + T.map((t, i) => `<option value="${i}">${esc(t[0])}</option>`).join('');
+
+function format(d){   // el mateix que scripts/encamp/taules.py: una fila per línia, sense els camps buits
+  for (const f of d.files) for (const k of Object.keys(f)) if (!d.columnes.includes(k)) d.columnes.push(k);
+  const net = f => Object.fromEntries(Object.entries(f).filter(([, v]) => v !== '' && v != null));
+  return '{\n "columnes": ' + JSON.stringify(d.columnes) + ',\n "files": [\n' + d.files.map(f => '  ' + JSON.stringify(net(f))).join(',\n') + '\n ]\n}\n';
+}
+const versionada = () => dades && dades.columnes.includes('vigent');
+const vigent = f => String(f.vigent || 'SÍ').toUpperCase() !== 'NO';
+
+async function obre(i){
+  if (brut && !confirm('Hi ha canvis sense desar. Els vols perdre?')) { sel.value = act; return; }
+  act = i; dades = null; fila = -1; brut = false; canviades = new Set(); bt.disabled = true;
+  if (i === '') { llista.innerHTML = ''; return; }
+  const [, cami] = T[i];
+  estat('Carregant…');
+  try {
+    const r = await fetch('/admin/api/fitxer?cami=' + encodeURIComponent(cami), { cache: 'no-store' });
+    const j = await r.json(); if (!r.ok || j.error) throw new Error(j.error || r.status);
+    dades = JSON.parse(j.contingut); sha = j.sha;
+    estat(`${dades.files.length} files.`); pinta(); mostra(-1);
+  } catch (e) { estat('No s\'ha pogut carregar: ' + e.message, 'err'); }
+}
+function pinta(){
+  if (!dades) return;
+  const [, , clau, cols] = T[act], q = $('q').value.trim().toLowerCase(), velles = $('velles').checked;
+  const fs = dades.files.map((f, k) => [f, k]).filter(([f]) => (velles || !versionada() || vigent(f)) &&
+    (!q || JSON.stringify(f).toLowerCase().includes(q)));
+  llista.innerHTML = fs.slice(0, 400).map(([f, k]) => `<div class="f${k === fila ? ' act' : ''}${vigent(f) ? '' : ' vella'}${canviades.has(k) ? ' canvi' : ''}" data-k="${k}">
+    <b>${esc(f[clau] || '(sense clau)')}${f.modificacio ? ' · ' + esc(f.modificacio) : ''}${vigent(f) ? '' : ' · no vigent'}</b>
+    <span>${esc(cols.map(c => f[c]).filter(Boolean).join(' · ').slice(0, 160))}</span></div>`).join('') +
+    `<div class="peu">${fs.length} files${fs.length > 400 ? ' (se\'n mostren 400: afina la cerca)' : ''}</div>`;
+}
+llista.addEventListener('click', e => { const d = e.target.closest('.f'); if (d) mostra(+d.dataset.k); });
+function mostra(k){
+  fila = k; pinta();
+  if (k < 0 || !dades) return;
+  const f = dades.files[k], cols = dades.columnes, clau = T[act][2];
+  const llarg = c => /text|descripcio|definicio|objecte|resum|ordenacio|usos|gestio|valor_original|frase|notes|alcades|obligacio/.test(c);
+  fitxa.innerHTML = (versionada() && !vigent(f) ? '<p class="av">Aquesta fila ja no és vigent. Es conserva com a historial: no la modifiquis si no és per corregir un error d\'extracció.</p>' : '') +
+    `<div class="accions">${versionada() && vigent(f) ? '<button id="v">Versió nova</button>' : ''}
+     ${versionada() ? (vigent(f) ? '<button id="nv">Marca com a no vigent</button>' : '') : '<button id="del">Esborra la fila</button>'}
+     <button id="dup">Duplica</button></div>` +
+    cols.map(c => `<div class="camp"><label for="c-${esc(c)}">${esc(c)}${c === clau ? ' (clau)' : ''}</label>${llarg(c)
+      ? `<textarea id="c-${esc(c)}" data-c="${esc(c)}" rows="${Math.min(14, Math.max(2, Math.ceil(String(f[c] || '').length / 95)))}">${esc(f[c] || '')}</textarea>`
+      : `<input type="text" id="c-${esc(c)}" data-c="${esc(c)}" value="${esc(f[c] || '')}">`}</div>`).join('');
+  fitxa.querySelectorAll('[data-c]').forEach(el => el.addEventListener('input', () => { f[el.dataset.c] = el.value; marca(k); }));
+  const b = id => fitxa.querySelector('#' + id);
+  if (b('v')) b('v').onclick = () => {        // la fila d'abans queda com a historial; la nova, vigent
+    const mod = prompt('Modificació que introdueix el canvi (p. ex. M07):', ''); if (mod === null) return;
+    const data = prompt("Data de l'aprovació (BOPA) que fa que l'anterior deixi de ser vigent:", AVUI()); if (data === null) return;
+    const nova = { ...f, modificacio: mod || f.modificacio, vigent: 'SÍ' }; delete nova.vigent_fins_a;
+    Object.assign(f, { vigent: 'NO', vigent_fins_a: data });
+    dades.files.splice(k + 1, 0, nova); marca(k); marca(k + 1); mostra(k + 1);
+  };
+  if (b('nv')) b('nv').onclick = () => { const data = prompt('Vigent fins a:', AVUI()); if (data === null) return;
+    Object.assign(f, { vigent: 'NO', vigent_fins_a: data }); marca(k); mostra(k); };
+  if (b('del')) b('del').onclick = () => { if (!confirm('Esborrar aquesta fila?')) return; dades.files.splice(k, 1); canviades = new Set(); brut = true; bt.disabled = false; mostra(-1); fitxa.innerHTML = '<p class="ajuda">Fila esborrada (encara sense desar).</p>'; };
+  b('dup').onclick = () => { const c = { ...f }; c[clau] = (c[clau] || '') + '_COPIA'; dades.files.splice(k + 1, 0, c); marca(k + 1); mostra(k + 1); };
+}
+function marca(k){ canviades.add(k); brut = true; bt.disabled = false; estat('Hi ha canvis sense desar.'); }
+$('nova').onclick = () => { if (!dades) return; const f = {}; for (const c of dades.columnes) f[c] = '';
+  if (versionada()) f.vigent = 'SÍ'; dades.files.push(f); marca(dades.files.length - 1); mostra(dades.files.length - 1); };
+sel.onchange = () => obre(sel.value);
+$('q').oninput = pinta; $('velles').onchange = pinta;
+bt.onclick = async () => {
+  if (!dades) return;
+  // comprovació: claus repetides entre les files vigents
+  const clau = T[act][2], vistes = {};
+  for (const f of dades.files) if (!versionada() || vigent(f)) { const v = f[clau]; if (v) vistes[v] = (vistes[v] || 0) + 1; }
+  const rep = Object.keys(vistes).filter(v => vistes[v] > 1 && !/^(Article|Annex)/.test(v));
+  if (rep.length && !confirm(`Hi ha valors de «${clau}» repetits entre les files vigents: ${rep.slice(0, 8).join(', ')}. Vols desar igualment?`)) return;
+  bt.disabled = true; estat('Desant…');
+  try {
+    const r = await fetch('/admin/api/fitxer', { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
+      cami: T[act][1], sha, contingut: format(dades), missatge: ($('msg').value.trim() || `Encamp: ${T[act][0]}`) }) });
+    const j = await r.json(); if (!r.ok) throw new Error(j.error || r.status);
+    sha = j.sha; brut = false; canviades = new Set(); pinta(); $('msg').value = '';
+    estat('Desat. La web es tornarà a publicar en uns minuts.', 'ok');
+  } catch (e) { bt.disabled = false; estat('Error en desar: ' + e.message, 'err'); }
+};
+addEventListener('beforeunload', e => { if (brut) { e.preventDefault(); e.returnValue = ''; } });
+})();
+</script>
+</body>
+</html>

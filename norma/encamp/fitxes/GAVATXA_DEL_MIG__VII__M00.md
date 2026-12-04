@@ -30,4 +30,4 @@ En el cas de variar-se la consideració d'afectació per part de Govern sobre l'
 
 - **cobertura**: àrea diferenciada
 - **pdf_drive_id**: 1jUUQdQUwSwi9ooggWcywnM6Y_ndvtRy1
-- **Claus**: 5A/B
+- **Claus**: 5A, 5B

@@ -15,6 +15,10 @@
 
 const FITXERS = new Set([
   'data/activacio.json',          // què es publica de cada parròquia (/admin/parroquies)
+  // Encamp: les taules (abans, el full de càlcul), des de /admin/encamp/editor-taules
+  ...['documents', 'fitxes', 'unitats', 'articles', 'apartats', 'claus', 'claus_parametres', 'proteccions', 'plans_parcials',
+    'preus_repercussio'].map(t => `norma/encamp/taules/${t}.json`),
+  ...['config', 'textos', 'blocs', 'parametres', 'avisos', 'glossari', 'capes', 'convenis'].map(t => `norma/encamp/web/${t}.json`),
   'data/recintes.csv',            // Encamp: assignació de recintes a unitats (/admin/encamp/recintes)
   'data/canillo/revisio.json',    // Canillo: revisió dels perímetres (/admin/canillo/recintes)
   'data/canillo/encaix.json',     // Canillo: encaix sobre l'ortofoto (/admin/canillo/encaix)

@@ -13,12 +13,14 @@
      "p": "Apartat 1",
      "a": "Article 61",
      "no": "La zona C es situa en la Vall d’Encamp, inclou el següents nuclis tradicionals: a) Encamp. b) La Mosquera. c) El Tremat. d) Les Bons. e) Vila. En els plànols d’ordenació i en les fitxes de les Ordinacions reguladores de la normativa subsidiària de les unitats d’actuació es delimiten i s’identifiquen els diferents nuclis tradicionals amb el seu nom propi.",
+     "pl": "Són els nuclis antics de la Vall d'Encamp: Encamp, la Mosquera, el Tremat, les Bons i Vila. Cada nucli es delimita als plànols i a les fitxes.",
      "lletra": "1"
     },
     {
      "p": "Apartat 2",
      "a": "Article 61",
      "no": "L’edificabilitat màxima d’aquesta zona és delimita per la volumetria de l’edifici, amb una alçada màxima de les edificacions fins a carener de 12,50 m, comptats des del nivell més baix del terreny natural o del vial més baix. De forma que en cap punt les façanes de l’edifici sobrepassaran l’alçada màxima de 12,50 metres.",
+     "pl": "Aquí no hi ha coeficient d'edificabilitat: el que pots construir ve donat pel volum de l'edifici. L'edifici no pot passar de 12,50 m fins al carener, comptats des del punt més baix del terreny o del vial.",
      "lletra": "2"
     }
    ]
@@ -42,6 +44,7 @@
      "p": "Apartat 1",
      "a": "Article 62",
      "no": "Tots els paràmetres d’ordenació i edificació establerts en aquest article, única i exclusivament serveixen per calcular l’edificabilitat màxima de cada parcel·la de la Zona Urbana A. Els paràmetres d’ordenació i edificació que regularan el projecte i la construcció de l’edifici són els establerts a cada subzona (Capítol setè de la present normativa).",
+     "pl": "Els paràmetres de la Zona Urbana A només serveixen per calcular quant sostre pots construir a la parcel·la. Com ha de ser l'edifici (alçades, separacions…) ho diu la subzona.",
      "lletra": "1"
     }
    ]
@@ -65,6 +68,7 @@
      "p": "Apartat 1",
      "a": "Article 63",
      "no": "Tots els paràmetres d’ordenació i edificació establerts en aquest article, única i exclusivament serveixen per calcular l’edificabilitat màxima de cada parcel·la de la Zona Urbana B. Els paràmetres d’ordenació i edificació que regularan el projecte i la construcció de l’edifici són els establerts a cada subzona (Capítol setè de la present normativa).",
+     "pl": "Els paràmetres de la Zona Urbana B només serveixen per calcular quant sostre pots construir a la parcel·la. Com ha de ser l'edifici (alçades, separacions…) ho diu la subzona.",
      "lletra": "1"
     }
    ]
@@ -88,6 +92,7 @@
      "p": "Apartat 1",
      "a": "Article 64",
      "no": "Tots els paràmetres d’ordenació i edificació establerts en aquest article, única i exclusivament serveixen per calcular l’edificabilitat màxima de cada parcel·la de la Zona Urbana D (antiga Zona Urbana B1). Els paràmetres d’ordenació i edificació que regularan el projecte i la construcció de l’edifici són els establerts a cada subzona (Capítol setè de la present normativa).",
+     "pl": "Els paràmetres de la Zona Urbana D (l'antiga B1) només serveixen per calcular quant sostre pots construir a la parcel·la. Com ha de ser l'edifici ho diu la subzona.",
      "lletra": "1"
     }
    ]
@@ -111,6 +116,7 @@
      "p": "Apartat 1",
      "a": "Article 65",
      "no": "El coeficient màxim d’edificabilitat de la Zona Residencial és de 0,8 m²sostre/m²sòl aplicables a la parcel·la neta.",
+     "pl": "A la Zona Residencial pots construir 0,8 m² de sostre per cada m² de parcel·la neta.",
      "lletra": "1"
     }
    ]
@@ -134,6 +140,7 @@
      "p": "Apartat 1",
      "a": "Article 66",
      "no": "Tots els paràmetres d’ordenació i edificació establerts en aquest article, única i exclusivament serveixen per calcular l’edificabilitat màxima de cada parcel·la de la Zona del Pas de la Casa (antiga Zona Urbana – Urbanització Sant Pere del Pas de la Casa, Fra Miquel). Els paràmetres d’ordenació i edificació que regularan el projecte i la construcció de l’edifici són els establerts a cada subzona (Capítol setè de la present normativa).",
+     "pl": "Els paràmetres de la Zona del Pas de la Casa només serveixen per calcular quant sostre pots construir a la parcel·la. Com ha de ser l'edifici ho diu la subzona.",
      "lletra": "1"
     }
    ]
@@ -694,24 +701,28 @@
      "p": "Apartat 1",
      "a": "Article 71",
      "no": "Les activitats econòmiques primàries corresponen a una zona no específica.",
+     "pl": "Activitats econòmiques primàries (agricultura, ramaderia i bosc). No és una zona concreta del plànol.",
      "lletra": "1"
     },
     {
      "p": "Apartat 2",
      "a": "Article 71",
      "no": "S’identifica en els plànols d’ordenació amb la clau 5.",
+     "pl": "Als plànols d'ordenació surt amb la clau 5.",
      "lletra": "2"
     },
     {
      "p": "Apartat 5",
      "a": "Article 71",
      "no": "S’estableixen les següents subzones: Subzona agrícola 5A Subzona ramadera 5B Subzona forestal 5C",
+     "pl": "Té tres subzones: agrícola (5A), ramadera (5B) i forestal (5C).",
      "lletra": "5"
     },
     {
      "p": "Apartat 3",
      "a": "Article 71",
      "no": "Condicions d’ús a) L’activitat agrícola és compatible amb totes les altres zones establertes en qualsevol tipus de sòl. b) L’activitat ramadera és compatible en qualsevol tipus de sòl llevat del sòl urbà consolidat. c) L’activitat forestal és compatible amb les zones del sòl urbanitzable i de tot el sòl no urbanitzable.",
+     "pl": "L'agricultura es pot fer a qualsevol zona i tipus de sòl. La ramaderia, a tot arreu menys al sòl urbà consolidat. L'activitat forestal, al sòl urbanitzable i a tot el sòl no urbanitzable.",
      "lletra": "3"
     }
    ]
@@ -864,24 +875,28 @@
      "p": "Apartat 1",
      "a": "Article 73",
      "no": "La subzona 7, d’activitats econòmiques terciàries comprèn aquelles activitats de serveis privats diversos, que tenen per objecte diversificar les opcions productives de la parròquia.",
+     "pl": "Activitats econòmiques terciàries: serveis privats diversos, per diversificar l'economia de la parròquia.",
      "lletra": "1"
     },
     {
      "p": "Apartat 2",
      "a": "Article 73",
      "no": "S’identifica en els plànols d’ordenació amb la clau 7.",
+     "pl": "Als plànols d'ordenació surt amb la clau 7.",
      "lletra": "2"
     },
     {
      "p": "Apartat 7",
      "a": "Article 73",
      "no": "S’estableixen les següents subzones: Serveis 7A Arrendaments 7B Concessions administratives 7C Subzona de domini esquiable o lúdico-esportiu d’hivern 7D Subzona de domini lúdico-esportiu d’estiu 7E",
+     "pl": "Té cinc subzones: serveis (7A), arrendaments (7B), concessions administratives (7C), domini esquiable o lúdic d'hivern (7D) i domini lúdic d'estiu (7E).",
      "lletra": "7"
     },
     {
      "p": "Apartat 3",
      "a": "Article 73",
      "no": "Condicions d’ús a) Les activitats econòmiques terciàries són compatibles amb les altres zones en el sòl urbà i urbanitzable llevat de la indústria intensa. b) El domini esquiable és compatible amb les altres zones pròpies del sòl no urbanitzable.",
+     "pl": "Les activitats terciàries són compatibles amb les altres zones del sòl urbà i urbanitzable, menys amb la indústria intensa. El domini esquiable és compatible amb les zones del sòl no urbanitzable.",
      "lletra": "3"
     }
    ]
@@ -898,18 +913,21 @@
      "p": "Apartat 1",
      "a": "Article 74",
      "no": "La subzona 8, comprèn la zona de protecció.",
+     "pl": "És la zona de protecció.",
      "lletra": "1"
     },
     {
      "p": "Apartat 2",
      "a": "Article 74",
      "no": "S’identifica en els plànols d’ordenació amb la clau 8.",
+     "pl": "Als plànols d'ordenació surt amb la clau 8.",
      "lletra": "2"
     },
     {
      "p": "Apartat 8",
      "a": "Article 74",
      "no": "S’estableixen les següents subzones: Protecció natural 8A Protecció cultura 8C Protecció d’aigües 8D Protecció de serveis 8D Protecció de riscos naturals 8E",
+     "pl": "Té subzones de protecció natural (8A), cultural (8C), d'aigües i de serveis (totes dues amb la lletra 8D al text de la norma) i de riscos naturals (8E).",
      "lletra": "8"
     }
    ]
@@ -926,12 +944,14 @@
      "p": "Apartat 1",
      "a": "Article 75",
      "no": "La subzona 9, comprèn la zona d’edificació de titularitat pública.",
+     "pl": "Edificis de titularitat pública.",
      "lletra": "1"
     },
     {
      "p": "Apartat 2",
      "a": "Article 75",
      "no": "S’identifica en els plànols d’ordenació amb la clau 9.",
+     "pl": "Als plànols d'ordenació surt amb la clau 9.",
      "lletra": "2"
     }
    ]
@@ -948,12 +968,14 @@
      "p": "Apartat 1",
      "a": "Article 76",
      "no": "La subzona 9A, comprèn la zona d’edificació amb previsió de futura titularitat pública.",
+     "pl": "Edificis que està previst que passin a ser de titularitat pública.",
      "lletra": "1"
     },
     {
      "p": "Apartat 2",
      "a": "Article 76",
      "no": "S’identifica en els plànols d’ordenació amb la clau 9A.",
+     "pl": "Als plànols d'ordenació surt amb la clau 9A.",
      "lletra": "2"
     }
    ]
@@ -1251,24 +1273,28 @@
      "p": "Apartat 1",
      "a": "Article 80",
      "no": "Aquesta zona té per objecte millorar les condicions urbanes, dinamitzar i crear el nou teixit a la parròquia. S’ubica principalment a la part central de la població.",
+     "pl": "Zona per renovar i dinamitzar el teixit urbà, sobretot al centre de la població.",
      "lletra": "1"
     },
     {
      "p": "Apartat 2",
      "a": "Article 80",
      "no": "La subzona 13, correspon a l’edificació amb un sistema d’ordenació per definició volumètrica.",
+     "pl": "L'edificació s'ordena per definició volumètrica: la forma de l'edifici la dona la fitxa, no un coeficient.",
      "lletra": "2"
     },
     {
      "p": "Apartat 3",
      "a": "Article 80",
      "no": "S’identifica en els plànols d’ordenació amb la clau 13.",
+     "pl": "Als plànols d'ordenació surt amb la clau 13.",
      "lletra": "3"
     },
     {
      "p": "Apartat 4",
      "a": "Article 80",
-     "no": "Els paràmetres d’ordenació de l’edificació es defineixen a cada una de les fitxes de les Ordinacions reguladores de la normativa subsidiària de cada unitat d’actuació que estigui regulada per aquesta Subzona. Per el que fa als acabats de façana, únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró. Títol VII. Proteccions urbanístiques Capítol primer. Disposicions generals",
+     "no": "Els paràmetres d’ordenació de l’edificació es defineixen a cada una de les fitxes de les Ordinacions reguladores de la normativa subsidiària de cada unitat d’actuació que estigui regulada per aquesta Subzona. Per el que fa als acabats de façana, únicament s’accepten colors de façana negre, gris, verd fosc i els colors de la família del marró.",
+     "pl": "Les alçades, l'ocupació i la resta de paràmetres els fixa la fitxa de cada unitat. Les façanes només poden ser de color negre, gris, verd fosc o de la família del marró.",
      "lletra": "4"
     }
    ]
@@ -1999,6 +2025,7 @@
      "p": "Modificació del terreny",
      "a": "Annex 04",
      "no": "no es permet la modificació del terreny motivada per la implantació de les edificacions",
+     "pl": "No es pot modificar el terreny per fer-hi l'edifici.",
      "lletra": "j"
     },
     {
@@ -2040,6 +2067,7 @@
      "p": "Composició i acabats de façanes",
      "a": "Annex 04",
      "no": "les façanes han de ser 100% homogènies amb el mateix material d’acabat. I. Per a noves edificacions, és obligatori el tractament exterior de les façanes amb pedra de les mateixes característiques, textures i tonalitat que les existents a les edificacions de Les Bons, així com la seva col·locació de manera similar a l’existent. Només es permet una tipologia de pedra per edificació, quedant prohibida la combinació de diferents tipologies de pedra. També queda prohibida la pedra natural en forma de panells o llosetes on hi ha diferents pedres formant un conjunt. Abans de col·locar la pedra s’haurà de realitzar una mostra i aquesta haurà de ser validada per part del departament del Comú d’Encamp competent en matèria d’urbanisme. En cas d’augment de volumetria d’una edificació, la nova façana ha de tenir una pedra idèntica a l’existent a l’edifici, quant a colors, homogeneïtat de color, dimensions, proporcions i sistema de col·locació. Queda prohibida la pedra natural en forma de panells o llosetes on hi ha diferents pedres formant un conjunt. Abans de col·locar la pedra s’haurà de fer una mostra i aquesta haurà de ser validada per part del departament del Comú d’Encamp competent en matèria d’urbanisme. Únicament en cas que l’edificació tingui la consideració de Casa, es permet l’arrebossat amb acabat manual de gra fi arremolinat texturitzat amb pintura al Silicat o a la Calç, seguint els colors número 02, 05, 10, 12, 14, 24 i 27 o similars, dels establerts a la Carta de Colors de l’Annex 03 de la present normativa, únicament es permet un color per cada edifici. Aquest tractament de la façana queda prohibit per a les Corts i les Eres, que únicament poden tenir un acabat de pedra natural. Tots els brancals de finestres, balconeres, gaials, portes i elements que entrin de la façana, han de ser del mateix material que la façana, l’ampit d’aquests elements ha de ser de llosa de pissarra i les llindes de fusta amb acabat tradicional de color fosc en el cas de les façanes de pedra, en cas de les façanes arrebossades les llindes també poden ser arrebossades. Tot envolupant que estigui en contacte amb l’exterior es considera façana",
+     "pl": "Les façanes han de ser d'un sol material. Els edificis nous s'han de revestir amb pedra com la de les Bons (característiques, textura, to i manera de col·locar-la), d'un sol tipus per edifici, i no s'admeten plaques o llosetes de pedra. Abans de col·locar-la, el Comú n'ha de validar una mostra. Si s'amplia un edifici, la pedra nova ha de ser idèntica a l'existent.",
      "lletra": "p"
     },
     {
