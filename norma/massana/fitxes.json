@@ -81,7 +81,7 @@
   "urbanitzacio": "Consolidada",
   "proximitat_bic_epa": "NO / Sant Andreu del Prat del Campanar",
   "conveni": "NO",
-  "consideracions_mediambientals": "rea d'interès ornitològic / Hàbitat de conservació prioritària / Zonificació amb flora amenaçada",
+  "consideracions_mediambientals": "Àrea d'interès ornitològic / Hàbitat de conservació prioritària / Zonificació amb flora amenaçada",
   "superficie_m2": 84673.0,
   "sistemes_m2": {
    "Comunicacions": 12450.0,
@@ -152,16 +152,32 @@
   "superficie_m2": 98892.0,
   "sistemes_m2": {
    "Comunicacions": 20498.0,
+   "Espais lliures": 673.0,
    "Protecció d'aigües": 3467.0
   },
   "zones_m2": {
-   "Casc antic": 7467.0,
+   "Residencial": 30936.0,
    "Eixample urbà": 35851.0,
-   "Residencial": 32593.0
+   "Casc antic": 7467.0
   },
   "total_sistemes_m2": 24638.0,
   "total_zones_m2": 74254.0,
-  "quadra": true
+  "quadra": true,
+  "ocr_abans": {
+   "sistemes_m2": {
+    "Comunicacions": 20498.0,
+    "Protecció d'aigües": 3467.0
+   },
+   "zones_m2": {
+    "Casc antic": 7467.0,
+    "Eixample urbà": 35851.0,
+    "Residencial": 32593.0
+   },
+   "total_sistemes_m2": 24638.0,
+   "total_zones_m2": 74254.0,
+   "superficie_m2": 98892.0
+  },
+  "font_desglossament": "document 06 (la fitxa llegida per OCR no sumava)"
  },
  {
   "id": "A_07",
@@ -196,20 +212,20 @@
   "pagina": 10,
   "font": "REV2-PRO-05a",
   "urbanitzacio": "Consolidada",
-  "proximitat_bic_epa": "BIC /EPA Església de Sant Romà d'Erts (BIC 4 EPA) / EPA del nucli d'Erts",
+  "proximitat_bic_epa": "Església de Sant Romà d'Erts (BIC 4 EPA) / EPA del nucli d'Erts",
   "conveni": "NO",
-  "consideracions_mediambientals": "rea d'interès ornitològic / Hàbitat de conservació prioritària / Zonificació amb flora amenaçada",
+  "consideracions_mediambientals": "Àrea d'interès ornitològic / Hàbitat de conservació prioritària / Zonificació amb flora amenaçada",
   "superficie_m2": 121694.0,
   "sistemes_m2": {
-   "Comunicacions": 34728.0,
+   "Comunicacions": 33814.0,
    "Equipaments comunitaris": 766.0,
    "Protecció d'aigües": 8865.0
   },
   "zones_m2": {
-   "Casc antic": 12767.0,
+   "Residencial": 32345.0,
    "Eixample urbà": 28538.0,
    "Intermitja": 4599.0,
-   "Residencial": 32345.0
+   "Casc antic": 12767.0
   },
   "total_sistemes_m2": 43445.0,
   "total_zones_m2": 78249.0,
@@ -221,7 +237,24 @@
   "pagines": [
    10,
    11
-  ]
+  ],
+  "ocr_abans": {
+   "sistemes_m2": {
+    "Comunicacions": 34728.0,
+    "Equipaments comunitaris": 766.0,
+    "Protecció d'aigües": 8865.0
+   },
+   "zones_m2": {
+    "Casc antic": 12767.0,
+    "Eixample urbà": 28538.0,
+    "Intermitja": 4599.0,
+    "Residencial": 32345.0
+   },
+   "total_sistemes_m2": 43445.0,
+   "total_zones_m2": 78249.0,
+   "superficie_m2": 121694.0
+  },
+  "font_desglossament": "document 06 (la fitxa llegida per OCR no sumava)"
  },
  {
   "id": "A_09",
@@ -231,7 +264,7 @@
   "pagina": 12,
   "font": "REV2-PRO-05a",
   "urbanitzacio": "Polígon d'actuació",
-  "proximitat_bic_epa": "BIC /EPA NO",
+  "proximitat_bic_epa": "NO",
   "conveni": "NO",
   "consideracions_mediambientals": "Zonificació amb flora amenaçada / Arbres i arbredes singulars",
   "superficie_m2": 13674.0,
@@ -436,7 +469,8 @@
   },
   "total_sistemes_m2": 15632.0,
   "total_zones_m2": null,
-  "nota": "El document no indica el total de la unitat ni el total de zones. Sistemes (15.632 m²) + zona de serveis (1.554 m²) fan 17.186 m²."
+  "nota": "El document no indica el total de la unitat ni el total de zones. Sistemes (15.632 m²) + zona de serveis (1.554 m²) fan 17.186 m².",
+  "discrepancia_06": "La fitxa no indica la superfície total, i el repartiment entre zones i sistemes no coincideix amb el de l'estudi d'edificabilitat (document 06)."
  },
  {
   "id": "A_19",
@@ -475,16 +509,32 @@
   "superficie_m2": 91154.0,
   "sistemes_m2": {
    "Comunicacions": 20363.0,
+   "Espais lliures": 564.0,
    "Protecció d'aigües": 1166.0
   },
   "zones_m2": {
-   "Casc antic": 3027.0,
+   "Residencial": 52124.0,
    "Eixample urbà": 13910.0,
-   "Residencial": 52124.0
+   "Casc antic": 3027.0
   },
   "total_sistemes_m2": 22093.0,
   "total_zones_m2": 69061.0,
-  "quadra": true
+  "quadra": true,
+  "ocr_abans": {
+   "sistemes_m2": {
+    "Comunicacions": 20363.0,
+    "Protecció d'aigües": 1166.0
+   },
+   "zones_m2": {
+    "Casc antic": 3027.0,
+    "Eixample urbà": 13910.0,
+    "Residencial": 52124.0
+   },
+   "total_sistemes_m2": 22093.0,
+   "total_zones_m2": 69061.0,
+   "superficie_m2": 91154.0
+  },
+  "font_desglossament": "document 06 (la fitxa llegida per OCR no sumava)"
  },
  {
   "id": "A_21",
@@ -695,18 +745,35 @@
   "superficie_m2": 152696.0,
   "sistemes_m2": {
    "Comunicacions": 43713.0,
-   "Espais lliures": 126.0,
+   "Espais lliures": 491.0,
    "Equipaments comunitaris": 8285.0,
    "Protecció d'aigües": 91.0
   },
   "zones_m2": {
-   "Urbana": 41847.0,
+   "Residencial": 56049.0,
    "Intermitja": 13397.0,
-   "Residencial": 56049.0
+   "Urbana": 30670.0
   },
   "total_sistemes_m2": 52580.0,
   "total_zones_m2": 100116.0,
-  "quadra": true
+  "quadra": true,
+  "ocr_abans": {
+   "sistemes_m2": {
+    "Comunicacions": 43713.0,
+    "Espais lliures": 126.0,
+    "Equipaments comunitaris": 8285.0,
+    "Protecció d'aigües": 91.0
+   },
+   "zones_m2": {
+    "Urbana": 41847.0,
+    "Intermitja": 13397.0,
+    "Residencial": 56049.0
+   },
+   "total_sistemes_m2": 52580.0,
+   "total_zones_m2": 100116.0,
+   "superficie_m2": 152696.0
+  },
+  "font_desglossament": "document 06 (la fitxa llegida per OCR no sumava)"
  },
  {
   "id": "A_28",
@@ -782,14 +849,15 @@
   "superficie_m2": 97527.0,
   "sistemes_m2": {
    "Comunicacions": 28666.0,
+   "Espais lliures": 278.0,
    "Serveis tècnics": 441.0,
    "Protecció d'aigües": 573.0
   },
   "zones_m2": {
-   "Urbana": 1392.0,
+   "Residencial": 21240.0,
    "Eixample urbà": 23472.0,
    "Intermitja": 21465.0,
-   "Residencial": 21240.0
+   "Urbana": 1392.0
   },
   "total_sistemes_m2": 29958.0,
   "total_zones_m2": 67569.0,
@@ -802,7 +870,24 @@
    38,
    39
   ],
-  "nom_ocr": "A- 30"
+  "nom_ocr": "A- 30",
+  "ocr_abans": {
+   "sistemes_m2": {
+    "Comunicacions": 28666.0,
+    "Serveis tècnics": 441.0,
+    "Protecció d'aigües": 573.0
+   },
+   "zones_m2": {
+    "Urbana": 1392.0,
+    "Eixample urbà": 23472.0,
+    "Intermitja": 21465.0,
+    "Residencial": 21240.0
+   },
+   "total_sistemes_m2": 29958.0,
+   "total_zones_m2": 67569.0,
+   "superficie_m2": 97527.0
+  },
+  "font_desglossament": "document 06 (la fitxa llegida per OCR no sumava)"
  },
  {
   "id": "A_31",
@@ -823,9 +908,9 @@
    "Protecció d'aigües": 83.0
   },
   "zones_m2": {
-   "Casc antic": 27481.0,
-   "Eixample urbà": 13884.0,
-   "Residencial": 17782.0
+   "Residencial": 17782.0,
+   "Eixample urbà": 4522.0,
+   "Casc antic": 2251.0
   },
   "total_sistemes_m2": 20934.0,
   "total_zones_m2": 24555.0,
@@ -837,7 +922,24 @@
   "pagines": [
    40,
    41
-  ]
+  ],
+  "ocr_abans": {
+   "sistemes_m2": {
+    "Comunicacions": 19415.0,
+    "Espais lliures": 357.0,
+    "Equipaments comunitaris": 1079.0,
+    "Protecció d'aigües": 83.0
+   },
+   "zones_m2": {
+    "Casc antic": 27481.0,
+    "Eixample urbà": 13884.0,
+    "Residencial": 17782.0
+   },
+   "total_sistemes_m2": 20934.0,
+   "total_zones_m2": 24555.0,
+   "superficie_m2": 45489.0
+  },
+  "font_desglossament": "document 06 (la fitxa llegida per OCR no sumava)"
  },
  {
   "id": "A_32",
@@ -876,16 +978,31 @@
   "superficie_m2": 52665.0,
   "sistemes_m2": {
    "Comunicacions": 7484.0,
+   "Espais lliures": 663.0,
    "Protecció d'aigües": 778.0
   },
   "zones_m2": {
-   "Intermitja": 14802.0,
-   "Residencial": 28938.0
+   "Residencial": 28938.0,
+   "Intermitja": 14802.0
   },
   "total_sistemes_m2": 8925.0,
   "total_zones_m2": 43740.0,
   "quadra": true,
-  "nota": "Al document, aquesta fitxa surt repetida en dues pàgines."
+  "nota": "Al document, aquesta fitxa surt repetida en dues pàgines.",
+  "ocr_abans": {
+   "sistemes_m2": {
+    "Comunicacions": 7484.0,
+    "Protecció d'aigües": 778.0
+   },
+   "zones_m2": {
+    "Intermitja": 14802.0,
+    "Residencial": 28938.0
+   },
+   "total_sistemes_m2": 8925.0,
+   "total_zones_m2": 43740.0,
+   "superficie_m2": 52665.0
+  },
+  "font_desglossament": "document 06 (la fitxa llegida per OCR no sumava)"
  },
  {
   "id": "A_34",
@@ -940,7 +1057,8 @@
   "pagines": [
    46,
    47
-  ]
+  ],
+  "discrepancia_06": "El repartiment entre zones i sistemes de la fitxa no coincideix amb el de l'estudi d'edificabilitat (document 06)."
  },
  {
   "id": "A_36",
@@ -979,20 +1097,38 @@
   "superficie_m2": 62409.0,
   "sistemes_m2": {
    "Comunicacions": 13272.0,
-   "Espais lliures": 289.0,
+   "Espais lliures": 1072.0,
    "Equipaments comunitaris": 1326.0,
    "Verd privat": 83.0
   },
   "zones_m2": {
-   "Casc antic": 9578.0,
+   "Residencial": 24227.0,
    "Eixample urbà": 3799.0,
    "Intermitja": 9052.0,
-   "Residencial": 24227.0
+   "Casc antic": 9578.0
   },
   "total_sistemes_m2": 15753.0,
   "total_zones_m2": 46656.0,
   "quadra": true,
-  "nom_ocr": "A-3/"
+  "nom_ocr": "A-3/",
+  "ocr_abans": {
+   "sistemes_m2": {
+    "Comunicacions": 13272.0,
+    "Espais lliures": 289.0,
+    "Equipaments comunitaris": 1326.0,
+    "Verd privat": 83.0
+   },
+   "zones_m2": {
+    "Casc antic": 9578.0,
+    "Eixample urbà": 3799.0,
+    "Intermitja": 9052.0,
+    "Residencial": 24227.0
+   },
+   "total_sistemes_m2": 15753.0,
+   "total_zones_m2": 46656.0,
+   "superficie_m2": 62409.0
+  },
+  "font_desglossament": "document 06 (la fitxa llegida per OCR no sumava)"
  },
  {
   "id": "A_38",
@@ -1064,9 +1200,8 @@
    "Verd privat": 525.0
   },
   "zones_m2": {
-   "Casc antic": 12221.0,
-   "Intermitja": 10845.0,
-   "Residencial": 4363.0
+   "Residencial": 4363.0,
+   "Intermitja": 10845.0
   },
   "total_sistemes_m2": 16103.0,
   "total_zones_m2": 15208.0,
@@ -1078,7 +1213,25 @@
   "pagines": [
    52,
    53
-  ]
+  ],
+  "ocr_abans": {
+   "sistemes_m2": {
+    "Comunicacions": 12209.0,
+    "Espais lliures": 186.0,
+    "Equipaments comunitaris": 1429.0,
+    "Protecció d'aigües": 1754.0,
+    "Verd privat": 525.0
+   },
+   "zones_m2": {
+    "Casc antic": 12221.0,
+    "Intermitja": 10845.0,
+    "Residencial": 4363.0
+   },
+   "total_sistemes_m2": 16103.0,
+   "total_zones_m2": 15208.0,
+   "superficie_m2": 31311.0
+  },
+  "font_desglossament": "document 06 (la fitxa llegida per OCR no sumava)"
  },
  {
   "id": "A_43",
@@ -1094,6 +1247,7 @@
   "superficie_m2": 33073.0,
   "sistemes_m2": {
    "Comunicacions": 8331.0,
+   "Espais lliures": 1589.0,
    "Protecció d'aigües": 1749.0
   },
   "zones_m2": {
@@ -1111,7 +1265,20 @@
    55,
    56,
    57
-  ]
+  ],
+  "ocr_abans": {
+   "sistemes_m2": {
+    "Comunicacions": 8331.0,
+    "Protecció d'aigües": 1749.0
+   },
+   "zones_m2": {
+    "Urbana": 21404.0
+   },
+   "total_sistemes_m2": 11669.0,
+   "total_zones_m2": 21404.0,
+   "superficie_m2": 33073.0
+  },
+  "font_desglossament": "document 06 (la fitxa llegida per OCR no sumava)"
  },
  {
   "id": "A_44",
@@ -1260,7 +1427,8 @@
    65,
    66
   ],
-  "nota": "El document no indica el total de la unitat ni el total de sistemes. Sistemes (2.240 m²) + zones (1.569 m², tot i que el total de zones diu 1.557 m²) fan 3.809 m²."
+  "nota": "El document no indica el total de la unitat ni el total de sistemes. Sistemes (2.240 m²) + zones (1.569 m², tot i que el total de zones diu 1.557 m²) fan 3.809 m².",
+  "discrepancia_06": "La fitxa no indica la superfície total, i el repartiment entre zones i sistemes no coincideix amb el de l'estudi d'edificabilitat (document 06); el document 06 tampoc no quadra."
  },
  {
   "id": "A_49",
@@ -1523,7 +1691,8 @@
   },
   "total_sistemes_m2": null,
   "total_zones_m2": null,
-  "nota": "El document no indica cap total. Comunicacions (2.856 m²) + zona urbana (4.673 m²) fan 7.529 m²."
+  "nota": "El document no indica cap total. Comunicacions (2.856 m²) + zona urbana (4.673 m²) fan 7.529 m².",
+  "discrepancia_06": "La fitxa no indica la superfície total, i el repartiment entre zones i sistemes no coincideix amb el de l'estudi d'edificabilitat (document 06); el document 06 tampoc no quadra."
  },
  {
   "id": "A_58",
@@ -1622,12 +1791,25 @@
    "Comunicacions": 2714.0
   },
   "zones_m2": {
-   "Urbana": 655.0,
-   "Eixample urbà": 1905.0
+   "Eixample urbà": 1905.0,
+   "Urbana": 214.0
   },
   "total_sistemes_m2": 2714.0,
   "total_zones_m2": 2119.0,
-  "quadra": true
+  "quadra": true,
+  "ocr_abans": {
+   "sistemes_m2": {
+    "Comunicacions": 2714.0
+   },
+   "zones_m2": {
+    "Urbana": 655.0,
+    "Eixample urbà": 1905.0
+   },
+   "total_sistemes_m2": 2714.0,
+   "total_zones_m2": 2119.0,
+   "superficie_m2": 4833.0
+  },
+  "font_desglossament": "document 06 (la fitxa llegida per OCR no sumava)"
  },
  {
   "id": "A_62",
@@ -1703,7 +1885,8 @@
   "pagines": [
    92,
    93
-  ]
+  ],
+  "discrepancia_06": "El repartiment entre zones i sistemes de la fitxa no coincideix amb el de l'estudi d'edificabilitat (document 06)."
  },
  {
   "id": "AE_048",
@@ -1761,7 +1944,7 @@
   },
   "total_sistemes_m2": 3691.0,
   "total_zones_m2": 4674.0,
-  "quadra": true,
+  "quadra": false,
   "text": {
    "Determinacions fonamentals de l'ordenació": "ZONA DE SERVEIS 1 (clau ZS1) Condicions de l’edificació 1. L’edificació de nova planta haurà d’ajustar-se a les condicions següents: a) Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació. b) Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és segons pla parcial. c) Parcel·lació. La superfície mínima de la parcel·la és de 500 m2. d) Ocupació de la parcel·la. L’ocupació màxima de la parcel·la per l’edificació serà el 70% de la seva superfície. En planta soterrani es pot ocupar la totalitat de la parcel·la. e) Alçada màxima. L’alçada màxima de l’edificació serà de 16,00 metres al carener. En qualsevol cas, l’alçada del carener de les cobertes en cada punt, no pot situar-se per sobre de 18,00 metres de la cota natural del terreny en el mateix punt. f) Els accessos al soterrani es faran sempre per l’interior de l’edifici. g) Superfície no ocupada per l’edificació. Ha d’estar enjardinada en un mínim del 10%. La resta de superfície ha d’estar pavimentada. h) Pel càlcul de l’edificabilitat, cada mòdul d’alçada que vagi de 0,00 a 6,00 metres computarà com una planta. i) Les façanes es revestiran, amb pedra, en un mínim del 30% de la seva superfície de cada façana. Excepte a les façanes que hagin de ser rehabilitades on es permetrà altres tipus d’acabats. j) La coberta ha de tenir un pendent d’entre un 15% i un 100%.",
    "Altres prescripcions": "Els paràmetres no establerts en aquesta fitxa es regularan per la normativa general del POUP de la Massana."
@@ -1769,11 +1952,12 @@
   "pagines": [
    97,
    98
-  ]
+  ],
+  "discrepancia_06": "La superfície de la fitxa (8.724 m²) i la de l'estudi d'edificabilitat (document 06: 9.319 m²) no coincideixen; el document 06 tampoc no quadra."
  },
  {
-  "id": "AE_069Bb",
-  "nom": "AE-069Bb",
+  "id": "AE_069b",
+  "nom": "AE-069b",
   "quart": "La Massana",
   "cls": "SUC",
   "pagina": 99,
@@ -1859,7 +2043,7 @@
   },
   "total_sistemes_m2": 1932.0,
   "total_zones_m2": 1906.0,
-  "quadra": true,
+  "quadra": false,
   "text": {
    "Determinacions fonamentals de l'ordenació": "**Zona residencial genèrica**\nCondicions de l’edificació 1. L’edificació haurà d’ajustar-se a les condicions següents: a) Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació. b) Edificabilitat. L’índex d’edificabilitat neta de la parcel·la és segons pla parcial. c) Alçada màxima. L’alçada màxima de l’edificació serà de 11,00 metres a carener, partint del mateix punt en planta baixa. En qualsevol cas, l’alçada del carener de les cobertes en cada punt, no pot situar-se per sobre dels 13,50 metres de la cota natural del terreny en el mateix punt. Les caixes dels ascensors, per facilitar-ne l’accessibilitat als edificis, podran excedir fins a 1,50 metres l’alçada màxima, així com els elements generadors d’energies renovables. d) Parcel·lació, densitat, separacions i façanes: -  Unihabitatge: La superfície mínima de la parcel·la de nova creació és de 400 m², amb una densitat màxima de 1 habi tatge per parcel·la, la separació mínima de la parcel·la a veïns serà 3 metres. Les parcel·les existents amb anterioritat a  l’entrada en vigor de la present revisió del POUP , podran ésser destinades a l’esmentat ús, encara que no disposin de  la superfície i l’amplada mínima, en els següents supòsits: -  En cas de parcel·lacions anteriors a la data d’entrada en vigor del primer POUP s’admetrà l’edificació encara que no s’hagi sol·licitat llicència de parcel·lació. -  En cas de parcel·lacions posteriors a la data d’entrada en vigor del primer POUP   s’admetrà l’edificació  sempre que hagin obtingut llicència de parcel·lació. -  Plurifamiliar de baixa densitat: o Si la superfície de la parcel·la és igual o superior a 500 m² i inferior a 750 m² es permet una densitat màxima de 2 habi tatges, que es podran disposar adossats o en un mateix edifici. La separació mínima a veïns serà de 3 metres. o Si la superfície de la parcel·la és igual o superior a 750 m² es permet una densitat màxima de 2 habitatges, que es po dran disposar aïllats, adossats o en un mateix edifici. La separació mínima de la parcel·la a veïns serà de 3 metres. o En cas d’habitatges adossats, cada unitat haurà de tenir una amplada mínima de 6,00 metres. -  Hoteler, residencial i aparcament: La superfície mínima de parcel·la per a aquest ús  és de 750m2, la separació mínima de la parcel·la a veïns serà de 6 metres. e) Amplada mínima de la parcel·la. L’amplada de la parcel·la de nova creació al vial d’accés, públic o privat, ha de ser com a mínim de 30 metres per a tots els usos admesos a la zona excepte  l’unihabitatge i el plurifamiliar de baixa densitat que serà de 15 metres. f) Tractament de la superfície no ocupada per l’edificació. Quedarà totalment enjardinada en el 50%. La resta de superfí cie (fins al 50%) pot ésser pavimentada; també s’admeten els accessos al soterrani, amb el desenvolupament mínim necessa ri, tractats amb paviment dur. En la zona enjardinada es pot utilitzar la gespa artificial, tot i que es recomana no ocupar-ne la totalitat i combinar-la amb plantes autòctones adaptades al clima. g) Ocupació en soterranis: -  Unihabitatge: ocupació màxima del 100% de la superfície de la parcel·la en soterrani.",
    "Altres prescripcions": "Els paràmetres no establerts en aquesta fitxa es regularan per la normativa general del POUP de la Massana."
@@ -1868,7 +2052,8 @@
    103,
    104,
    105
-  ]
+  ],
+  "discrepancia_06": "La superfície de la fitxa (3.950 m²) i la de l'estudi d'edificabilitat (document 06: 2.437 m²) no coincideixen; el document 06 tampoc no quadra."
  },
  {
   "id": "AE_108",
@@ -1900,7 +2085,8 @@
    106,
    107
   ],
-  "nota": "Errada al document: sistemes (2.728 m²) + cessió (3.836 m²) + zones (10.880 m²) fan 17.444 m², i el total de la unitat diu 15.531 m²."
+  "nota": "Errada al document: sistemes (2.728 m²) + cessió (3.836 m²) + zones (10.880 m²) fan 17.444 m², i el total de la unitat diu 15.531 m².",
+  "discrepancia_06": "La superfície de la fitxa (15.531 m²) i la de l'estudi d'edificabilitat (document 06: 15.440 m²) no coincideixen; el document 06 tampoc no quadra."
  },
  {
   "id": "AE_126",
@@ -1964,8 +2150,8 @@
   ]
  },
  {
-  "id": "AE_1_1",
-  "nom": "AE-1/1",
+  "id": "AE_171",
+  "nom": "AE-171",
   "quart": "La Massana",
   "cls": "SUC",
   "pagina": 114,
@@ -1993,11 +2179,12 @@
    114,
    115,
    116
-  ]
+  ],
+  "nom_ocr": "AE-1/1"
  },
  {
-  "id": "AE_17_2",
-  "nom": "AE-17/2",
+  "id": "AE_172",
+  "nom": "AE-172",
   "quart": "La Massana",
   "cls": "SUC",
   "pagina": 117,
@@ -2025,11 +2212,12 @@
    117,
    118,
    119
-  ]
+  ],
+  "nom_ocr": "AE-17/2"
  },
  {
-  "id": "AE_17_3",
-  "nom": "AE-17/3",
+  "id": "AE_173",
+  "nom": "AE-173",
   "quart": "La Massana",
   "cls": "SUC",
   "pagina": 120,
@@ -2057,7 +2245,8 @@
    120,
    121,
    122
-  ]
+  ],
+  "nom_ocr": "AE-17/3"
  },
  {
   "id": "AN_06",
@@ -2082,7 +2271,7 @@
   },
   "total_sistemes_m2": 39083.0,
   "total_zones_m2": 22158.0,
-  "quadra": true,
+  "quadra": false,
   "text": {
    "Determinacions fonamentals de l'ordenació": "**Zona prat del rei**\n1. Recull de totes les característiques urbanístiques i edificatòries de la unitat N-06, quedant derogades les publicades amb an terioritat en tot en el que les contradigui. Els paràmetres no establerts en aquesta fitxa es regularan pels que es troben a la secció de Zona Residencial de les Normes Ur banístiques del Pla d’Ordenació i Urbanisme Parroquial de la Massana i, en el seu defecte, en la resta de paràmetres definits a les esmentades Normes. Aquesta unitat inclou propietats amb dos tipus de titularitat (veure plànol 1), amb les superfícies següents: Essent la propietat “PC” terreny comunal, corresponent a la cessió obligatòria ja realitzada. 2. Dintre dels terrenys privats hi ha unes franges de terreny, i que anomenem sòl natural adaptat que, en el moment de la re parcel·lació, s’inclouran dintre de les parcel·les privades, però solament podran suportar modificacions en la topografia i en les característiques naturals, de baixa intensitat. 3. A efectes d’ús, el sòl queda qualificat en tres categories: sòl natural, sòl natural adaptat i sòl privat (lòbuls). Aquestes catego ries es distribueixen en el territori segons el plànol 2. Es permeten desplaçaments de les zones corresponents a les tres categories de sòl, així com modificacions del perímetre de les mateixes. Els desplaçaments i/o modificacions del perímetre no poden superar el 30% (la superfície, exterior a la zona inicial, entre el perímetre d’aquesta i el nou perímetre no serà superior al 30% de la superfície total i inicial de la zona (veure croquis 1)). L’aplicació del present article no podrà, en cap cas, produir una disminució de la superfície inicial de les categories de sòl natu ral i de sòl natural adaptat, ni tampoc un augment del sòl privat (lòbuls). 4. Els terrenys anomenats lòbuls contenen els següents paràmetres: 5. Condicions d’edificació en la zona de protecció (parcel·les 1 i 20 del projecte de reparcel·lació de la UA N-06) incloses en la zona de protecció del lòbul 1: Número parcel·la Ocupació màxima en planta Sostre màxim edificable Densitat edificatòria 1 640,34m² 1.280,69m² 2 habitatges 20 640,34m² 1.280,69m² 2 habitatges 1.280,69 15.872,46 4 206",
    "Altres prescripcions": "Els paràmetres no establerts en aquesta fitxa es regularan per la normativa general del POUP de la Massana."
@@ -2094,7 +2283,8 @@
    126,
    127,
    128
-  ]
+  ],
+  "discrepancia_06": "La superfície de la fitxa (63.134 m²) i la de l'estudi d'edificabilitat (document 06: 61.638 m²) no coincideixen; el document 06 tampoc no quadra."
  },
  {
   "id": "AN_08",
@@ -2109,11 +2299,10 @@
   "consideracions_mediambientals": "Zonificació amb flora amenaçada / Hàbitat conservació prioritària",
   "superficie_m2": 8666.0,
   "sistemes_m2": {
-   "Comunicacions": 336.0,
-   "Cessió": 420.0
+   "Comunicacions": 336.0
   },
   "zones_m2": {
-   "Residencial": 7157.0,
+   "Residencial": 7757.0,
    "Telecabina": 573.0
   },
   "total_sistemes_m2": 336.0,
@@ -2127,7 +2316,21 @@
    131,
    132,
    133
-  ]
+  ],
+  "ocr_abans": {
+   "sistemes_m2": {
+    "Comunicacions": 336.0,
+    "Cessió": 420.0
+   },
+   "zones_m2": {
+    "Residencial": 7157.0,
+    "Telecabina": 573.0
+   },
+   "total_sistemes_m2": 336.0,
+   "total_zones_m2": 8330.0,
+   "superficie_m2": 8666.0
+  },
+  "font_desglossament": "document 06 (la fitxa llegida per OCR no sumava)"
  },
  {
   "id": "N_01",
@@ -2254,7 +2457,7 @@
   },
   "total_sistemes_m2": 11851.0,
   "total_zones_m2": 12073.0,
-  "quadra": true,
+  "quadra": false,
   "text": {
    "Altres prescripcions": "La normativa de l’àmbit queda sotmesa als criteris i recomanacions de l’entorn de protecció de la Farga Rossell i els criteris formals que estableixi el Ministeri titular de la Cultura. - Segons normativa de la zona d’influència (clau I3). Els paràmetres no establerts en aquesta fitxa es regularan per la normativa general del POUP de la Massana."
   },
@@ -2262,7 +2465,8 @@
    6,
    7,
    8
-  ]
+  ],
+  "discrepancia_06": "La superfície de la fitxa (23.924 m²) i la de l'estudi d'edificabilitat (document 06: 23.783 m²) no coincideixen; el document 06 tampoc no quadra."
  },
  {
   "id": "N_13",
@@ -2352,7 +2556,7 @@
   },
   "total_sistemes_m2": 415.0,
   "total_zones_m2": 2906.0,
-  "quadra": true,
+  "quadra": false,
   "text": {
    "Altres prescripcions": "La normativa de l’àmbit queda sotmesa als criteris i recomanacions de l’entorn de protecció de la Casa Rull i de l’església de Sant Joan de Sispony. - Segons normativa de la zona d’acompanyament (clau A1), zona sensible (clau S2a) i de la zona sensible (clau S2b)."
   },
@@ -2410,14 +2614,15 @@
   },
   "total_sistemes_m2": 2222.0,
   "total_zones_m2": 1712.0,
-  "quadra": true,
+  "quadra": false,
   "text": {
    "Altres prescripcions": "La normativa de l’àmbit queda sotmesa als criteris i recomanacions de l’entorn de protecció de la Casa Rull i de l’església de Sant Joan de Sispony. - Segons normativa de la zona d’influència (clau I3)."
   },
   "pagines": [
    16,
    17
-  ]
+  ],
+  "discrepancia_06": "La superfície de la fitxa (3.934 m²) i la de l'estudi d'edificabilitat (document 06: 9.503 m²) no coincideixen."
  },
  {
   "id": "N_22",
@@ -3005,7 +3210,8 @@
    34,
    35
   ],
-  "nom_ocr": "E-01/"
+  "nom_ocr": "E-01/",
+  "discrepancia_06": "La superfície de la fitxa (16.565 m²) i la de l'estudi d'edificabilitat (document 06: 16.655 m²) no coincideixen."
  },
  {
   "id": "E_018",
@@ -3065,7 +3271,8 @@
   "pagines": [
    38,
    39
-  ]
+  ],
+  "discrepancia_06": "La superfície de la fitxa (34.932 m²) i la de l'estudi d'edificabilitat (document 06: 34.232 m²) no coincideixen."
  },
  {
   "id": "E_020",
@@ -3698,7 +3905,8 @@
   "pagines": [
    80,
    81
-  ]
+  ],
+  "discrepancia_06": "La superfície de la fitxa (26.239 m²) i la de l'estudi d'edificabilitat (document 06: 26.236 m²) no coincideixen."
  },
  {
   "id": "E_040",
@@ -4180,7 +4388,8 @@
    114,
    115
   ],
-  "nom_ocr": "E-057/"
+  "nom_ocr": "E-057/",
+  "discrepancia_06": "La superfície de la fitxa (39.811 m²) i la de l'estudi d'edificabilitat (document 06: 37.570 m²) no coincideixen; el document 06 tampoc no quadra."
  },
  {
   "id": "E_058",
@@ -4272,7 +4481,8 @@
   "pagines": [
    122,
    123
-  ]
+  ],
+  "discrepancia_06": "La superfície de la fitxa (21.155 m²) i la de l'estudi d'edificabilitat (document 06: 21.555 m²) no coincideixen."
  },
  {
   "id": "E_061",
@@ -5703,7 +5913,8 @@
   "pagines": [
    225,
    226
-  ]
+  ],
+  "discrepancia_06": "La superfície de la fitxa (5.064 m²) i la de l'estudi d'edificabilitat (document 06: 33.894 m²) no coincideixen; el document 06 tampoc no quadra."
  },
  {
   "id": "E_117",

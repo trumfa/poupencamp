@@ -2,6 +2,27 @@
 
 Una entrada per modificació, de la més nova a la més antiga. Vegeu `../INSTRUCCIONS.md` (procediment B).
 
+## 2026-12-05 · BOPA núm. 122 (28-10-2026) i contrast de les fitxes amb el document 06
+- **Aprovació provisional** de la 2a revisió: decret del 23-10-2026 (BOPA núm. 122). Comporta la **suspensió necessària
+  de llicències** (art. 3; art. 91 i 92 de la LGOTU) en els sectors on canvia el règim urbanístic. Avís a la web.
+  La 2a revisió encara no és vigent: el pla vigent és la 1a revisió (2016).
+- **Dues modificacions puntuals del pla vigent** (1a revisió), aprovades definitivament el mateix dia (BOPA núm. 122):
+  - E-124: de zona residencial (ZR) a zona de serveis (ZS1) i ajust del límit amb la E-125. La 2a revisió ja ho recull
+    (el document 06 posa la E-124 en ZS1): no canvia cap fitxa, es posa un avís a E-124 i E-125.
+  - N-012: les edificabilitats dels lòbuls 3, 6A, 6B, 6C i 7 tornen a les del 2016. Afecta el pla vigent; les xifres de la
+    2a revisió (fitxa N-12 i document 06) no canvien. Avís a la N-12.
+- **Document 06** (estudi d'edificabilitat global, text de veritat): `edificabilitat.json` (`scripts/massana/edificabilitat.py`),
+  232 unitats amb les zones i els sistemes per clau exacta (ZR2, ZRD, ZS1, Vp…).
+- **Contrast de les fitxes** (`scripts/massana/contrasta-06.py`):
+  - codis mal llegits per OCR: AE-069Bb → AE-069b, AE-1/1 → AE-171, AE-17/2 → AE-172, AE-17/3 → AE-173;
+  - 13 fitxes amb el desglossament corregit amb el 06 (a la fitxa llegida no sumava i el total coincidia): A-06, A-08,
+    A-18, A-20, A-27, A-30, A-31, A-33, A-37, A-42, A-43, A-61 i AN-08. El valor llegit queda a `ocr_abans`;
+  - 16 fitxes amb una diferència amb el 06 que no es pot resoldre sense mirar l'original (`discrepancia_06`, avís a la web);
+  - `quadra` ara exigeix que els sistemes sumin el seu total, que les zones sumin el seu i que tot sumi la superfície;
+    no quadren: AE-048, AE-056, AE-102a, AE-108, AN-06, N-12, N-18 i N-21;
+  - restes d'OCR: «rea d'…» → «Àrea d'…» i l'etiqueta «BIC /EPA» enganxada al principi del camp.
+- `ultim-bopa.json`: BOPA núm. 122 del 28-10-2026.
+
 ## 2026-12-03 · Càrrega inicial: segona revisió, document per a l'aprovació provisional (octubre 2026)
 - **No vigent**: és el document en tràmit. Quan es publiqui l'aprovació definitiva al BOPA, s'ha de comparar
   amb aquest text (procediment C) i passar `estat` a buit a `document.json`.

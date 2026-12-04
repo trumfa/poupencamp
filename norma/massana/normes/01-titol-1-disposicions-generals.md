@@ -1,7 +1,7 @@
 ---
 parroquia: massana
 pla: POUPM
-versio: Segona revisió, document per a l'aprovació provisional (octubre del 2026)
+versio: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026)
 titol: "Títol 1. Disposicions generals"
 articles: 1-29
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,9 +9,9 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol 1. Disposicions generals
 
-*Pla d'Ordenació i Urbanisme Parroquial de la Massana (POUP), segona revisió · Segona revisió, document per a l'aprovació provisional (octubre del 2026)*
+*Pla d'Ordenació i Urbanisme Parroquial de la Massana (POUP), segona revisió · Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026)*
 
-> **En tràmit: aprovació provisional, encara no vigent:** Aquest és el document de la segona revisió per a l'aprovació provisional. Fins que no se'n publiqui l'aprovació definitiva al BOPA, el pla vigent és l'anterior.
+> **En tràmit: aprovació provisional (bopa núm. 122 del 28-10-2026), encara no vigent:** Aquest és el document de la segona revisió aprovat provisionalment pel decret del 23-10-2026 (BOPA núm. 122 del 28-10-2026). Fins que no se'n publiqui l'aprovació definitiva al BOPA, el pla vigent és la primera revisió (2016) amb les seves modificacions. Mentrestant hi ha suspensió necessària de llicències de parcel·lació, d'urbanitzacions noves i d'obres de nova planta i de consolidació en tots els sectors on la revisió canvia el règim urbanístic (art. 3 del decret; art. 91 i 92 de la LGOTU).
 
 ## Capítol 1. Àmbit i vigència del pla
 
@@ -30,14 +30,14 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **6.** Totes les referències als articulats de les lleis, reglaments, ordinacions, acords, i altres preceptes legals, es fan en relació a la legislació vigent en el moment de la redacció de la revisió del POUP i, per tant, estaran subjectes a les modificacions a que siguin sotmeses amb posterioritat i a les disposicions legals sectorials, actuals i futures.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 9*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 9*
 
 <a id="art-2"></a>
 #### Article 2. Vigència del Pla
 
 El Pla d'Ordenació i Urbanisme (POUP) de La Massana entra en vigor el mateix dia de la publicació de l’acord d’aprovació definitiva en el Butlletí Oficial del Principat d'Andorra, i mantindrà la seva vigència, mentre no es produeixi la seva revisió en els termes previstos en la legislació vigent.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 9*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 9*
 
 <a id="art-3"></a>
 #### Article 3. Revisió i Modificació del Pla
@@ -58,7 +58,7 @@ El Pla d'Ordenació i Urbanisme (POUP) de La Massana entra en vigor el mateix di
 
 **8.** La durada i les limitacions de la suspensió temporal queden establertes per la Llei general d’ordenació del territori i urbanisme.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 9*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 9*
 
 <a id="art-4"></a>
 #### Article 4. Criteris del Pla
@@ -81,21 +81,21 @@ El Pla d'Ordenació i Urbanisme (POUP) de La Massana entra en vigor el mateix di
 
 **9.** Criteri de protecció del patrimoni. El POUP contribueix a la preservació del patrimoni mitjançant l’establiment de nivells de protecció i intervenció diferenciats per als bens protegits. La inclusió d’un element (arquitectònic, arqueològic, sociocultural-etnològic, natural o ambiental-paisatgístic) en el catàleg, es complementa amb l’assignació d’un nivell de protecció determinat que contempla des de la seva protecció física (Nivells 1-4) a la documental (Nivell 5). El patrimoni cultural ja reconegut a nivell nacional així com les edificacions a l’entorn de monuments es regularà per la legislació sectorial vigent sobre la protecció del patrimoni cultural i natural d’Andorra. Els béns immobles catalogats que no pertanyin a zones de cascs antics, com a criteri dominant, mantindran la volumetria existent, si bé les consideracions particulars en cada cas, s’especificaran en les respectives fitxes de catàleg, atenent al seu nivell de protecció, promovent la conservació, l’ús de tècniques tradicionals i intervencions coherents amb el caràcter original. S’estableixen criteris generals per a les Unitats d’Interès Patrimonial amb l’objectiu de garantir la conservació integrada del patrimoni cultural immoble i la qualitat del seu entorn, evitant elements que en desvirtuïn la percepció. Pel que fa a l’espai públic, es prioritza un disseny harmonitzat (mobiliari, senyalització, enllumenat) que afavoreixi la contemplació dels béns protegits i en limiti la publicitat i els impactes visuals o lumínics. Es procurarà la integració paisatgística de les infraestructures que per la seva naturalesa siguin visualment rellevants, i s'entendrà que també ho són totes les edificacions de localització aïllada, incloses aquelles motivades per les activitats agrícoles, ramaderes i primàries en general, i també aquelles situades en les franges exteriors dels nuclis urbans, en especial les que per la seva envergadura (volum, alçada i longitud de façana) puguin tenir una presència important en la futura imatge del nucli urbà.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 10*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 10*
 
 <a id="art-5"></a>
 #### Article 5. Obligatorietat del Pla
 
 El Pla d'Ordenació i Urbanisme Parroquial és obligatori per als administrats i per a l'administració, de tal forma que qualsevol actuació dins el terme de la parròquia, ja sigui amb caràcter provisional o definitiu, ja sigui d'iniciativa pública o privada, ha d'ajustar-se als seus preceptes.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 12*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 12*
 
 <a id="art-6"></a>
 #### Article 6. Interpretació del Pla
 
 **1.** Els documents del Pla d’ordenació i urbanisme parroquial s’interpretaran sempre d’acord amb el seu contingut i amb els objectius i finalitats expressats en la Memòria. En els casos de contradicció entre documents o d’imprecisió, prevaldrà sempre la interpretació més favorable a la menor edificabilitat i major dotació d’espais públics, serveis públics, equipaments col·lectius i, en general, actuacions d’interès públic. Quan existeixin contradiccions gràfiques entre plànols de diferent escala, s’estarà a allò disposat en el d’escala de denominador inferior, perquè reflectirà de forma més detallada les determinacions urbanístiques. En el cas de discrepància entre la normativa i la documentació gràfica, prevaldrà la corresponent a la normativa escrita. En matèria de riscos naturals la zonificació de Govern, és la oficial i, per tant, la que preval en cas de qualsevol discrepància.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 12*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 12*
 
 <a id="art-7"></a>
 #### Article 7. Regles gràfiques d’interpretació
@@ -120,14 +120,14 @@ El Pla d'Ordenació i Urbanisme Parroquial és obligatori per als administrats i
 
 **3.** Totes les regles seran d’aplicació simultània en qualsevol planejament que desenvolupi el POUP, i fins i tot, en els treballs planimètrics o topogràfics de canvi d’escala.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 12*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 12*
 
 <a id="art-8"></a>
 #### Article 8. Claus d’identificació
 
 A l’anunciat de cada sistema, zona, subzona o unitat d'actuació, s’assenyala la clau d’identificació, que es correspon en la col·lecció de plànols normatius.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 13*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 13*
 
 ## Capítol 2. Desenvolupament del pla
 
@@ -142,7 +142,7 @@ A l’anunciat de cada sistema, zona, subzona o unitat d'actuació, s’assenyal
 
 **4.** Els propietaris promouran els plans parcials, previstos per al desplegament del POUP i el Comú facilitarà a les entitats, associacions i particulars, la participació i col·laboració convenient en els procediments d'elaboració i desplegament del planejament, i l'acció urbanística, assessorant i coadjuvant, amb vista a trobar les solucions i arribar als acords, tècnics i jurídics, que en permetin l’aprovació.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 13*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 13*
 
 <a id="art-10"></a>
 #### Article 10. Coherència entre el Pla i els plans d'execució
@@ -155,14 +155,14 @@ A l’anunciat de cada sistema, zona, subzona o unitat d'actuació, s’assenyal
 
 **b)** Els ajustaments no produiran en cap cas, distorsions morfològiques ni augments o disminucions de superfície de més d'un vint (20) per cent respecte de les delimitades en els plànols d'ordenació del Pla.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 13*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 13*
 
 <a id="art-11"></a>
 #### Article 11. Desplegament de les unitats d’actuació
 
 Per al desplegament de les unitats d’actuació previstes en el POUP, s'elaboraran plans parcials, plans especials, ordinacions i programes de rehabilitació, reforma interior, protecció i sanejament, segons la LGOTU, i el Reglament urbanístic, en els termes establerts en les normes urbanístiques i en les ordinacions de la normativa subsidiària aplicable a cadascuna de les unitats d’actuació.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 14*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 14*
 
 <a id="art-12"></a>
 #### Article 12. Desplegament del planejament en el sòl urbà
@@ -181,7 +181,7 @@ Per al desplegament de les unitats d’actuació previstes en el POUP, s'elabora
 
 **7.** Els Comú també podrà promoure actuacions aïllades d’execució de vials, equipaments, instal·lació de serveis, o altres de naturalesa anàloga, a l’empara dels programes esmentats en el paràgraf anterior.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 14*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 14*
 
 <a id="art-13"></a>
 #### Article 13. Desplegament del planejament en els sòls urbanitzables
@@ -204,14 +204,14 @@ Per al desplegament de les unitats d’actuació previstes en el POUP, s'elabora
 
 **6.** En el marc de les actuacions d’urbanització previstes en el present Pla, i a l’empara del que disposen els articles 25 a 32 de la Llei de finances comunals, el Comú establirà contribucions especials per al finançament de les obres de connexió, ampliació o implantació d’infraestructures que, a més de ser necessàries per al desenvolupament d’una unitat d’actuació separada de la trama urbana contínua, atorguin un benefici especial, un increment de valor o la dotació de serveis a béns immobles situats fora de la unitat d’actuació promotora.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 14*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 14*
 
 <a id="art-14"></a>
 #### Article 14. Desplegament del planejament en el sòl no urbanitzable
 
 El sòl no urbanitzable, i sense perjudici del que disposa la legislació aplicable, el Comú pot desenvolupar i completar les previsions del POUP, sobre protecció de la natura, riscos naturals, protecció d'aigües, entorns d'interès històric, artístic i cultural, tramitant ordinacions i programes de protecció i millora del medi rural i natural que, en qualsevol cas, tindran com objectiu el manteniment, protecció i millora de les característiques del paisatge, l'entorn i la natura.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 15*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 15*
 
 <a id="art-15"></a>
 #### Article 15. Els plans parcials
@@ -224,7 +224,7 @@ El sòl no urbanitzable, i sense perjudici del que disposa la legislació aplica
 
 **4.** A les zones exposades a riscos naturals, s'inclouran les obres i mitjans de seguretat, a que fa referència la legislació sectorial aplicable, que es consideraran com a despesa d'urbanització, a càrrec dels subjectes que hagin d'assumir les obres d'urbanització. L'execució del pla parcial es pot fer en una sola actuació o bé en fases, mitjançant la presentació i l'aprovació de projectes d'urbanització.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 16*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 16*
 
 <a id="art-16"></a>
 #### Article 16. Els plans especials
@@ -241,7 +241,7 @@ El sòl no urbanitzable, i sense perjudici del que disposa la legislació aplica
 
 **6.** Els plans especials, es desenvoluparan segons tot allò disposat en la legislació urbanística vigent.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 16*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 16*
 
 <a id="art-17"></a>
 #### Article 17. Els Projectes d’urbanització
@@ -258,7 +258,7 @@ El sòl no urbanitzable, i sense perjudici del que disposa la legislació aplica
 
 **4.** Els projectes d’urbanització han d’estar confeccionats amb un detall suficient perquè puguin ser executats per un tècnic diferent del seu autor.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 17*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 17*
 
 <a id="art-18"></a>
 #### Article 18. Protecció d'edificis i elements d'interès
@@ -295,7 +295,7 @@ El sòl no urbanitzable, i sense perjudici del que disposa la legislació aplica
 
 **e)** Nivell de protecció 5. Protecció documental. En aquest nivell s’inclouen exclusivament béns seleccionats sota la competència del Comú de la Massana. Tots els immobles catalogats amb aquest nivell no tenen reconeguda una protecció física de la construcció, llevat d’algun dels seus elements característics que li confereixen una particular imatge exterior, com escuts heràldics, plaques històriques, baranes o elements de forja i altres peces significatives que podran ser objecte de recol·locació, desplaçament o conservació.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 17*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 17*
 
 ## Capítol 3. Execució del planejament
 
@@ -318,7 +318,7 @@ El sòl no urbanitzable, i sense perjudici del que disposa la legislació aplica
 
 **8.** La cartografia oficial de zonificació de perillositat per riscos d’allaus és la de Govern, dipositada i custodiada al Ministeri d’Ordenament Territorial i, per tant, la que preval en cas de qualsevol divergència.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 19*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 19*
 
 <a id="art-20"></a>
 #### Article 20. Modalitats d’execució
@@ -331,7 +331,7 @@ El sòl no urbanitzable, i sense perjudici del que disposa la legislació aplica
 
 **4.** El Comú també pot dur a terme actuacions aïllades per a l’execució d’elements isolats integrants dels sistemes d’ordenació, d’acord amb les determinacions del planejament i si s’escau, dels programes comunals de rehabilitació d’edificis, de reforma urbana interior, de protecció i de sanejament.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 19*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 19*
 
 <a id="art-21"></a>
 #### Article 21. Execució dels sistemes urbanístics
@@ -342,21 +342,21 @@ Els sòls destinats, en virtut del POUP i els seus instruments de desenvolupamen
 
 **2.** En els altres casos, l'obtenció de sòl es realitzarà per adquisició directa, donació permuta, o qualsevol sistema legal, i en tot cas, per expropiació, d’acord amb la legislació d’expropiació aplicable.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 20*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 20*
 
 <a id="art-22"></a>
 #### Article 22. Execució del planejament en unitats d'actuació
 
 Independentment de les excepcions de gestió directa, de l'execució de serveis i equipaments públics, o del supòsit d'actuacions aïllades per l'execució d'obres i infraestructures; i de la delimitació de polígons, els sòls urbans i urbanitzables es divideixen en unitats d'actuació, que permeten el compliment conjunt dels deures i drets de cessió, compensació, equidistribució dels beneficis i càrregues derivats del planejament, i l'execució de la urbanització. En el cas d’unitats d’actuació que incloguin carreteres generals i secundàries o vials i camins públics d’ús local, les seves superfícies limitant amb les vores existents, s’exclouran de la unitat. En el cas d’unitats d’actuació que incloguin rius i torrents, les seves superfícies coincidint amb els límits normatius de dits rius i torrents que compleixin les amplades mínimes (“canes”), legalment establertes, s’exclouran de la unitat.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 20*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 20*
 
 <a id="art-23"></a>
 #### Article 23. Condicionants de les unitats d'actuació
 
 L'execució del planejament en les unitats d'actuació, degudament delimitades, en terrenys pendents d'urbanitzar, requereix la prèvia aprovació del Pla parcial o Pla especial, i l'execució de les obres d'urbanització, ajustades a les disposicions del Reglament d’urbanització.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 20*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 20*
 
 <a id="art-24"></a>
 #### Article 24. Transmissions de sòl de cessió obligatòria i gratuïta
@@ -369,7 +369,7 @@ L'execució del planejament en les unitats d'actuació, degudament delimitades, 
 
 **4.** Sense perjudici de la necessitat per part de la parròquia de disposar de sòl provinent de la cessió obligatòria i gratuïta, amb l’increment esmentat i vigent actualment del 15%, el Comú també considera rellevant de poder disposar del sòl de cessió anticipadament al desenvolupament dels instruments de planejament derivat que són d’iniciativa privada. És així que el Comú es plantejarà instrumentar les eines escaients per a poder obtenir anticipadament sòl de cessió. I, per tal fer, també incentivar l’esmentada cessió anticipada mitjançant la instrumentació normativa d’una reducció del percentatge de cessió si aquesta s’instrumentés anticipadament sempre i quan el Comú ho considerés rellevant per l’interès general. En qualsevol cas es considerarà cessió anticipada quan l’instrument de planejament derivat de la unitat d’actuació que correspongui sigui sol·licitat com a mínim 5 anys amb posterioritat a la disposició per part del Comú de la cessió.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 20*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 20*
 
 <a id="art-25"></a>
 #### Article 25. Obres d'urbanització i edificació en les unitats d'actuació
@@ -396,7 +396,7 @@ L'execució del planejament en les unitats d'actuació, degudament delimitades, 
 
 **9.** El comú de la Massana, podrà redactar el Llibre Blanc de la Urbanització, que contindrà els criteris respecte als materials i el mobiliari urbà que s' hauran d'implantar a la parròquia de la Massana. El Llibre Blanc de la Urbanització establirà el rang de norma, directriu o recomanació que serà d' aplicació en els diferents projectes d' urbanització que s'executin.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 21*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 21*
 
 <a id="art-26"></a>
 #### Article 26. Execució del planejament i risc
@@ -407,7 +407,7 @@ L'execució del planejament en les unitats d'actuació, degudament delimitades, 
 
 **3.** Sense prejudici de les limitacions suara referides, tant en zones de major afectació com de menor afectació, en qualsevol tipus de sòl, s’hauran d’aportar en els projectes escaients (ja sigui d’edificació o en fase de planejament derivat) un estudi hidrològic per justificar les condicions d’implantació, la seguretat de les persones i béns, les afectacions a tercers i la compatibilitat de les actuacions amb un eventual risc d’inundabilitat. A aquests efectes, en el marc de la tramitació de la llicència corresponent, el Comú trametrà aquests estudis d’inundabilitat al Govern que haurà d’informar amb caràcter preceptiu i vinculant.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 22*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 22*
 
 ## Capítol 4. Vigilància, seguiment i defensa del planejament
 
@@ -416,14 +416,14 @@ L'execució del planejament en les unitats d'actuació, degudament delimitades, 
 
 La vigilància del planejament tendirà tant a la defensa del manteniment de l'ordre urbanístic, com a l'adequació del planejament als fins que persegueix, amb el propòsit de corregir les desviacions provocades per l'aparició de circumstàncies noves o pel tractament de les estimades.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 22*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 22*
 
 <a id="art-28"></a>
 #### Article 28. Seguiment del planejament
 
 En la vigilància de l’adequació del planejament als fins establerts, el Comú promourà la revisió o la modificació del POUP, quan es produeixi alguna de les causes d’alteració previstes en les presents normes urbanístiques o en la legislació en vigor.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 23*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 23*
 
 <a id="art-29"></a>
 #### Article 29. Defensa del Pla d'ordenació i urbanisme
@@ -434,4 +434,4 @@ En la vigilància de l’adequació del planejament als fins establerts, el Com�
 
 **3.** En relació el règim jurídic de les infraccions i sancions urbanístiques, i la seva prescripció, s’aplicarà el que disposa la Llei general d’ordenació del territori i urbanisme.
 
-*Font: Segona revisió, document per a l'aprovació provisional (octubre del 2026), pàgina 23*
+*Font: Segona revisió, aprovació provisional (decret del 23-10-2026, BOPA núm. 122 del 28-10-2026), pàgina 23*

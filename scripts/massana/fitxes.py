@@ -10,6 +10,7 @@ El percentatge de cessió es torna a llegir sol, només amb xifres i «%» (a la
 Les pàgines en blanc (només amb la capçalera) es descarten i es diuen.
 
     python3 scripts/massana/fitxes.py SUC.pdf SUNC.pdf SUBLE.pdf > norma/massana/fitxes.json
+    python3 scripts/massana/contrasta-06.py     (després: corregeix codis i superfícies amb el document 06)
 """
 import io, json, re, subprocess, sys, tempfile, os
 import pymupdf
@@ -207,7 +208,7 @@ def neteja(fitxes):
             resta = resta.replace('O', '0').replace('o', '0')
             if pre != 'AE':
                 # en aquesta tipografia l'OCR llegeix el «7» com a «/»: «E-00/» és E-007, «E-0/5» és E-075; a la segona
-                # pàgina de vegades surt «/7» per «7» («E-0/72a»). Als codis AE la barra hi és de debò (AE-17/2).
+                # pàgina de vegades surt «/7» per «7» («E-0/72a»). Als codis AE també (AE-17/2 és AE-172): ho corregeix scripts/massana/contrasta-06.py amb el document 06.
                 resta = resta.replace('/7', '7').replace('/', '7')
             nou = f'{pre}-{resta}'
             if nou != f['nom']:

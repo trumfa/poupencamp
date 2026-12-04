@@ -1,0 +1,3540 @@
+{
+ "A-01": {
+  "pagina": 4,
+  "total_zones": 25071.0,
+  "edif_residencial": 42903.0,
+  "edif_total": 42903.0,
+  "total_sistemes": 6347.0,
+  "total": 31418.0,
+  "zones": {
+   "ZR": 7071.0,
+   "ZE": 13439.0,
+   "ZI": 4561.0
+  },
+  "sistemes": {
+   "vial": 4602.0,
+   "A": 1745.0
+  }
+ },
+ "A-02": {
+  "pagina": 4,
+  "total_zones": 2431.0,
+  "edif_residencial": 1945.0,
+  "edif_total": 1945.0,
+  "total_sistemes": 1304.0,
+  "total": 3735.0,
+  "zones": {
+   "ZR": 2431.0
+  },
+  "sistemes": {
+   "vial": 1304.0
+  }
+ },
+ "A-03": {
+  "pagina": 4,
+  "total_zones": 8927.0,
+  "edif_residencial": 22318.0,
+  "edif_total": 22318.0,
+  "total_sistemes": 2573.0,
+  "total": 11500.0,
+  "zones": {
+   "ZE": 8927.0
+  },
+  "sistemes": {
+   "vial": 2477.0,
+   "A": 96.0
+  }
+ },
+ "A-04": {
+  "pagina": 4,
+  "total_zones": 65398.0,
+  "edif_residencial": 96889.0,
+  "edif_total": 96889.0,
+  "total_sistemes": 19275.0,
+  "total": 84673.0,
+  "zones": {
+   "ZR": 32008.0,
+   "ZE": 26410.0,
+   "ZI": 6459.0,
+   "ZC": 30.0,
+   "ZT": 490.0,
+   "Vp": 1.0
+  },
+  "sistemes": {
+   "vial": 12190.0,
+   "CT": 130.0,
+   "CP": 130.0,
+   "PC": 63.0,
+   "E": 880.0,
+   "S": 719.0,
+   "A": 5163.0
+  }
+ },
+ "A-05": {
+  "pagina": 4,
+  "total_zones": 10114.0,
+  "edif_residencial": 28688.0,
+  "edif_total": 28688.0,
+  "total_sistemes": 7963.0,
+  "total": 18077.0,
+  "zones": {
+   "ZR": 106.0,
+   "ZE": 2841.0,
+   "ZC": 7167.0
+  },
+  "sistemes": {
+   "vial": 5543.0,
+   "PC": 911.0,
+   "E": 200.0,
+   "A": 1309.0
+  }
+ },
+ "A-06": {
+  "pagina": 4,
+  "total_zones": 74254.0,
+  "edif_residencial": 136777.0,
+  "edif_total": 136777.0,
+  "total_sistemes": 24638.0,
+  "total": 98892.0,
+  "zones": {
+   "ZR": 30936.0,
+   "ZE": 35851.0,
+   "ZC": 7467.0
+  },
+  "sistemes": {
+   "vial": 16919.0,
+   "CP": 3579.0,
+   "PJ": 673.0,
+   "A": 3467.0
+  }
+ },
+ "A-07": {
+  "pagina": 4,
+  "total_zones": 36442.0,
+  "edif_residencial": 30270.0,
+  "edif_total": 30270.0,
+  "total_sistemes": 8929.0,
+  "total": 45371.0,
+  "zones": {
+   "ZR": 35786.0,
+   "ZE": 653.0,
+   "ZC": 3.0
+  },
+  "sistemes": {
+   "vial": 7917.0,
+   "A": 1012.0
+  }
+ },
+ "A-08": {
+  "pagina": 4,
+  "total_zones": 78249.0,
+  "edif_residencial": 139201.0,
+  "edif_total": 139201.0,
+  "total_sistemes": 43445.0,
+  "total": 121694.0,
+  "zones": {
+   "ZR": 32345.0,
+   "ZE": 28538.0,
+   "ZI": 4599.0,
+   "ZC": 12767.0
+  },
+  "sistemes": {
+   "vial": 32270.0,
+   "CA": 914.0,
+   "CP": 630.0,
+   "E": 766.0,
+   "A": 8865.0
+  }
+ },
+ "A-09": {
+  "pagina": 4,
+  "total_zones": 10734.0,
+  "edif_residencial": 8587.0,
+  "edif_total": 8587.0,
+  "total_sistemes": 2940.0,
+  "total": 13674.0,
+  "zones": {
+   "ZR": 10734.0
+  },
+  "sistemes": {
+   "vial": 2573.0,
+   "CP": 162.0,
+   "A": 205.0
+  }
+ },
+ "A-11": {
+  "pagina": 4,
+  "total_zones": 1457.0,
+  "edif_residencial": 2033.0,
+  "edif_total": 2033.0,
+  "total_sistemes": 1950.0,
+  "total": 3407.0,
+  "zones": {
+   "ZR": 947.0,
+   "ZE": 510.0
+  },
+  "sistemes": {
+   "vial": 1240.0,
+   "CP": 636.0,
+   "A": 74.0
+  }
+ },
+ "A-12": {
+  "pagina": 4,
+  "total_zones": 32392.0,
+  "edif_residencial": 25914.0,
+  "edif_total": 25914.0,
+  "total_sistemes": 9481.0,
+  "total": 41873.0,
+  "zones": {
+   "ZR": 10454.0,
+   "ZI": 21938.0
+  },
+  "sistemes": {
+   "vial": 7704.0,
+   "A": 1777.0
+  }
+ },
+ "A-13": {
+  "pagina": 4,
+  "total_zones": 10537.0,
+  "edif_residencial": 8430.0,
+  "edif_total": 8430.0,
+  "total_sistemes": 3401.0,
+  "total": 13938.0,
+  "zones": {
+   "ZR": 6374.0,
+   "ZI": 4163.0
+  },
+  "sistemes": {
+   "vial": 3401.0
+  }
+ },
+ "A-14": {
+  "pagina": 4,
+  "total_zones": 19400.0,
+  "edif_residencial": 15520.0,
+  "edif_total": 15520.0,
+  "total_sistemes": 6585.0,
+  "total": 25985.0,
+  "zones": {
+   "ZR": 19337.0,
+   "ZI": 63.0
+  },
+  "sistemes": {
+   "vial": 6370.0,
+   "CP": 215.0
+  }
+ },
+ "A-15": {
+  "pagina": 4,
+  "total_zones": 48367.0,
+  "edif_residencial": 37973.0,
+  "edif_activitat": 721.0,
+  "edif_total": 38694.0,
+  "total_sistemes": 14469.0,
+  "total": 62836.0,
+  "zones": {
+   "ZR": 28395.0,
+   "ZI": 19071.0,
+   "ZS": 901.0
+  },
+  "sistemes": {
+   "vial": 14345.0,
+   "A": 124.0
+  }
+ },
+ "A-16": {
+  "pagina": 4,
+  "total_sistemes": 1647.0,
+  "total": 1647.0,
+  "zones": {},
+  "sistemes": {
+   "vial": 926.0,
+   "A": 721.0
+  }
+ },
+ "A-17": {
+  "pagina": 4,
+  "total_zones": 15395.0,
+  "edif_residencial": 35099.0,
+  "edif_total": 35099.0,
+  "total_sistemes": 11566.0,
+  "total": 26961.0,
+  "zones": {
+   "ZR": 1993.0,
+   "ZE": 13402.0
+  },
+  "sistemes": {
+   "vial": 7938.0,
+   "CP": 237.0,
+   "A": 3391.0
+  }
+ },
+ "A-18": {
+  "pagina": 4,
+  "total_sistemes": 15632.0,
+  "total": 15632.0,
+  "zones": {},
+  "sistemes": {
+   "vial": 9693.0,
+   "CP": 230.0,
+   "S": 1727.0,
+   "A": 3982.0
+  }
+ },
+ "A-19": {
+  "pagina": 4,
+  "total_zones": 24178.0,
+  "edif_residencial": 19342.0,
+  "edif_total": 19342.0,
+  "total_sistemes": 2614.0,
+  "total": 26792.0,
+  "zones": {
+   "ZR": 24178.0
+  },
+  "sistemes": {
+   "vial": 1899.0,
+   "A": 715.0
+  }
+ },
+ "A-20": {
+  "pagina": 4,
+  "total_zones": 69061.0,
+  "edif_residencial": 85555.0,
+  "edif_total": 85555.0,
+  "total_sistemes": 22093.0,
+  "total": 91154.0,
+  "zones": {
+   "ZR": 52124.0,
+   "ZE": 13910.0,
+   "ZC": 3027.0
+  },
+  "sistemes": {
+   "vial": 20049.0,
+   "CP": 314.0,
+   "PJ": 564.0,
+   "A": 1166.0
+  }
+ },
+ "A-21": {
+  "pagina": 4,
+  "total_zones": 27123.0,
+  "edif_residencial": 67752.0,
+  "edif_total": 67752.0,
+  "total_sistemes": 19789.0,
+  "total": 46912.0,
+  "zones": {
+   "ZR": 15942.0,
+   "ZC": 918.0,
+   "ZU": 9499.0,
+   "ZT": 764.0
+  },
+  "sistemes": {
+   "vial": 11032.0,
+   "CT": 509.0,
+   "CP": 742.0,
+   "PC": 4606.0,
+   "E": 1684.0,
+   "A": 1216.0
+  }
+ },
+ "A-22": {
+  "pagina": 4,
+  "total_zones": 318.0,
+  "edif_residencial": 1749.0,
+  "edif_total": 1749.0,
+  "total_sistemes": 239.0,
+  "total": 557.0,
+  "zones": {
+   "ZU": 318.0
+  },
+  "sistemes": {
+   "vial": 239.0
+  }
+ },
+ "A-23": {
+  "pagina": 4,
+  "total_zones": 20665.0,
+  "edif_residencial": 20957.0,
+  "edif_total": 20957.0,
+  "total_sistemes": 11587.0,
+  "total": 32252.0,
+  "zones": {
+   "ZR": 18062.0,
+   "ZE": 2603.0
+  },
+  "sistemes": {
+   "vial": 5587.0,
+   "CP": 103.0,
+   "E": 3495.0,
+   "S": 736.0,
+   "A": 1666.0
+  }
+ },
+ "A-24": {
+  "pagina": 4,
+  "total_zones": 59353.0,
+  "edif_residencial": 49636.0,
+  "edif_total": 49636.0,
+  "total_sistemes": 13168.0,
+  "total": 72521.0,
+  "zones": {
+   "ZR": 40751.0,
+   "ZE": 1267.0,
+   "ZI": 17335.0
+  },
+  "sistemes": {
+   "vial": 11759.0,
+   "CP": 244.0,
+   "S": 250.0,
+   "A": 915.0
+  }
+ },
+ "A-25": {
+  "pagina": 4,
+  "total_zones": 205640.0,
+  "edif_residencial": 169612.0,
+  "edif_total": 169612.0,
+  "total_sistemes": 46656.0,
+  "total": 252296.0,
+  "zones": {
+   "ZR": 202797.0,
+   "ZC": 2458.0,
+   "ZT": 385.0
+  },
+  "sistemes": {
+   "vial": 43925.0,
+   "CP": 26.0,
+   "PC": 396.0,
+   "A": 2309.0
+  }
+ },
+ "A-26": {
+  "pagina": 4,
+  "total_zones": 14568.0,
+  "edif_residencial": 42293.0,
+  "edif_total": 42293.0,
+  "total_sistemes": 14453.0,
+  "total": 29021.0,
+  "zones": {
+   "ZI": 763.0,
+   "ZC": 13698.0,
+   "ZU": 107.0
+  },
+  "sistemes": {
+   "vial": 8563.0,
+   "PC": 1815.0,
+   "E": 3956.0,
+   "A": 119.0
+  }
+ },
+ "A-27": {
+  "pagina": 4,
+  "total_zones": 100116.0,
+  "edif_residencial": 224242.0,
+  "edif_total": 224242.0,
+  "total_sistemes": 52580.0,
+  "total": 152696.0,
+  "zones": {
+   "ZR": 56049.0,
+   "ZI": 13397.0,
+   "ZU": 30670.0
+  },
+  "sistemes": {
+   "vial": 43697.0,
+   "CP": 16.0,
+   "PJ": 365.0,
+   "PC": 126.0,
+   "E": 8285.0,
+   "A": 91.0
+  }
+ },
+ "A-28": {
+  "pagina": 4,
+  "total_zones": 23258.0,
+  "edif_residencial": 46339.0,
+  "edif_total": 46339.0,
+  "total_sistemes": 16185.0,
+  "total": 39443.0,
+  "zones": {
+   "ZR": 8499.0,
+   "ZE": 9039.0,
+   "ZI": 2.0,
+   "ZC": 5647.0,
+   "Vp": 71.0
+  },
+  "sistemes": {
+   "vial": 8520.0,
+   "E": 7665.0
+  }
+ },
+ "A-29": {
+  "pagina": 4,
+  "total_zones": 41990.0,
+  "edif_residencial": 38602.0,
+  "edif_total": 38602.0,
+  "total_sistemes": 10281.0,
+  "total": 52271.0,
+  "zones": {
+   "ZR": 34770.0,
+   "ZE": 2947.0,
+   "ZI": 4273.0
+  },
+  "sistemes": {
+   "vial": 10281.0
+  }
+ },
+ "A-30": {
+  "pagina": 4,
+  "total_zones": 67569.0,
+  "edif_residencial": 100500.0,
+  "edif_total": 100500.0,
+  "total_sistemes": 29958.0,
+  "total": 97527.0,
+  "zones": {
+   "ZR": 21240.0,
+   "ZE": 23472.0,
+   "ZI": 21465.0,
+   "ZU": 1392.0
+  },
+  "sistemes": {
+   "vial": 28666.0,
+   "PJ": 278.0,
+   "S": 441.0,
+   "A": 573.0
+  }
+ },
+ "A-31": {
+  "pagina": 4,
+  "total_zones": 24555.0,
+  "edif_residencial": 32284.0,
+  "edif_total": 32284.0,
+  "total_sistemes": 20934.0,
+  "total": 45489.0,
+  "zones": {
+   "ZR": 17782.0,
+   "ZE": 4522.0,
+   "ZC": 2251.0
+  },
+  "sistemes": {
+   "vial": 19239.0,
+   "CP": 176.0,
+   "PC": 357.0,
+   "E": 1079.0,
+   "A": 83.0
+  }
+ },
+ "A-32": {
+  "pagina": 4,
+  "total_zones": 15403.0,
+  "edif_residencial": 12322.0,
+  "edif_total": 12322.0,
+  "total_sistemes": 5516.0,
+  "total": 20919.0,
+  "zones": {
+   "ZR": 15403.0
+  },
+  "sistemes": {
+   "vial": 5426.0,
+   "A": 90.0
+  }
+ },
+ "A-33": {
+  "pagina": 4,
+  "total_zones": 43740.0,
+  "edif_residencial": 34992.0,
+  "edif_total": 34992.0,
+  "total_sistemes": 8925.0,
+  "total": 52665.0,
+  "zones": {
+   "ZR": 28938.0,
+   "ZI": 14802.0
+  },
+  "sistemes": {
+   "vial": 7345.0,
+   "CP": 139.0,
+   "PJ": 663.0,
+   "A": 778.0
+  }
+ },
+ "A-34": {
+  "pagina": 4,
+  "total_zones": 82592.0,
+  "edif_residencial": 66074.0,
+  "edif_total": 66074.0,
+  "total_sistemes": 19257.0,
+  "total": 101849.0,
+  "zones": {
+   "ZR": 73817.0,
+   "ZI": 8775.0
+  },
+  "sistemes": {
+   "vial": 17494.0,
+   "CP": 710.0,
+   "A": 1053.0
+  }
+ },
+ "A-35": {
+  "pagina": 4,
+  "total_zones": 8884.0,
+  "edif_residencial": 7107.0,
+  "edif_total": 7107.0,
+  "total_sistemes": 1137.0,
+  "total": 10021.0,
+  "zones": {
+   "ZR": 8884.0
+  },
+  "sistemes": {
+   "vial": 1137.0
+  }
+ },
+ "A-36": {
+  "pagina": 4,
+  "total_zones": 12271.0,
+  "edif_residencial": 9817.0,
+  "edif_total": 9817.0,
+  "total_sistemes": 2913.0,
+  "total": 15184.0,
+  "zones": {
+   "ZR": 12271.0
+  },
+  "sistemes": {
+   "vial": 2848.0,
+   "A": 65.0
+  }
+ },
+ "A-37": {
+  "pagina": 4,
+  "total_zones": 46739.0,
+  "edif_residencial": 64855.0,
+  "edif_total": 64855.0,
+  "total_sistemes": 15670.0,
+  "total": 62409.0,
+  "zones": {
+   "ZR": 24227.0,
+   "ZE": 3799.0,
+   "ZI": 9052.0,
+   "ZC": 9578.0,
+   "Vp": 83.0
+  },
+  "sistemes": {
+   "vial": 13043.0,
+   "CP": 229.0,
+   "PJ": 783.0,
+   "PC": 289.0,
+   "E": 1326.0
+  }
+ },
+ "A-38": {
+  "pagina": 4,
+  "total_zones": 36902.0,
+  "edif_residencial": 72895.0,
+  "edif_total": 72895.0,
+  "total_sistemes": 22093.0,
+  "total": 58995.0,
+  "zones": {
+   "ZR": 11388.0,
+   "ZE": 25514.0
+  },
+  "sistemes": {
+   "vial": 9997.0,
+   "S": 9892.0,
+   "A": 2204.0
+  }
+ },
+ "A-39": {
+  "pagina": 4,
+  "total_zones": 4821.0,
+  "edif_activitat": 3857.0,
+  "edif_total": 3857.0,
+  "total_sistemes": 3067.0,
+  "total": 7888.0,
+  "zones": {
+   "ZS": 4821.0
+  },
+  "sistemes": {
+   "vial": 958.0,
+   "E": 1225.0,
+   "A": 884.0
+  }
+ },
+ "A-42": {
+  "pagina": 4,
+  "total_zones": 15733.0,
+  "edif_residencial": 12166.0,
+  "edif_total": 12166.0,
+  "total_sistemes": 15578.0,
+  "total": 31311.0,
+  "zones": {
+   "ZR": 4363.0,
+   "ZI": 10845.0,
+   "Vp": 525.0
+  },
+  "sistemes": {
+   "vial": 12156.0,
+   "CP": 53.0,
+   "PC": 186.0,
+   "E": 1429.0,
+   "A": 1754.0
+  }
+ },
+ "A-43": {
+  "pagina": 4,
+  "total_zones": 21404.0,
+  "edif_residencial": 117722.0,
+  "edif_total": 117722.0,
+  "total_sistemes": 11669.0,
+  "total": 33073.0,
+  "zones": {
+   "ZU": 21404.0
+  },
+  "sistemes": {
+   "vial": 8331.0,
+   "PJ": 1589.0,
+   "A": 1749.0
+  }
+ },
+ "A-44": {
+  "pagina": 4,
+  "total_zones": 248.0,
+  "edif_residencial": 744.0,
+  "edif_total": 744.0,
+  "total_sistemes": 102.0,
+  "total": 350.0,
+  "zones": {
+   "ZC": 248.0
+  },
+  "sistemes": {
+   "vial": 102.0
+  }
+ },
+ "A-45": {
+  "pagina": 4,
+  "total_zones": 7663.0,
+  "edif_residencial": 22622.0,
+  "edif_total": 22622.0,
+  "total_sistemes": 11599.0,
+  "total": 19262.0,
+  "zones": {
+   "ZR": 4119.0,
+   "ZC": 66.0,
+   "ZU": 3478.0
+  },
+  "sistemes": {
+   "vial": 3417.0,
+   "CP": 95.0,
+   "PC": 6089.0,
+   "A": 1998.0
+  }
+ },
+ "A-46": {
+  "pagina": 4,
+  "total_zones": 288.0,
+  "edif_residencial": 1584.0,
+  "edif_total": 1584.0,
+  "total_sistemes": 1600.0,
+  "total": 1888.0,
+  "zones": {
+   "ZU": 288.0
+  },
+  "sistemes": {
+   "vial": 713.0,
+   "E": 887.0
+  }
+ },
+ "A-47": {
+  "pagina": 4,
+  "total_zones": 989.0,
+  "edif_residencial": 2967.0,
+  "edif_total": 2967.0,
+  "total_sistemes": 618.0,
+  "total": 1607.0,
+  "zones": {
+   "ZC": 989.0
+  },
+  "sistemes": {
+   "vial": 618.0
+  }
+ },
+ "A-48": {
+  "pagina": 4,
+  "total_zones": 1557.0,
+  "edif_residencial": 3893.0,
+  "edif_total": 3893.0,
+  "total": 1557.0,
+  "zones": {
+   "ZE": 1557.0
+  },
+  "sistemes": {
+   "vial": 2240.0
+  }
+ },
+ "A-49": {
+  "pagina": 4,
+  "total_zones": 1162.0,
+  "edif_residencial": 6391.0,
+  "edif_total": 6391.0,
+  "total_sistemes": 812.0,
+  "total": 1974.0,
+  "zones": {
+   "ZU": 1162.0
+  },
+  "sistemes": {
+   "vial": 607.0,
+   "E": 205.0
+  }
+ },
+ "A-50": {
+  "pagina": 4,
+  "total_zones": 3488.0,
+  "edif_residencial": 2790.0,
+  "edif_total": 2790.0,
+  "total_sistemes": 1150.0,
+  "total": 4638.0,
+  "zones": {
+   "ZR": 3488.0
+  },
+  "sistemes": {
+   "vial": 1150.0
+  }
+ },
+ "A-51": {
+  "pagina": 4,
+  "total_zones": 8512.0,
+  "edif_residencial": 21280.0,
+  "edif_total": 21280.0,
+  "total_sistemes": 2583.0,
+  "total": 11095.0,
+  "zones": {
+   "ZE": 8512.0
+  },
+  "sistemes": {
+   "vial": 670.0,
+   "S": 761.0,
+   "A": 1152.0
+  }
+ },
+ "A-52": {
+  "pagina": 4,
+  "total_zones": 1435.0,
+  "edif_residencial": 1148.0,
+  "edif_total": 1148.0,
+  "total_sistemes": 65.0,
+  "total": 1500.0,
+  "zones": {
+   "ZR": 1435.0
+  },
+  "sistemes": {
+   "vial": 65.0
+  }
+ },
+ "A-53": {
+  "pagina": 4,
+  "total_zones": 1104.0,
+  "edif_residencial": 6072.0,
+  "edif_total": 6072.0,
+  "total_sistemes": 600.0,
+  "total": 1704.0,
+  "zones": {
+   "ZU": 1104.0
+  },
+  "sistemes": {
+   "vial": 600.0
+  }
+ },
+ "A-54": {
+  "pagina": 4,
+  "total_zones": 9786.0,
+  "edif_residencial": 7829.0,
+  "edif_total": 7829.0,
+  "total_sistemes": 2358.0,
+  "total": 12144.0,
+  "zones": {
+   "ZR": 9786.0
+  },
+  "sistemes": {
+   "vial": 620.0,
+   "E": 1738.0
+  }
+ },
+ "A-55": {
+  "pagina": 4,
+  "total_zones": 32166.0,
+  "edif_residencial": 8424.0,
+  "edif_total": 8424.0,
+  "total_sistemes": 3349.0,
+  "total": 35515.0,
+  "zones": {
+   "ZR": 6657.0,
+   "ZI": 3873.0,
+   "Vp": 21636.0
+  },
+  "sistemes": {
+   "vial": 2764.0,
+   "S": 105.0,
+   "A": 480.0
+  }
+ },
+ "A-56": {
+  "pagina": 4,
+  "total_zones": 14323.0,
+  "edif_residencial": 35808.0,
+  "edif_total": 35808.0,
+  "total_sistemes": 5745.0,
+  "total": 20068.0,
+  "zones": {
+   "ZE": 14323.0
+  },
+  "sistemes": {
+   "vial": 2674.0,
+   "A": 3071.0
+  }
+ },
+ "A-57": {
+  "pagina": 4,
+  "zones": {},
+  "sistemes": {
+   "vial": 2856.0
+  }
+ },
+ "A-58": {
+  "pagina": 4,
+  "total_sistemes": 10760.0,
+  "total": 10760.0,
+  "zones": {},
+  "sistemes": {
+   "vial": 2518.0,
+   "E": 6497.0,
+   "A": 1745.0
+  }
+ },
+ "A-59": {
+  "pagina": 4,
+  "total_zones": 8573.0,
+  "edif_residencial": 10928.0,
+  "edif_total": 10928.0,
+  "total_sistemes": 2214.0,
+  "total": 10787.0,
+  "zones": {
+   "ZR": 6179.0,
+   "ZE": 2394.0
+  },
+  "sistemes": {
+   "vial": 2214.0
+  }
+ },
+ "A-60": {
+  "pagina": 4,
+  "total_zones": 22885.0,
+  "edif_residencial": 79957.0,
+  "edif_total": 79957.0,
+  "total_sistemes": 9479.0,
+  "total": 32364.0,
+  "zones": {
+   "ZR": 4984.0,
+   "ZE": 682.0,
+   "ZC": 8176.0,
+   "ZU": 9043.0
+  },
+  "sistemes": {
+   "vial": 8259.0,
+   "CP": 97.0,
+   "PC": 1107.0,
+   "S": 16.0
+  }
+ },
+ "A-61": {
+  "pagina": 4,
+  "total_zones": 2119.0,
+  "edif_residencial": 5940.0,
+  "edif_total": 5940.0,
+  "total_sistemes": 2714.0,
+  "total": 4833.0,
+  "zones": {
+   "ZE": 1905.0,
+   "ZU": 214.0
+  },
+  "sistemes": {
+   "vial": 2714.0
+  }
+ },
+ "A-62": {
+  "pagina": 4,
+  "total_zones": 987.0,
+  "edif_residencial": 2468.0,
+  "edif_total": 2468.0,
+  "total_sistemes": 1409.0,
+  "total": 2396.0,
+  "zones": {
+   "ZE": 987.0
+  },
+  "sistemes": {
+   "vial": 1310.0,
+   "A": 99.0
+  }
+ },
+ "A-63": {
+  "pagina": 4,
+  "total_zones": 338.0,
+  "edif_residencial": 1859.0,
+  "edif_total": 1859.0,
+  "total_sistemes": 262.0,
+  "total": 600.0,
+  "zones": {
+   "ZU": 338.0
+  },
+  "sistemes": {
+   "vial": 262.0
+  }
+ },
+ "A-64": {
+  "pagina": 4,
+  "total_zones": 3250.0,
+  "edif_residencial": 2250.0,
+  "edif_total": 2250.0,
+  "total_sistemes": 354.0,
+  "total": 3604.0,
+  "zones": {
+   "ZM1": 2759.0,
+   "Vp": 491.0
+  },
+  "sistemes": {
+   "vial": 354.0
+  }
+ },
+ "AE-048": {
+  "pagina": 4,
+  "total_zones": 24560.0,
+  "edif_activitat": 19648.0,
+  "edif_total": 19648.0,
+  "total_sistemes": 10176.0,
+  "cessio": 1438.0,
+  "total": 43407.0,
+  "zones": {
+   "ZS1": 24560.0
+  },
+  "sistemes": {
+   "vial": 5146.0,
+   "A": 5030.0
+  }
+ },
+ "AE-056": {
+  "pagina": 4,
+  "total_zones": 4674.0,
+  "edif_activitat": 3870.0,
+  "edif_total": 3870.0,
+  "total_sistemes": 3691.0,
+  "cessio": 359.0,
+  "total": 9319.0,
+  "zones": {
+   "ZS1": 4674.0
+  },
+  "sistemes": {
+   "vial": 2044.0,
+   "CP": 76.0,
+   "PJ": 322.0,
+   "A": 1249.0
+  }
+ },
+ "AE-069b": {
+  "pagina": 4,
+  "total_zones": 12737.0,
+  "edif_residencial": 9728.0,
+  "edif_total": 9728.0,
+  "total_sistemes": 4136.0,
+  "cessio": 641.0,
+  "total": 17700.0,
+  "zones": {
+   "ZR": 12160.0,
+   "ZT": 577.0
+  },
+  "sistemes": {
+   "vial": 3917.0,
+   "S": 18.0,
+   "A": 201.0
+  }
+ },
+ "AE-093": {
+  "pagina": 4,
+  "total_zones": 50349.0,
+  "edif_residencial": 60242.0,
+  "edif_total": 60242.0,
+  "total_sistemes": 817.0,
+  "cessio": 3963.0,
+  "total": 101779.0,
+  "zones": {
+   "ZR2": 50349.0
+  },
+  "sistemes": {
+   "vial": 790.0,
+   "E": 27.0
+  }
+ },
+ "AE-102a": {
+  "pagina": 4,
+  "total_zones": 1906.0,
+  "edif_residencial": 1470.0,
+  "edif_total": 1470.0,
+  "total_sistemes": 1932.0,
+  "cessio": 112.0,
+  "total": 2437.0,
+  "zones": {
+   "ZR": 1906.0
+  },
+  "sistemes": {
+   "vial": 1828.0,
+   "PJ": 104.0
+  }
+ },
+ "AE-108": {
+  "pagina": 4,
+  "total_zones": 10880.0,
+  "edif_residencial": 9946.0,
+  "edif_total": 9946.0,
+  "total_sistemes": 2728.0,
+  "cessio": 1923.0,
+  "total": 15440.0,
+  "zones": {
+   "ZR": 10880.0
+  },
+  "sistemes": {
+   "vial": 2728.0
+  }
+ },
+ "AE-126": {
+  "pagina": 4,
+  "edif_residencial": 4626.0,
+  "edif_total": 4626.0,
+  "cessio": 1020.0,
+  "total": 8503.0,
+  "zones": {},
+  "sistemes": {}
+ },
+ "AE-155": {
+  "pagina": 4,
+  "total_zones": 14929.0,
+  "edif_residencial": 12156.0,
+  "edif_total": 12156.0,
+  "total_sistemes": 13796.0,
+  "cessio": 800.0,
+  "total": 34232.0,
+  "zones": {
+   "ZS1": 14929.0
+  },
+  "sistemes": {
+   "vial": 10476.0,
+   "A": 3320.0
+  }
+ },
+ "AE-171": {
+  "pagina": 4,
+  "total_zones": 3940.0,
+  "edif_residencial": 3152.0,
+  "edif_total": 3152.0,
+  "total_sistemes": 240.0,
+  "cessio": 205.0,
+  "total": 4529.0,
+  "zones": {
+   "ZR": 3940.0
+  },
+  "sistemes": {
+   "vial": 240.0
+  }
+ },
+ "AE-172": {
+  "pagina": 4,
+  "total_zones": 4738.0,
+  "edif_residencial": 3790.0,
+  "edif_total": 3790.0,
+  "total_sistemes": 1474.0,
+  "cessio": 249.0,
+  "total": 6460.0,
+  "zones": {
+   "ZR": 4738.0
+  },
+  "sistemes": {
+   "vial": 1474.0
+  }
+ },
+ "AE-173": {
+  "pagina": 4,
+  "total_zones": 3249.0,
+  "edif_residencial": 2599.0,
+  "edif_total": 2599.0,
+  "total_sistemes": 914.0,
+  "cessio": 189.0,
+  "total": 4441.0,
+  "zones": {
+   "ZR": 3249.0
+  },
+  "sistemes": {
+   "vial": 914.0
+  }
+ },
+ "AN-06": {
+  "pagina": 4,
+  "total_zones": 28701.0,
+  "edif_residencial": 17726.0,
+  "edif_total": 17726.0,
+  "total_sistemes": 32540.0,
+  "cessio": 1893.0,
+  "total": 61638.0,
+  "zones": {
+   "ZR": 22158.0,
+   "Vp": 6543.0
+  },
+  "sistemes": {
+   "vial": 6372.0,
+   "PJ": 24536.0,
+   "A": 1632.0
+  }
+ },
+ "AN-08": {
+  "pagina": 4,
+  "total_zones": 8330.0,
+  "edif_residencial": 6206.0,
+  "edif_total": 6206.0,
+  "total_sistemes": 336.0,
+  "total": 8666.0,
+  "zones": {
+   "ZR": 7757.0,
+   "ZT": 573.0
+  },
+  "sistemes": {
+   "vial": 336.0
+  }
+ },
+ "N-01": {
+  "pagina": 6,
+  "total_zones": 7548.0,
+  "edif_residencial": 5934.0,
+  "total_sistemes": 1005.0,
+  "total": 8553.0,
+  "zones": {
+   "ZR": 7418.0,
+   "Vp": 130.0
+  },
+  "sistemes": {
+   "vial": 1005.0
+  }
+ },
+ "N-05": {
+  "pagina": 6,
+  "total_zones": 21405.0,
+  "edif_residencial": 17124.0,
+  "total_sistemes": 5332.0,
+  "total": 26737.0,
+  "zones": {
+   "ZI": 21405.0
+  },
+  "sistemes": {
+   "vial": 3137.0,
+   "A": 2195.0
+  }
+ },
+ "N-09": {
+  "pagina": 6,
+  "total_zones": 7997.0,
+  "edif_residencial": 6398.0,
+  "total_sistemes": 946.0,
+  "total": 8943.0,
+  "zones": {
+   "ZR": 7180.0,
+   "ZI": 817.0
+  },
+  "sistemes": {
+   "vial": 598.0,
+   "A": 348.0
+  }
+ },
+ "N-10": {
+  "pagina": 6,
+  "total_zones": 5515.0,
+  "edif_residencial": 4412.0,
+  "total_sistemes": 704.0,
+  "total": 6219.0,
+  "zones": {
+   "ZR": 5515.0
+  },
+  "sistemes": {
+   "vial": 471.0,
+   "A": 233.0
+  }
+ },
+ "N-12": {
+  "pagina": 6,
+  "total_zones": 12073.0,
+  "edif_residencial": 66402.0,
+  "total_sistemes": 11662.0,
+  "total": 23783.0,
+  "zones": {
+   "ZU": 12073.0
+  },
+  "sistemes": {
+   "vial": 7743.0,
+   "A": 3919.0
+  }
+ },
+ "N-13": {
+  "pagina": 6,
+  "total_zones": 1588.0,
+  "edif_residencial": 1270.0,
+  "total_sistemes": 563.0,
+  "total": 2151.0,
+  "zones": {
+   "ZR": 1588.0
+  },
+  "sistemes": {
+   "vial": 563.0
+  }
+ },
+ "N-16": {
+  "pagina": 6,
+  "total_zones": 3156.0,
+  "edif_residencial": 4699.0,
+  "total_sistemes": 136.0,
+  "total": 3292.0,
+  "zones": {
+   "ZR": 1877.0,
+   "ZE": 1279.0
+  },
+  "sistemes": {
+   "vial": 136.0
+  }
+ },
+ "N-18": {
+  "pagina": 6,
+  "total_zones": 11837.0,
+  "edif_residencial": 29118.0,
+  "total_sistemes": 415.0,
+  "total": 12252.0,
+  "zones": {
+   "ZR": 2906.0,
+   "ZC": 8931.0
+  },
+  "sistemes": {
+   "vial": 415.0
+  }
+ },
+ "N-19": {
+  "pagina": 6,
+  "total_zones": 24935.0,
+  "edif_residencial": 19948.0,
+  "total_sistemes": 4439.0,
+  "total": 28264.0,
+  "zones": {
+   "ZR": 24935.0
+  },
+  "sistemes": {
+   "vial": 3965.0,
+   "A": 474.0
+  }
+ },
+ "N-21": {
+  "pagina": 6,
+  "total_zones": 6903.0,
+  "edif_residencial": 14347.0,
+  "total_sistemes": 2600.0,
+  "total": 9503.0,
+  "zones": {
+   "ZE": 5191.0,
+   "ZI": 1712.0
+  },
+  "sistemes": {
+   "vial": 1675.0,
+   "PC": 547.0,
+   "E": 378.0
+  }
+ },
+ "N-22": {
+  "pagina": 6,
+  "total_zones": 10643.0,
+  "edif_residencial": 8514.0,
+  "total_sistemes": 1802.0,
+  "total": 12445.0,
+  "zones": {
+   "ZR": 5210.0,
+   "ZI": 5433.0
+  },
+  "sistemes": {
+   "vial": 1144.0,
+   "A": 658.0
+  }
+ },
+ "N-23": {
+  "pagina": 6,
+  "total_zones": 12917.0,
+  "edif_residencial": 10334.0,
+  "total_sistemes": 3667.0,
+  "total": 16586.0,
+  "zones": {
+   "ZR": 12917.0
+  },
+  "sistemes": {
+   "vial": 3631.0,
+   "A": 36.0
+  }
+ },
+ "N-24": {
+  "pagina": 6,
+  "total_zones": 9818.0,
+  "edif_residencial": 7854.0,
+  "total_sistemes": 1634.0,
+  "total": 13565.0,
+  "zones": {
+   "ZR": 9818.0
+  },
+  "sistemes": {
+   "vial": 1634.0
+  }
+ },
+ "E-001": {
+  "pagina": 8,
+  "total_zones": 15210.0,
+  "edif_residencial": 3802.0,
+  "total_sistemes": 4473.0,
+  "cessio": 2684.0,
+  "total": 22367.0,
+  "zones": {
+   "ZRE": 15210.0
+  },
+  "sistemes": {
+   "vial": 4473.0
+  }
+ },
+ "E-003": {
+  "pagina": 8,
+  "total_zones": 2937.0,
+  "edif_residencial": 734.0,
+  "total_sistemes": 864.0,
+  "cessio": 518.0,
+  "total": 4319.0,
+  "zones": {
+   "ZRE": 2937.0
+  },
+  "sistemes": {
+   "vial": 864.0
+  }
+ },
+ "E-004": {
+  "pagina": 8,
+  "total_zones": 9146.0,
+  "edif_residencial": 2287.0,
+  "total_sistemes": 2690.0,
+  "cessio": 1614.0,
+  "total": 13450.0,
+  "zones": {
+   "ZRE": 9146.0
+  },
+  "sistemes": {
+   "vial": 2690.0
+  }
+ },
+ "E-005": {
+  "pagina": 8,
+  "total_zones": 16151.0,
+  "edif_residencial": 4038.0,
+  "total_sistemes": 4750.0,
+  "cessio": 2850.0,
+  "total": 23752.0,
+  "zones": {
+   "ZRE": 16151.0
+  },
+  "sistemes": {
+   "vial": 4750.0
+  }
+ },
+ "E-006": {
+  "pagina": 8,
+  "total_zones": 12464.0,
+  "edif_residencial": 4249.0,
+  "total_sistemes": 4576.0,
+  "cessio": 2200.0,
+  "total": 19240.0,
+  "zones": {
+   "ZRD": 12464.0
+  },
+  "sistemes": {
+   "vial": 3848.0,
+   "A": 728.0
+  }
+ },
+ "E-007": {
+  "pagina": 8,
+  "total_zones": 2217.0,
+  "edif_activitat": 1773.0,
+  "total_sistemes": 980.0,
+  "cessio": 391.0,
+  "total": 3588.0,
+  "zones": {
+   "ZR3": 2217.0
+  },
+  "sistemes": {
+   "vial": 718.0,
+   "A": 263.0
+  }
+ },
+ "E-008": {
+  "pagina": 8,
+  "total_zones": 9376.0,
+  "edif_activitat": 7501.0,
+  "total_sistemes": 2758.0,
+  "cessio": 1655.0,
+  "total": 13788.0,
+  "zones": {
+   "ZR3": 9376.0
+  },
+  "sistemes": {
+   "vial": 2758.0
+  }
+ },
+ "E-009": {
+  "pagina": 8,
+  "total_zones": 8350.0,
+  "edif_residencial": 2847.0,
+  "total_sistemes": 2456.0,
+  "cessio": 1474.0,
+  "total": 12280.0,
+  "zones": {
+   "ZRD": 8350.0
+  },
+  "sistemes": {
+   "vial": 2456.0
+  }
+ },
+ "E-010": {
+  "pagina": 8,
+  "total_zones": 9877.0,
+  "edif_residencial": 4939.0,
+  "total_sistemes": 2905.0,
+  "cessio": 1743.0,
+  "total": 14525.0,
+  "zones": {
+   "ZRC": 9877.0
+  },
+  "sistemes": {
+   "vial": 2905.0
+  }
+ },
+ "E-011": {
+  "pagina": 8,
+  "total_zones": 18348.0,
+  "edif_residencial": 4587.0,
+  "total_sistemes": 5948.0,
+  "cessio": 3238.0,
+  "total": 27534.0,
+  "zones": {
+   "ZRE": 18348.0
+  },
+  "sistemes": {
+   "vial": 5507.0,
+   "A": 441.0
+  }
+ },
+ "E-012": {
+  "pagina": 8,
+  "total_zones": 31746.0,
+  "edif_residencial": 15873.0,
+  "total_sistemes": 9558.0,
+  "cessio": 5602.0,
+  "total": 46906.0,
+  "zones": {
+   "ZRC": 31746.0
+  },
+  "sistemes": {
+   "vial": 9381.0,
+   "A": 177.0
+  }
+ },
+ "E-013": {
+  "pagina": 8,
+  "total_zones": 18760.0,
+  "edif_residencial": 9380.0,
+  "total_sistemes": 6893.0,
+  "cessio": 3311.0,
+  "total": 28963.0,
+  "zones": {
+   "ZRC": 18760.0
+  },
+  "sistemes": {
+   "vial": 5793.0,
+   "A": 1100.0
+  }
+ },
+ "E-014": {
+  "pagina": 8,
+  "total_zones": 11421.0,
+  "edif_residencial": 10707.0,
+  "total_sistemes": 4450.0,
+  "cessio": 2015.0,
+  "total": 17886.0,
+  "zones": {
+   "ZRA": 11421.0
+  },
+  "sistemes": {
+   "vial": 3577.0,
+   "A": 873.0
+  }
+ },
+ "E-015": {
+  "pagina": 8,
+  "total_zones": 21536.0,
+  "edif_residencial": 5384.0,
+  "total_sistemes": 6440.0,
+  "cessio": 3800.0,
+  "total": 31776.0,
+  "zones": {
+   "ZRE": 21536.0
+  },
+  "sistemes": {
+   "vial": 6355.0,
+   "A": 85.0
+  }
+ },
+ "E-016": {
+  "pagina": 8,
+  "total_zones": 39061.0,
+  "edif_residencial": 13316.0,
+  "total_sistemes": 12733.0,
+  "cessio": 6893.0,
+  "total": 58687.0,
+  "zones": {
+   "ZRD": 39061.0
+  },
+  "sistemes": {
+   "vial": 11737.0,
+   "A": 995.0
+  }
+ },
+ "E-017": {
+  "pagina": 8,
+  "total_zones": 11312.0,
+  "edif_residencial": 3856.0,
+  "total_sistemes": 3347.0,
+  "cessio": 1996.0,
+  "total": 16655.0,
+  "zones": {
+   "ZRD": 11312.0
+  },
+  "sistemes": {
+   "vial": 3331.0,
+   "A": 16.0
+  }
+ },
+ "E-018": {
+  "pagina": 8,
+  "total_zones": 13171.0,
+  "edif_residencial": 4490.0,
+  "total_sistemes": 3874.0,
+  "cessio": 2324.0,
+  "total": 19369.0,
+  "zones": {
+   "ZRD": 13171.0
+  },
+  "sistemes": {
+   "vial": 3874.0
+  }
+ },
+ "E-019": {
+  "pagina": 8,
+  "total_zones": 21154.0,
+  "edif_residencial": 16884.0,
+  "total_sistemes": 9345.0,
+  "cessio": 3733.0,
+  "total": 34232.0,
+  "zones": {
+   "ZRB": 20572.0,
+   "ZE": 582.0
+  },
+  "sistemes": {
+   "vial": 6846.0,
+   "A": 2498.0
+  }
+ },
+ "E-020": {
+  "pagina": 8,
+  "total_zones": 33888.0,
+  "edif_residencial": 8472.0,
+  "total_sistemes": 12082.0,
+  "cessio": 5980.0,
+  "total": 51950.0,
+  "zones": {
+   "ZRE": 33888.0
+  },
+  "sistemes": {
+   "vial": 10390.0,
+   "A": 1692.0
+  }
+ },
+ "E-021": {
+  "pagina": 8,
+  "total_zones": 38868.0,
+  "edif_residencial": 19434.0,
+  "total_sistemes": 12737.0,
+  "cessio": 6859.0,
+  "total": 58464.0,
+  "zones": {
+   "ZRC": 38868.0
+  },
+  "sistemes": {
+   "vial": 11693.0,
+   "A": 1044.0
+  }
+ },
+ "E-022": {
+  "pagina": 8,
+  "total_zones": 28179.0,
+  "edif_residencial": 9607.0,
+  "total_sistemes": 8293.0,
+  "cessio": 4973.0,
+  "total": 41445.0,
+  "zones": {
+   "ZRD": 28179.0
+  },
+  "sistemes": {
+   "vial": 8289.0,
+   "A": 4.0
+  }
+ },
+ "E-023": {
+  "pagina": 8,
+  "total_zones": 7812.0,
+  "edif_residencial": 4520.0,
+  "total_sistemes": 2705.0,
+  "cessio": 1379.0,
+  "total": 11895.0,
+  "zones": {
+   "ZRD": 6952.0,
+   "ZE": 860.0
+  },
+  "sistemes": {
+   "vial": 2379.0,
+   "A": 326.0
+  }
+ },
+ "E-024": {
+  "pagina": 8,
+  "total_zones": 15932.0,
+  "edif_activitat": 12745.0,
+  "total_sistemes": 7794.0,
+  "cessio": 2811.0,
+  "total": 26537.0,
+  "zones": {
+   "ZS1": 15932.0
+  },
+  "sistemes": {
+   "vial": 5307.0,
+   "A": 2487.0
+  }
+ },
+ "E-025": {
+  "pagina": 8,
+  "total_zones": 33421.0,
+  "edif_residencial": 25066.0,
+  "total_sistemes": 19126.0,
+  "cessio": 5898.0,
+  "total": 58445.0,
+  "zones": {
+   "ZRB": 33421.0
+  },
+  "sistemes": {
+   "vial": 11689.0,
+   "A": 7437.0
+  }
+ },
+ "E-027": {
+  "pagina": 8,
+  "total_zones": 8704.0,
+  "edif_residencial": 6528.0,
+  "total_sistemes": 3025.0,
+  "cessio": 1536.0,
+  "total": 13265.0,
+  "zones": {
+   "ZRB": 8704.0
+  },
+  "sistemes": {
+   "vial": 2653.0,
+   "A": 372.0
+  }
+ },
+ "E-028": {
+  "pagina": 8,
+  "total_zones": 3478.0,
+  "edif_residencial": 1739.0,
+  "total_sistemes": 1445.0,
+  "cessio": 614.0,
+  "total": 5536.0,
+  "zones": {
+   "ZRC": 3478.0
+  },
+  "sistemes": {
+   "vial": 1107.0,
+   "A": 338.0
+  }
+ },
+ "E-029": {
+  "pagina": 8,
+  "total_zones": 61535.0,
+  "edif_residencial": 20978.0,
+  "total_sistemes": 26182.0,
+  "cessio": 10859.0,
+  "total": 98576.0,
+  "zones": {
+   "ZRD": 61535.0
+  },
+  "sistemes": {
+   "vial": 19715.0,
+   "A": 6467.0
+  }
+ },
+ "E-030": {
+  "pagina": 8,
+  "total_zones": 55968.0,
+  "edif_residencial": 41976.0,
+  "total_sistemes": 16461.0,
+  "cessio": 9877.0,
+  "total": 82306.0,
+  "zones": {
+   "ZRB": 55968.0
+  },
+  "sistemes": {
+   "vial": 16461.0
+  }
+ },
+ "E-031": {
+  "pagina": 8,
+  "total_zones": 16350.0,
+  "edif_residencial": 5574.0,
+  "total_sistemes": 5511.0,
+  "cessio": 2885.0,
+  "total": 24746.0,
+  "zones": {
+   "ZRD": 16350.0
+  },
+  "sistemes": {
+   "vial": 4949.0,
+   "A": 562.0
+  }
+ },
+ "E-032": {
+  "pagina": 8,
+  "total_zones": 59656.0,
+  "edif_residencial": 20337.0,
+  "total_sistemes": 18255.0,
+  "cessio": 10528.0,
+  "total": 88439.0,
+  "zones": {
+   "ZRD": 59656.0
+  },
+  "sistemes": {
+   "vial": 17688.0,
+   "A": 567.0
+  }
+ },
+ "E-033": {
+  "pagina": 8,
+  "total_zones": 13261.0,
+  "edif_residencial": 12433.0,
+  "total_sistemes": 5390.0,
+  "cessio": 2340.0,
+  "total": 20992.0,
+  "zones": {
+   "ZRA": 13261.0
+  },
+  "sistemes": {
+   "vial": 4198.0,
+   "A": 1192.0
+  }
+ },
+ "E-034": {
+  "pagina": 8,
+  "total_zones": 33501.0,
+  "edif_residencial": 16750.0,
+  "total_sistemes": 14803.0,
+  "cessio": 5912.0,
+  "total": 54216.0,
+  "zones": {
+   "ZRC": 33501.0
+  },
+  "sistemes": {
+   "vial": 10843.0,
+   "A": 3960.0
+  }
+ },
+ "E-035": {
+  "pagina": 8,
+  "total_zones": 49563.0,
+  "edif_residencial": 37172.0,
+  "total_sistemes": 15575.0,
+  "cessio": 8746.0,
+  "total": 73884.0,
+  "zones": {
+   "ZRB": 49563.0
+  },
+  "sistemes": {
+   "vial": 14777.0,
+   "A": 798.0
+  }
+ },
+ "E-036": {
+  "pagina": 8,
+  "total_zones": 67135.0,
+  "edif_residencial": 50351.0,
+  "total_sistemes": 21143.0,
+  "cessio": 11847.0,
+  "total": 100126.0,
+  "zones": {
+   "ZRB": 67135.0
+  },
+  "sistemes": {
+   "vial": 20025.0,
+   "A": 1118.0
+  }
+ },
+ "E-037": {
+  "pagina": 8,
+  "total_zones": 15230.0,
+  "edif_residencial": 3807.0,
+  "total_sistemes": 5361.0,
+  "cessio": 2688.0,
+  "total": 23278.0,
+  "zones": {
+   "ZRE": 15230.0
+  },
+  "sistemes": {
+   "vial": 4656.0,
+   "A": 705.0
+  }
+ },
+ "E-038": {
+  "pagina": 8,
+  "total_zones": 12252.0,
+  "edif_residencial": 6126.0,
+  "total_sistemes": 5699.0,
+  "cessio": 2162.0,
+  "total": 20113.0,
+  "zones": {
+   "ZRC": 12252.0
+  },
+  "sistemes": {
+   "vial": 4023.0,
+   "A": 1676.0
+  }
+ },
+ "E-039": {
+  "pagina": 8,
+  "total_zones": 16882.0,
+  "edif_residencial": 8441.0,
+  "total_sistemes": 6375.0,
+  "cessio": 2979.0,
+  "total": 26236.0,
+  "zones": {
+   "ZRC": 16882.0
+  },
+  "sistemes": {
+   "vial": 5247.0,
+   "A": 1128.0
+  }
+ },
+ "E-040": {
+  "pagina": 8,
+  "total_zones": 6855.0,
+  "edif_residencial": 5141.0,
+  "total_sistemes": 2214.0,
+  "cessio": 1210.0,
+  "total": 10279.0,
+  "zones": {
+   "ZRB": 6855.0
+  },
+  "sistemes": {
+   "vial": 2056.0,
+   "A": 158.0
+  }
+ },
+ "E-041": {
+  "pagina": 8,
+  "total_zones": 30886.0,
+  "edif_residencial": 15443.0,
+  "total_sistemes": 9779.0,
+  "cessio": 5450.0,
+  "total": 46115.0,
+  "zones": {
+   "ZRC": 30886.0
+  },
+  "sistemes": {
+   "vial": 9223.0,
+   "A": 556.0
+  }
+ },
+ "E-042": {
+  "pagina": 8,
+  "total_zones": 9947.0,
+  "edif_residencial": 9325.0,
+  "total_sistemes": 2926.0,
+  "cessio": 1755.0,
+  "total": 14628.0,
+  "zones": {
+   "ZRA": 9947.0
+  },
+  "sistemes": {
+   "vial": 2926.0
+  }
+ },
+ "E-043": {
+  "pagina": 8,
+  "total_zones": 70139.0,
+  "edif_residencial": 23911.0,
+  "total_sistemes": 20629.0,
+  "cessio": 12378.0,
+  "total": 103146.0,
+  "zones": {
+   "ZRD": 70139.0
+  },
+  "sistemes": {
+   "vial": 20629.0
+  }
+ },
+ "E-044": {
+  "pagina": 8,
+  "total_zones": 37088.0,
+  "edif_residencial": 18544.0,
+  "total_sistemes": 11925.0,
+  "cessio": 6545.0,
+  "total": 55558.0,
+  "zones": {
+   "ZRC": 37088.0
+  },
+  "sistemes": {
+   "vial": 11112.0,
+   "A": 813.0
+  }
+ },
+ "E-045": {
+  "pagina": 8,
+  "total_zones": 3660.0,
+  "edif_residencial": 1248.0,
+  "total_sistemes": 1077.0,
+  "cessio": 646.0,
+  "total": 5383.0,
+  "zones": {
+   "ZRD": 3660.0
+  },
+  "sistemes": {
+   "vial": 1077.0
+  }
+ },
+ "E-046": {
+  "pagina": 8,
+  "total_zones": 23947.0,
+  "edif_residencial": 8164.0,
+  "total_sistemes": 7471.0,
+  "cessio": 4226.0,
+  "total": 35644.0,
+  "zones": {
+   "ZRD": 23947.0
+  },
+  "sistemes": {
+   "vial": 7129.0,
+   "A": 342.0
+  }
+ },
+ "E-047": {
+  "pagina": 8,
+  "total_zones": 23071.0,
+  "edif_residencial": 11535.0,
+  "total_sistemes": 7856.0,
+  "cessio": 4071.0,
+  "total": 34998.0,
+  "zones": {
+   "ZRC": 23071.0
+  },
+  "sistemes": {
+   "vial": 7000.0,
+   "A": 857.0
+  }
+ },
+ "E-049": {
+  "pagina": 8,
+  "total_zones": 2400.0,
+  "edif_activitat": 1920.0,
+  "total_sistemes": 2767.0,
+  "cessio": 423.0,
+  "total": 5590.0,
+  "zones": {
+   "ZS1": 2400.0
+  },
+  "sistemes": {
+   "vial": 1118.0,
+   "A": 1649.0
+  }
+ },
+ "E-050": {
+  "pagina": 8,
+  "total_zones": 13175.0,
+  "edif_residencial": 9756.0,
+  "total_sistemes": 4393.0,
+  "cessio": 2325.0,
+  "total": 19893.0,
+  "zones": {
+   "ZRC": 11591.0,
+   "ZE": 1584.0
+  },
+  "sistemes": {
+   "vial": 3979.0,
+   "A": 414.0
+  }
+ },
+ "E-051": {
+  "pagina": 8,
+  "total_zones": 9204.0,
+  "edif_residencial": 11162.0,
+  "total_sistemes": 2707.0,
+  "cessio": 1624.0,
+  "total": 13536.0,
+  "zones": {
+   "ZRC": 5924.0,
+   "ZE": 3280.0
+  },
+  "sistemes": {
+   "vial": 2707.0
+  }
+ },
+ "E-052": {
+  "pagina": 8,
+  "total_zones": 14813.0,
+  "edif_activitat": 11850.0,
+  "total_sistemes": 8890.0,
+  "cessio": 2614.0,
+  "total": 26317.0,
+  "zones": {
+   "ZS1": 14813.0
+  },
+  "sistemes": {
+   "vial": 5263.0,
+   "A": 3627.0
+  }
+ },
+ "E-053": {
+  "pagina": 8,
+  "total_zones": 97360.0,
+  "edif_residencial": 21176.0,
+  "edif_activitat": 55301.0,
+  "total_sistemes": 31406.0,
+  "cessio": 17181.0,
+  "total": 145947.0,
+  "zones": {
+   "ZRB": 28234.0,
+   "ZS1": 69126.0
+  },
+  "sistemes": {
+   "vial": 29189.0,
+   "A": 2216.0
+  }
+ },
+ "E-054": {
+  "pagina": 8,
+  "total_zones": 8553.0,
+  "edif_residencial": 3747.0,
+  "edif_activitat": 2846.0,
+  "total_sistemes": 2516.0,
+  "cessio": 1509.0,
+  "total": 12578.0,
+  "zones": {
+   "ZRB": 4996.0,
+   "ZS1": 3557.0
+  },
+  "sistemes": {
+   "vial": 2516.0
+  }
+ },
+ "E-055": {
+  "pagina": 8,
+  "total_zones": 14636.0,
+  "edif_activitat": 11709.0,
+  "total_sistemes": 4612.0,
+  "cessio": 2583.0,
+  "total": 21831.0,
+  "zones": {
+   "ZS1": 14636.0
+  },
+  "sistemes": {
+   "vial": 4366.0,
+   "A": 246.0
+  }
+ },
+ "E-057": {
+  "pagina": 8,
+  "total_zones": 25163.0,
+  "edif_residencial": 20131.0,
+  "total_sistemes": 8037.0,
+  "cessio": 4430.0,
+  "total": 37570.0,
+  "zones": {
+   "ZR": 25163.0
+  },
+  "sistemes": {
+   "vial": 7976.0,
+   "CT": 61.0,
+   "A": 0.0
+  }
+ },
+ "E-058": {
+  "pagina": 8,
+  "total_zones": 19012.0,
+  "edif_residencial": 6481.0,
+  "total_sistemes": 6256.0,
+  "cessio": 3355.0,
+  "total": 28624.0,
+  "zones": {
+   "ZRD": 19012.0
+  },
+  "sistemes": {
+   "vial": 5725.0,
+   "A": 532.0
+  }
+ },
+ "E-059": {
+  "pagina": 8,
+  "total_zones": 12196.0,
+  "edif_residencial": 6750.0,
+  "total_sistemes": 3871.0,
+  "cessio": 2152.0,
+  "total": 18219.0,
+  "zones": {
+   "ZR": 12196.0
+  },
+  "sistemes": {
+   "vial": 3644.0,
+   "A": 227.0
+  }
+ },
+ "E-060": {
+  "pagina": 8,
+  "total_zones": 14144.0,
+  "edif_residencial": 7072.0,
+  "total_sistemes": 4915.0,
+  "cessio": 2496.0,
+  "total": 21555.0,
+  "zones": {
+   "ZRC": 14144.0
+  },
+  "sistemes": {
+   "vial": 4311.0,
+   "A": 604.0
+  }
+ },
+ "E-061": {
+  "pagina": 8,
+  "total_zones": 8906.0,
+  "edif_residencial": 4453.0,
+  "total_sistemes": 2619.0,
+  "cessio": 1572.0,
+  "total": 13097.0,
+  "zones": {
+   "ZRC": 8906.0
+  },
+  "sistemes": {
+   "vial": 2619.0
+  }
+ },
+ "E-065": {
+  "pagina": 8,
+  "total_zones": 10313.0,
+  "edif_residencial": 9668.0,
+  "total_sistemes": 3033.0,
+  "cessio": 1820.0,
+  "total": 15166.0,
+  "zones": {
+   "ZRA": 10313.0
+  },
+  "sistemes": {
+   "vial": 3033.0
+  }
+ },
+ "E-066": {
+  "pagina": 8,
+  "total_zones": 35086.0,
+  "edif_residencial": 17543.0,
+  "total_sistemes": 10417.0,
+  "cessio": 6192.0,
+  "total": 51694.0,
+  "zones": {
+   "ZRC": 35086.0
+  },
+  "sistemes": {
+   "vial": 10339.0,
+   "A": 78.0
+  }
+ },
+ "E-067": {
+  "pagina": 8,
+  "total_zones": 30832.0,
+  "edif_residencial": 10511.0,
+  "total_sistemes": 10370.0,
+  "cessio": 5441.0,
+  "total": 46643.0,
+  "zones": {
+   "ZRD": 30832.0
+  },
+  "sistemes": {
+   "vial": 9329.0,
+   "A": 1042.0
+  }
+ },
+ "E-068": {
+  "pagina": 8,
+  "total_zones": 16589.0,
+  "edif_residencial": 12441.0,
+  "total_sistemes": 4879.0,
+  "cessio": 2927.0,
+  "total": 24395.0,
+  "zones": {
+   "ZRB": 16589.0
+  },
+  "sistemes": {
+   "vial": 4879.0
+  }
+ },
+ "E-069a": {
+  "pagina": 8,
+  "total_zones": 18408.0,
+  "edif_residencial": 14726.0,
+  "total_sistemes": 6495.0,
+  "cessio": 3248.0,
+  "total": 28151.0,
+  "zones": {
+   "ZR": 18408.0
+  },
+  "sistemes": {
+   "vial": 6182.0,
+   "A": 313.0
+  }
+ },
+ "E-070": {
+  "pagina": 8,
+  "total_zones": 41442.0,
+  "edif_residencial": 14128.0,
+  "total_sistemes": 13947.0,
+  "cessio": 7313.0,
+  "total": 62702.0,
+  "zones": {
+   "ZRD": 41442.0
+  },
+  "sistemes": {
+   "vial": 12540.0,
+   "A": 1406.0
+  }
+ },
+ "E-071": {
+  "pagina": 8,
+  "total_zones": 23085.0,
+  "edif_residencial": 11543.0,
+  "total_sistemes": 6885.0,
+  "cessio": 4074.0,
+  "total": 34044.0,
+  "zones": {
+   "ZRC": 23085.0
+  },
+  "sistemes": {
+   "vial": 6809.0,
+   "A": 76.0
+  }
+ },
+ "E-072": {
+  "pagina": 8,
+  "total_zones": 46020.0,
+  "edif_residencial": 43144.0,
+  "total_sistemes": 15253.0,
+  "cessio": 8121.0,
+  "total": 69394.0,
+  "zones": {
+   "ZRA": 46020.0
+  },
+  "sistemes": {
+   "vial": 13879.0,
+   "A": 1374.0
+  }
+ },
+ "E-073": {
+  "pagina": 8,
+  "total_zones": 4332.0,
+  "edif_residencial": 3465.0,
+  "total_sistemes": 1274.0,
+  "cessio": 764.0,
+  "total": 6370.0,
+  "zones": {
+   "ZR": 4332.0
+  },
+  "sistemes": {
+   "vial": 1274.0
+  }
+ },
+ "E-074": {
+  "pagina": 8,
+  "total_zones": 26251.0,
+  "edif_residencial": 24610.0,
+  "total_sistemes": 7721.0,
+  "cessio": 4632.0,
+  "total": 38604.0,
+  "zones": {
+   "ZRA": 26251.0
+  },
+  "sistemes": {
+   "vial": 7721.0
+  }
+ },
+ "E-075": {
+  "pagina": 8,
+  "total_zones": 40323.0,
+  "edif_residencial": 37802.0,
+  "total_sistemes": 11860.0,
+  "cessio": 7116.0,
+  "total": 59298.0,
+  "zones": {
+   "ZRA": 40323.0
+  },
+  "sistemes": {
+   "vial": 11860.0
+  }
+ },
+ "E-077": {
+  "pagina": 8,
+  "total_zones": 19438.0,
+  "edif_residencial": 14578.0,
+  "total_sistemes": 5717.0,
+  "cessio": 3430.0,
+  "total": 28585.0,
+  "zones": {
+   "ZRB": 19438.0
+  },
+  "sistemes": {
+   "vial": 5717.0
+  }
+ },
+ "E-078": {
+  "pagina": 8,
+  "total_zones": 8056.0,
+  "edif_residencial": 4253.0,
+  "total_sistemes": 2502.0,
+  "cessio": 1501.0,
+  "total": 12509.0,
+  "zones": {
+   "ZRC": 8056.0
+  },
+  "sistemes": {
+   "vial": 2502.0
+  }
+ },
+ "E-079": {
+  "pagina": 8,
+  "total_zones": 5241.0,
+  "edif_activitat": 4193.0,
+  "total_sistemes": 1542.0,
+  "cessio": 925.0,
+  "total": 7708.0,
+  "zones": {
+   "ZS1": 5241.0
+  },
+  "sistemes": {
+   "vial": 1542.0
+  }
+ },
+ "E-080": {
+  "pagina": 8,
+  "total_zones": 16028.0,
+  "edif_residencial": 39361.0,
+  "total_sistemes": 4714.0,
+  "cessio": 2828.0,
+  "total": 23570.0,
+  "zones": {
+   "ZR": 992.0,
+   "ZE": 13080.0,
+   "ZC": 1956.0
+  },
+  "sistemes": {
+   "vial": 4714.0
+  }
+ },
+ "E-081": {
+  "pagina": 8,
+  "total_zones": 81806.0,
+  "edif_residencial": 18592.0,
+  "total_sistemes": 24538.0,
+  "cessio": 14436.0,
+  "total": 120781.0,
+  "zones": {
+   "ZRD": 81806.0
+  },
+  "sistemes": {
+   "vial": 24156.0,
+   "A": 382.0
+  }
+ },
+ "E-082": {
+  "pagina": 8,
+  "total_zones": 61807.0,
+  "edif_residencial": 30903.0,
+  "total_sistemes": 24232.0,
+  "cessio": 10907.0,
+  "total": 96946.0,
+  "zones": {
+   "ZRC": 61807.0
+  },
+  "sistemes": {
+   "vial": 19389.0,
+   "A": 4843.0
+  }
+ },
+ "E-083": {
+  "pagina": 9,
+  "total_zones": 15593.0,
+  "edif_residencial": 22627.0,
+  "total_sistemes": 4871.0,
+  "cessio": 2752.0,
+  "total": 23216.0,
+  "zones": {
+   "ZRC": 8178.0,
+   "ZE": 7415.0
+  },
+  "sistemes": {
+   "vial": 4643.0,
+   "A": 228.0
+  }
+ },
+ "E-084": {
+  "pagina": 9,
+  "total_zones": 62431.0,
+  "edif_residencial": 14189.0,
+  "total_sistemes": 22353.0,
+  "cessio": 11017.0,
+  "total": 95801.0,
+  "zones": {
+   "ZRD": 62431.0
+  },
+  "sistemes": {
+   "vial": 19160.0,
+   "A": 3192.0
+  }
+ },
+ "E-085": {
+  "pagina": 9,
+  "total_zones": 64899.0,
+  "edif_residencial": 14750.0,
+  "total_sistemes": 23103.0,
+  "cessio": 11453.0,
+  "total": 99455.0,
+  "zones": {
+   "ZRD": 64899.0
+  },
+  "sistemes": {
+   "vial": 19891.0,
+   "A": 3212.0
+  }
+ },
+ "E-086": {
+  "pagina": 9,
+  "total_zones": 21926.0,
+  "edif_residencial": 4983.0,
+  "total_sistemes": 7104.0,
+  "cessio": 3869.0,
+  "total": 32900.0,
+  "zones": {
+   "ZRD": 21926.0
+  },
+  "sistemes": {
+   "vial": 6580.0,
+   "A": 524.0
+  }
+ },
+ "E-087": {
+  "pagina": 9,
+  "total_zones": 28424.0,
+  "edif_residencial": 6460.0,
+  "total_sistemes": 9037.0,
+  "cessio": 5016.0,
+  "total": 42477.0,
+  "zones": {
+   "ZRD": 28424.0
+  },
+  "sistemes": {
+   "vial": 8495.0,
+   "A": 542.0
+  }
+ },
+ "E-088": {
+  "pagina": 9,
+  "total_zones": 67376.0,
+  "edif_residencial": 11229.0,
+  "total_sistemes": 19817.0,
+  "cessio": 11890.0,
+  "total": 99083.0,
+  "zones": {
+   "ZRE": 67376.0
+  },
+  "sistemes": {
+   "vial": 19817.0
+  }
+ },
+ "E-089": {
+  "pagina": 9,
+  "total_zones": 20227.0,
+  "edif_residencial": 4597.0,
+  "total_sistemes": 7966.0,
+  "cessio": 3569.0,
+  "total": 31762.0,
+  "zones": {
+   "ZRD": 20227.0
+  },
+  "sistemes": {
+   "vial": 6352.0,
+   "A": 1613.0
+  }
+ },
+ "E-090": {
+  "pagina": 9,
+  "total_zones": 16148.0,
+  "edif_residencial": 2691.0,
+  "total_sistemes": 4749.0,
+  "cessio": 2850.0,
+  "total": 23747.0,
+  "zones": {
+   "ZRE": 16148.0
+  },
+  "sistemes": {
+   "vial": 4749.0
+  }
+ },
+ "E-091": {
+  "pagina": 9,
+  "total_zones": 52372.0,
+  "edif_residencial": 8729.0,
+  "total_sistemes": 21666.0,
+  "cessio": 9242.0,
+  "total": 83281.0,
+  "zones": {
+   "ZRE": 52372.0
+  },
+  "sistemes": {
+   "vial": 16656.0,
+   "A": 5010.0
+  }
+ },
+ "E-092": {
+  "pagina": 9,
+  "total_zones": 9188.0,
+  "edif_residencial": 4594.0,
+  "total_sistemes": 2702.0,
+  "cessio": 1621.0,
+  "total": 13512.0,
+  "zones": {
+   "ZRC": 9188.0
+  },
+  "sistemes": {
+   "vial": 2702.0
+  }
+ },
+ "E-094": {
+  "pagina": 9,
+  "total_zones": 16606.0,
+  "edif_residencial": 10661.0,
+  "total_sistemes": 4884.0,
+  "cessio": 2930.0,
+  "total": 24420.0,
+  "zones": {
+   "ZR": 520.0,
+   "ZRC": 15288.0,
+   "ZE": 798.0
+  },
+  "sistemes": {
+   "vial": 4884.0
+  }
+ },
+ "E-098": {
+  "pagina": 9,
+  "total_zones": 66239.0,
+  "edif_residencial": 49679.0,
+  "total_sistemes": 19796.0,
+  "cessio": 11689.0,
+  "total": 97724.0,
+  "zones": {
+   "ZRB": 66239.0
+  },
+  "sistemes": {
+   "vial": 19545.0,
+   "A": 251.0
+  }
+ },
+ "E-099a": {
+  "pagina": 9,
+  "total_zones": 28926.0,
+  "edif_residencial": 27118.0,
+  "total_sistemes": 8508.0,
+  "cessio": 5105.0,
+  "total": 42538.0,
+  "zones": {
+   "ZRA": 28926.0
+  },
+  "sistemes": {
+   "vial": 8508.0
+  }
+ },
+ "E-099b": {
+  "pagina": 9,
+  "total_zones": 2264.0,
+  "edif_residencial": 2123.0,
+  "total_sistemes": 666.0,
+  "cessio": 400.0,
+  "total": 3330.0,
+  "zones": {
+   "ZRA": 2264.0
+  },
+  "sistemes": {
+   "vial": 666.0
+  }
+ },
+ "E-100": {
+  "pagina": 9,
+  "total_zones": 4051.0,
+  "edif_residencial": 10127.0,
+  "total_sistemes": 7043.0,
+  "cessio": 1513.0,
+  "total": 12607.0,
+  "zones": {
+   "ZE": 4051.0
+  },
+  "sistemes": {
+   "vial": 2521.0,
+   "E": 4522.0
+  }
+ },
+ "E-101": {
+  "pagina": 9,
+  "total_zones": 48446.0,
+  "edif_activitat": 38757.0,
+  "total_sistemes": 25081.0,
+  "cessio": 8549.0,
+  "total": 82077.0,
+  "zones": {
+   "ZS1": 48446.0
+  },
+  "sistemes": {
+   "vial": 16415.0,
+   "A": 8666.0
+  }
+ },
+ "E-102b": {
+  "pagina": 9,
+  "total_zones": 8221.0,
+  "edif_residencial": 2802.0,
+  "total_sistemes": 2418.0,
+  "cessio": 1451.0,
+  "total": 12089.0,
+  "zones": {
+   "ZRD": 8221.0
+  },
+  "sistemes": {
+   "vial": 2418.0
+  }
+ },
+ "E-103a": {
+  "pagina": 9,
+  "edif_residencial": 19803.0,
+  "total_sistemes": 5638.0,
+  "cessio": 2019.0,
+  "total": 32197.0,
+  "zones": {},
+  "sistemes": {
+   "vial": 5515.0,
+   "S": 78.0,
+   "A": 45.0
+  }
+ },
+ "E-103b": {
+  "pagina": 9,
+  "total_zones": 11269.0,
+  "edif_residencial": 5635.0,
+  "total_sistemes": 3969.0,
+  "cessio": 1989.0,
+  "total": 17227.0,
+  "zones": {
+   "ZRC": 11269.0
+  },
+  "sistemes": {
+   "vial": 3445.0,
+   "A": 524.0
+  }
+ },
+ "E-104": {
+  "pagina": 9,
+  "total_zones": 7471.0,
+  "edif_residencial": 3736.0,
+  "total_sistemes": 2197.0,
+  "cessio": 1318.0,
+  "total": 10987.0,
+  "zones": {
+   "ZRC": 7471.0
+  },
+  "sistemes": {
+   "vial": 2197.0
+  }
+ },
+ "E-106": {
+  "pagina": 9,
+  "total_zones": 15249.0,
+  "edif_residencial": 5199.0,
+  "total_sistemes": 5250.0,
+  "cessio": 2691.0,
+  "total": 23190.0,
+  "zones": {
+   "ZRD": 15249.0
+  },
+  "sistemes": {
+   "vial": 4638.0,
+   "A": 612.0
+  }
+ },
+ "E-109": {
+  "pagina": 9,
+  "total_zones": 11731.0,
+  "edif_residencial": 3999.0,
+  "total_sistemes": 3540.0,
+  "cessio": 2070.0,
+  "total": 17341.0,
+  "zones": {
+   "ZRD": 11731.0
+  },
+  "sistemes": {
+   "vial": 3468.0,
+   "A": 72.0
+  }
+ },
+ "E-111": {
+  "pagina": 9,
+  "total_zones": 39729.0,
+  "edif_residencial": 13544.0,
+  "total_sistemes": 12077.0,
+  "cessio": 7011.0,
+  "total": 58817.0,
+  "zones": {
+   "ZRD": 39729.0
+  },
+  "sistemes": {
+   "vial": 11763.0,
+   "A": 314.0
+  }
+ },
+ "E-112": {
+  "pagina": 9,
+  "total_zones": 25739.0,
+  "edif_residencial": 12869.0,
+  "total_sistemes": 7570.0,
+  "cessio": 4542.0,
+  "total": 37851.0,
+  "zones": {
+   "ZRC": 25739.0
+  },
+  "sistemes": {
+   "vial": 7570.0
+  }
+ },
+ "E-113": {
+  "pagina": 9,
+  "total_zones": 104488.0,
+  "edif_residencial": 35621.0,
+  "total_sistemes": 39599.0,
+  "cessio": 18439.0,
+  "total": 162526.0,
+  "zones": {
+   "ZRD": 104488.0
+  },
+  "sistemes": {
+   "vial": 32505.0,
+   "A": 7093.0
+  }
+ },
+ "E-114": {
+  "pagina": 9,
+  "total_zones": 54100.0,
+  "edif_residencial": 18443.0,
+  "total_sistemes": 17185.0,
+  "cessio": 9547.0,
+  "total": 80832.0,
+  "zones": {
+   "ZRD": 54100.0
+  },
+  "sistemes": {
+   "vial": 16166.0,
+   "A": 1019.0
+  }
+ },
+ "E-115": {
+  "pagina": 9,
+  "total_zones": 25960.0,
+  "edif_residencial": 6490.0,
+  "total_sistemes": 8181.0,
+  "cessio": 4581.0,
+  "total": 38722.0,
+  "zones": {
+   "ZRE": 25960.0
+  },
+  "sistemes": {
+   "vial": 7744.0,
+   "A": 436.0
+  }
+ },
+ "E-116": {
+  "pagina": 9,
+  "total_zones": 37101.0,
+  "edif_residencial": 98.0,
+  "total_sistemes": 7538.0,
+  "cessio": 3953.0,
+  "total": 33894.0,
+  "zones": {
+   "ZRE": 391.0,
+   "Vp": 36710.0
+  },
+  "sistemes": {
+   "vial": 6589.0,
+   "A": 949.0
+  }
+ },
+ "E-117": {
+  "pagina": 9,
+  "total_zones": 30146.0,
+  "edif_residencial": 7536.0,
+  "total_sistemes": 8870.0,
+  "cessio": 5320.0,
+  "total": 44336.0,
+  "zones": {
+   "ZRE": 30146.0
+  },
+  "sistemes": {
+   "vial": 8867.0,
+   "A": 3.0
+  }
+ },
+ "E-118": {
+  "pagina": 9,
+  "total_zones": 9644.0,
+  "edif_residencial": 4822.0,
+  "total_sistemes": 2837.0,
+  "cessio": 1702.0,
+  "total": 14183.0,
+  "zones": {
+   "ZRC": 9644.0
+  },
+  "sistemes": {
+   "vial": 2837.0
+  }
+ },
+ "E-119": {
+  "pagina": 9,
+  "total_zones": 15187.0,
+  "edif_activitat": 8272.0,
+  "total_sistemes": 7269.0,
+  "cessio": 2680.0,
+  "total": 25136.0,
+  "zones": {
+   "ZR": 4847.0,
+   "ZS1": 10340.0
+  },
+  "sistemes": {
+   "vial": 5027.0,
+   "A": 2241.0
+  }
+ },
+ "E-120": {
+  "pagina": 9,
+  "total_zones": 9705.0,
+  "edif_residencial": 17043.0,
+  "total_sistemes": 3148.0,
+  "cessio": 1713.0,
+  "total": 14565.0,
+  "zones": {
+   "ZRC": 3609.0,
+   "ZE": 6096.0
+  },
+  "sistemes": {
+   "vial": 2913.0,
+   "A": 235.0
+  }
+ },
+ "E-121": {
+  "pagina": 9,
+  "total_zones": 16623.0,
+  "edif_residencial": 20091.0,
+  "total_sistemes": 5737.0,
+  "cessio": 2933.0,
+  "total": 25293.0,
+  "zones": {
+   "ZRB": 12266.0,
+   "ZE": 4357.0
+  },
+  "sistemes": {
+   "vial": 5059.0,
+   "A": 678.0
+  }
+ },
+ "E-122": {
+  "pagina": 9,
+  "total_zones": 34731.0,
+  "edif_residencial": 17365.0,
+  "total_sistemes": 10936.0,
+  "cessio": 6129.0,
+  "total": 51796.0,
+  "zones": {
+   "ZRC": 34731.0
+  },
+  "sistemes": {
+   "vial": 10359.0,
+   "A": 577.0
+  }
+ },
+ "E-123": {
+  "pagina": 9,
+  "total_zones": 88515.0,
+  "edif_residencial": 30176.0,
+  "total_sistemes": 28196.0,
+  "cessio": 15620.0,
+  "total": 132331.0,
+  "zones": {
+   "ZRD": 88515.0
+  },
+  "sistemes": {
+   "vial": 26466.0,
+   "A": 1730.0
+  }
+ },
+ "E-124": {
+  "pagina": 9,
+  "total_zones": 5096.0,
+  "edif_activitat": 4077.0,
+  "total_sistemes": 3371.0,
+  "cessio": 899.0,
+  "total": 9366.0,
+  "zones": {
+   "ZS1": 5096.0
+  },
+  "sistemes": {
+   "vial": 1873.0,
+   "A": 1497.0
+  }
+ },
+ "E-125": {
+  "pagina": 9,
+  "total_zones": 27847.0,
+  "edif_residencial": 9493.0,
+  "total_sistemes": 10834.0,
+  "cessio": 4914.0,
+  "total": 43595.0,
+  "zones": {
+   "ZRD": 27847.0
+  },
+  "sistemes": {
+   "vial": 8719.0,
+   "A": 2115.0
+  }
+ },
+ "E-128": {
+  "pagina": 9,
+  "total_zones": 3418.0,
+  "edif_residencial": 3205.0,
+  "total_sistemes": 1005.0,
+  "cessio": 603.0,
+  "total": 5027.0,
+  "zones": {
+   "ZRA": 3418.0
+  },
+  "sistemes": {
+   "vial": 1005.0
+  }
+ },
+ "E-130": {
+  "pagina": 9,
+  "total_zones": 12221.0,
+  "edif_activitat": 10981.0,
+  "total_sistemes": 5592.0,
+  "cessio": 2157.0,
+  "total": 19970.0,
+  "zones": {
+   "ZS1": 10501.0,
+   "ZS2": 1720.0
+  },
+  "sistemes": {
+   "vial": 3994.0,
+   "A": 1598.0
+  }
+ },
+ "E-132": {
+  "pagina": 9,
+  "total_zones": 3805.0,
+  "edif_residencial": 1902.0,
+  "total_sistemes": 1146.0,
+  "cessio": 671.0,
+  "total": 5622.0,
+  "zones": {
+   "ZRC": 3805.0
+  },
+  "sistemes": {
+   "vial": 1124.0,
+   "A": 22.0
+  }
+ },
+ "E-133": {
+  "pagina": 9,
+  "total_zones": 21316.0,
+  "edif_residencial": 13216.0,
+  "total_sistemes": 12925.0,
+  "cessio": 3762.0,
+  "total": 33022.0,
+  "zones": {
+   "ZM2": 21316.0
+  },
+  "sistemes": {
+   "vial": 6604.0,
+   "E": 4980.0,
+   "A": 1340.0
+  }
+ },
+ "E-138": {
+  "pagina": 9,
+  "total_zones": 7493.0,
+  "edif_residencial": 3746.0,
+  "total_sistemes": 4052.0,
+  "cessio": 1322.0,
+  "total": 12867.0,
+  "zones": {
+   "ZRC": 7493.0
+  },
+  "sistemes": {
+   "vial": 2573.0,
+   "A": 1479.0
+  }
+ },
+ "E-139": {
+  "pagina": 9,
+  "total_zones": 13563.0,
+  "edif_residencial": 6782.0,
+  "total_sistemes": 6627.0,
+  "cessio": 2394.0,
+  "total": 22584.0,
+  "zones": {
+   "ZRC": 13563.0
+  },
+  "sistemes": {
+   "vial": 4517.0,
+   "A": 2110.0
+  }
+ },
+ "E-140": {
+  "pagina": 9,
+  "total_zones": 20537.0,
+  "edif_residencial": 10269.0,
+  "total_sistemes": 7379.0,
+  "cessio": 3624.0,
+  "total": 31541.0,
+  "zones": {
+   "ZRC": 20537.0
+  },
+  "sistemes": {
+   "vial": 6308.0,
+   "A": 1071.0
+  }
+ },
+ "E-142": {
+  "pagina": 9,
+  "total_zones": 16638.0,
+  "edif_residencial": 5672.0,
+  "total_sistemes": 4894.0,
+  "cessio": 2936.0,
+  "total": 24468.0,
+  "zones": {
+   "ZRD": 16638.0
+  },
+  "sistemes": {
+   "vial": 4894.0
+  }
+ },
+ "E-143": {
+  "pagina": 9,
+  "total_zones": 43722.0,
+  "edif_residencial": 14905.0,
+  "total_sistemes": 13225.0,
+  "cessio": 7716.0,
+  "total": 64663.0,
+  "zones": {
+   "ZRD": 43722.0
+  },
+  "sistemes": {
+   "vial": 12933.0,
+   "A": 292.0
+  }
+ },
+ "E-144": {
+  "pagina": 9,
+  "total_zones": 3703.0,
+  "edif_residencial": 1851.0,
+  "total_sistemes": 1089.0,
+  "cessio": 653.0,
+  "total": 5445.0,
+  "zones": {
+   "ZRC": 3703.0
+  },
+  "sistemes": {
+   "vial": 1089.0
+  }
+ },
+ "E-146": {
+  "pagina": 9,
+  "total_zones": 23277.0,
+  "edif_residencial": 21822.0,
+  "total_sistemes": 12374.0,
+  "cessio": 4108.0,
+  "total": 39758.0,
+  "zones": {
+   "ZRA": 23277.0
+  },
+  "sistemes": {
+   "vial": 7952.0,
+   "A": 4422.0
+  }
+ },
+ "E-147": {
+  "pagina": 9,
+  "total_zones": 15190.0,
+  "edif_residencial": 3452.0,
+  "total_sistemes": 6060.0,
+  "cessio": 2681.0,
+  "total": 23931.0,
+  "zones": {
+   "ZRD": 15190.0
+  },
+  "sistemes": {
+   "vial": 4786.0,
+   "A": 1274.0
+  }
+ },
+ "E-148": {
+  "pagina": 9,
+  "total_zones": 19702.0,
+  "edif_residencial": 4478.0,
+  "total_sistemes": 6588.0,
+  "cessio": 3477.0,
+  "total": 29767.0,
+  "zones": {
+   "ZRD": 19702.0
+  },
+  "sistemes": {
+   "vial": 5953.0,
+   "A": 635.0
+  }
+ },
+ "E-149": {
+  "pagina": 9,
+  "total_zones": 25498.0,
+  "edif_residencial": 19124.0,
+  "total_sistemes": 8399.0,
+  "cessio": 4500.0,
+  "total": 38397.0,
+  "zones": {
+   "ZRB": 25498.0
+  },
+  "sistemes": {
+   "vial": 7679.0,
+   "A": 720.0
+  }
+ },
+ "E-150": {
+  "pagina": 9,
+  "total_zones": 29160.0,
+  "edif_residencial": 4860.0,
+  "total_sistemes": 9116.0,
+  "cessio": 5146.0,
+  "total": 43422.0,
+  "zones": {
+   "ZRE": 29160.0
+  },
+  "sistemes": {
+   "vial": 8684.0,
+   "A": 432.0
+  }
+ },
+ "E-151": {
+  "pagina": 9,
+  "total_zones": 20848.0,
+  "edif_residencial": 3475.0,
+  "total_sistemes": 7987.0,
+  "cessio": 3679.0,
+  "total": 32514.0,
+  "zones": {
+   "ZRE": 20848.0
+  },
+  "sistemes": {
+   "vial": 6503.0,
+   "A": 1484.0
+  }
+ },
+ "E-152": {
+  "pagina": 9,
+  "total_zones": 33768.0,
+  "edif_residencial": 5628.0,
+  "total_sistemes": 11545.0,
+  "cessio": 5959.0,
+  "total": 51272.0,
+  "zones": {
+   "ZRE": 33768.0
+  },
+  "sistemes": {
+   "vial": 10254.0,
+   "A": 1291.0
+  }
+ },
+ "E-153": {
+  "pagina": 9,
+  "total_zones": 20374.0,
+  "edif_residencial": 3396.0,
+  "total_sistemes": 5992.0,
+  "cessio": 3595.0,
+  "total": 29962.0,
+  "zones": {
+   "ZRE": 20374.0
+  },
+  "sistemes": {
+   "vial": 5992.0
+  }
+ },
+ "E-154": {
+  "pagina": 9,
+  "total_zones": 22662.0,
+  "edif_residencial": 5150.0,
+  "total_sistemes": 7477.0,
+  "cessio": 3999.0,
+  "total": 34138.0,
+  "zones": {
+   "ZRD": 22662.0
+  },
+  "sistemes": {
+   "vial": 6828.0,
+   "A": 649.0
+  }
+ },
+ "E-156": {
+  "pagina": 9,
+  "total_zones": 20925.0,
+  "edif_residencial": 10463.0,
+  "total_sistemes": 7031.0,
+  "cessio": 3693.0,
+  "total": 31649.0,
+  "zones": {
+   "ZRC": 20925.0
+  },
+  "sistemes": {
+   "vial": 6330.0,
+   "A": 701.0
+  }
+ },
+ "E-157": {
+  "pagina": 9,
+  "total_zones": 38127.0,
+  "edif_residencial": 19064.0,
+  "total_sistemes": 11993.0,
+  "cessio": 6728.0,
+  "total": 56849.0,
+  "zones": {
+   "ZRC": 38127.0
+  },
+  "sistemes": {
+   "vial": 11370.0,
+   "A": 624.0
+  }
+ },
+ "E-158": {
+  "pagina": 9,
+  "total_zones": 13105.0,
+  "edif_residencial": 12286.0,
+  "total_sistemes": 3854.0,
+  "cessio": 2313.0,
+  "total": 19272.0,
+  "zones": {
+   "ZRA": 13105.0
+  },
+  "sistemes": {
+   "vial": 3854.0
+  }
+ },
+ "E-159": {
+  "pagina": 9,
+  "total_zones": 5429.0,
+  "edif_residencial": 4072.0,
+  "total_sistemes": 1597.0,
+  "cessio": 958.0,
+  "total": 7984.0,
+  "zones": {
+   "ZRB": 5429.0
+  },
+  "sistemes": {
+   "vial": 1597.0
+  }
+ },
+ "E-160": {
+  "pagina": 9,
+  "total_zones": 4324.0,
+  "edif_residencial": 3459.0,
+  "total_sistemes": 1285.0,
+  "cessio": 763.0,
+  "total": 6372.0,
+  "zones": {
+   "ZR": 4324.0
+  },
+  "sistemes": {
+   "vial": 1274.0,
+   "A": 10.0
+  }
+ },
+ "E-161": {
+  "pagina": 9,
+  "total_zones": 28679.0,
+  "edif_residencial": 9777.0,
+  "total_sistemes": 8743.0,
+  "cessio": 5061.0,
+  "total": 42483.0,
+  "zones": {
+   "ZRD": 28679.0
+  },
+  "sistemes": {
+   "vial": 8497.0,
+   "A": 247.0
+  }
+ },
+ "E-162": {
+  "pagina": 9,
+  "total_zones": 7786.0,
+  "edif_residencial": 5839.0,
+  "total_sistemes": 4254.0,
+  "cessio": 1374.0,
+  "total": 13414.0,
+  "zones": {
+   "ZRB": 7786.0
+  },
+  "sistemes": {
+   "vial": 2683.0,
+   "A": 1572.0
+  }
+ },
+ "E-163": {
+  "pagina": 9,
+  "total_zones": 3236.0,
+  "edif_residencial": 1103.0,
+  "total_sistemes": 952.0,
+  "cessio": 571.0,
+  "total": 4759.0,
+  "zones": {
+   "ZRD": 3236.0
+  },
+  "sistemes": {
+   "vial": 952.0
+  }
+ },
+ "E-164": {
+  "pagina": 9,
+  "total_zones": 11397.0,
+  "edif_residencial": 10685.0,
+  "total_sistemes": 3352.0,
+  "cessio": 2011.0,
+  "total": 16761.0,
+  "zones": {
+   "ZRA": 11397.0
+  },
+  "sistemes": {
+   "vial": 3352.0
+  }
+ },
+ "E-165": {
+  "pagina": 9,
+  "total_zones": 4573.0,
+  "edif_residencial": 2286.0,
+  "total_sistemes": 1547.0,
+  "cessio": 807.0,
+  "total": 6927.0,
+  "zones": {
+   "ZRC": 4573.0
+  },
+  "sistemes": {
+   "vial": 1385.0,
+   "A": 162.0
+  }
+ },
+ "E-166": {
+  "pagina": 9,
+  "total_zones": 24600.0,
+  "edif_residencial": 12300.0,
+  "total_sistemes": 7235.0,
+  "cessio": 4341.0,
+  "total": 36177.0,
+  "zones": {
+   "ZRC": 24600.0
+  },
+  "sistemes": {
+   "vial": 7235.0
+  }
+ },
+ "E-168": {
+  "pagina": 9,
+  "total_zones": 2036.0,
+  "edif_residencial": 1909.0,
+  "total_sistemes": 730.0,
+  "cessio": 359.0,
+  "total": 3125.0,
+  "zones": {
+   "ZRA": 2036.0
+  },
+  "sistemes": {
+   "vial": 625.0,
+   "A": 105.0
+  }
+ },
+ "E-169": {
+  "pagina": 9,
+  "total_zones": 4615.0,
+  "edif_residencial": 3461.0,
+  "total_sistemes": 2617.0,
+  "cessio": 814.0,
+  "total": 8046.0,
+  "zones": {
+   "ZRB": 4615.0
+  },
+  "sistemes": {
+   "vial": 1609.0,
+   "A": 1008.0
+  }
+ },
+ "E-170": {
+  "pagina": 9,
+  "total_zones": 15773.0,
+  "edif_residencial": 14787.0,
+  "total_sistemes": 4639.0,
+  "cessio": 2784.0,
+  "total": 23196.0,
+  "zones": {
+   "ZRA": 15773.0
+  },
+  "sistemes": {
+   "vial": 4639.0
+  }
+ },
+ "E-174": {
+  "pagina": 9,
+  "total_zones": 7317.0,
+  "edif_residencial": 2494.0,
+  "total_sistemes": 2152.0,
+  "cessio": 1291.0,
+  "total": 10760.0,
+  "zones": {
+   "ZRD": 7317.0
+  },
+  "sistemes": {
+   "vial": 2152.0
+  }
+ }
+}
