@@ -18,15 +18,15 @@ SORT = 'norma/massana/claus.json'
 vell = json.load(open(SORT, encoding='utf-8'))['claus'] if os.path.exists(SORT) else {}
 
 VOCAB = [  # (patró de l'etiqueta, nom comú)
-    (r'^sistema d.ordenaci', "Sistema d'ordenació"), (r'^alineaci', "Sistema d'ordenació"),
+    (r'^sistema d.ordenaci', "Sistema d'ordenació"), (r'^alineaci', 'Alineació de carrer'),
     (r'^edificabilitat', "Índex d'edificabilitat"), (r'^al[çc]ada m[àa]xima', 'Alçada màxima'),
     (r'^nombre m[àa]xim de plantes', 'Alçades reguladores (nombre de plantes)'), (r'^al[çc]ada de les plantes', 'Alçada de les plantes'),
     (r'^parcel.laci', 'Parcel·la mínima'), (r'^amplada m[íi]nima', 'Front mínim de parcel·la'),
     (r'^separacions? a llindes|^separacions?$', 'Separacions a veïns'),
     (r'^ocupaci[óo] de soterranis|^soterranis', 'Planta soterrani'), (r'^ocupaci[óo] de (la parcel|l.edificaci)', 'Ocupació màxima de la parcel·la'),
     (r'^(tractament de )?fa[çc]anes', 'Composició i acabats de façanes'), (r'^cobertes?', 'Cobertes'),
-    (r'^(tractament de la )?superf[íi]cie no ocupada', 'Espais lliures'), (r'^aparcament', 'Aparcament'),
-    (r'^cossos i elements volats', 'Cossos i elements volats'), (r'^unitats d.edificaci', 'Unitats d\'edificació'),
+    (r'^(tractament de la )?superf[íi]cie no ocupada', 'Acabats de la parcel·la lliure d’edificació'), (r'^aparcament', 'Aparcament'),
+    (r'^cossos i elements volats', 'Cossos volats sobre la via pública'), (r'^unitats d.edificaci', 'Unitats d\'edificació'),
 ]
 
 
