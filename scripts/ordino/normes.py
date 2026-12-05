@@ -5,6 +5,8 @@ Un registre per article: número, títol, títol i capítol on és, pàgina del 
 («1.», «2.», «a)»…) amb el seu text.
 
     python scripts/ordino/normes.py VOLI.pdf norma/ordino/articles.json
+
+Després: scripts/ordino/apartats.py (correccions d'apartats) i scripts/ordino/modificacions.py (modificacions posteriors).
 """
 import json, re, sys
 import pymupdf
@@ -44,7 +46,7 @@ for a in arts:
     text = re.sub(r'([a-zà-ú,’])\n(?=[a-zà-ú(])', r'\1 ', text)
     aps, act = [], None
     for l in text.split('\n'):
-        m = re.match(r'^(\d{1,2}\.|[a-z]\))\s*(.*)$', l)
+        m = re.match(r'^(\d{1,2}\.(?!\d)|[a-z]\))\s*(.*)$', l)   # «2.000m²» no és l'apartat 2.
         if m: act = {'n': m.group(1), 't': m.group(2)}; aps.append(act)
         elif act is None: act = {'n': '', 't': l}; aps.append(act)
         else: act['t'] = (act['t'] + ' ' + l).strip()

@@ -2,6 +2,15 @@
 
 Una entrada per modificació, de la més nova a la més antiga. Vegeu `../INSTRUCCIONS.md` (procediment B).
 
+## 2026-12-05 · Versió planera de les claus i apartats corregits
+- **Claus** (`scripts/ordino/planer_claus.py`): els 127 paràmetres de les 13 claus amb paràmetres tenen una versió en
+  llenguatge planer escrita a partir dels articles 105–121 (abans «pl» eren les primeres frases del text normatiu).
+  `scripts/ordino/claus.py` ara hi afegeix els apartats a), b)… que segueixen un paràmetre: les alçades de ZU1, ZU2 i
+  ZU3, la parcel·la mínima i les separacions de ZR i la parcel·la mínima de ZP1a, ZP2 i ZP3 quedaven tallades.
+- **Apartats** (`scripts/ordino/apartats.py`): les xifres amb punt de milers a començament de línia («2.000 m²»,
+  «1.228,66 m²s») es llegien com un apartat nou (articles 118, 120, 121 i taules dels articles 123–125); a l'article 1
+  l'apartat «c) Plànols» era enganxat al b).
+
 ## 2026-12-05 · Fitxes corregides i croquis de l'annex assignats
 - **Fitxes** (`scripts/ordino/fitxes.py`, tornat a passar sobre el volum II i les fitxes de la 1a modificació): 5 taules
   de superfícies tenien zones buides o codis tallats (PAU B, ZU1 i ZU2; SUNC 93; SUBLE 02B, 32A i 89); 128 objectius

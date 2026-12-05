@@ -281,7 +281,7 @@ accidentades. Clau 2C
 
 **d)** Que en cas que la parcel·la o parcel·les objecte d’ajustament de límits tingui/n una superfície segons el seu títol de propietat igual o superior que determina de forma general el planejament per a la zona residencial, no perdi/n aquesta superfície mínima. - Les parcel·les que, inferiors en superfície a les mínimes exigides, es trobin ubicades entre altres edificades o parcel·lades legalment. - Les parcel·les que provinguin de la segregació d’una parcel·la que es trobi ubicada entre altres parcel·les edificades o parcel·lades legalment dins una urbanització, inscrita amb un mínim 800m, edificada en una part i amb una parcel·la mínima resultant compresa entre els 400 i 600m2. Les parcel·les que es trobin en qualsevol dels supòsits anteriors i sempre que els sol·licitants de la llicència els facin palesos, seran edificables amb compliment de totes les condicions pròpies de la zona, llevat de la relacionada amb la parcel·la mínima exigida. En sòl residencial classificat com a sòl urbà consolidat en el qual hi hagi bastits edificis unifamiliars en règim fora d’ordenació i alineats amb el traçat viari existent i construïts a l’empara d’una llicència urbanística amb anterioritat a l’Ordinació general d’urbanisme i construcció de 12 de novembre de 1999 del Comú d’Ordino, excepcionalment, quan en una mateixa parcel·la es trobin construïts diversos habitatges unifamiliars, la superfície mínima de la parcel·la per cada habitatge unifamiliar és de 150m².
 
-**2.** Densitat d’habitatges La relació entre nombre d’habitatges i superfície de solar és la següent: - 1 habitatge per a parcel·les destinades a unihabitatge, a excepció de les parcel·les que formen part de la urbanització “Xalets de la Cortinada” i “La Closa de Llorts” on la parcel·la podrà ser menor a 300m². Les parcel·les en urbanitzacions aprovades amb anterioritat a l’aprovació del POUP es regiran per l’article 11 del Reglament urbanístic. - 2 habitatges per parcel·les de mínim 1200m² de superfície neta destinades a unifamiliars adossades. - 2 habitatges per parcel·la destinat a habitatge bifamiliar.
+**2.** Densitat d’habitatges La relació entre nombre d’habitatges i superfície de solar és la següent: - 1 habitatge per a parcel·les destinades a unihabitatge, a excepció de les parcel·les que formen part de la urbanització “Xalets de la Cortinada” i “La Closa de Llorts” on la parcel·la podrà ser menor a 300m². Les parcel·les en urbanitzacions aprovades amb anterioritat a l’aprovació del POUP es regiran per l’[article 11 del Reglament urbanístic](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-11). - 2 habitatges per parcel·les de mínim 1200m² de superfície neta destinades a unifamiliars adossades. - 2 habitatges per parcel·la destinat a habitatge bifamiliar.
 
 **3.** Ocupació màxima de la parcel·la L’ocupació màxima de l’edificació no pot superar el 33% de la parcel·la.
 
@@ -396,9 +396,7 @@ accidentades. Clau 2C
 
 **1.** Volums màxims per Unitat d’Actuació Càlcul del sostre màxim per Unitat d’Actuació: - 450m² de sostre (1 volum) per cada 2.500m² de sòl net per a tots els usos llevat de l’ús ramader. - 900m² de sostre (1 volum) per cada 2.500m² de sòl net, per a l’ús ramader. En el cas de no arribar a assolir la superfície neta de 2.500m² de zona, es reduirà el sostre en proporció a la reducció de sòl.
 
-**2.** Parcel·la mínima i agrupació de volums El sostre màxim obtingut per UA es podrà ubicar en parcel·les mínimes netes de
-
-**2.** 000m², amb una longitud mínima de façana al llarg del vial no inferior a 20m. S’admet una agrupació màxima de 3 volums de 450m² de sostre (total 1.350m² sostre) per cada 2000m² de sòl net en tots els usos excepte en els usos agrícola, forestal i ramader. En usos agrícola i forestal es permet 1 volum de 450m² de sostre per cada 2000m² de sòl net. En ús ramader es permet 1 volum de 900m² de sostre per cada 2000m² de sòl net. Per àmbits UA delimitats en aquest POUP que no arribin a assolir la parcel·la mínima, s’admetrà el seu desenvolupament sense possible parcel·lació i la reducció de sostre en proporció a la reducció de sòl.
+**2.** Parcel·la mínima i agrupació de volums El sostre màxim obtingut per UA es podrà ubicar en parcel·les mínimes netes de 2.000m², amb una longitud mínima de façana al llarg del vial no inferior a 20m. S’admet una agrupació màxima de 3 volums de 450m² de sostre (total 1.350m² sostre) per cada 2000m² de sòl net en tots els usos excepte en els usos agrícola, forestal i ramader. En usos agrícola i forestal es permet 1 volum de 450m² de sostre per cada 2000m² de sòl net. En ús ramader es permet 1 volum de 900m² de sostre per cada 2000m² de sòl net. Per àmbits UA delimitats en aquest POUP que no arribin a assolir la parcel·la mínima, s’admetrà el seu desenvolupament sense possible parcel·lació i la reducció de sostre en proporció a la reducció de sòl.
 
 **3.** Densitat màxima d’habitatges Es permet un màxim de 3 habitatges per volum de 450m² de sostre.
 
@@ -450,9 +448,7 @@ La Zona de Protecció Rural del Fons de Vall B comprèn les àrees definides en 
 
 **1.** Volums màxims per Unitat d’Actuació Càlcul del sostre màxim per Unitat d’Actuació: - 450m² de sostre (1 volum) per cada 2.500m² de sòl net, per a tots els usos llevat de l’ús ramader. - 900m² de sostre (1 volum) per cada 2.500m² de sòl net, per a l’ús ramader. En el cas de no arribar a assolir la superfície neta de 2.500m² de zona, es reduirà el sostre en proporció a la reducció de sòl.
 
-**2.** Parcel·la mínima i agrupació de volums El sostre màxim obtingut per UA es podrà ubicar en parcel·les mínimes netes de
-
-**1.** 500m², amb una longitud mínima de façana al llarg del vial no inferior a 20m. S’admet una agrupació màxima de 2 volums de 450m² de sostre (total 900m² sostre) per cada 1.500m² de sòl net en tots els usos excepte en els usos agrícola, forestal i ramader. En usos agrícola i forestal es permet 1 volum de 450m² per cada 1.500m² de sòl net. En ús ramader es permet 1 volum de 900m² per cada 1.500m² de sòl net. Per àmbits UA delimitats en aquest POUP que no arribin a assolir la parcel·la mínima, s’admetrà el seu desenvolupament sense possible parcel·lació i la reducció de sostre en proporció a la reducció de sòl.
+**2.** Parcel·la mínima i agrupació de volums El sostre màxim obtingut per UA es podrà ubicar en parcel·les mínimes netes de 1.500m², amb una longitud mínima de façana al llarg del vial no inferior a 20m. S’admet una agrupació màxima de 2 volums de 450m² de sostre (total 900m² sostre) per cada 1.500m² de sòl net en tots els usos excepte en els usos agrícola, forestal i ramader. En usos agrícola i forestal es permet 1 volum de 450m² per cada 1.500m² de sòl net. En ús ramader es permet 1 volum de 900m² per cada 1.500m² de sòl net. Per àmbits UA delimitats en aquest POUP que no arribin a assolir la parcel·la mínima, s’admetrà el seu desenvolupament sense possible parcel·lació i la reducció de sostre en proporció a la reducció de sòl.
 
 **3.** Densitat màxima d’habitatges Es permet un màxim de 3 habitatges per volum de 450m² de sostre.
 
@@ -491,9 +487,7 @@ La Zona de Protecció Rural del Fons de Vall B comprèn les àrees definides en 
 
 **1.** Volums màxims per Unitat d’Actuació Càlcul del sostre màxim per Unitat d’Actuació: - 450m² de sostre (1 volum) per cada 5.000m² de sòl net, per a tots els usos llevat de l’ús ramader. - 900m² de sostre (1 volum) per cada 5.000m² de sòl net, per a l’ús ramader. En el cas de no arribar a assolir la superfície neta de 5.000m² de zona, es reduirà el sostre en proporció a la reducció de sòl.
 
-**2.** Parcel·la mínima i agrupació de volums El sostre màxim obtingut per UA es podrà ubicar en parcel·les mínimes netes de
-
-**3.** 000m², amb una longitud mínima de façana al llarg del vial no inferior a 20m. No es permet l’agrupació de volums en una mateixa parcel·la. Per àmbits UA delimitats en aquest POUP que no arribin a assolir la parcel·la mínima, s’admetrà el seu desenvolupament sense possible parcel·lació i la reducció de sostre en proporció a la reducció de sòl.
+**2.** Parcel·la mínima i agrupació de volums El sostre màxim obtingut per UA es podrà ubicar en parcel·les mínimes netes de 3.000m², amb una longitud mínima de façana al llarg del vial no inferior a 20m. No es permet l’agrupació de volums en una mateixa parcel·la. Per àmbits UA delimitats en aquest POUP que no arribin a assolir la parcel·la mínima, s’admetrà el seu desenvolupament sense possible parcel·lació i la reducció de sostre en proporció a la reducció de sòl.
 
 **3.** Densitat màxima d’habitatges Es permet un màxim d’1 habitatge per volum de 450m² de sostre.
 
@@ -535,29 +529,11 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **1.** Aquest POUP delimita un total de 13 Polígons d’Actuació urbanística en sòl urbà consolidat, el desenvolupament dels quals es portarà a terme mitjançant el corresponent instrument de gestió urbanística a partir de les determinacions que contempla el present planejament general.
 
-**2.** Els Polígons d’actuació urbanística delimitats en virtut d’aquest POUP són els següents: Núm UA Class Qual Àmbit territorial Superfície m² A Sòl urbà consolidat_PAU ZR Ordino
+**2.** Els Polígons d’actuació urbanística delimitats en virtut d’aquest POUP són els següents: Núm UA Class Qual Àmbit territorial Superfície m² A Sòl urbà consolidat_PAU ZR Ordino 1.228,66 m²s B Sòl urbà consolidat_PAU ZU1 i ZU2 Ordino
 
-**1.** 228,66 m²s B Sòl urbà consolidat_PAU ZU1 i ZU2 Ordino
+**11.** 009,12 m²s C Sòl urbà consolidat_PAU ZU1 Ordino 3.562,70 m²s E Sòl urbà consolidat_PAU ZR La Cortinada 3.705,75 m²s F Sòl urbà consolidat_PAU ZR La Cortinada 1.926,01 m²s G Sòl urbà consolidat_PAU ZR La Cortinada
 
-**11.** 009,12 m²s C Sòl urbà consolidat_PAU ZU1 Ordino
-
-**3.** 562,70 m²s E Sòl urbà consolidat_PAU ZR La Cortinada
-
-**3.** 705,75 m²s F Sòl urbà consolidat_PAU ZR La Cortinada
-
-**1.** 926,01 m²s G Sòl urbà consolidat_PAU ZR La Cortinada
-
-**12.** 056,81 m²s H Sòl urbà consolidat_PAU Z2B Arans
-
-**1.** 345,51 m²s I Sòl urbà consolidat_PAU ZR Llorts
-
-**9.** 944,49 m²s J Sòl urbà consolidat_PAU ZP2* El Serrat
-
-**5.** 106,61 m²s K Sòl urbà consolidat_PAU ZA Sornàs 564,54 m²s L Sòl urbà consolidat_PAU ZA La Cortinada
-
-**1.** 682,57 m²s M Sòl urbà consolidat_PAU ZA Arans 476,02 m²s N Sòl urbà consolidat_PAU ZA El Serrat
-
-**3.** 192,07 m²s
+**12.** 056,81 m²s H Sòl urbà consolidat_PAU Z2B Arans 1.345,51 m²s I Sòl urbà consolidat_PAU ZR Llorts 9.944,49 m²s J Sòl urbà consolidat_PAU ZP2* El Serrat 5.106,61 m²s K Sòl urbà consolidat_PAU ZA Sornàs 564,54 m²s L Sòl urbà consolidat_PAU ZA La Cortinada 1.682,57 m²s M Sòl urbà consolidat_PAU ZA Arans 476,02 m²s N Sòl urbà consolidat_PAU ZA El Serrat 3.192,07 m²s
 
 **3.** Mitjançant les fitxes de les Unitats d’Actuació urbanística que han estat anunciades, les disposicions de les quals tenen caràcter normatiu, es delimiten gràficament els àmbits i es recullen les determinacions prescriptives que hauran de regular el seu desenvolupament mitjançant el corresponent instrument de gestió urbanística.
 
@@ -572,37 +548,11 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **1.** Aquest POUP delimita un total de 16 Unitats d’actuació urbanística en sòl urbà no consolidat, 13 en hàbitat urbà i 3 en hàbitat rural, el desenvolupament de les quals es portarà a terme mitjançant el corresponent instrument de gestió urbanística a partir de les determinacions que contempla el present planejament general.
 
-**2.** Les unitats d’actuació urbanística delimitats en virtut d’aquest POUP són els següents: Núm UA Class Qual Àmbit territorial Superfície m² 02A Sòl urbà no consolidat Z2A Ordino
+**2.** Les unitats d’actuació urbanística delimitats en virtut d’aquest POUP són els següents: Núm UA Class Qual Àmbit territorial Superfície m² 02A Sòl urbà no consolidat Z2A Ordino 1.514,86 m²s 02C Sòl urbà no consolidat Z2B Ordino 2.600,55 m²s 02D Sòl urbà no consolidat Z2B Ordino 9.571,36 m²s 02H Sòl urbà no consolidat Z2B Ordino 1.953,94 m²s 94 Sòl urbà no consolidat ZU2 Ordino
 
-**1.** 514,86 m²s 02C Sòl urbà no consolidat Z2B Ordino
+**19.** 117,36 m²s 03C Sòl urbà no consolidat Z2C Sornàs 5.374,12 m²s 06 Sòl urbà no consolidat Z2B La Cortinada 3.179,83 m²s 97 Sòl urbà no consolidat ZR La Cortinada 5.581,31 m²s 05 Sòl urbà no consolidat Z2B La Cortinada
 
-**2.** 600,55 m²s 02D Sòl urbà no consolidat Z2B Ordino
-
-**9.** 571,36 m²s 02H Sòl urbà no consolidat Z2B Ordino
-
-**1.** 953,94 m²s 94 Sòl urbà no consolidat ZU2 Ordino
-
-**19.** 117,36 m²s 03C Sòl urbà no consolidat Z2C Sornàs
-
-**5.** 374,12 m²s 06 Sòl urbà no consolidat Z2B La Cortinada
-
-**3.** 179,83 m²s 97 Sòl urbà no consolidat ZR La Cortinada
-
-**5.** 581,31 m²s 05 Sòl urbà no consolidat Z2B La Cortinada
-
-**11.** 453,86 m²s 07 Sòl urbà no consolidat Z2B Arans
-
-**8.** 921,86 m²s 98 Sòl urbà no consolidat Z2B Llorts
-
-**1.** 877,47 m²s 08B Sòl urbà no consolidat Z2C El Serrat
-
-**6.** 305,40 m²s 08D Sòl urbà no consolidat Z2A El Serrat
-
-**4.** 053,27 m²s Núm UA Class Qual Àmbit territorial Superfície m² 88c Sòl urbà no consolidat ZP1b El Serrat
-
-**2.** 868,09 m²s 76d Sòl urbà no consolidat ZP1b El Serrat
-
-**3.** 851,64 m²s 93 Sòl urbà no consolidat Z2B, ZP2 El Serrat
+**11.** 453,86 m²s 07 Sòl urbà no consolidat Z2B Arans 8.921,86 m²s 98 Sòl urbà no consolidat Z2B Llorts 1.877,47 m²s 08B Sòl urbà no consolidat Z2C El Serrat 6.305,40 m²s 08D Sòl urbà no consolidat Z2A El Serrat 4.053,27 m²s Núm UA Class Qual Àmbit territorial Superfície m² 88c Sòl urbà no consolidat ZP1b El Serrat 2.868,09 m²s 76d Sòl urbà no consolidat ZP1b El Serrat 3.851,64 m²s 93 Sòl urbà no consolidat Z2B, ZP2 El Serrat
 
 **90.** 465,67 m²s
 
@@ -619,19 +569,13 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **2.** Les unitats d’actuació urbanística delimitats en virtut d’aquest POUP són els següents: Núm UA Class Qual Àmbit territorial Superfície m² 02B Sòl urbanitzable Z2B i Z2C Ordino
 
-**15.** 775,13 m²s 18B Sòl urbanitzable ZU2 Ordino
-
-**8.** 800,14 m²s 32A Sòl urbanitzable ZAE / E Ordino
+**15.** 775,13 m²s 18B Sòl urbanitzable ZU2 Ordino 8.800,14 m²s 32A Sòl urbanitzable ZAE / E Ordino
 
 **41.** 402,69 m²s 18A Sòl urbanitzable ZU2 Ordino
 
 **16.** 564,49 m²s 23C Sòl urbanitzable ZR Ordino
 
-**17.** 074,59 m²s 23D Sòl urbanitzable ZU2 Ordino
-
-**6.** 762,26 m²s 25C Sòl urbanitzable ZU2 Ordino
-
-**4.** 364,52 m²s 25A Sòl urbanitzable ZU2 Ordino
+**17.** 074,59 m²s 23D Sòl urbanitzable ZU2 Ordino 6.762,26 m²s 25C Sòl urbanitzable ZU2 Ordino 4.364,52 m²s 25A Sòl urbanitzable ZU2 Ordino
 
 **24.** 064,18 m²s 25D Sòl urbanitzable ZR Ordino
 
@@ -639,39 +583,17 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **16.** 026,10 m²s 27 Sòl urbanitzable ZU3 Ordino
 
-**41.** 444,82 m²s 27B Sòl urbanitzable ZU3 Ordino
+**41.** 444,82 m²s 27B Sòl urbanitzable ZU3 Ordino 3.613,75 m²s 19 Sòl urbanitzable ZU3 i ZP1a Ordino
 
-**3.** 613,75 m²s 19 Sòl urbanitzable ZU3 i ZP1a Ordino
-
-**41.** 093,74 m²s 33C Sòl urbanitzable ZU2 Ordino
-
-**6.** 150,14 m²s 03A Sòl urbanitzable Z2B Sornàs
-
-**6.** 825,76 m²s 03B Sòl urbanitzable Z2C Sornàs
-
-**8.** 093,83 m²s 03D Sòl urbanitzable Z2C Sornàs
-
-**4.** 824,63 m²s 39 Sòl urbanitzable Z2B Sornàs
-
-**7.** 513,96 m²s 04 Sòl urbanitzable Z2B Ansalonga
-
-**7.** 415,76 m²s 44A Sòl urbanitzable ZU3 La Cortinada
+**41.** 093,74 m²s 33C Sòl urbanitzable ZU2 Ordino 6.150,14 m²s 03A Sòl urbanitzable Z2B Sornàs 6.825,76 m²s 03B Sòl urbanitzable Z2C Sornàs 8.093,83 m²s 03D Sòl urbanitzable Z2C Sornàs 4.824,63 m²s 39 Sòl urbanitzable Z2B Sornàs 7.513,96 m²s 04 Sòl urbanitzable Z2B Ansalonga 7.415,76 m²s 44A Sòl urbanitzable ZU3 La Cortinada
 
 **16.** 651,54 m²s 45B Sòl urbanitzable ZR La Cortinada
 
-**15.** 320,00 m²s 45A Sòl urbanitzable ZR La Cortinada
-
-**3.** 172,22 m²s 50A Sòl urbanitzable ZR La Cortinada
+**15.** 320,00 m²s 45A Sòl urbanitzable ZR La Cortinada 3.172,22 m²s 50A Sòl urbanitzable ZR La Cortinada
 
 **19.** 990,17 m²s 50B Sòl urbanitzable ZU3 La Cortinada
 
-**29.** 451,90 m²s 50D Sòl urbanitzable Z2B La Cortinada
-
-**7.** 299,82 m²s 50C Sòl urbanitzable ZU3 La Cortinada
-
-**3.** 520,55 m²s 54A Sòl urbanitzable Z2B Arans
-
-**9.** 937,88 m²s 60A Sòl urbanitzable Z2B Arans
+**29.** 451,90 m²s 50D Sòl urbanitzable Z2B La Cortinada 7.299,82 m²s 50C Sòl urbanitzable ZU3 La Cortinada 3.520,55 m²s 54A Sòl urbanitzable Z2B Arans 9.937,88 m²s 60A Sòl urbanitzable Z2B Arans
 
 **17.** 601,49 m²s 60B Sòl urbanitzable Z2B Arans
 
@@ -679,39 +601,23 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **12.** 131,19 m²s 08A Sòl urbanitzable Z2A i Z2C El Serrat
 
-**13.** 921,00 m²s 08C Sòl urbanitzable Z2C El Serrat
-
-**9.** 586,12 m²s 89 Sòl urbanitzable Z2B El Serrat
-
-**8.** 219,01 m²s 90 Sòl urbanitzable ZR El Serrat
+**13.** 921,00 m²s 08C Sòl urbanitzable Z2C El Serrat 9.586,12 m²s 89 Sòl urbanitzable Z2B El Serrat 8.219,01 m²s 90 Sòl urbanitzable ZR El Serrat
 
 **21.** 719,92 m²s Núm UA Class Qual Àmbit territorial Superfície m² 13d Sòl urbanitzable rural ZP2 Ordino
 
-**17.** 858,12 m²s 13e Sòl urbanitzable rural ZP2 Ordino
-
-**4.** 095,83 m²s 13c Sòl urbanitzable rural ZP2 Ordino
+**17.** 858,12 m²s 13e Sòl urbanitzable rural ZP2 Ordino 4.095,83 m²s 13c Sòl urbanitzable rural ZP2 Ordino
 
 **19.** 171,90 m²s 13b Sòl urbanitzable rural ZP2 Ordino
 
 **47.** 823,30 m²s 18e Sòl urbanitzable rural ZP2 Ordino
 
-**11.** 011,88 m²s 18c Sòl urbanitzable rural ZP2 Ordino
-
-**9.** 464,49 m²s 13a Sòl urbanitzable rural ZP2 Ordino
-
-**7.** 643,74 m²s 14a Sòl urbanitzable rural ZP1a Ordino 206.941,59 m²s 14c Sòl urbanitzable rural ZP2 Ordino
-
-**2.** 449,18 m²s 18d Sòl urbanitzable rural ZP2 Ordino
-
-**5.** 272,50 m²s 29c Sòl urbanitzable rural ZP2 Ordino
+**11.** 011,88 m²s 18c Sòl urbanitzable rural ZP2 Ordino 9.464,49 m²s 13a Sòl urbanitzable rural ZP2 Ordino 7.643,74 m²s 14a Sòl urbanitzable rural ZP1a Ordino 206.941,59 m²s 14c Sòl urbanitzable rural ZP2 Ordino 2.449,18 m²s 18d Sòl urbanitzable rural ZP2 Ordino 5.272,50 m²s 29c Sòl urbanitzable rural ZP2 Ordino
 
 **46.** 228,48 m²s 23b Sòl urbanitzable rural ZP2 Ordino
 
 **17.** 974,09 m²s 26a Sòl urbanitzable rural ZP2 Ordino
 
-**26.** 947,12 m²s 25b Sòl urbanitzable rural ZP2 Ordino
-
-**6.** 443,53 m²s 26b Sòl urbanitzable rural ZP2 Ordino
+**26.** 947,12 m²s 25b Sòl urbanitzable rural ZP2 Ordino 6.443,53 m²s 26b Sòl urbanitzable rural ZP2 Ordino
 
 **64.** 224,80 m²s 30b Sòl urbanitzable rural ZP3 Ordino
 
@@ -719,11 +625,7 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **21.** 398,30 m²s 33a Sòl urbanitzable rural ZP2 Ordino
 
-**70.** 945,78 m²s 33b Sòl urbanitzable rural ZP2 Ordino
-
-**3.** 154,45 m²s 36c Sòl urbanitzable rural ZP2 Ordino
-
-**7.** 142,46 m²s 64a Sòl urbanitzable rural ZP3 Ordino
+**70.** 945,78 m²s 33b Sòl urbanitzable rural ZP2 Ordino 3.154,45 m²s 36c Sòl urbanitzable rural ZP2 Ordino 7.142,46 m²s 64a Sòl urbanitzable rural ZP3 Ordino
 
 **40.** 283,53 m²s 64d Sòl urbanitzable rural ZP3 Ordino
 
@@ -731,21 +633,13 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **33.** 410,32 m²s 64c Sòl urbanitzable rural ZP3 Ordino
 
-**38.** 493,00 m²s 02f Sòl urbanitzable rural ZP2 Segudet
-
-**6.** 177,13 m²s 02g Sòl urbanitzable rural ZP2 Segudet
-
-**8.** 730,20 m²s 02e Sòl urbanitzable rural ZP2 Segudet
-
-**7.** 504,90 m²s 29b Sòl urbanitzable rural ZP2 Segudet
+**38.** 493,00 m²s 02f Sòl urbanitzable rural ZP2 Segudet 6.177,13 m²s 02g Sòl urbanitzable rural ZP2 Segudet 8.730,20 m²s 02e Sòl urbanitzable rural ZP2 Segudet 7.504,90 m²s 29b Sòl urbanitzable rural ZP2 Segudet
 
 **13.** 667,07 m²s 29a Sòl urbanitzable rural ZP2 Segudet
 
 **35.** 467,23 m²s 31 Sòl urbanitzable rural ZP2 Sornàs
 
-**31.** 758,78 m²s 32b Sòl urbanitzable rural ZP1a Sornàs
-
-**4.** 773,62 m²s 32c Sòl urbanitzable rural ZP2 Sornàs
+**31.** 758,78 m²s 32b Sòl urbanitzable rural ZP1a Sornàs 4.773,62 m²s 32c Sòl urbanitzable rural ZP2 Sornàs
 
 **15.** 040,25 m²s 36a Sòl urbanitzable rural ZP3 Sornàs
 
@@ -755,9 +649,7 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **57.** 397,94 m²s 42a Sòl urbanitzable rural ZP1a Sornàs
 
-**30.** 757,70 m²s 42b Sòl urbanitzable rural ZP1a Sornàs
-
-**9.** 333,51 m²s 40 Sòl urbanitzable rural ZP2 Ansalonga
+**30.** 757,70 m²s 42b Sòl urbanitzable rural ZP1a Sornàs 9.333,51 m²s 40 Sòl urbanitzable rural ZP2 Ansalonga
 
 **45.** 231,47 m²s 41a Sòl urbanitzable rural ZP2 Ansalonga
 
@@ -765,9 +657,7 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **41.** 306,27 m²s 43c Sòl urbanitzable rural ZP3 Ansalonga 110.899,39 m²s 43d Sòl urbanitzable rural ZP2 Ansalonga
 
-**28.** 105,02 m²s 43a Sòl urbanitzable rural ZP2 Ansalonga
-
-**6.** 955,67 m²s 44c Sòl urbanitzable rural ZP1a Ansalonga
+**28.** 105,02 m²s 43a Sòl urbanitzable rural ZP2 Ansalonga 6.955,67 m²s 44c Sòl urbanitzable rural ZP1a Ansalonga
 
 **17.** 412,70 m²s 44b Sòl urbanitzable rural ZP2 La Cortinada
 
@@ -787,11 +677,7 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **22.** 496,32 m²s 65b Sòl urbanitzable rural ZP2 La Cortinada
 
-**35.** 905,87 m²s 65a Sòl urbanitzable rural ZP2 La Cortinada
-
-**1.** 254,43 m²s 54d Sòl urbanitzable rural ZP2 Arans
-
-**9.** 125,73 m²s 54c Sòl urbanitzable rural ZP2 Arans
+**35.** 905,87 m²s 65a Sòl urbanitzable rural ZP2 La Cortinada 1.254,43 m²s 54d Sòl urbanitzable rural ZP2 Arans 9.125,73 m²s 54c Sòl urbanitzable rural ZP2 Arans
 
 **17.** 289,00 m²s 55 Sòl urbanitzable rural ZP1a Arans
 
@@ -815,11 +701,7 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **24.** 758,52 m²s 79a Sòl urbanitzable rural ZP1a Llorts
 
-**15.** 156,73 m²s 79b Sòl urbanitzable rural ZP1b Llorts
-
-**6.** 058,81 m²s 78e Sòl urbanitzable rural ZP2 Llorts
-
-**8.** 077,29 m²s 78d Sòl urbanitzable rural ZP1b Llorts
+**15.** 156,73 m²s 79b Sòl urbanitzable rural ZP1b Llorts 6.058,81 m²s 78e Sòl urbanitzable rural ZP2 Llorts 8.077,29 m²s 78d Sòl urbanitzable rural ZP1b Llorts
 
 **15.** 629,08 m²s 78c Sòl urbanitzable rural ZP1b Llorts
 
@@ -851,21 +733,15 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **10.** 155,58 m²s 67a Sòl urbanitzable rural ZP3 Llorts 124.859,65 m²s 63b Sòl urbanitzable rural ZP1a Llorts
 
-**25.** 544,18 m²s 63c Sòl urbanitzable rural ZP1a Llorts
+**25.** 544,18 m²s 63c Sòl urbanitzable rural ZP1a Llorts 5.584,56 m²s 62 Sòl urbanitzable rural ZP2 Llorts
 
-**5.** 584,56 m²s 62 Sòl urbanitzable rural ZP2 Llorts
-
-**29.** 969,61 m²s 92 Sòl urbanitzable rural ZP2 El Serrat
-
-**3.** 212,26 m²s 91a Sòl urbanitzable rural ZP2 El Serrat
+**29.** 969,61 m²s 92 Sòl urbanitzable rural ZP2 El Serrat 3.212,26 m²s 91a Sòl urbanitzable rural ZP2 El Serrat
 
 **24.** 087,29 m²s 82a Sòl urbanitzable rural ZP2* El Serrat
 
 **20.** 790,99 m²s 88b Sòl urbanitzable rural ZP2 El Serrat
 
-**28.** 735,14 m²s 88a Sòl urbanitzable rural ZP1b El Serrat
-
-**6.** 665,31 m²s 87 Sòl urbanitzable rural ZP1b El Serrat
+**28.** 735,14 m²s 88a Sòl urbanitzable rural ZP1b El Serrat 6.665,31 m²s 87 Sòl urbanitzable rural ZP1b El Serrat
 
 **57.** 344,71 m²s 86 Sòl urbanitzable rural ZP2 El Serrat
 
@@ -875,9 +751,7 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **37.** 706,88 m²s 84a Sòl urbanitzable rural ZP1b El Serrat
 
-**27.** 649,36 m²s 83 Sòl urbanitzable rural ZP2 El Serrat
-
-**7.** 989,96 m²s 82b Sòl urbanitzable rural ZP1a El Serrat
+**27.** 649,36 m²s 83 Sòl urbanitzable rural ZP2 El Serrat 7.989,96 m²s 82b Sòl urbanitzable rural ZP1a El Serrat
 
 **14.** 907,63 m²s 76a Sòl urbanitzable rural ZP2 El Serrat
 
@@ -969,11 +843,11 @@ S'integren en aquesta categoria d'Itineraris d'Interès els espais ocupats per r
 <a id="art-135"></a>
 #### Article 135. Obres i construccions en sòl no urbanitzable
 
-**1.** Constitueixen excepcions a les prohibicions de caràcter general establertes en el règim del sòl no urbanitzable les establertes a l’article 51, 52, 61 i 139 de la LGOTU, l’article 19 del reglament Urbanístic i el Reglament de construcció.
+**1.** Constitueixen excepcions a les prohibicions de caràcter general establertes en el règim del sòl no urbanitzable les establertes a l’article 51, 52, 61 i 139 de la LGOTU, l’[article 19 del reglament Urbanístic](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-19) i el Reglament de construcció.
 
-**2.** D’acord amb l’article 51 de la LGOTU, constitueixen excepcions a les prohibicions de caràcter general establertes en el règim del sòl no urbanitzable:
+**2.** D’acord amb l’[article 51 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-51), constitueixen excepcions a les prohibicions de caràcter general establertes en el règim del sòl no urbanitzable:
 
-**1.** Constitueixen excepcions a les prohibicions de caràcter general establertes en el règim del sòl no urbanitzable, previst a l’article 39 de la LGOTU, l’execució de projectes d’interès nacional definits a l’article 61 de la LGOTU, i els treballs necessaris per dotar d’accés i serveis al sòl que la planificació hagi qualificat d’urbanitzable.
+**1.** Constitueixen excepcions a les prohibicions de caràcter general establertes en el règim del sòl no urbanitzable, previst a l’[article 39 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-39), l’execució de projectes d’interès nacional definits a l’[article 61 de la LGOTU](../../andorra/lgotu/normes/03-titol-iii-instruments-d-ordenacio-del-govern.md#art-61), i els treballs necessaris per dotar d’accés i serveis al sòl que la planificació hagi qualificat d’urbanitzable.
 
 **2.** També constitueixen excepcions, conforme a les condicions regulades en els plans d’ordenació i urbanisme parroquial corresponents, i en el cas de la propietat privada, un cop obtinguda l’autorització pertinent segons el procediment fixat al títol IX de la LGOTU, les actuacions següents:
 
@@ -995,17 +869,17 @@ S'integren en aquesta categoria d'Itineraris d'Interès els espais ocupats per r
 
 **4.** Únicament les instal·lacions pròpies de les activitats forestals i agropecuàries ressenyades es permeten en règim d’obres i actuacions permanents, sempre que s’hi desenvolupi de forma efectiva una activitat directament vinculada a la producció forestal o a la producció agropecuària que tinguin com a finalitat la producció de productes agraris i alimentaris, segons el que estableix la normativa vigent en matèria d’agricultura i de producció ecològica i de productes agraris i alimentaris sota règims de producció de qualitat controlada que els sigui aplicable, i que compleixin les condicions següents:
 
-**a)** Les instal·lacions han de complir els requisits establerts als apartats 3 i 3 bis de l’article 27 de la LGOTU que els resultin aplicables.
+**a)** Les instal·lacions han de complir els requisits establerts als apartats 3 i 3 bis de l’[article 27 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-27) que els resultin aplicables.
 
 **b)** El punt des del qual es regula l’alçada i les plantes és sempre la cota mitjana del perímetre de l’edificació.
 
 **c)** No es permet construir nous accessos a través de terreny comunal, ni dels quarts. Es permeten treballs de manteniment i petites millores dels accessos existents que no n’alterin la fesomia actual. No es permet la construcció d’elements de contenció de terres (murs, esculleres, gabions o elements similars), la construcció d’elements d’estabilització de terrenys (ancoratges, bulons, malles, xarxes o elements similars), cunetes formigonades ni pavimentació. Es pot preveure un accés pavimentat des del límit de parcel·la fins a la instal·lació autoritzada. La rasant no pot variar, en cada punt, més de mig metre respecte a la rasant actual. Els desmunts i terraplenats no poden incrementar, en cada punt, en més d’un metre l’alçada actual i han de ser vegetalitzats, si és que el terreny no es pot revegetalitzar per sí mateix.
 
-**5.** El canvi d’ús de qualsevol de les instal·lacions autoritzades en règim permanent en aplicació de l’anterior apartat 4 d’aquest article 51 de la LGOTU es pot atorgar, també en règim permanent, per desenvolupar qualsevol altra activitat forestal o agropecuària, sempre que sigui possible l’adequació i la posada en conformitat prèvia d’aquestes instal·lacions per complir els requisits establerts per al nou ús sol·licitat.
+**5.** El canvi d’ús de qualsevol de les instal·lacions autoritzades en règim permanent en aplicació de l’anterior apartat 4 d’aquest [article 51 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-51) es pot atorgar, també en règim permanent, per desenvolupar qualsevol altra activitat forestal o agropecuària, sempre que sigui possible l’adequació i la posada en conformitat prèvia d’aquestes instal·lacions per complir els requisits establerts per al nou ús sol·licitat.
 
-**6.** El canvi d’ús posterior de qualsevol de les instal·lacions autoritzades en règim permanent en aplicació de l’anterior apartat 5 de l’article 51 de la LGOTU es pot atorgar, en règim provisional, per desenvolupar qualsevol altra actuació excepcional inclosa als apartats 2 o 3 d’aquest article de la LGOTU i sempre que sigui possible l’adequació i la posada en conformitat prèvia d’aquestes instal·lacions per complir els requisits establerts per al nou ús sol·licitat.
+**6.** El canvi d’ús posterior de qualsevol de les instal·lacions autoritzades en règim permanent en aplicació de l’anterior apartat 5 de l’[article 51 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-51) es pot atorgar, en règim provisional, per desenvolupar qualsevol altra actuació excepcional inclosa als apartats 2 o 3 d’aquest article de la LGOTU i sempre que sigui possible l’adequació i la posada en conformitat prèvia d’aquestes instal·lacions per complir els requisits establerts per al nou ús sol·licitat.
 
-**7.** Si, per qualsevol motiu, cessa definitivament l’activitat per a la qual ha estat autoritzada una instal·lació en aplicació dels anteriors apartats 4 o 5 de l’article 51 de la LGOTU o no es pot autoritzar un canvi d’ús per qualsevol altra actuació excepcional inclosa en aquest mateix article en aplicació de l’anterior apartat 6, la persona titular de la llicència d’edificació o el seu drethavent disposa d’un termini de com a màxim dos anys per enderrocar la instal·lació a les seves costes i reposar el terreny en l’estat inicial. No obstant això, els comuns poden atorgar a la persona titular o al seu drethavent una pròrroga, de com a màxim dos anys més, mitjançant una sol·licitud motivada prèvia.
+**7.** Si, per qualsevol motiu, cessa definitivament l’activitat per a la qual ha estat autoritzada una instal·lació en aplicació dels anteriors apartats 4 o 5 de l’[article 51 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-51) o no es pot autoritzar un canvi d’ús per qualsevol altra actuació excepcional inclosa en aquest mateix article en aplicació de l’anterior apartat 6, la persona titular de la llicència d’edificació o el seu drethavent disposa d’un termini de com a màxim dos anys per enderrocar la instal·lació a les seves costes i reposar el terreny en l’estat inicial. No obstant això, els comuns poden atorgar a la persona titular o al seu drethavent una pròrroga, de com a màxim dos anys més, mitjançant una sol·licitud motivada prèvia.
 
 *Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 65*
 
