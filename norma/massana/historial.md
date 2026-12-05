@@ -2,6 +2,19 @@
 
 Una entrada per modificació, de la més nova a la més antiga. Vegeu `../INSTRUCCIONS.md` (procediment B).
 
+## 2026-12-05 · Fitxes servides per la web, catàleg de béns protegits i validacions
+- **Fitxes en PDF** a `static/massana/fitxes/<id>.pdf` (`scripts/massana/fitxes-pdf.py`): les pàgines escanejades a 120 ppp
+  (53 MB en total); la web ja no enllaça el Drive. `document.json` porta l'enllaç oficial del Comú (`portal_oficial`,
+  https://www.lamassana.ad/portal-poup, el que cita el decret d'aprovació provisional).
+- Els plànols de les fitxes AE-069b, AE-171, AE-172 i AE-173 tenien encara el nom antic del codi: reanomenats.
+- **Catàleg comunal de béns protegits** (document 10, `cataleg.json`, `scripts/massana/cataleg.py`): 242 béns
+  (conjunts, elements arquitectònics, béns arqueològics, socioculturals, naturals i paisatgístics) amb categoria, nivell
+  de protecció, quart i pàgina de la fitxa. Les coordenades de les fitxes són en Lambert III Sud (EPSG:27563): 171 béns situats, 115 dins d'una unitat dibuixada.
+  A la web: capa «Béns del catàleg» al plànol i llista a cada unitat. No es copien noms de persones (els noms són els
+  de les cases i els elements).
+- **valida.py**: avisos nous per a codis de fitxa sospitosos d'OCR, desglossaments que no sumen el total i textos que
+  comencen amb una paraula tallada.
+
 ## 2026-12-05 · Perímetres de les unitats, zones exactes i claus en llenguatge planer
 - **Plànol 03 (qualificació del sòl, 1:2.000, 30 fulls escanejats del document 07) situat al mapa** (`data/massana/georef.json`,
   `scripts/massana/georef03.py`): l'escala real és la del text (la barra d'escala dels fulls és errònia) i el gir, 0,52°.

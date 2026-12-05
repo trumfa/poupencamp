@@ -11,6 +11,9 @@ Avisos:
   - fitxes que citen una clau que no és a claus.json
   - historial d'un article que cita una font que no és a document.json
   - fitxes on la superfície de la taula no és la que diu el text («la superfície de l'àmbit és de …»)
+  - codis de fitxa amb caràcters sospitosos d'OCR («AE-17/2», «AE-069Bb»)
+  - desglossaments (sistemes_m2, zones_m2) que no sumen el seu total
+  - textos de fitxa que comencen amb una paraula tallada («rea d'interès…»)
 
     python3 scripts/norma/valida.py [parròquia ...]
 """
@@ -88,6 +91,29 @@ for pq in PQS:
             dif.append(f'{f.get("nom") or f.get("id")} ({sup:g} ≠ {vals[0]:g})')
     if dif:
         avisos.append(f'{pq}: superfície de la fitxa diferent de la del text a {len(dif)} fitxes: {", ".join(dif[:8])}{"…" if len(dif) > 8 else ""}')
+    # codis amb restes d'OCR: barres, o majúscula seguida de minúscula al final («069Bb»)
+    sosp = [f.get('nom') for f in fx if isinstance(f.get('nom'), str) and re.search(r'/|\d[A-Z][a-z]$', f['nom'])]
+    if sosp:
+        avisos.append(f'{pq}: codis de fitxa sospitosos (OCR?): {", ".join(sosp[:10])}')
+    # els desglossaments han de sumar el seu total (la cessió i el verd privat poden anar a part)
+    mal = []
+    for f in fx:
+        for camp, tot in (('sistemes_m2', 'total_sistemes_m2'), ('zones_m2', 'total_zones_m2')):
+            d, t = f.get(camp), f.get(tot)
+            if not isinstance(d, dict) or not isinstance(t, (int, float)) or not d: continue
+            vals = {k: v for k, v in d.items() if isinstance(v, (int, float))}
+            s_ = sum(vals.values()); s2 = sum(v for k, v in vals.items() if k not in ('Cessió', 'Verd privat'))
+            vp = (f.get('sistemes_m2') or {}).get('Verd privat', 0) if camp == 'zones_m2' else 0
+            if f.get('quadra') is not False and all(abs(x - t) > 2 for x in (s_, s2, s_ - vals.get('Cessió', 0), s_ + (vp or 0))):
+                mal.append(f.get('nom') or f.get('id'))
+    if mal:
+        avisos.append(f'{pq}: desglossament que no suma el total en fitxes no marcades: {", ".join(sorted(set(mal))[:10])}')
+    # textos de fitxa que comencen amb una paraula tallada (minúscula al començament d'un camp de text)
+    tall = sorted({f.get('nom') or f.get('id') for f in fx for k, v in f.items()
+                   if isinstance(v, str) and len(v) > 15 and k not in ('id', 'nom', 'nom_ocr', 'font', 'pdf_drive_id')
+                   and re.match(r'^(rea|mbit|bit|ona|unes|tre)\b', v)})
+    if tall:
+        avisos.append(f'{pq}: textos de fitxa que comencen amb una paraula tallada: {", ".join(list(tall)[:10])}')
     # restes típiques de l'OCR o de l'extracció en el text (articles i fitxes): avís, no error
     OCR = [(r'\d\s?m7\b', '«m7» (m2)'), (r'\b[Pp]arcel l(?:aci|es\b|a\b)', '«parcel l…» (parcel·l…)'),
            (r'\b[Pp]arcel\.l', '«parcel.l…» (parcel·l…)'), (r'\b[Cc]ol\.l', '«col.l…» (col·l…)'),
