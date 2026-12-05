@@ -16,13 +16,15 @@ generat: scripts/norma/genera.py (no editar a mà)
 <a id="art-1"></a>
 #### Article 1. Objecte, àmbit territorial i contingut del Pla d’Ordenació i Urbanisme Parroquial
 
-D’acord amb allò que estableix l’article 68 de la Llei General d’Ordenació del Territori i Urbanisme (d’ara endavant LGOTU), l’objecte del Pla d’Ordenació i Urbanisme Parroquial (d’ara endavant POUP) és l’ordenació, planificació urbanística i gestió de la parròquia d’Ordino i abasta la totalitat del seu territori.
+D’acord amb allò que estableix l’[article 68 de la Llei General d’Ordenació del Territori i Urbanisme](../../andorra/lgotu/normes/04-titol-iv-instruments-d-ordenacio-dels-comuns.md#art-68) (d’ara endavant LGOTU), l’objecte del Pla d’Ordenació i Urbanisme Parroquial (d’ara endavant POUP) és l’ordenació, planificació urbanística i gestió de la parròquia d’Ordino i abasta la totalitat del seu territori.
 
 **1.** El POUP de la parròquia d’Ordino es compon i/o es complementa dels documents següents:
 
 **a)** Memòria del Pla d’Ordenació Urbanística Parroquial Vol I. Memòria de la informació Vol II. Memòria de l’ordenació Annex 1. Estudi edificabilitat global de la Parròquia Annex 2. Convenis Annex 3. Població i societat. Annex 4. Estudi capacitat càrrega equipaments.
 
-**b)** Normes urbanístiques complementades amb les ordinacions de la normativa subsidiària aplicable a les unitats d’actuació i amb les ordinacions de rehabilitació d’edificis. Vol I. Normes urbanístiques Vol II. Fitxes Unitats d’Actuació c) Plànols: Vol I. Plànols d’informació urbanística. Dossier Vol II. Plànols d’ordenació urbanística: - Estructura General del territori. El fons de vall E.1/20.000-1/5.000 (4 plànols) - Estructura General del territori. L’alta muntanya E.1/20.000-1/5.000 (4 plànols) - Estructura General del territori. Comunicacions E.1/20.000-1/5.000 (4 plànols) - Classificació del sòl E.1/20.000-1/5.000 (9 plànols) - Qualificació del sòl urbà, urbanitzable i no urbanitzable E.1/20.000-1/5.000-1/2.000 (15 plànols+ 7 plànols) - Proteccions. Catàleg de béns comunals E.1/5.000-1/2000 (12 plànols + 7 plànols) - Proteccions. Valors ambientals i paisatgístics E.1/5.000 (9 plànols) - Xarxes de serveis (20 plànols) - Edificacions fora d’ordenació (4 plànols) - Imatge síntesi model (4 plànols) - Parc Fluvial (5 plànols) - Activació del territori (1 plànol)
+**b)** Normes urbanístiques complementades amb les ordinacions de la normativa subsidiària aplicable a les unitats d’actuació i amb les ordinacions de rehabilitació d’edificis. Vol I. Normes urbanístiques Vol II. Fitxes Unitats d’Actuació
+
+**c)** Plànols: Vol I. Plànols d’informació urbanística. Dossier Vol II. Plànols d’ordenació urbanística: - Estructura General del territori. El fons de vall E.1/20.000-1/5.000 (4 plànols) - Estructura General del territori. L’alta muntanya E.1/20.000-1/5.000 (4 plànols) - Estructura General del territori. Comunicacions E.1/20.000-1/5.000 (4 plànols) - Classificació del sòl E.1/20.000-1/5.000 (9 plànols) - Qualificació del sòl urbà, urbanitzable i no urbanitzable E.1/20.000-1/5.000-1/2.000 (15 plànols+ 7 plànols) - Proteccions. Catàleg de béns comunals E.1/5.000-1/2000 (12 plànols + 7 plànols) - Proteccions. Valors ambientals i paisatgístics E.1/5.000 (9 plànols) - Xarxes de serveis (20 plànols) - Edificacions fora d’ordenació (4 plànols) - Imatge síntesi model (4 plànols) - Parc Fluvial (5 plànols) - Activació del territori (1 plànol)
 
 **d)** Catàleg comunal d’edificis, espais i elements d’interès històric, monumental, cultural, natural i ambiental i els itineraris d’interès de la parròquia subjectes a protecció.
 
@@ -48,7 +50,7 @@ El POUP té una vigència indefinida, sense perjudici de la seva revisió o modi
 
 **2.** Procedeix la revisió del POUP quan, a judici del Comú i per raons degudament justificades d’interès general i mitjançant acord adoptat per la majoria dels seus membres, s’hagi de modificar qualsevol dels elements essencials que l’integren, essent aquests elements els definits a l’article 103.3 de la LGOTU.
 
-**3.** No es considerarà revisió el simple ajust d’un dels elements del POUP considerats com a no essencials i que entrin dins del concepte de “modificació puntual”, d’acord amb allò que estableix l’article 105 de la LGOTU. Tal com estableix l’article 103 de la LGOTU, la primera revisió del POUP només es pot dur a terme transcorreguts sis anys des de la data de publicació de la seva aprovació definitiva inicial.
+**3.** No es considerarà revisió el simple ajust d’un dels elements del POUP considerats com a no essencials i que entrin dins del concepte de “modificació puntual”, d’acord amb allò que estableix l’[article 105 de la LGOTU](../../andorra/lgotu/normes/05-titol-v-redaccio-i-aprovacio-dels-plans-d-ordenacio-i-urbani.md#art-105). Tal com estableix l’[article 103 de la LGOTU](../../andorra/lgotu/normes/05-titol-v-redaccio-i-aprovacio-dels-plans-d-ordenacio-i-urbani.md#art-103), la primera revisió del POUP només es pot dur a terme transcorreguts sis anys des de la data de publicació de la seva aprovació definitiva inicial.
 
 *Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 9*
 
@@ -111,7 +113,7 @@ El POUP és l’instrument de planejament de màxima jerarquia dins l’àmbit d
 
 **2.** El planejament derivat es redactarà d’acord amb el que es preveu en les presents normes urbanístiques i de conformitat amb les determinacions que fixa la legislació urbanística vigent. En tots aquells casos on un programa d’actuació del Pla d’Ordenació i Urbanisme Parroquial ho determini, en caldrà l’adaptació al que s’hi fixa i es respectarà el termini que s’hi estableix.
 
-**3.** Quan no sigui necessària, o no estigui prevista, la prèvia aprovació dels documents esmentats als paràgrafs anteriors, o si es tracta de poblats, urbanitzacions, ja siguin existents o aprovades, o zones urbanes consolidades i amb l’objectiu de simplificar el procés urbanístic, les determinacions d’aquest Pla d’Ordenació i Urbanisme Parroquial seran d’aplicació directa i immediata, d’acord amb el que preveu l’article 83 de la Llei General d’Ordenació del Territori i Urbanisme.
+**3.** Quan no sigui necessària, o no estigui prevista, la prèvia aprovació dels documents esmentats als paràgrafs anteriors, o si es tracta de poblats, urbanitzacions, ja siguin existents o aprovades, o zones urbanes consolidades i amb l’objectiu de simplificar el procés urbanístic, les determinacions d’aquest Pla d’Ordenació i Urbanisme Parroquial seran d’aplicació directa i immediata, d’acord amb el que preveu l’[article 83 de la Llei General d’Ordenació del Territori i Urbanisme](../../andorra/lgotu/normes/04-titol-iv-instruments-d-ordenacio-dels-comuns.md#art-83).
 
 **4.** Amb l’objectiu de completar la regulació urbanística del Pla, el Comú aprovarà les ordinacions reguladores de la normativa complementària aplicable a cada unitat d’actuació, les de rehabilitació d’edificis i les destinades als programes de reforma interior urbana i de protecció i sanejament.
 

@@ -20,7 +20,7 @@ vell = json.load(open(SORT, encoding='utf-8'))['claus'] if os.path.exists(SORT) 
 VOCAB = [  # (patró de l'etiqueta, nom comú)
     (r'^sistema d.ordenaci', "Sistema d'ordenació"), (r'^alineaci', 'Alineació de carrer'),
     (r'^edificabilitat', "Índex d'edificabilitat"), (r'^al[çc]ada m[àa]xima', 'Alçada màxima'),
-    (r'^nombre m[àa]xim de plantes', 'Alçades reguladores (nombre de plantes)'), (r'^al[çc]ada de les plantes', 'Alçada de les plantes'),
+    (r'^nombre m[àa]xim de plantes', 'Alçades reguladores'), (r'^al[çc]ada de les plantes', 'Alçada de les plantes'),
     (r'^parcel.laci', 'Parcel·la mínima'), (r'^amplada m[íi]nima', 'Front mínim de parcel·la'),
     (r'^separacions? a llindes|^separacions?$', 'Separacions a veïns'),
     (r'^ocupaci[óo] de soterranis|^soterranis', 'Planta soterrani'), (r'^ocupaci[óo] de (la parcel|l.edificaci)', 'Ocupació màxima de la parcel·la'),
@@ -110,7 +110,7 @@ def planer(p, no):
         if (mx := re.search(r'màxim de ([\d.]+)\s*m²\s*sostre', t)):
             x += f", amb un màxim de {mx.group(1)} m² per parcel·la"
         return x + '.'
-    if p == 'Alçades reguladores (nombre de plantes)' and (m := re.search(r'(pb\s*\+\s*\d)\s*\((\d)p\)', t, re.I)):
+    if p == 'Alçades reguladores' and (m := re.search(r'(pb\s*\+\s*\d)\s*\((\d)p\)', t, re.I)):
         return f"Com a màxim {m.group(2)} plantes sobre rasant ({m.group(1).upper().replace(' ', '')}), si els plànols d'ordenació no diuen una altra cosa."
     if p == 'Alçada màxima' and (m := re.search(r'serà de ' + NUM + r' metres', t)):
         x = f"L'edifici pot fer com a màxim {m.group(1)} m d'alçada"

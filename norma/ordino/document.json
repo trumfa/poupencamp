@@ -75,15 +75,16 @@
   ],
   "dades": {
     "articles": "articles.json",
-    "claus": "claus.json (scripts/ordino/claus.py, articles 105–121)",
+    "claus": "claus.json (scripts/ordino/claus.py, articles 105–121; versió planera: scripts/ordino/planer_claus.py)",
     "fitxes": "fitxes.json",
     "planols": "data/ordino/ (recintes.geojson, georef.json, georef-fitxes.json); imatges a static/ordino/planols/"
   },
   "guions": {
-    "articles": "scripts/ordino/normes.py",
-    "claus": "scripts/ordino/claus.py",
+    "articles": "scripts/ordino/normes.py + scripts/ordino/apartats.py",
+    "claus": "scripts/ordino/claus.py + scripts/ordino/planer_claus.py",
     "fitxes": "scripts/ordino/fitxes.py",
     "actius": "scripts/ordino/actius.py",
-    "modificacions": "scripts/ordino/modificacions.py"
+    "modificacions": "scripts/ordino/modificacions.py",
+    "figures": "scripts/ordino/figures.py"
   }
 }

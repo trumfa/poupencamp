@@ -53,9 +53,13 @@ for n in range(105, 122):
     codi = m.group(1) if m.group(1).startswith('Z') else 'Z' + m.group(1)   # «Clau 2C» és la Z2C
     nom = re.split(r',?\s*[Cc]lau\s', a['titol'])[0].replace('Zona de ', '').replace('Zona ', '').strip().rstrip('.').strip()
     nom = nom[:1].upper() + nom[1:]
-    valors, defin = [], ''
+    valors, defin, ultim = [], '', None
     for ap in a['apartats']:
         t = ap['t']
+        if re.match(r'^[a-z]\)$', ap['n']):          # els a), b)… que segueixen un paràmetre en formen part
+            if ultim: ultim['no'] += ' ' + ap['n'] + ' ' + t; ultim['pl'] = resum(ultim['no'])
+            continue
+        ultim = None
         if re.match(r'^Definició', t):
             defin = re.sub(r'^Definició de la zona( urbana \d, clau ZU\d)?\s*', '', t); continue
         p = next((pn for rx, pn in PARAM if re.match(rx, t)), None)
@@ -64,8 +68,9 @@ for n in range(105, 122):
         cos = t[len(tit):].strip(' :.-') if tit else t
         if not cos: continue
         ja = next((v for v in valors if v['p'] == p), None)
-        if ja: ja['no'] += ' ' + cos; ja['pl'] = resum(ja['no']); continue
-        valors.append({'p': p, 'a': f'Article {n}', 'no': cos, 'pl': resum(cos)})
+        if ja: ja['no'] += ' ' + cos; ja['pl'] = resum(ja['no']); ultim = ja; continue
+        ultim = {'p': p, 'a': f'Article {n}', 'no': cos, 'pl': resum(cos)}
+        valors.append(ultim)
     claus[codi] = {'n': nom, 't': 'subzona' if re.match(r'^Z2[ABC]$|^ZP1[ab]$', codi) else 'zona', 'a': f'Article {n}',
                    'f': resum(defin, 260), 'valors': valors}
     print(f'{codi:5s} {nom[:55]:55s} {len(valors)} paràmetres', file=sys.stderr)

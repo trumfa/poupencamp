@@ -14,6 +14,10 @@ Avisos:
   - codis de fitxa amb caràcters sospitosos d'OCR («AE-17/2», «AE-069Bb»)
   - desglossaments (sistemes_m2, zones_m2) que no sumen el seu total
   - textos de fitxa que comencen amb una paraula tallada («rea d'interès…»)
+  - versions planeres («pl») que només són el començament del text normatiu («no»)
+  - figures amuntegades en un sol article (l'últim de la pàgina on hi ha l'annex de croquis)
+  - taules de superfícies de fitxa («taula»: sistemes i zones) buides, amb files sense codi, o que no
+    sumen la superfície de l'àmbit (les files marcades «subtotal» no compten)
 
     python3 scripts/norma/valida.py [parròquia ...]
 """
@@ -64,6 +68,19 @@ for pq in PQS:
     sensepl = sum(1 for c in cl.values() for v in c.get('valors', []) if not v.get('pl'))
     if sensepl:
         avisos.append(f'{pq}: {sensepl} paràmetres de claus sense versió planera («pl»)')
+    # una versió planera que és el text normatiu tallat (les primeres frases) no és planera
+    copia = [f'{k} · {v.get("p")}' for k, c in cl.items() for v in c.get('valors', [])
+             if v.get('pl') and len(v.get('no') or '') > 150 and (v['no'] or '').startswith(v['pl'].rstrip('…').rstrip())]
+    if copia:
+        avisos.append(f'{pq}: {len(copia)} versions planeres («pl») que només copien el començament del text normatiu: '
+                      f'{", ".join(copia[:6])}{"…" if len(copia) > 6 else ""}')
+    # figures: si un sol article en té moltes, segurament s'hi han amuntegat les d'un annex
+    figs = L('figures.json', []) or []
+    if len(figs) >= 10:
+        from collections import Counter
+        art_max, nf = Counter(f.get('article') for f in figs).most_common(1)[0]
+        if nf >= 10 and nf > len(figs) / 2 and art_max == (nums[-1] if nums else None):
+            avisos.append(f'{pq}: {nf} de les {len(figs)} figures són a l\'article {art_max}, l\'últim: segurament són les d\'un annex mal assignades')
     fx = L('fitxes.json', [])
     ids = [f.get('id') for f in fx]
     for i in {i for i in ids if ids.count(i) > 1}:
@@ -108,6 +125,23 @@ for pq in PQS:
                 mal.append(f.get('nom') or f.get('id'))
     if mal:
         avisos.append(f'{pq}: desglossament que no suma el total en fitxes no marcades: {", ".join(sorted(set(mal))[:10])}')
+    # taules de superfícies («taula»: {sistemes: [...], zones: [...]})
+    buides, sensecodi, nosuma = [], [], []
+    for f in fx:
+        t = f.get('taula')
+        if not isinstance(t, dict) or not t or f.get('derogada'): continue     # {}: la fitxa no té taula (remet a un pla parcial)
+        files = [r for k in ('sistemes', 'zones') for r in (t.get(k) or [])]
+        nom = f.get('nom') or f.get('id')
+        if not files or not t.get('zones'): buides.append(nom); continue     # sistemes sense zones: s'han perdut les zones
+        if any(not r.get('codi') for r in files):          # sense superfície és normal: sistemes que la cessió pot triar
+            sensecodi.append(nom)
+        sup = f.get('superficie_m2')
+        if isinstance(sup, (int, float)) and sup:
+            s_ = sum(r['sup'] for r in files if isinstance(r.get('sup'), (int, float)) and not r.get('subtotal'))
+            if abs(s_ - sup) > max(2, sup * 0.001): nosuma.append(f'{nom} ({s_:.2f} ≠ {sup:g})')
+    if buides: avisos.append(f'{pq}: fitxes amb la taula de superfícies buida o sense zones: {", ".join(buides[:10])}')
+    if sensecodi: avisos.append(f'{pq}: taules de superfícies amb files sense codi: {", ".join(sensecodi[:10])}')
+    if nosuma: avisos.append(f'{pq}: taules de superfícies que no sumen la de l\'àmbit: {", ".join(nosuma[:8])}{"…" if len(nosuma) > 8 else ""}')
     # textos de fitxa que comencen amb una paraula tallada (minúscula al començament d'un camp de text)
     tall = sorted({f.get('nom') or f.get('id') for f in fx for k, v in f.items()
                    if isinstance(v, str) and len(v) > 15 and k not in ('id', 'nom', 'nom_ocr', 'font', 'pdf_drive_id')

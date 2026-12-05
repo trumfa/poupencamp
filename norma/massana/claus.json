@@ -44,7 +44,7 @@
      "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 100",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+2 (3p) o el que s’indiqui en els plànols d’ordenació.",
      "pl": "Com a màxim 3 plantes sobre rasant (PB+2), si els plànols d'ordenació no diuen una altra cosa."
@@ -100,7 +100,7 @@
      "pl": "El terreny empedrat pot tenir la rampa d'accés al soterrani, amb la mida mínima i paviment dur."
     },
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 102",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+2 (3p) o el que s’indiqui en els plànols d’ordenació.",
      "pl": "Com a màxim 3 plantes sobre rasant (PB+2), si els plànols d'ordenació no diuen una altra cosa."
@@ -114,7 +114,7 @@
    "f": null,
    "valors": [
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 104",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+2 (3p) o el que s’indiqui en els plànols d’ordenació. Les façanes inserides, en part, en el terreny natural, i per tant parcialment aparents (en especial façanes nord) no han de complir aquesta regla. només pel que fa a composició i acabats exteriors i en cap cas pel que fa a volum i ocupacióque inclogui altres materials o tractaments (arrebossats i pintats, fusta, metalls nobles, ferro ...) i que suposin clarament un valor qualitatiu afegit substancial per al conjunt. En tot cas l’expressió arquitectònica ha de ser sòbria i elemental i s’ha d’allunyar de la retòrica o de la fàbula.",
      "pl": "Com a màxim 3 plantes sobre rasant (PB+2), si els plànols d'ordenació no diuen una altra cosa."
@@ -134,7 +134,7 @@
    "f": "La zona urbana (clau ZU) correspon a les àrees més compactes del nucli urbà que, sense formar part del nucli històric, concentren, per la seva alta densitat, els eixos urbans de major activitat. Aquesta zona es regula:  Aplicant un índex d’edificabilitat net de 5,5 m² sostre/ m² solar, una fondària màxima de 22 metres, forma de les cobertes lliures (respectant les pendents mínimes i màximes regulades) i les següents seccions volumètriques, que no exclouen els cossos volats. La definició de l’envolupant que s’assenyala a les següents imatges té el valor d’envolupant màxima en la que es pot sit",
    "valors": [
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 108",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+4 (5p), o el que s’indiqui en els plànols d’ordenació.",
      "pl": "Com a màxim 5 plantes sobre rasant (PB+4), si els plànols d'ordenació no diuen una altra cosa."
@@ -178,7 +178,7 @@
      "pl": "Es poden construir 2,5 m² de sostre per cada m² de parcel·la neta."
     },
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 110",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+4 (5p), o el que s’indiqui en els plànols d’ordenació.",
      "pl": "Com a màxim 5 plantes sobre rasant (PB+4), si els plànols d'ordenació no diuen una altra cosa."
@@ -266,7 +266,7 @@
      "pl": "L'edifici pot fer com a màxim 13,85 m d'alçada."
     },
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 115",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+3 (4p), o el que s’indiqui en els plànols d’ordenació.",
      "pl": "Com a màxim 4 plantes sobre rasant (PB+3), si els plànols d'ordenació no diuen una altra cosa."
@@ -322,7 +322,7 @@
      "pl": "El terreny lliure ha de ser jardí en un 90 %, sense gespa artificial; només el 10 % es pot pavimentar, amb la rampa del soterrani."
     },
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 118",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+3 (4p) o el que s’indiqui en els plànols d’ordenació.",
      "pl": "Com a màxim 4 plantes sobre rasant (PB+3), si els plànols d'ordenació no diuen una altra cosa."
@@ -372,7 +372,7 @@
      "pl": "L'edifici pot fer com a màxim 13,85 m d'alçada, i el carener no pot quedar a més de 15,85 m per sobre del terreny natural en cap punt."
     },
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 121",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes permès sobre rasant en aquesta zona serà de pb+3 (4p) o el que s’indiqui en els plànols d’ordenació.",
      "pl": "Com a màxim 4 plantes sobre rasant (PB+3), si els plànols d'ordenació no diuen una altra cosa."
@@ -544,7 +544,7 @@
      "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 133",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+2 (3p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 800 m², amb una densitat màxima d’1 habitatge per parcel·la.",
      "pl": "Com a màxim 3 plantes sobre rasant (PB+2), si els plànols d'ordenació no diuen una altra cosa."
@@ -618,7 +618,7 @@
      "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 136",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+2 (3p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 1.000 m², amb una densitat màxima d’1 habitatge per parcel·la.",
      "pl": "Com a màxim 3 plantes sobre rasant (PB+2), si els plànols d'ordenació no diuen una altra cosa."
@@ -692,7 +692,7 @@
      "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 139",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+1 (2p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 1.500 m², amb una densitat màxima d’1 habitatge per parcel·la.",
      "pl": "Com a màxim 2 plantes sobre rasant (PB+1), si els plànols d'ordenació no diuen una altra cosa."
@@ -766,7 +766,7 @@
      "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 142",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+1 (2p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 2.200 m², amb una densitat màxima d’1 habitatge per parcel·la.",
      "pl": "Com a màxim 2 plantes sobre rasant (PB+1), si els plànols d'ordenació no diuen una altra cosa."
@@ -840,7 +840,7 @@
      "pl": "L'edifici pot fer com a màxim 11,00 m d'alçada, i el carener no pot quedar a més de 13,50 m per sobre del terreny natural en cap punt."
     },
     {
-     "p": "Alçades reguladores (nombre de plantes)",
+     "p": "Alçades reguladores",
      "a": "Article 145",
      "no": "Nombre màxim de plantes. El nombre màxim de plantes serà de PB+1 (2p). Unihabitatge: la superfície mínima de la parcel·la de nova creació és de 3.000 m², amb una densitat màxima d’1 habitatge per parcel·la.",
      "pl": "Com a màxim 2 plantes sobre rasant (PB+1), si els plànols d'ordenació no diuen una altra cosa."
