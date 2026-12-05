@@ -84,7 +84,9 @@
     "fitxes": "fitxes.json",
     "planols": "data/ordino/ (recintes.geojson, georef.json, georef-fitxes.json); imatges a static/ordino/planols/",
     "cataleg": "cataleg.json (scripts/ordino/cataleg.py: article 6 de les ordinacions del catàleg comunal, BOPA núm. 130)",
-    "convenis": "convenis.json (scripts/ordino/convenis.py: annex 2 de la memòria, BOPA núm. 130; sense signants ni noms)"
+    "convenis": "convenis.json (scripts/ordino/convenis.py: annex 2 de la memòria, BOPA núm. 130; sense signants ni noms)",
+    "ambiental": "ambiental.json (scripts/ordino/ambiental.py: codis d'hàbitat de l'annex VII i apartat 7 de l'Estudi ambiental estratègic; no és norma)",
+    "cataleg_ordinacions": "cataleg-ordinacions/ (scripts/ordino/cataleg_ordinacions.py: articles 1–23 de les ordinacions del catàleg)"
   },
   "guions": {
     "articles": "scripts/ordino/normes.py + scripts/ordino/apartats.py",
@@ -94,6 +96,8 @@
     "modificacions": "scripts/ordino/modificacions.py",
     "figures": "scripts/ordino/figures.py",
     "cataleg": "scripts/ordino/cataleg.py",
-    "convenis": "scripts/ordino/convenis.py"
+    "convenis": "scripts/ordino/convenis.py",
+    "ambiental": "scripts/ordino/ambiental.py",
+    "cataleg_ordinacions": "scripts/ordino/cataleg_ordinacions.py"
   }
 }

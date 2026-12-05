@@ -50,6 +50,8 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
   const N_ = p => join(ARREL, 'norma', 'ordino', p);
   const CAT = existsSync(N_('cataleg.json')) ? JSON.parse(await readFile(N_('cataleg.json'), 'utf8')).bens : [];
   const CONV = existsSync(N_('convenis.json')) ? JSON.parse(await readFile(N_('convenis.json'), 'utf8')).convenis : [];
+  // l'estudi ambiental estratègic (norma/ordino/ambiental.json): els noms dels codis d'hàbitat que citen les fitxes
+  const AMB = existsSync(N_('ambiental.json')) ? JSON.parse(await readFile(N_('ambiental.json'), 'utf8')) : { habitats: {} };
   const catUA = {}, convUA = {};
   for (const b of CAT) for (const u of b.ua || []) (catUA[u] ||= []).push(b);
   for (const c of CONV) for (const u of c.ua || []) (convUA[u] ||= []).push(c);
@@ -84,6 +86,13 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
   const DOC = "POUP d'Ordino · Normes urbanístiques (vol. I, text refós de la 1a modificació, amb la 2a modificació)";
   const arts = {};
   for (const a of articles) arts['Article ' + a.n] = { t: a.titol, d: DOC, b: MOD1, u: '', p: String(a.pagina), x: a.apartats };
+  // les ordinacions del catàleg comunal (norma/ordino/cataleg-ordinacions/, BOPA núm. 130): «Catàleg, art. N»
+  const ORDCAT = existsSync(N_('cataleg-ordinacions/articles.json')) ? JSON.parse(await readFile(N_('cataleg-ordinacions/articles.json'), 'utf8')) : [];
+  const artCat = n => `Catàleg, art. ${n}`;
+  for (const a of ORDCAT) arts[artCat(a.n)] = { t: a.titol, d: "POUP d'Ordino · Ordinacions del catàleg comunal", b: APROV,
+    u: 'https://www.bopa.ad/Documents/Detall?doc=QOU_2025_10_22_10_54_34', p: String(a.pagina), x: a.apartats };
+  // l'article del catàleg que regula cada categoria de bé (7: BIC i BI; 8: EPA; 9: inventari comunal)
+  const ART_CAT = { BIC: 7, BI: 7, EPA: 8, IC: 9 };
   const claus = {}, valors = {};
   for (const [c, k] of Object.entries(CLAUS)) {
     if (!k.valors.length) continue;
@@ -129,8 +138,20 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
         if (k === '_text') { posa(/RISCOS/.test(sec) ? 'B8' : 'B7', 9, 'Altres determinacions', v.join(' ')); continue; }
         const a = apartat(k); if (a) posa(a[0], a[1], a[2], v);
       }
+    // els apartats ambientals de la fitxa remeten a les ordinacions del catàleg que els regulen (art. 13: valors ambientals; 15: rius)
+    for (const p of pr) { if (p.et === 'Medi ambient i paisatge' && arts[artCat(13)]) p.art = artCat(13); if (p.et === 'Rius i torrents' && arts[artCat(15)]) p.art = artCat(15); }
+    const fa = (f.seccions?.['PROTECCIONS I RISCOS'] || {})['Factors ambientals i de paisatge'] || '';
+    const codisHab = [...new Set([...fa.matchAll(/hàbitats? [^;.]*?codis? ([\d ,i]+)/g)].flatMap(m => m[1].match(/\d+/g) || []))].filter(c => AMB.habitats[c]);
+    if (codisHab.length) posa('B8', 4.5, 'Els hàbitats citats', codisHab.map(c => `${c}: ${AMB.habitats[c]}`).join('; ') +
+      ". (Codis de la cartografia d'hàbitats; noms de l'annex VII de l'Estudi ambiental estratègic del POUP.)");
+    if (/estudi d'impacte ambiental/i.test(fa)) posa('B8', 4.6, "L'estudi d'impacte ambiental del pla parcial",
+      "Ha de recollir les recomanacions de l'apartat 7 de l'Estudi ambiental estratègic del POUP (BOPA núm. 130 del 2025): protecció de la flora amenaçada i dels arbres singulars (inventaris florístics, excavacions lluny dels arbres), conservació del sòl agrícola, fauna, connectors ecològics i prevenció d'inundacions, i traçat de la xarxa viària.");
     const bc = catUA[f.nom] || [];
-    if (bc.length) posa('B8', 3.5, 'Béns del catàleg dins la unitat', bc.map(b => `${b.nom} (núm. ${b.codi}${b.categoria ? ', ' + b.categoria : ''}${b.nivell ? ', ' + b.nivell.toLowerCase().replace('nivell', 'protecció de nivell') : ''})`).join('; ') + '. Les intervencions en aquests béns han de seguir el catàleg comunal (articles 6 i següents de les seves ordinacions).');
+    if (bc.length) {
+      posa('B8', 3.5, 'Béns del catàleg dins la unitat', bc.map(b => `${b.nom} (núm. ${b.codi}${b.categoria ? ', ' + b.categoria : ''}${b.nivell ? ', ' + b.nivell.toLowerCase().replace('nivell', 'protecció de nivell') : ''})`).join('; ') + '. Les intervencions en aquests béns han de seguir les ordinacions del catàleg comunal (articles 7 a 11).');
+      const ac = [...new Set(bc.map(b => ART_CAT[b.categoria]).filter(Boolean))][0];
+      if (ac && arts[artCat(ac)]) pr[pr.length - 1].art = artCat(ac);
+    }
     const cv = convUA[f.nom] || [];
     if (cv.length) posa('B7', 8.5, "Convenis signats (annex 2 de la memòria)", (cv.length > 1 ? 'Convenis ' : 'Conveni ') + cv.map(descConveni).join('; ') + '.');
     const zones = [...new Set((T.zones || []).map(z => netaClau(z.codi)).filter(Boolean))];
