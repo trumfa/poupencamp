@@ -41,7 +41,7 @@ Els elements fonamentals de l'estructura general els estableix el present Pla d�
 <a id="art-42"></a>
 #### Article 42. Obtenció de terrenys per a sistemes urbanístics
 
-És obligatòria la cessió de sistemes viaris urbanístics generals o locals, segons allò que estableix l’[article 31 del Reglament urbanístic](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-31), quan siguin utilitzats per a l’establiment d’elements d’urbanització necessaris per a edificar els predis adjacents. En tot cas, el Comú està facultat, dins l’àmbit de les seves competències, per a l’obtenció dels terrenys destinats a sistemes per qualsevol procediment admès en dret.
+És obligatòria la cessió de sistemes viaris urbanístics generals o locals, segons allò que estableix l’article 31 del Reglament urbanístic, quan siguin utilitzats per a l’establiment d’elements d’urbanització necessaris per a edificar els predis adjacents. En tot cas, el Comú està facultat, dins l’àmbit de les seves competències, per a l’obtenció dels terrenys destinats a sistemes per qualsevol procediment admès en dret.
 
 *Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 22*
 
