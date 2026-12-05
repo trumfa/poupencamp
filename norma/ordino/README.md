@@ -7,11 +7,11 @@
 
 ## Documents d'origen
 
-- **REV2025** · Decret del 3-11-2025 pel qual es fa pública l'aprovació definitiva de la revisió excepcional del POUP d'Ordino · BOPA núm. 130, 2025-11-03 · [enllaç](https://drive.google.com/file/d/1iXgX_iuivHYHEVFmiHIAY70soaGfV6OD/view)
-- **POUP2025-I** · Volum I. Normes urbanístiques (text refós de la 1a modificació) · BOPA núm. 46, 2026-05-13 · [enllaç](https://drive.google.com/file/d/1sVFr2zffQmoudYkNmcLRpULlblOC-zgt/view)
-- **POUP2025-II** · Volum II. Normes urbanístiques. Fitxes de les unitats d'actuació · BOPA núm. 130, 2025-11-03 · [enllaç](https://drive.google.com/drive/folders/18Lba7ZmO10rImCJUP-WSWRLNX0ed7Rcd)
-- **M01** · 1a modificació del POUP: unifica les UA 14a i 14b (s'elimina la fitxa 14b), modifica la fitxa 14c i corregeix els articles 1, 93, 96, 113 i 127 · BOPA núm. 46, 2026-05-13 · [enllaç](https://drive.google.com/file/d/1BvW1DU1lhzU2kFa2JLfzFpR3mjMU55ki/view)
-- **M02** · 2a modificació del POUP: modificació del terreny per a habitatges unifamiliars a ZU1 i ZU2 (articles 110, 111, 142 i 148, croquis 5) · BOPA núm. 141, 2026-12-02 · [enllaç](https://drive.google.com/file/d/1SZO_ojFscWjpeNLQZ-mndHpgSK8diFLD/view)
+- **REV2025** · Decret del 3-11-2025 pel qual es fa pública l'aprovació definitiva de la revisió excepcional del POUP d'Ordino · BOPA núm. 130, 2025-11-03 · [enllaç](https://www.bopa.ad/Documents/Detall?doc=QOU_2025_10_22_10_54_34)
+- **POUP2025-I** · Volum I. Normes urbanístiques (text refós de la 1a modificació) · BOPA núm. 46, 2026-05-13 · [enllaç](https://www.bopa.ad/Documents/Detall?doc=QOU_2026_05_04_11_09_45)
+- **POUP2025-II** · Volum II. Normes urbanístiques. Fitxes de les unitats d'actuació · BOPA núm. 130, 2025-11-03 · [enllaç](https://www.bopa.ad/Documents/Detall?doc=QOU_2025_10_22_10_54_34)
+- **M01** · 1a modificació del POUP: unifica les UA 14a i 14b (s'elimina la fitxa 14b), modifica la fitxa 14c i corregeix els articles 1, 93, 96, 113 i 127 · BOPA núm. 46, 2026-05-13 · [enllaç](https://www.bopa.ad/Documents/Detall?doc=QOU_2026_05_04_11_09_45)
+- **M02** · 2a modificació del POUP: modificació del terreny per a habitatges unifamiliars a ZU1 i ZU2 (articles 110, 111, 142 i 148, croquis 5) · BOPA núm. 141, 2026-12-02 · [enllaç](https://www.bopa.ad/Documents/Detall?doc=QOU_2026_11_30_10_28_55)
 
 ## Normes urbanístiques
 

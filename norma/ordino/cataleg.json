@@ -1,0 +1,3066 @@
+{
+ "_nota": "Catàleg comunal d'edificis, espais i elements d'interès del POUP d'Ordino (revisió excepcional, BOPA núm. 130 del 3-11-2025; article 6 de les seves ordinacions). Generat per scripts/ordino/cataleg.py. «codi»: número del bé als plànols de proteccions; «lon/lat»: coordenades del llistat; «ua»: unitat d'actuació dibuixada que el conté.",
+ "bens": [
+  {
+   "codi": "1",
+   "nom": "Església de Sant Corneli i Sant Cebrià",
+   "tipus": "Monument",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.532851,
+   "lat": 42.556864
+  },
+  {
+   "codi": "2",
+   "nom": "Casa Areny-Plandolit, inclou: colomer de Casa Areny-Plandolit",
+   "tipus": "Monument",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.533974,
+   "lat": 42.556656
+  },
+  {
+   "codi": "3",
+   "nom": "Església de Santa Barbara",
+   "tipus": "Monument",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.52929,
+   "lat": 42.555542,
+   "ua": [
+    "SUBLE 19",
+    "SUBLE 27"
+   ]
+  },
+  {
+   "codi": "4",
+   "nom": "Casa Rossell, inclou: era gran de Casa Rossell, era de Vilella (era petita de Casa Rossell), la caseta (casa masover Casa Rossell), el colomer de Casa Rossell",
+   "tipus": "Monument",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.533735,
+   "lat": 42.556331
+  },
+  {
+   "codi": "5",
+   "nom": "Capella de Casa Rossell",
+   "tipus": "Monument",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.533954,
+   "lat": 42.556305
+  },
+  {
+   "codi": "6",
+   "nom": "Església de Sant Roc de Sornàs",
+   "tipus": "Monument",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.527775,
+   "lat": 42.565072
+  },
+  {
+   "codi": "7",
+   "nom": "Església de Sant Miquel D'Ansalonga",
+   "tipus": "Monument",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.521557,
+   "lat": 42.568411
+  },
+  {
+   "codi": "8",
+   "nom": "Església de Sant Martí de la Cortinada",
+   "tipus": "Monument",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.517745,
+   "lat": 42.576636
+  },
+  {
+   "codi": "9",
+   "nom": "Mola i Serradora de Cal Pal",
+   "tipus": "Monument",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.517839,
+   "lat": 42.576871
+  },
+  {
+   "codi": "10",
+   "nom": "Església de Sant Pere del Serrat",
+   "tipus": "Monument",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.526639,
+   "lat": 42.596398
+  },
+  {
+   "codi": "11",
+   "nom": "Cabanes del Castellar",
+   "tipus": "Conjunt arquitectònic",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.538207,
+   "lat": 42.618115
+  },
+  {
+   "codi": "12",
+   "nom": "Mina de la Cabana dels Meners (Jaciment+EPA)",
+   "tipus": "Zona arqueològica",
+   "categoria": "BIC",
+   "nivell": "Nivell 1"
+  },
+  {
+   "codi": "13",
+   "nom": "Església de Sant Serni de Llorts",
+   "tipus": "Monument",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.526639,
+   "lat": 42.596398
+  },
+  {
+   "codi": "14",
+   "nom": "Hotel Casamanya",
+   "tipus": "Bé inventariat",
+   "categoria": "BI",
+   "nivell": "Nivell 2",
+   "lon": 1.533879,
+   "lat": 42.555549
+  },
+  {
+   "codi": "15",
+   "nom": "Escoles D'Ordino",
+   "tipus": "Bé inventariat",
+   "categoria": "BI",
+   "nivell": "Nivell 2",
+   "lon": 1.535527,
+   "lat": 42.556155
+  },
+  {
+   "codi": "16",
+   "nom": "Cal Pal",
+   "tipus": "Bé inventariat",
+   "categoria": "BI",
+   "nivell": "Nivell 2",
+   "lon": 1.518912,
+   "lat": 42.57588
+  },
+  {
+   "codi": "17",
+   "nom": "Casa Blanca",
+   "tipus": "Bé inventariat",
+   "categoria": "BI",
+   "nivell": "Nivell 2",
+   "lon": 1.538028,
+   "lat": 42.557604,
+   "ua": [
+    "SUNC 02D"
+   ]
+  },
+  {
+   "codi": "18",
+   "nom": "Cobert De Casa Blanca",
+   "tipus": "Bé inventariat",
+   "categoria": "BI",
+   "nivell": "Nivell 2",
+   "lon": 1.537796,
+   "lat": 42.557638,
+   "ua": [
+    "SUNC 02D"
+   ]
+  },
+  {
+   "codi": "19",
+   "nom": "Era De Casa Blanca",
+   "tipus": "Bé inventariat",
+   "categoria": "BI",
+   "nivell": "Nivell 2",
+   "lon": 1.537796,
+   "lat": 42.557638,
+   "ua": [
+    "SUNC 02D"
+   ]
+  },
+  {
+   "codi": "20",
+   "nom": "Colomer De Casa Blanca",
+   "tipus": "Bé inventariat",
+   "categoria": "BI",
+   "nivell": "Nivell 2",
+   "lon": 1.538039,
+   "lat": 42.557712,
+   "ua": [
+    "SUNC 02D"
+   ]
+  },
+  {
+   "codi": "21",
+   "nom": "Cal Batlle",
+   "tipus": "Bé inventariat",
+   "categoria": "BI",
+   "nivell": "Nivell 2",
+   "lon": 1.519416,
+   "lat": 42.575532
+  },
+  {
+   "codi": "22",
+   "nom": "Era De Cal Batlle",
+   "tipus": "Bé inventariat",
+   "categoria": "BI",
+   "nivell": "Nivell 2",
+   "lon": 1.519258,
+   "lat": 42.575513
+  },
+  {
+   "codi": "23",
+   "nom": "Monòlit De La Cortinada",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.51757,
+   "lat": 42.578714,
+   "ua": [
+    "PAU G"
+   ]
+  },
+  {
+   "codi": "24",
+   "nom": "Cort I Era Casa Borges",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "25",
+   "nom": "Casa Antonieta",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533832,
+   "lat": 42.556675
+  },
+  {
+   "codi": "26",
+   "nom": "Casa Olibet",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533214,
+   "lat": 42.556385
+  },
+  {
+   "codi": "27",
+   "nom": "Casa Cinta",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.53339,
+   "lat": 42.556715
+  },
+  {
+   "codi": "28",
+   "nom": "Casa Babot",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533841,
+   "lat": 42.556495
+  },
+  {
+   "codi": "29",
+   "nom": "Casa Borgès",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.532749,
+   "lat": 42.55704
+  },
+  {
+   "codi": "30",
+   "nom": "Casa Guillem",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533153,
+   "lat": 42.556421
+  },
+  {
+   "codi": "31",
+   "nom": "Casa Armengol",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533339,
+   "lat": 42.556582
+  },
+  {
+   "codi": "32",
+   "nom": "Cal Jaumot I Hort",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "33",
+   "nom": "Casa Jep De Tor",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533595,
+   "lat": 42.556552
+  },
+  {
+   "codi": "34",
+   "nom": "Casa Armengol",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533322,
+   "lat": 42.556689
+  },
+  {
+   "codi": "35",
+   "nom": "Casa Nicolau",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533571,
+   "lat": 42.556409
+  },
+  {
+   "codi": "36",
+   "nom": "Casa Pascal",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533885,
+   "lat": 42.556978
+  },
+  {
+   "codi": "37",
+   "nom": "Casa Sansa",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533731,
+   "lat": 42.556996
+  },
+  {
+   "codi": "38",
+   "nom": "Casa Ramonguem",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533707,
+   "lat": 42.556747
+  },
+  {
+   "codi": "39",
+   "nom": "Casa Sabate",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533035,
+   "lat": 42.556448
+  },
+  {
+   "codi": "40",
+   "nom": "Casa Ton Del Jan",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533479,
+   "lat": 42.556689
+  },
+  {
+   "codi": "41",
+   "nom": "Casa Rabigó",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533262,
+   "lat": 42.556431
+  },
+  {
+   "codi": "42",
+   "nom": "Era Gran Casa Rossell",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 1",
+   "lon": 1.533554,
+   "lat": 42.55623
+  },
+  {
+   "codi": "43",
+   "nom": "Casa Ferino",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533452,
+   "lat": 42.556527
+  },
+  {
+   "codi": "44",
+   "nom": "Era Del Raser",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "45",
+   "nom": "Auditori Nacional D’Andorra",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.53454,
+   "lat": 42.55687
+  },
+  {
+   "codi": "46",
+   "nom": "Era De Vilella (Era Petita De Casa Rossell)",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 1",
+   "lon": 1.533922,
+   "lat": 42.556368
+  },
+  {
+   "codi": "47",
+   "nom": "La Caseta (Casa Masover De Casa Rossell)",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 1",
+   "lon": 1.533801,
+   "lat": 42.556446
+  },
+  {
+   "codi": "48",
+   "nom": "Colomer De Casa D'Areny-Plandolit",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 1",
+   "lon": 1.534497,
+   "lat": 42.557027
+  },
+  {
+   "codi": "49",
+   "nom": "Jardí Dels Boixos De Casa D'Areny-Plandolit",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.535249,
+   "lat": 42.556918,
+   "ua": [
+    "SUNC 02H"
+   ]
+  },
+  {
+   "codi": "50",
+   "nom": "Era De Casa Ferino",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.605868,
+   "lat": 42.556719
+  },
+  {
+   "codi": "51",
+   "nom": "Era De Dalt De Nicolau",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533297,
+   "lat": 42.556305
+  },
+  {
+   "codi": "52",
+   "nom": "Safareig De Casa Rossell",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.534474,
+   "lat": 42.55639
+  },
+  {
+   "codi": "53",
+   "nom": "Era Casanoves",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533145,
+   "lat": 42.556999
+  },
+  {
+   "codi": "54",
+   "nom": "Safareig De La Casa Areny-Plandolit",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.534154,
+   "lat": 42.556892
+  },
+  {
+   "codi": "55",
+   "nom": "Era I Cort De Baix De Nicolau",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533371,
+   "lat": 42.556233,
+   "ua": [
+    "SUNC 02A"
+   ]
+  },
+  {
+   "codi": "56",
+   "nom": "Borda De Ca L'Olibet",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "57",
+   "nom": "Casa Ferinet",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "58",
+   "nom": "Casa Fusteró",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.537826,
+   "lat": 42.556815,
+   "ua": [
+    "SUBLE 02B"
+   ]
+  },
+  {
+   "codi": "59",
+   "nom": "Era De Cal Fusteró",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.537399,
+   "lat": 42.556873
+  },
+  {
+   "codi": "60",
+   "nom": "Casa Pau",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.537672,
+   "lat": 42.556938
+  },
+  {
+   "codi": "61",
+   "nom": "Casa Pellisser",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.537341,
+   "lat": 42.557718,
+   "ua": [
+    "SUNC 02D"
+   ]
+  },
+  {
+   "codi": "62",
+   "nom": "Casa Sabi",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.537804,
+   "lat": 42.556866,
+   "ua": [
+    "SUBLE 02B"
+   ]
+  },
+  {
+   "codi": "63",
+   "nom": "Casa Arrero",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.538353,
+   "lat": 42.557961,
+   "ua": [
+    "SUNC 02D"
+   ]
+  },
+  {
+   "codi": "64",
+   "nom": "Cort I Era De Casa Pau",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.537598,
+   "lat": 42.556837
+  },
+  {
+   "codi": "65",
+   "nom": "Paller De Casa Jaume",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527825,
+   "lat": 42.565191
+  },
+  {
+   "codi": "66",
+   "nom": "Casa Erxa",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "67",
+   "nom": "Casa Bessó",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527557,
+   "lat": 42.565049
+  },
+  {
+   "codi": "68",
+   "nom": "Casa Bringué",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527619,
+   "lat": 42.565024
+  },
+  {
+   "codi": "69",
+   "nom": "Casa Garreta",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527444,
+   "lat": 42.564936
+  },
+  {
+   "codi": "70",
+   "nom": "Casa Jaume",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.528149,
+   "lat": 42.565261
+  },
+  {
+   "codi": "71",
+   "nom": "Casa Joanet",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.528128,
+   "lat": 42.565311
+  },
+  {
+   "codi": "72",
+   "nom": "Casa Margarit",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.528028,
+   "lat": 42.565221
+  },
+  {
+   "codi": "73",
+   "nom": "Casa Mariola",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527677,
+   "lat": 42.56501
+  },
+  {
+   "codi": "74",
+   "nom": "Casa Miqueló",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.601001,
+   "lat": 42.565657
+  },
+  {
+   "codi": "75",
+   "nom": "Palleró De Casa Garreta",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.52781,
+   "lat": 42.565129
+  },
+  {
+   "codi": "76",
+   "nom": "Paller De Casa Garreta",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527743,
+   "lat": 42.565213
+  },
+  {
+   "codi": "77",
+   "nom": "Era De Casa Margarit",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527273,
+   "lat": 42.565005
+  },
+  {
+   "codi": "78",
+   "nom": "Cort I Era Muixò",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527446,
+   "lat": 42.565065
+  },
+  {
+   "codi": "79",
+   "nom": "Casa Esteve",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527331,
+   "lat": 42.565184
+  },
+  {
+   "codi": "80",
+   "nom": "Corts De Casa Bringué I Casa Margarit",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527283,
+   "lat": 42.565057
+  },
+  {
+   "codi": "81",
+   "nom": "Era De Miqueló",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527993,
+   "lat": 42.565252
+  },
+  {
+   "codi": "82",
+   "nom": "Palleró De Cal Miqueló I",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.531619,
+   "lat": 42.565207,
+   "ua": [
+    "SUBLE 36a"
+   ]
+  },
+  {
+   "codi": "83",
+   "nom": "Palleró De Cal Miqueló Ii",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527622,
+   "lat": 42.565078
+  },
+  {
+   "codi": "84",
+   "nom": "Galliner De Casa Jaume",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.52817,
+   "lat": 42.565115
+  },
+  {
+   "codi": "85",
+   "nom": "Galliner Sobre Sornàs",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527356,
+   "lat": 42.565474,
+   "ua": [
+    "SUBLE 39",
+    "SUBLE 43b"
+   ]
+  },
+  {
+   "codi": "86",
+   "nom": "Borda De Cal Muxó",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.528221,
+   "lat": 42.569971,
+   "ua": [
+    "SUBLE 43c"
+   ]
+  },
+  {
+   "codi": "87",
+   "nom": "Borda De Cal Garreta",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.528935,
+   "lat": 42.57031,
+   "ua": [
+    "SUBLE 43c"
+   ]
+  },
+  {
+   "codi": "88",
+   "nom": "Casa Gran",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.522192,
+   "lat": 42.568759
+  },
+  {
+   "codi": "89",
+   "nom": "Cal Gran",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.522192,
+   "lat": 42.568759
+  },
+  {
+   "codi": "90",
+   "nom": "Cal Tor",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.521944,
+   "lat": 42.568897
+  },
+  {
+   "codi": "91",
+   "nom": "Casa Muixó I",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.522094,
+   "lat": 42.569074
+  },
+  {
+   "codi": "92",
+   "nom": "Cobert De Muixò",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.521997,
+   "lat": 42.569141
+  },
+  {
+   "codi": "93",
+   "nom": "Era De Muixò",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.521924,
+   "lat": 42.569094
+  },
+  {
+   "codi": "94",
+   "nom": "Casa Toni",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "95",
+   "nom": "Mola D’Ansalonga",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.521683,
+   "lat": 42.569034
+  },
+  {
+   "codi": "96",
+   "nom": "Casa Felissó",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.521764,
+   "lat": 42.569166
+  },
+  {
+   "codi": "97",
+   "nom": "Casa Muixó Ii",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.522123,
+   "lat": 42.569019
+  },
+  {
+   "codi": "98",
+   "nom": "Pastador De Casa Felissó",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.52177,
+   "lat": 42.569086
+  },
+  {
+   "codi": "99",
+   "nom": "Mola De Gené",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.517993,
+   "lat": 42.578105,
+   "ua": [
+    "PAU E"
+   ]
+  },
+  {
+   "codi": "100",
+   "nom": "Casa Masover, Corral I Hort Dolent I",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.519553,
+   "lat": 42.574381
+  },
+  {
+   "codi": "101",
+   "nom": "Cort I Era De Casa Sucarà",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.519175,
+   "lat": 42.574406
+  },
+  {
+   "codi": "102",
+   "nom": "Casa Rufó",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.51889,
+   "lat": 42.574809
+  },
+  {
+   "codi": "103",
+   "nom": "Cal Ramonet",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.518815,
+   "lat": 42.574943
+  },
+  {
+   "codi": "104",
+   "nom": "Casa Quim De Galutxa",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.518764,
+   "lat": 42.575087
+  },
+  {
+   "codi": "105",
+   "nom": "Era D’Escoté",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.519125,
+   "lat": 42.569068,
+   "ua": [
+    "SUBLE 41b"
+   ]
+  },
+  {
+   "codi": "106",
+   "nom": "Casa Galotxa",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.51918,
+   "lat": 42.575864
+  },
+  {
+   "codi": "107",
+   "nom": "Casa Vella Del Quart",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.518544,
+   "lat": 42.576057
+  },
+  {
+   "codi": "108",
+   "nom": "Casa Cametes",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.518434,
+   "lat": 42.576056
+  },
+  {
+   "codi": "109",
+   "nom": "Cobert De Casa Cametes",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.51832,
+   "lat": 42.576388
+  },
+  {
+   "codi": "110",
+   "nom": "Casa Corneli",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.518077,
+   "lat": 42.577296,
+   "ua": [
+    "SUBLE 52",
+    "SUNC 06"
+   ]
+  },
+  {
+   "codi": "111",
+   "nom": "Cal Miquel",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.517942,
+   "lat": 42.577367,
+   "ua": [
+    "SUNC 06"
+   ]
+  },
+  {
+   "codi": "112",
+   "nom": "Casa Or",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.517915,
+   "lat": 42.577529
+  },
+  {
+   "codi": "113",
+   "nom": "Era De Casa Cuixot",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.518024,
+   "lat": 42.577556,
+   "ua": [
+    "SUNC 06"
+   ]
+  },
+  {
+   "codi": "114",
+   "nom": "Era Carabí",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.51824,
+   "lat": 42.577846,
+   "ua": [
+    "SUNC 06"
+   ]
+  },
+  {
+   "codi": "115",
+   "nom": "Casa Cuixot",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.517917,
+   "lat": 42.577421
+  },
+  {
+   "codi": "116",
+   "nom": "Cobert De Casa Drueda",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.518238,
+   "lat": 42.576199
+  },
+  {
+   "codi": "117",
+   "nom": "Casa Fijat",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526387,
+   "lat": 42.596308
+  },
+  {
+   "codi": "118",
+   "nom": "Casa Masover, Corral I Hort Dolent Ii",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.519309,
+   "lat": 42.574434
+  },
+  {
+   "codi": "119",
+   "nom": "Cal Roig",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.518915,
+   "lat": 42.575655,
+   "ua": [
+    "SUNC 05"
+   ]
+  },
+  {
+   "codi": "120",
+   "nom": "Ca L'Escoté",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.519025,
+   "lat": 42.57562
+  },
+  {
+   "codi": "121",
+   "nom": "Era De Ca L'Agustí",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.518861,
+   "lat": 42.575087,
+   "ua": [
+    "SUNC 05"
+   ]
+  },
+  {
+   "codi": "122",
+   "nom": "Casa Del Quart De La Cortinada",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.519267,
+   "lat": 42.575738
+  },
+  {
+   "codi": "123",
+   "nom": "Cal Quinquirro",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.517904,
+   "lat": 42.577483
+  },
+  {
+   "codi": "124",
+   "nom": "Cobert Casa Güida",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.518046,
+   "lat": 42.58274,
+   "ua": [
+    "SUBLE 60A"
+   ]
+  },
+  {
+   "codi": "125",
+   "nom": "Casa Gené",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.518008,
+   "lat": 42.582298
+  },
+  {
+   "codi": "126",
+   "nom": "Cobert De Més Amunt",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.517524,
+   "lat": 42.582571
+  },
+  {
+   "codi": "127",
+   "nom": "Borda Molines D'Arans",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.520872,
+   "lat": 42.58683,
+   "ua": [
+    "PAU M",
+    "SUBLE 62"
+   ]
+  },
+  {
+   "codi": "128",
+   "nom": "Llorts",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526639,
+   "lat": 42.596394
+  },
+  {
+   "codi": "129",
+   "nom": "Cobert De Cal Fijat",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526607,
+   "lat": 42.595946,
+   "ua": [
+    "SUBLE 72a"
+   ]
+  },
+  {
+   "codi": "130",
+   "nom": "Casa Perdigall",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526511,
+   "lat": 42.596393
+  },
+  {
+   "codi": "131",
+   "nom": "Casa Llefa",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527077,
+   "lat": 42.596488
+  },
+  {
+   "codi": "132",
+   "nom": "Casa Cristòfol",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527609,
+   "lat": 42.59678
+  },
+  {
+   "codi": "133",
+   "nom": "Casa Jaume",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527079,
+   "lat": 42.596458
+  },
+  {
+   "codi": "134",
+   "nom": "Casa Tona",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526836,
+   "lat": 42.596328
+  },
+  {
+   "codi": "135",
+   "nom": "Casa Toni",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526985,
+   "lat": 42.596675
+  },
+  {
+   "codi": "136",
+   "nom": "Casa Del Quart De Llorts",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.52721,
+   "lat": 42.596561
+  },
+  {
+   "codi": "137",
+   "nom": "Casa Colomí",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526006,
+   "lat": 42.596464,
+   "ua": [
+    "SUBLE 71A"
+   ]
+  },
+  {
+   "codi": "138",
+   "nom": "Casa Garrallà",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526071,
+   "lat": 42.596213
+  },
+  {
+   "codi": "139",
+   "nom": "Casa Roca",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.525797,
+   "lat": 42.596212
+  },
+  {
+   "codi": "140",
+   "nom": "Cobert De Roca",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526145,
+   "lat": 42.596091
+  },
+  {
+   "codi": "141",
+   "nom": "Era Del Jaume",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526776,
+   "lat": 42.596305
+  },
+  {
+   "codi": "142",
+   "nom": "Casa Sella",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.52689,
+   "lat": 42.596616
+  },
+  {
+   "codi": "143",
+   "nom": "Casa Pere De Sella",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527214,
+   "lat": 42.596572
+  },
+  {
+   "codi": "144",
+   "nom": "Casa Cabanes",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.525949,
+   "lat": 42.596387,
+   "ua": [
+    "SUBLE 71A"
+   ]
+  },
+  {
+   "codi": "145",
+   "nom": "Cal Call",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527027,
+   "lat": 42.596739,
+   "ua": [
+    "SUNC 98"
+   ]
+  },
+  {
+   "codi": "146",
+   "nom": "Cal Marino",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527027,
+   "lat": 42.596739,
+   "ua": [
+    "SUNC 98"
+   ]
+  },
+  {
+   "codi": "147",
+   "nom": "Era De Casa Toni",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526853,
+   "lat": 42.59675
+  },
+  {
+   "codi": "148",
+   "nom": "Era De Cabanes",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.525958,
+   "lat": 42.596244
+  },
+  {
+   "codi": "149",
+   "nom": "Cobert De Cal Cabanes",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.525771,
+   "lat": 42.5961
+  },
+  {
+   "codi": "150",
+   "nom": "Cobert De Cal Garrallà",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526203,
+   "lat": 42.596262
+  },
+  {
+   "codi": "151",
+   "nom": "Casa Quico",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.52609,
+   "lat": 42.596243
+  },
+  {
+   "codi": "152",
+   "nom": "Era De Cal Pere I I Ii",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527281,
+   "lat": 42.59639
+  },
+  {
+   "codi": "153",
+   "nom": "Casa Roc",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527611,
+   "lat": 42.596989,
+   "ua": [
+    "SUNC 98"
+   ]
+  },
+  {
+   "codi": "154",
+   "nom": "Cobert De Fijat",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526431,
+   "lat": 42.596487
+  },
+  {
+   "codi": "155",
+   "nom": "Cort De Cal Fijat",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526426,
+   "lat": 42.596604,
+   "ua": [
+    "SUBLE 71A"
+   ]
+  },
+  {
+   "codi": "156",
+   "nom": "Borda De Cal Fijat",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526548,
+   "lat": 42.596604
+  },
+  {
+   "codi": "157",
+   "nom": "Casa Sella I Hort De Casa",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526674,
+   "lat": 42.596646
+  },
+  {
+   "codi": "158",
+   "nom": "Galliner De Casa Toni",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526915,
+   "lat": 42.596823,
+   "ua": [
+    "SUNC 98"
+   ]
+  },
+  {
+   "codi": "159",
+   "nom": "Moli De Llum De Llorts",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.525077,
+   "lat": 42.596046,
+   "ua": [
+    "SUBLE 71b"
+   ]
+  },
+  {
+   "codi": "160",
+   "nom": "Cal Vilaró",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.526151,
+   "lat": 42.593406
+  },
+  {
+   "codi": "161",
+   "nom": "Hotel Del Serrat",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.538315,
+   "lat": 42.616589
+  },
+  {
+   "codi": "162",
+   "nom": "Borda Fijat Del Serrat",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.538734,
+   "lat": 42.619151
+  },
+  {
+   "codi": "163",
+   "nom": "Borda De Gener",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.538606,
+   "lat": 42.618703
+  },
+  {
+   "codi": "164",
+   "nom": "Borda De Rossell",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.538463,
+   "lat": 42.618727,
+   "ua": [
+    "SUNC 93"
+   ]
+  },
+  {
+   "codi": "165",
+   "nom": "La Borda De Daniel",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.538927,
+   "lat": 42.618395
+  },
+  {
+   "codi": "166",
+   "nom": "Borda De Cal Quim De Rufó",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.538451,
+   "lat": 42.618211
+  },
+  {
+   "codi": "167",
+   "nom": "Bordes De Drueda",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.53813,
+   "lat": 42.617455
+  },
+  {
+   "codi": "168",
+   "nom": "Borda Cuixot",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.538427,
+   "lat": 42.61745
+  },
+  {
+   "codi": "169",
+   "nom": "Borda Toni",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.537966,
+   "lat": 42.617952
+  },
+  {
+   "codi": "170",
+   "nom": "Borda Casa Güida",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.537769,
+   "lat": 42.617356
+  },
+  {
+   "codi": "171",
+   "nom": "Cabana De Drueda",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.538248,
+   "lat": 42.617404
+  },
+  {
+   "codi": "172",
+   "nom": "Molí De Casa Rossell",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.534156,
+   "lat": 42.556242
+  },
+  {
+   "codi": "173",
+   "nom": "Colomer De Casa Rossell",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 1",
+   "lon": 1.534039,
+   "lat": 42.55636
+  },
+  {
+   "codi": "174",
+   "nom": "Mines De Sedornet",
+   "tipus": "Àrea arqueològica",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.518855,
+   "lat": 42.590064
+  },
+  {
+   "codi": "175",
+   "nom": "Jaciment De Segudet",
+   "tipus": "Àrea arqueològica",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "176",
+   "nom": "Gravat Dels Camps De Sornàs",
+   "tipus": "Àrea arqueològica",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.52802,
+   "lat": 42.565884,
+   "ua": [
+    "SUBLE 43b"
+   ]
+  },
+  {
+   "codi": "177",
+   "nom": "Ruïnes De L'Església De Llorts",
+   "tipus": "Àrea arqueològica",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "178",
+   "nom": "Ca L'Isidro",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.532721,
+   "lat": 42.557137
+  },
+  {
+   "codi": "178",
+   "nom": "Camí Ral",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "179",
+   "nom": "Camí de la Cortinada a Llorts",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "180",
+   "nom": "Camí de les Sobiranes al Puntal",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "181",
+   "nom": "Camí Ral de Santa Bàrbara",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "182",
+   "nom": "Camí de Llorts al Serrat",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "183",
+   "nom": "Camí de la Plana de Fels",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "184",
+   "nom": "Camí del Grau",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "185",
+   "nom": "Camí del Pasturé",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "186",
+   "nom": "Camí del Coll de les Cases",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "187",
+   "nom": "Camí de les Planes de Sornàs",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "188",
+   "nom": "Camí de Llorts a Sedornet",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "189",
+   "nom": "Camí d'Arans a l'Ensegur",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "190",
+   "nom": "Camí de Llorts a l'Ensegur",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "191",
+   "nom": "Camí de la Serrera",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "192",
+   "nom": "Camí del Bruig",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "193",
+   "nom": "Camí del Port de Rat",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "194",
+   "nom": "Camí de Port de Siguer",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "195",
+   "nom": "Camí de l'Obaga",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "196",
+   "nom": "Camí Ruta del Ferro",
+   "tipus": "Itinerari d'interès",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "197",
+   "nom": "Gravats de la Terra de la Mola (Jaciment+EPA)",
+   "tipus": "Zona arqueològica",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.531606,
+   "lat": 42.560807
+  },
+  {
+   "codi": "198",
+   "nom": "Mina de Llorts (Jaciment+EPA)",
+   "tipus": "Zona arqueològica",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.532747,
+   "lat": 42.599742
+  },
+  {
+   "codi": "199",
+   "nom": "Gravats de Sornàs (Jaciment+EPA)",
+   "tipus": "Zona arqueològica",
+   "categoria": "BIC",
+   "nivell": "Nivell 1",
+   "lon": 1.527845,
+   "lat": 42.565297,
+   "ua": [
+    "SUBLE 39"
+   ]
+  },
+  {
+   "codi": "200",
+   "nom": "EPA de les Mines de Sedornet",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4",
+   "lon": 1.518855,
+   "lat": 42.590064
+  },
+  {
+   "codi": "201",
+   "nom": "EPA de la Mina de la Cabana dels Meners",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 1"
+  },
+  {
+   "codi": "202",
+   "nom": "EPA dels Gravats de la Terra de la Mola",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 1",
+   "lon": 1.531602,
+   "lat": 42.56081
+  },
+  {
+   "codi": "203",
+   "nom": "EPA del Jaciment de Segudet",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "204",
+   "nom": "EPA dels Gravats de Sornàs",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 1",
+   "lon": 1.527845,
+   "lat": 42.565297,
+   "ua": [
+    "SUBLE 39"
+   ]
+  },
+  {
+   "codi": "205",
+   "nom": "EPA dels Gravats dels Camps de Sornàs",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4",
+   "lon": 1.527845,
+   "lat": 42.565297,
+   "ua": [
+    "SUBLE 39"
+   ]
+  },
+  {
+   "codi": "206",
+   "nom": "EPA de La Mina de Llorts",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 1",
+   "lon": 1.532752,
+   "lat": 42.599737
+  },
+  {
+   "codi": "207",
+   "nom": "EPA de l'església de Sant Corneli i Sant Cebrià d'Ordino",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 1",
+   "lon": 1.532851,
+   "lat": 42.556864
+  },
+  {
+   "codi": "208",
+   "nom": "EPA del nucli d'Ordino",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4",
+   "lon": 1.533719,
+   "lat": 42.556583
+  },
+  {
+   "codi": "209",
+   "nom": "EPA de l'església de Santa Bàrbara",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 1",
+   "lon": 1.52929,
+   "lat": 42.555542,
+   "ua": [
+    "SUBLE 19",
+    "SUBLE 27"
+   ]
+  },
+  {
+   "codi": "210",
+   "nom": "EPA de la Farga Areny",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "211",
+   "nom": "EPA de les ruïnes de la Meca",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "212",
+   "nom": "EPA del nucli de Segudet",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4",
+   "lon": 1.549338,
+   "lat": 42.557567
+  },
+  {
+   "codi": "213",
+   "nom": "EPA de l'església de Sant Martí de la Cortinada- Mola i serradora de Cal Pal",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 1",
+   "lon": 1.517745,
+   "lat": 42.576636
+  },
+  {
+   "codi": "214",
+   "nom": "EPA del nucli de la Cortinada",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4",
+   "lon": 1.518584,
+   "lat": 42.575823
+  },
+  {
+   "codi": "215",
+   "nom": "EPA del Mas d'en Soler",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "216",
+   "nom": "EPA de l'església de Sant Roc de Sornàs",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 1",
+   "lon": 1.527775,
+   "lat": 42.565072
+  },
+  {
+   "codi": "217",
+   "nom": "EPA dels Camps de Sornàs",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4",
+   "lon": 1.52802,
+   "lat": 42.565884,
+   "ua": [
+    "SUBLE 43b"
+   ]
+  },
+  {
+   "codi": "218",
+   "nom": "EPA de l'església de Sant Miquel d'Ansalonga",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 1",
+   "lon": 1.521557,
+   "lat": 42.568411
+  },
+  {
+   "codi": "219",
+   "nom": "EPA del nucli d'Ansalonga",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4",
+   "lon": 1.520775,
+   "lat": 42.568639,
+   "ua": [
+    "SUBLE 44b"
+   ]
+  },
+  {
+   "codi": "220",
+   "nom": "EPA del nucli d'Arans",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4",
+   "lon": 1.517878,
+   "lat": 42.582119
+  },
+  {
+   "codi": "221",
+   "nom": "EPA de l'església de Sant Serni de Llorts",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 1",
+   "lon": 1.526639,
+   "lat": 42.596398
+  },
+  {
+   "codi": "222",
+   "nom": "EPA del nucli de Llorts",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4",
+   "lon": 1.526491,
+   "lat": 42.596582
+  },
+  {
+   "codi": "223",
+   "nom": "EPA del Vilaró",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4",
+   "lon": 1.526151,
+   "lat": 42.593406
+  },
+  {
+   "codi": "224",
+   "nom": "EPA De L'Església De Sant Pere Del Serrat",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 1",
+   "lon": 1.526639,
+   "lat": 42.596398
+  },
+  {
+   "codi": "225",
+   "nom": "EPA De La Farga Del Serrat",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "226",
+   "nom": "EPA De Les Fargues Del Puntal",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "227",
+   "nom": "EPA De Les Cabanes Del Castellar",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 1"
+  },
+  {
+   "codi": "228",
+   "nom": "EPA De La Coma Del Forat",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "229",
+   "nom": "Jaciment Paleontològic 16",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "230",
+   "nom": "EPP Castanyesa",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "231",
+   "nom": "EPP Manyanet",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "232",
+   "nom": "Pletes d'Encodina",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.527222,
+   "lat": 42.625795
+  },
+  {
+   "codi": "233",
+   "nom": "Orri De La Serrera",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.580082,
+   "lat": 42.620899
+  },
+  {
+   "codi": "234",
+   "nom": "Feixes De Les Planes De Sornàs",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.529498,
+   "lat": 42.570071,
+   "ua": [
+    "SUBLE 43c"
+   ]
+  },
+  {
+   "codi": "235",
+   "nom": "Orri de la Pleta del Bruig",
+   "tipus": "Construcció",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.496122,
+   "lat": 42.635213
+  },
+  {
+   "codi": "236",
+   "nom": "Arbre Codi 3003",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.53351,
+   "lat": 42.550281,
+   "ua": [
+    "SUBLE 13d"
+   ]
+  },
+  {
+   "codi": "237",
+   "nom": "Arbre Codi 3007",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.539184,
+   "lat": 42.557612,
+   "ua": [
+    "SUBLE 02B"
+   ]
+  },
+  {
+   "codi": "238",
+   "nom": "Arbre Codi 3009",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.540802,
+   "lat": 42.620042,
+   "ua": [
+    "SUNC 08B"
+   ]
+  },
+  {
+   "codi": "239",
+   "nom": "Arbre Codi 3020",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.533332,
+   "lat": 42.55361
+  },
+  {
+   "codi": "240",
+   "nom": "Arbre Codi 3034",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.532266,
+   "lat": 42.555987,
+   "ua": [
+    "SUBLE 27"
+   ]
+  },
+  {
+   "codi": "241",
+   "nom": "Arbre Codi 3035",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.540515,
+   "lat": 42.558251,
+   "ua": [
+    "SUBLE 29a"
+   ]
+  },
+  {
+   "codi": "242",
+   "nom": "Arbre Codi 3018",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.529111,
+   "lat": 42.568979,
+   "ua": [
+    "SUBLE 43c"
+   ]
+  },
+  {
+   "codi": "243",
+   "nom": "Arbre Codi 3008",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.520955,
+   "lat": 42.587001,
+   "ua": [
+    "SUBLE 62"
+   ]
+  },
+  {
+   "codi": "244",
+   "nom": "Arbre Codi 3031",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.549229,
+   "lat": 42.569771,
+   "ua": [
+    "SUBLE 64a"
+   ]
+  },
+  {
+   "codi": "245",
+   "nom": "Arbre Codi 3032",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.549047,
+   "lat": 42.571597,
+   "ua": [
+    "SUBLE 64a"
+   ]
+  },
+  {
+   "codi": "246",
+   "nom": "Arbre Codi 3033",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.544651,
+   "lat": 42.563195,
+   "ua": [
+    "SUBLE 64c"
+   ]
+  },
+  {
+   "codi": "247",
+   "nom": "Arbre Codi 3027",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.543432,
+   "lat": 42.591322,
+   "ua": [
+    "SUBLE 67b"
+   ]
+  },
+  {
+   "codi": "248",
+   "nom": "Arbre Codi 3028",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.542213,
+   "lat": 42.591403,
+   "ua": [
+    "SUBLE 67b"
+   ]
+  },
+  {
+   "codi": "249",
+   "nom": "Arbre Codi 3022",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.524661,
+   "lat": 42.596749,
+   "ua": [
+    "SUBLE 71b"
+   ]
+  },
+  {
+   "codi": "250",
+   "nom": "Arbre Codi 3023",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.523337,
+   "lat": 42.597369,
+   "ua": [
+    "SUBLE 71b"
+   ]
+  },
+  {
+   "codi": "251",
+   "nom": "Arbre Codi 3021",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3",
+   "lon": 1.528671,
+   "lat": 42.597498,
+   "ua": [
+    "SUBLE 72a"
+   ]
+  },
+  {
+   "codi": "353",
+   "nom": "Arbreda Codi 310",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "354",
+   "nom": "Arbreda Codi 314",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "356",
+   "nom": "Arbreda Codi 309",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "357",
+   "nom": "Arbreda Codi 319",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "358",
+   "nom": "Arbreda Codi 306",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "359",
+   "nom": "Arbreda Codi 312",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "360",
+   "nom": "Arbreda Codi 307",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "361",
+   "nom": "Arbreda Codi 308",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "362",
+   "nom": "Arbreda Codi 320",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "365",
+   "nom": "Arbreda Codi 304",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "366",
+   "nom": "Arbreda Codi 305",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "367",
+   "nom": "Arbreda Codi 317",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "368",
+   "nom": "Arbreda Codi 321",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "370",
+   "nom": "Solà de Riambert",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "371",
+   "nom": "Els Comuns",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "372",
+   "nom": "El Tosquer",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "373",
+   "nom": "Camí Ral Ansalonga",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "374",
+   "nom": "Riu de Casamanya",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "375",
+   "nom": "Clot de l'Ensegur II",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "376",
+   "nom": "Planell Ensegur I",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "377",
+   "nom": "Planell de l'Ensegur II",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "378",
+   "nom": "Planell de l'Ensegur III",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "379",
+   "nom": "Camí Ral Llorts I",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "380",
+   "nom": "Bordes de la Mollera",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "381",
+   "nom": "L'Ausany III",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "382",
+   "nom": "L'Ausany IV",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "383",
+   "nom": "L'Ausany II",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "384",
+   "nom": "Prada del Serrat IV",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "385",
+   "nom": "L'Ausany I",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "386",
+   "nom": "Les marrades",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "387",
+   "nom": "Puntal I",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "388",
+   "nom": "Castellar",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "389",
+   "nom": "Prada del Serrat I",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "390",
+   "nom": "Prada del Serrat II",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "391",
+   "nom": "Prada del Serrat III",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "392",
+   "nom": "EPA Estany Més Amunt de Tristaina",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "393",
+   "nom": "EPA Cabana de Duedra",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "394",
+   "nom": "EPA Abric de l’Estany",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "395",
+   "nom": "EPA Estany del Mig de Tristaina",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "396",
+   "nom": "EPA Estany I de Tristaina",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "397",
+   "nom": "EPA Pleta del Bruig",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "398",
+   "nom": "EPA Orris Comís Vell",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "399",
+   "nom": "EPA Pleta de les Planes",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "400",
+   "nom": "EPA Estany Esbalçat",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "401",
+   "nom": "EPA Feixar de Baladre",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "402",
+   "nom": "EPA Plea del Freixar del Baladre",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "403",
+   "nom": "EPA Rialb",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "404",
+   "nom": "EPA Pas del Monjo Pleta de Banyell",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "405",
+   "nom": "EPA Sorteny",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "406",
+   "nom": "EPA Estanyó",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "407",
+   "nom": "EPA Borda de Cal Buno",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "408",
+   "nom": "EPA Borda de Cal Joanet de Sornàs",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "409",
+   "nom": "EPA Planell de la Rabassa",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "410",
+   "nom": "EPA Borda de Casa Barro",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "411",
+   "nom": "EPA Cabana de Besalí",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "412",
+   "nom": "EPA Coma del Mig",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "413",
+   "nom": "EPA Cabana Roca Bruna Roja",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "414",
+   "nom": "EPA Encodina",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "415",
+   "nom": "EPA Borda Nova",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "416",
+   "nom": "EPA Cabana Coma Obaga",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "417",
+   "nom": "EPA Pleta de l’Angolella",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "418",
+   "nom": "EPA Serra d’Arcalís",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "419",
+   "nom": "EPA L’Abarsetà",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "420",
+   "nom": "EPA Borda Puntal i Cal Ramonguem",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "421",
+   "nom": "EPA Cabana de Banyell",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "422",
+   "nom": "EPA Les Planes",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "423",
+   "nom": "EPA Comís Vell",
+   "tipus": "Espai de presumpció arqueològica o paleontològica",
+   "categoria": "EPA",
+   "nivell": "Nivell 4"
+  },
+  {
+   "codi": "423",
+   "nom": "Arbreda Codi 311 (mort darrer arbre)",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "424",
+   "nom": "Arbre Codi 3006",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "425",
+   "nom": "Pont de l'Estarell",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "426",
+   "nom": "Mines de Llorts 2",
+   "tipus": "Mollera",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "427",
+   "nom": "Arbre Codi 3024",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "428",
+   "nom": "Arbre Codi 3025",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "429",
+   "nom": "Arbre Codi 3026",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "430",
+   "nom": "Arbre Codi 3029",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "431",
+   "nom": "Arbre Codi 3030",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "432",
+   "nom": "Arbre Codi 3001",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "433",
+   "nom": "Arbre Codi 3004",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "434",
+   "nom": "Arbre Codi 3005",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "435",
+   "nom": "Arbre Codi 3006",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "436",
+   "nom": "Arbre Codi 3007",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "437",
+   "nom": "Arbre Codi 3008",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "438",
+   "nom": "Arbre Codi 3009",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "439",
+   "nom": "Arbre Codi 3010",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "440",
+   "nom": "Arbre Codi 3011",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "441",
+   "nom": "Arbre Codi 3012",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "442",
+   "nom": "Arbre Codi 3013",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "443",
+   "nom": "Arbre Codi 3014",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "444",
+   "nom": "Arbre Codi 3015",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "445",
+   "nom": "Arbre Codi 3016",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "446",
+   "nom": "Arbre Codi 3017",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "447",
+   "nom": "Arbre Codi 3019",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "448",
+   "nom": "Arbreda Codi 301",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "449",
+   "nom": "Arbreda Codi 302",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "450",
+   "nom": "Arbreda Codi 303",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "451",
+   "nom": "Arbreda Codi 313",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "452",
+   "nom": "Arbreda Codi 316",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "453",
+   "nom": "Arbreda Codi 315",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  },
+  {
+   "codi": "454",
+   "nom": "Arbreda Codi 318",
+   "tipus": "Arbre singular",
+   "categoria": "IC",
+   "nivell": "Nivell 3"
+  }
+ ]
+}
