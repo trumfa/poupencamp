@@ -2,6 +2,18 @@
 
 Una entrada per modificació, de la més nova a la més antiga. Vegeu `../INSTRUCCIONS.md` (procediment B).
 
+## 2026-12-05 · Catàleg, convenis i enllaços oficials (tancament de la revisió)
+- **Enllaços:** les fonts de `document.json` enllacen al BOPA (núm. 130 del 2025, 46 i 141 del 2026); la còpia del Drive
+  queda a `copia_drive`.
+- **Catàleg comunal** (`cataleg.json`, `scripts/ordino/cataleg.py`): els 351 béns del llistat de l'article 6 de les
+  ordinacions del catàleg (16 BIC, 9 BI, 64 espais de presumpció arqueològica i 262 de l'inventari comunal:
+  construccions, arbres singulars, molleres, itineraris…), amb el nivell de protecció. 211 tenen coordenades i 59 són
+  dins d'una unitat d'actuació. A la web: capa del plànol i llista a la fitxa de cada unitat.
+- **Convenis** (`convenis.json`, `scripts/ordino/convenis.py`): els 76 convenis de l'annex 2 de la memòria (la majoria,
+  cessions al Govern per a l'eixample de la CG-3), amb data, tram, tipus, a favor de qui, finalitat i referències
+  cadastrals; 45 situats i 34 dins d'una unitat. No es copien els signants ni el text de l'objecte (noms de persones i
+  societats). A la web: capa del plànol i apartat a la fitxa de la unitat.
+
 ## 2026-12-05 · Versió planera de les claus i apartats corregits
 - **Claus** (`scripts/ordino/planer_claus.py`): els 127 paràmetres de les 13 claus amb paràmetres tenen una versió en
   llenguatge planer escrita a partir dels articles 105–121 (abans «pl» eren les primeres frases del text normatiu).

@@ -1,0 +1,1007 @@
+{
+ "_nota": "Convenis urbanístics de l'annex 2 de la memòria de la revisió excepcional del POUP d'Ordino (BOPA núm. 130 del 3-11-2025). Generat per scripts/ordino/convenis.py. Sense els signants ni el text de l'objecte (hi ha noms de persones): només el tipus, a favor de qui és i la finalitat. «ua»: unitat d'actuació dibuixada que conté el punt.",
+ "convenis": [
+  {
+   "id": 1,
+   "data": "2019-10-07",
+   "tipus": "cessió d'ús",
+   "a_favor_de": "Comú",
+   "finalitat": "una àrea de repòs i de divulgació de la història de l'electricitat (antic transformador d'Ansalonga)",
+   "parcel·les": [
+    "2P0028",
+    "3U00288"
+   ]
+  },
+  {
+   "id": 2,
+   "data": "2020-06-16",
+   "tipus": "cessió d'ús",
+   "a_favor_de": "Comú",
+   "parcel·les": [
+    "3P05209",
+    "3U05209"
+   ],
+   "nota": "Per 5 anys, prorrogables de 2 en 2 anys.",
+   "lon": 1.529184,
+   "lat": 42.553955,
+   "ua": [
+    "SUBLE 20"
+   ]
+  },
+  {
+   "id": 3,
+   "data": "2020-06-09",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Comú",
+   "parcel·les": [
+    "3P05235"
+   ],
+   "nota": "Cessió anticipada i perpètua.",
+   "lon": 1.531821,
+   "lat": 42.55435
+  },
+  {
+   "id": 4,
+   "data": "2020-11-05",
+   "tipus": "cessió d'ús",
+   "a_favor_de": "Comú",
+   "finalitat": "aparcament públic",
+   "parcel·les": [
+    "3U21794"
+   ],
+   "nota": "A precari i gratuïta.",
+   "lon": 1.531818,
+   "lat": 42.559556
+  },
+  {
+   "id": 5,
+   "data": "2020-09-22",
+   "tipus": "cessió d'ús",
+   "a_favor_de": "Comú",
+   "finalitat": "aparcament públic",
+   "parcel·les": [
+    "3P00013",
+    "3U00013"
+   ],
+   "nota": "Per 5 anys, prorrogables de 2 en 2 anys.",
+   "lon": 1.527414,
+   "lat": 42.563965,
+   "ua": [
+    "SUBLE 03A"
+   ]
+  },
+  {
+   "id": 6,
+   "data": "2021-10-12",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Comú",
+   "parcel·les": [
+    "3P00078",
+    "3U00078"
+   ],
+   "nota": "Cessió perpètua i gratuïta d'una franja de terreny.",
+   "lon": 1.526849,
+   "lat": 42.563155,
+   "ua": [
+    "SUBLE 32c"
+   ]
+  },
+  {
+   "id": 7,
+   "data": "2022-03-23",
+   "tipus": "reserva de sòl",
+   "a_favor_de": "Comú",
+   "finalitat": "la desviació de Llorts",
+   "nota": "Eventual cessió: el propietari reserva el sòl per a la desviació."
+  },
+  {
+   "id": 8,
+   "data": "2022-06-15",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Comú",
+   "parcel·les": [
+    "3U00007"
+   ],
+   "nota": "Cessió anticipada i perpètua.",
+   "lon": 1.528638,
+   "lat": 42.565618,
+   "ua": [
+    "SUBLE 39"
+   ]
+  },
+  {
+   "id": 9,
+   "data": "2022-06-01",
+   "tipus": "reparcel·lació",
+   "a_favor_de": "Comú",
+   "nota": "Fixa els paràmetres urbanístics de la parcel·la que resultarà d'una futura reparcel·lació."
+  },
+  {
+   "id": 10,
+   "data": "2022-10-25",
+   "tipus": "cessió temporal",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3 a Llorts",
+   "parcel·les": [
+    "3U24132"
+   ],
+   "nota": "El Comú i el Quart de Llorts cedeixen temporalment dues parcel·les.",
+   "lon": 1.524837,
+   "lat": 42.591275,
+   "ua": [
+    "SUBLE 62"
+   ]
+  },
+  {
+   "id": 11,
+   "data": "2022-06-02",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern i Comú",
+   "finalitat": "la desviació d'Ordino (PSNIV i PSIVA)",
+   "parcel·les": [
+    "3P00078"
+   ],
+   "nota": "Cessions anticipades; els propietaris conserven els drets urbanístics del terreny cedit, que compten en el repartiment d'edificabilitat de la unitat d'actuació.",
+   "lon": 1.528697,
+   "lat": 42.562217,
+   "ua": [
+    "SUBLE 32b"
+   ]
+  },
+  {
+   "id": 12,
+   "data": "2023-04-18",
+   "tipus": "servitud de pas",
+   "a_favor_de": "Comú",
+   "finalitat": "el pas de vehicles i persones i subministrament elèctric de la urbanització (UA 21)"
+  },
+  {
+   "id": 13,
+   "data": "2015-03-12",
+   "tram": "La Cortinada-Arans - Terreny 2",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01271"
+   ],
+   "lon": 1.518114,
+   "lat": 42.578258,
+   "ua": [
+    "PAU E"
+   ]
+  },
+  {
+   "id": 14,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 3",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01270"
+   ],
+   "lon": 1.51854,
+   "lat": 42.578633,
+   "ua": [
+    "PAU E"
+   ]
+  },
+  {
+   "id": 15,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 4",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01261"
+   ],
+   "lon": 1.518784,
+   "lat": 42.579096,
+   "ua": [
+    "PAU E"
+   ]
+  },
+  {
+   "id": 16,
+   "data": "2015-04-22",
+   "tram": "La Cortinada-Arans - Terreny 9",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01253"
+   ],
+   "lon": 1.519143,
+   "lat": 42.580587
+  },
+  {
+   "id": 17,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 10",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01251"
+   ],
+   "lon": 1.519174,
+   "lat": 42.580798,
+   "ua": [
+    "SUNC 07"
+   ]
+  },
+  {
+   "id": 19,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 12",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00465"
+   ],
+   "lon": 1.519304,
+   "lat": 42.581129,
+   "ua": [
+    "SUBLE 55"
+   ]
+  },
+  {
+   "id": 20,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 13",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01257"
+   ],
+   "lon": 1.519083,
+   "lat": 42.58138,
+   "ua": [
+    "SUNC 07"
+   ]
+  },
+  {
+   "id": 21,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 14",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01259"
+   ],
+   "lon": 1.518928,
+   "lat": 42.581787,
+   "ua": [
+    "SUNC 07"
+   ]
+  },
+  {
+   "id": 22,
+   "data": "2014-10-14",
+   "tram": "La Cortinada-Arans - Terreny 15",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00466"
+   ],
+   "lon": 1.519083,
+   "lat": 42.58193,
+   "ua": [
+    "SUBLE 55"
+   ]
+  },
+  {
+   "id": 24,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 18-19",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00662",
+    "3Q9503"
+   ],
+   "lon": 1.517412,
+   "lat": 42.577428
+  },
+  {
+   "id": 25,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 1,5,6,7,8",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "lon": 1.518951,
+   "lat": 42.579101,
+   "ua": [
+    "SUBLE 55"
+   ]
+  },
+  {
+   "id": 26,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 1",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01267"
+   ],
+   "lon": 1.519202,
+   "lat": 42.582365
+  },
+  {
+   "id": 29,
+   "data": "2014-10-24",
+   "tram": "La Cortinada-Arans - Terreny 4",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00841"
+   ],
+   "lon": 1.519314,
+   "lat": 42.583339,
+   "ua": [
+    "SUBLE 60B"
+   ]
+  },
+  {
+   "id": 30,
+   "data": "2014-03-07",
+   "tram": "La Cortinada-Arans - Terreny 5",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00710"
+   ],
+   "lon": 1.519567,
+   "lat": 42.583711,
+   "ua": [
+    "SUBLE 61"
+   ]
+  },
+  {
+   "id": 31,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 6",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00840"
+   ],
+   "lon": 1.519399,
+   "lat": 42.583708,
+   "ua": [
+    "SUBLE 60B"
+   ]
+  },
+  {
+   "id": 32,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 8",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01370"
+   ],
+   "lon": 1.519946,
+   "lat": 42.584368
+  },
+  {
+   "id": 33,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 9",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01369"
+   ],
+   "lon": 1.520371,
+   "lat": 42.58473
+  },
+  {
+   "id": 34,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 10",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00711"
+   ],
+   "lon": 1.520735,
+   "lat": 42.584931,
+   "ua": [
+    "SUBLE 61"
+   ]
+  },
+  {
+   "id": 35,
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 11",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00712"
+   ],
+   "lon": 1.520713,
+   "lat": 42.585095,
+   "ua": [
+    "SUBLE 61"
+   ]
+  },
+  {
+   "id": 36,
+   "data": "2007-11-29",
+   "tram": "La Cortinada-Arans - Terreny 13",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3"
+  },
+  {
+   "id": 37,
+   "data": "2016-12-16",
+   "tram": "La Cortinada-Arans - Terreny 13",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00834"
+   ],
+   "lon": 1.520951,
+   "lat": 42.585587,
+   "ua": [
+    "SUBLE 60c"
+   ]
+  },
+  {
+   "id": 38,
+   "data": "2014-04-06",
+   "tram": "La Cortinada-Arans - Terreny 14, 15 i 16",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3"
+  },
+  {
+   "id": 39,
+   "data": "2014-10-13",
+   "tram": "El Cresp - El Vilaró - Terreny 1",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00432"
+   ],
+   "lon": 1.522452,
+   "lat": 42.588235,
+   "ua": [
+    "SUBLE 63a"
+   ]
+  },
+  {
+   "id": 40,
+   "data": "2018-03-23",
+   "tram": "El Cresp - El Vilaró - Terreny 2",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "lon": 1.523115,
+   "lat": 42.588638,
+   "ua": [
+    "SUBLE 63a"
+   ]
+  },
+  {
+   "id": 41,
+   "data": "2016-09-06",
+   "tram": "El Cresp - El Vilaró - Terreny 3",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01035"
+   ],
+   "lon": 1.5243,
+   "lat": 42.590237,
+   "ua": [
+    "SUBLE 62"
+   ]
+  },
+  {
+   "id": 42,
+   "ids": [
+    42,
+    45
+   ],
+   "data": "2016-09-06",
+   "tram": "El Cresp - El Vilaró - Terreny 4",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "lon": 1.524926,
+   "lat": 42.591223,
+   "ua": [
+    "SUBLE 63b"
+   ]
+  },
+  {
+   "id": 43,
+   "data": "2014-10-13",
+   "tram": "El Cresp - El Vilaró - Terreny 5, 6 I 7",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "lon": 1.525208,
+   "lat": 42.591998
+  },
+  {
+   "id": 44,
+   "data": "2014-10-13",
+   "tram": "El Vilaró - Llorts - Terreny 1, 2, 8, 9",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "lon": 1.526741,
+   "lat": 42.594138,
+   "ua": [
+    "SUBLE 63c"
+   ]
+  },
+  {
+   "id": 46,
+   "data": "2015-04-22",
+   "tram": "El Vilaró - Llorts - Terreny 5",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01018"
+   ],
+   "lon": 1.525438,
+   "lat": 42.593346,
+   "ua": [
+    "SUBLE 62"
+   ]
+  },
+  {
+   "id": 47,
+   "data": "2014-11-17",
+   "tram": "El Vilaró - Llorts - Terreny 7",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00402"
+   ]
+  },
+  {
+   "id": 48,
+   "data": "2015-03-17",
+   "tram": "El Vilaró - Llorts - Terreny 10",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P02664"
+   ]
+  },
+  {
+   "id": 49,
+   "data": "2015-03-17",
+   "tram": "El Vilaró - Llorts - Terreny 13",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P02659"
+   ],
+   "lon": 1.526464,
+   "lat": 42.595563
+  },
+  {
+   "id": 50,
+   "data": "2015-10-26",
+   "tram": "El Vilaró - Llorts - Terreny 16 i 17",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "lon": 1.525508,
+   "lat": 42.5935
+  },
+  {
+   "id": 51,
+   "data": "2014-10-13",
+   "tram": "El Vilaró - Llorts - Terreny 18",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "lon": 1.52604,
+   "lat": 42.593789,
+   "ua": [
+    "SUBLE 68"
+   ]
+  },
+  {
+   "id": 52,
+   "data": "2015-03-17",
+   "tram": "Sortida de Llorts - Terreny 3",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "lon": 1.530226,
+   "lat": 42.598759,
+   "ua": [
+    "PAU I"
+   ]
+  },
+  {
+   "id": 53,
+   "data": "2014-10-13",
+   "tram": "Sortida de Llorts - Terreny 5",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01066"
+   ],
+   "lon": 1.530851,
+   "lat": 42.598889,
+   "ua": [
+    "SUBLE 72a"
+   ]
+  },
+  {
+   "id": 54,
+   "data": "2014-10-13",
+   "tram": "Sortida de Llorts - Terreny 8",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P02761"
+   ],
+   "lon": 1.531791,
+   "lat": 42.59955
+  },
+  {
+   "id": 55,
+   "data": "2015-11-27",
+   "tram": "Sortida de Llorts - Terreny 10",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01223"
+   ],
+   "lon": 1.530445,
+   "lat": 42.598839,
+   "ua": [
+    "PAU I"
+   ]
+  },
+  {
+   "id": 56,
+   "data": "2014-10-13",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 2",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P02746"
+   ]
+  },
+  {
+   "id": 57,
+   "data": "2014-10-14",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 3",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3"
+  },
+  {
+   "id": 59,
+   "data": "2015-10-12",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 6",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U20249"
+   ]
+  },
+  {
+   "id": 60,
+   "data": "2015-03-12",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 7",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U01104"
+   ]
+  },
+  {
+   "id": 61,
+   "data": "2014-10-13",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 8",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U20114"
+   ]
+  },
+  {
+   "id": 62,
+   "data": "2014-10-13",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 9",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U01105"
+   ]
+  },
+  {
+   "id": 63,
+   "data": "2014-10-13",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 10",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U20104"
+   ]
+  },
+  {
+   "id": 64,
+   "data": "2014-10-13",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 11",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U01107"
+   ]
+  },
+  {
+   "id": 65,
+   "data": "2014-10-13",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 12",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U01099"
+   ]
+  },
+  {
+   "id": 66,
+   "data": "2014-10-13",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 12+18a",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U01099"
+   ]
+  },
+  {
+   "id": 67,
+   "data": "2014-10-29",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 14",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U20104"
+   ]
+  },
+  {
+   "id": 68,
+   "data": "2014-10-13",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 1, 4",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U20248"
+   ]
+  },
+  {
+   "id": 70,
+   "data": "2014-12-12",
+   "tram": "Riu Ferreroles-Salines- Terreny 1",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U20074"
+   ]
+  },
+  {
+   "id": 71,
+   "data": "2014-12-12",
+   "tram": "Riu Ferreroles-Salines- Terreny 3",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U20076"
+   ]
+  },
+  {
+   "id": 72,
+   "data": "2014-12-12",
+   "tram": "Rotonda de les Salines-El Serrat",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U20101"
+   ]
+  },
+  {
+   "id": 73,
+   "data": "2015-06-04",
+   "tram": "Rotonda de les Salines-El Serrat",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3"
+  },
+  {
+   "id": 74,
+   "data": "2015-07-02",
+   "tram": "Rotonda de les Salines-El Serrat",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3"
+  },
+  {
+   "id": 75,
+   "data": "2014-10-13",
+   "tram": "Rotonda de les Salines-El Serrat",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U20017"
+   ]
+  },
+  {
+   "id": 76,
+   "data": "2014-10-13",
+   "tram": "Rotonda de les Salines-El Serrat",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3"
+  },
+  {
+   "id": 77,
+   "ids": [
+    77,
+    18
+   ],
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 11",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01255"
+   ]
+  },
+  {
+   "id": 78,
+   "ids": [
+    78,
+    23
+   ],
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 16",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P01252"
+   ],
+   "lon": 1.519173,
+   "lat": 42.581139,
+   "ua": [
+    "SUNC 07"
+   ]
+  },
+  {
+   "id": 79,
+   "ids": [
+    79,
+    27
+   ],
+   "data": "2014-10-13",
+   "tram": "La Cortinada-Arans - Terreny 2",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00573",
+    "3P00574"
+   ],
+   "lon": 1.519105,
+   "lat": 42.582594,
+   "ua": [
+    "SUBLE 60B"
+   ]
+  },
+  {
+   "id": 80,
+   "ids": [
+    80,
+    28
+   ],
+   "data": "2014-10-23",
+   "tram": "La Cortinada-Arans - Terreny 3",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P00709"
+   ],
+   "lon": 1.5194,
+   "lat": 42.58306,
+   "ua": [
+    "SUBLE 61"
+   ]
+  },
+  {
+   "id": 81,
+   "ids": [
+    81,
+    58
+   ],
+   "data": "2014-10-13",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 5",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3P02747"
+   ]
+  },
+  {
+   "id": 82,
+   "ids": [
+    82,
+    69
+   ],
+   "data": "2014-10-13",
+   "tram": "Mines Llorts-Riu Ferreroles - Terreny 15, 18",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Govern",
+   "finalitat": "l'eixample de la CG-3",
+   "parcel·les": [
+    "3U01100"
+   ]
+  },
+  {
+   "id": 90,
+   "data": "2022-05-25",
+   "tipus": "cessió de la propietat",
+   "a_favor_de": "Comú",
+   "parcel·les": [
+    "3U00001"
+   ],
+   "nota": "Cessió anticipada i perpètua."
+  }
+ ]
+}

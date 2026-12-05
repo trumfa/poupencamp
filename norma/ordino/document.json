@@ -82,7 +82,9 @@
     "articles": "articles.json",
     "claus": "claus.json (scripts/ordino/claus.py, articles 105–121; versió planera: scripts/ordino/planer_claus.py)",
     "fitxes": "fitxes.json",
-    "planols": "data/ordino/ (recintes.geojson, georef.json, georef-fitxes.json); imatges a static/ordino/planols/"
+    "planols": "data/ordino/ (recintes.geojson, georef.json, georef-fitxes.json); imatges a static/ordino/planols/",
+    "cataleg": "cataleg.json (scripts/ordino/cataleg.py: article 6 de les ordinacions del catàleg comunal, BOPA núm. 130)",
+    "convenis": "convenis.json (scripts/ordino/convenis.py: annex 2 de la memòria, BOPA núm. 130; sense signants ni noms)"
   },
   "guions": {
     "articles": "scripts/ordino/normes.py + scripts/ordino/apartats.py",
@@ -90,6 +92,8 @@
     "fitxes": "scripts/ordino/fitxes.py",
     "actius": "scripts/ordino/actius.py",
     "modificacions": "scripts/ordino/modificacions.py",
-    "figures": "scripts/ordino/figures.py"
+    "figures": "scripts/ordino/figures.py",
+    "cataleg": "scripts/ordino/cataleg.py",
+    "convenis": "scripts/ordino/convenis.py"
   }
 }

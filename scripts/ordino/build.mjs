@@ -46,6 +46,17 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
   const fitxes = (await llegeix('fitxes.json')).filter(f => !f.derogada);
   const articles = existsSync(D_('articles.json')) ? await llegeix('articles.json') : [];
   const { claus: CLAUS } = existsSync(D_('claus.json')) ? await llegeix('claus.json') : { claus: {} };
+  // el catàleg de béns protegits i els convenis de l'annex 2 (norma/ordino/cataleg.json i convenis.json, BOPA núm. 130)
+  const N_ = p => join(ARREL, 'norma', 'ordino', p);
+  const CAT = existsSync(N_('cataleg.json')) ? JSON.parse(await readFile(N_('cataleg.json'), 'utf8')).bens : [];
+  const CONV = existsSync(N_('convenis.json')) ? JSON.parse(await readFile(N_('convenis.json'), 'utf8')).convenis : [];
+  const catUA = {}, convUA = {};
+  for (const b of CAT) for (const u of b.ua || []) (catUA[u] ||= []).push(b);
+  for (const c of CONV) for (const u of c.ua || []) (convUA[u] ||= []).push(c);
+  const punts = (l, props) => ({ type: 'FeatureCollection', features: l.filter(b => b.lon).map(b => ({ type: 'Feature', properties: props(b),
+    geometry: { type: 'Point', coordinates: [b.lon, b.lat] } })) });
+  const dataCurta = d => d ? d.split('-').reverse().map(Number).join('-') : 'sense data';
+  const descConveni = c => `núm. ${(c.ids || [c.id]).join(' i ')} (${dataCurta(c.data)}): ${c.tipus || 'conveni'}${c.a_favor_de ? ` a favor del ${c.a_favor_de}` : ''}${c.finalitat ? `, per a ${c.finalitat}` : ''}${c.nota ? `. ${c.nota.replace(/\.$/, '')}` : ''}`;
   const recintes = existsSync(D_('recintes.geojson')) ? await llegeix('recintes.geojson') : { features: [] };
   const recintesOrig = JSON.parse(JSON.stringify(recintes));
   const camp = campDeCorreccio(D_('encaix.json'));
@@ -118,6 +129,10 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
         if (k === '_text') { posa(/RISCOS/.test(sec) ? 'B8' : 'B7', 9, 'Altres determinacions', v.join(' ')); continue; }
         const a = apartat(k); if (a) posa(a[0], a[1], a[2], v);
       }
+    const bc = catUA[f.nom] || [];
+    if (bc.length) posa('B8', 3.5, 'Béns del catàleg dins la unitat', bc.map(b => `${b.nom} (núm. ${b.codi}${b.categoria ? ', ' + b.categoria : ''}${b.nivell ? ', ' + b.nivell.toLowerCase().replace('nivell', 'protecció de nivell') : ''})`).join('; ') + '. Les intervencions en aquests béns han de seguir el catàleg comunal (articles 6 i següents de les seves ordinacions).');
+    const cv = convUA[f.nom] || [];
+    if (cv.length) posa('B7', 8.5, "Convenis signats (annex 2 de la memòria)", (cv.length > 1 ? 'Convenis ' : 'Conveni ') + cv.map(descConveni).join('; ') + '.');
     const zones = [...new Set((T.zones || []).map(z => netaClau(z.codi)).filter(Boolean))];
     const sz = zones.filter(c => claus[c]).map(c => ({ c, n: claus[c].n }));
     const textUsos = sz.map(z => (valors[z.c].find(v => v.p === 'Usos') || {}).no || '').join(' ');
@@ -162,10 +177,19 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
   const CAPES = [
     { i: 'parcelles', n: 'Parcel·les del cadastre', c: '#8C6A4F', o: 20, m: 2, p: true, k: true, e: false, cerca: ['codi', 'referència cadastral', 'adreça', 'nom'] },
     { i: 'edificis', n: 'Edificis del cadastre', c: '#55606E', o: 21, m: 3, p: true, k: true, e: false, cerca: ['codi', 'referència cadastral', 'adreça', 'nom'] },
+    { i: 'cataleg', n: 'Béns del catàleg comunal', c: '#B3412B', o: 35, m: 6, p: true, k: false, e: false, cerca: ['codi', 'nom'],
+      f: "POUP d'Ordino, revisió excepcional (BOPA núm. 130 del 2025): catàleg comunal de béns protegits" },
+    { i: 'convenis', n: 'Convenis urbanístics', c: '#6B4FA0', o: 36, m: 6, p: true, k: false, e: false, cerca: ['conveni'],
+      f: "POUP d'Ordino, revisió excepcional (BOPA núm. 130 del 2025): annex 2 de la memòria, convenis" },
     { i: 'codis', n: 'Codis cadastrals', c: '#3B3F45', o: 30, m: 30, p: true, k: false, e: true, a: ['parcelles'] },
   ];
-  const geo = {};
-  for (const c of CAPES) geo[c.i] = JSON.parse(await readFile(D_(`cadastre/${c.i}.geojson`), 'utf8'));
+  const geo = {
+    cataleg: punts(CAT, b => ({ nom: b.nom, codi: b.codi, tipus: b.tipus || '', categoria: b.categoria || '', 'protecció': b.nivell || '' })),
+    convenis: punts(CONV, c => ({ nom: `Conveni núm. ${(c.ids || [c.id]).join(' i ')}`, conveni: `Conveni ${(c.ids || [c.id]).join(' i ')}`,
+      data: dataCurta(c.data), tipus: c.tipus || '', 'a favor de': c.a_favor_de || '', finalitat: c.finalitat || '', tram: c.tram || '',
+      'parcel·les': (c['parcel·les'] || []).join(', ') })),
+  };
+  for (const c of CAPES) geo[c.i] ||= JSON.parse(await readFile(D_(`cadastre/${c.i}.geojson`), 'utf8'));
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
   const amplia = c => { if (typeof c[0] === 'number') { const [x, y] = aMercator(c[0], c[1]);
     if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } else c.forEach(amplia); };
@@ -178,11 +202,11 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
   for (const c of CAPES) {
     const cos = JSON.stringify(formesDeGeoJSON(geo[c.i], o, c.i));
     await writeFile(join(OUT, 'capes', `${c.i}.json`), cos);
-    capes.push({ i: c.i, n: c.n, c: c.c, o: c.o, p: c.p, m: c.m, a: c.a || [], k: c.k, f: FONT_CAD, e: c.e, u: `capes/${c.i}.json?v=${v8(cos)}` });
+    capes.push({ i: c.i, n: c.n, c: c.c, o: c.o, p: c.p, m: c.m, a: c.a || [], k: c.k, f: c.f || FONT_CAD, e: c.e, u: `capes/${c.i}.json?v=${v8(cos)}` });
     if (!c.cerca) continue;
     for (const ft of geo[c.i].features) {
       const pr = ft.properties || {}, g = ft.geometry || {};
-      const an = g.type === 'Polygon' ? g.coordinates[0] : g.type === 'MultiPolygon' ? g.coordinates[0][0] : null;
+      const an = g.type === 'Polygon' ? g.coordinates[0] : g.type === 'MultiPolygon' ? g.coordinates[0][0] : g.type === 'Point' ? [g.coordinates] : null;
       if (!an || !an.length) continue;
       const lon = an.reduce((s, p) => s + p[0], 0) / an.length, lat = an.reduce((s, p) => s + p[1], 0) / an.length;
       const [mx, my] = aMercator(lon, lat);
