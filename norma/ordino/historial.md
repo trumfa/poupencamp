@@ -2,6 +2,23 @@
 
 Una entrada per modificació, de la més nova a la més antiga. Vegeu `../INSTRUCCIONS.md` (procediment B).
 
+## 2026-12-05 · Ordinacions del catàleg i estudi ambiental per unitat
+- **Inventari del BOPA núm. 130** (1.981 pàgines), classificat segons `../INSTRUCCIONS.md` (secció 1 bis): vegeu la taula
+  del procediment I.
+- **Ordinacions del catàleg** (`cataleg-ordinacions/`, `scripts/ordino/cataleg_ordinacions.py`): els 23 articles del
+  catàleg comunal (pàgines 1.309–1.323): disposicions generals, nivells de protecció, valors ambientals, rius, boscos,
+  paisatge rural, connectors i integració paisatgística. El llistat de l'article 6 remet a `cataleg.json`. A la web,
+  «Catàleg, art. N», enllaçats des dels béns de la unitat (art. 7–9), «Medi ambient i paisatge» (art. 13) i «Rius i
+  torrents» (art. 15).
+- **Estudi ambiental estratègic** (`ambiental.json`, `scripts/ordino/ambiental.py`): no es carrega sencer (no és norma).
+  Les fitxes ja en copien les afectacions per unitat; s'hi afegeix el nom dels 33 codis d'hàbitat que citen (annex VII,
+  taules 1 i 2) i l'apartat 7, «Integració ambiental», que l'estudi d'impacte ambiental de cada pla parcial ha de recollir.
+  La taula d'afectacions ambientals de l'annex 3 (2022) no es guarda: té els codis d'unitat de la revisió anterior.
+- **No es guarden** (categoria 4, enllaç al BOPA): memòries, annexos 1, 3 i 4, fitxes individuals dels béns del
+  catàleg, la resta de l'EAE, el pla de mobilitat i el document comprensiu.
+- **Pendent:** la Llei 9/2003 del patrimoni cultural (amb la Llei 15/2014), que citen les ordinacions del catàleg: falta
+  el text consolidat del Portal jurídic.
+
 ## 2026-12-05 · Catàleg, convenis i enllaços oficials (tancament de la revisió)
 - **Enllaços:** les fonts de `document.json` enllacen al BOPA (núm. 130 del 2025, 46 i 141 del 2026); la còpia del Drive
   queda a `copia_drive`.

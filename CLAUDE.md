@@ -4,7 +4,8 @@ El pla urbanístic (POUP) i el cadastre de les parròquies d'Andorra, en llengua
 
 - **La norma** (articles, claus, fitxes de totes les parròquies i normes generals) és a `norma/`. Per
   carregar una norma nova, aplicar una modificació o corregir-la, segueix **`norma/INSTRUCCIONS.md`**
-  pas a pas.
+  pas a pas. **Què es guarda de cada document del BOPA** (norma, llistats, estudis, justificació) i com: secció 1 bis
+  i procediments F (catàleg), G (convenis) i H (estudi ambiental) de les mateixes instruccions.
 - **Encamp:** la normativa i els textos de la web són JSON a `norma/encamp/taules/` i `norma/encamp/web/` (abans eren al full
   de càlcul de Google, que ja no es fa servir). S'editen des de `/admin/encamp/editor-taules` o amb els scripts de
   `scripts/encamp/` (`taules.py` per llegir i desar amb el format bo); `scripts/encamp/norma.py` en genera les vistes comunes.

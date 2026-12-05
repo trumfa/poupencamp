@@ -1,0 +1,28 @@
+{
+  "parroquia": "Ordino",
+  "nom": "Ordinacions del Catàleg comunal d'edificis, espais i elements d'interès del POUP d'Ordino",
+  "pla": "POUPO",
+  "tipus": "ordinacions",
+  "versio": "Revisió excepcional del POUP (aprovació definitiva, BOPA núm. 130 del 3-11-2025)",
+  "vigent_des_de": "2025-11-03",
+  "ambit": "Els béns del catàleg comunal (llistat a ../cataleg.json), els valors ambientals, naturals i paisatgístics, i la integració paisatgística de les intervencions.",
+  "normes_pdf": null,
+  "desfasament_pagines": 0,
+  "fonts": [
+    {
+      "id": "REV2025",
+      "titol": "Catàleg comunal d'edificis, espais i elements d'interès històric, monumental, cultural, natural i ambiental i els itineraris d'interès de la parròquia subjectes a protecció (pàgines 1.304–1.545 del BOPA)",
+      "tipus": "catàleg",
+      "bopa": {"num": "130", "data": "2025-11-03"},
+      "url": "https://www.bopa.ad/Documents/Detall?doc=QOU_2025_10_22_10_54_34",
+      "copia_drive": "https://drive.google.com/file/d/1iXgX_iuivHYHEVFmiHIAY70soaGfV6OD/view"
+    }
+  ],
+  "dades": {
+    "articles": "articles.json (articles 1–23; el llistat de béns de l'article 6 és a ../cataleg.json)"
+  },
+  "guions": {
+    "articles": "scripts/ordino/cataleg_ordinacions.py",
+    "llistat": "scripts/ordino/cataleg.py"
+  }
+}
