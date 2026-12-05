@@ -305,7 +305,8 @@ for f in fitxes:
     rel = sdib / sup if sup else None
     # si l'etiqueta del plànol 03 no cau dins, o la superfície no quadra: dubtosa
     dins = any(g.buffer(30).contains(Polygon([(x - 1, y - 1), (x + 1, y - 1), (x + 1, y + 1)])) for x, y in (pos or []))
-    dubtosa = (rel is not None and not 0.7 < rel < 1.4) or (pos is not None and not dins) or conf < 1.3
+    # sense etiqueta al plànol 03 no hi ha cap comprovació independent de la posició: cal més confiança
+    dubtosa = (rel is not None and not 0.7 < rel < 1.4) or (pos is not None and not dins) or conf < (1.3 if pos else 1.6)
     informe.append((f['nom'], e, round(sdib), sup, rel and round(rel, 2), round(conf, 2), 'etiqueta dins' if dins else ('sense etiqueta' if not pos else 'ETIQUETA FORA'), 'DUBTOSA' if dubtosa else 'ok'))
     print(*informe[-1], flush=True)
     gw = shp_transform(g.simplify(0.4), lambda xy: np.c_[to4326.transform(xy[:, 0], xy[:, 1])])
