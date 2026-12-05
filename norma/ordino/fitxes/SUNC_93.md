@@ -22,7 +22,7 @@ Unitat d'Actuació de Sòl urbà no consolidat ubicada al Serrat, delimitada a n
 
 ## Objectius
 
-Permetre el creixement del nucli històric del Serrat amb una ordenació respectuosa i coherent amb la seva imatge. Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia, mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic
+Permetre el creixement del nucli històric del Serrat amb una ordenació respectuosa i coherent amb la seva imatge. Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia, mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones., Aconseguir una cessió d'aparcaments i parcs vinculats al Parc Fluvial del Valira i a l'estructra del nucli històric del Serrat, que garanteixi la consolidació de l'accessibilitat d'espais de trobada dins del nucli.
 
 
 ## Sistemes i zones
@@ -37,6 +37,13 @@ Permetre el creixement del nucli històric del Serrat amb una ordenació respect
 | P | Sistema d'espais lliures |  |  |  |
 | E | Sistema d’equipaments |  |  |  |
 | A | Sistema d’aparcaments |  |  |  |
+
+**Zones**
+
+| Codi | Nom | Superfície (m²) | % |
+|---|---|---|---|
+| Z2C/Z2B | Zona de protecció del nucli antic 2/3 | 7023.18 | 7,76% |
+| ZP2 | Zona de protecció rural 2 | 65432.79 | 72,33% |
 
 
 ## Paràmetres

@@ -22,7 +22,7 @@ Unitat d'Actuació de Sòl urbanitzable rural ubicada entre el casc antic d'Aran
 
 ## Objectius
 
-Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents
+Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones.
 
 
 ## Sistemes i zones

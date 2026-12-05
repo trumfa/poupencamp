@@ -22,21 +22,21 @@ Unitat d'Actuació de Sòl urbanitzable, amb un àmbit delimitat per la carreter
 
 ## Objectius
 
-Permetre el creixement sud d'Ordino mitjançant una ordenació residencial aïllada., Donar continuitat al carrer urbanitzat de la UA 18B fins a la carretera del Coll d'Ordino, i garantir la funcionalitat en anella del sistema
+Permetre el creixement sud d'Ordino mitjançant una ordenació residencial aïllada., Donar continuitat al carrer urbanitzat de la UA 18B fins a la carretera del Coll d'Ordino, i garantir la funcionalitat en anella del sistema viari del nucli. Obtenir una cessió d'espais lliures que permeti connectar el camí rural que limita la UA18B amb el vial proposat a l'àmbit, i una altra en continuitat amb l'espai lliure proposat a la UA22.
 
 
 ## Sistemes i zones
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 4797.26 | 28,96% |  |
-| H | Sistema hidrològic | 0.0 | 0% |  |
-| P-E-A | Cessió de sistemes | 1765.08 | 10,66% | 15,00% |
-| P | Sistema d'espais lliures | 1765.08 | 10,66% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 4797.26 | 28,96% |  |  |
+| H | Sistema hidrològic | 0.0 | 0% |  |  |
+| P-E-A | Cessió de sistemes | 1765.08 | 10,66% | 15,00% | True |
+| P | Sistema d'espais lliures | 1765.08 | 10,66% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

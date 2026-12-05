@@ -22,7 +22,7 @@ Polígon d'Actuació de Sòl urbà ubicat a l'oest del nucli d'Ordino, i ubicada
 
 ## Objectius
 
-Garantir la compleció de la urbanització i la cessió dels sòls destinats a sistema viari que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir les condicions de solar d'acord amb la legislació vigent i les condicions mínimes previstes en
+Garantir la compleció de la urbanització i la cessió dels sòls destinats a sistema viari que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir les condicions de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP.
 
 
 ## Sistemes i zones

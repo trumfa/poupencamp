@@ -22,21 +22,21 @@ Unitat d'Actuació de Sòl urbanitzable delimitada a nord i oest per la CG-3 i s
 
 ## Objectius
 
-Permetre el creixement oest d'Ordino al límit amb la CG3 amb una ordenació aïllada., Connectar el carrer de l'Anglada amb el carrer de la Clota Verda, i el carrer Narciso Yepes., Obtenir una cessió d'espais lliures i/o equipaments que complementi el pol equipat format pel Centre d'Alt Rendiment i l'escola
+Permetre el creixement oest d'Ordino al límit amb la CG3 amb una ordenació aïllada., Connectar el carrer de l'Anglada amb el carrer de la Clota Verda, i el carrer Narciso Yepes., Obtenir una cessió d'espais lliures i/o equipaments que complementi el pol equipat format pel Centre d'Alt Rendiment i l'escola andorrana. Preveure una baixada per a vianants que connecti l'àmbit amb les UA27 i UA19.
 
 
 ## Sistemes i zones
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 5610.73 | 35,01% |  |
-| H | Sistema hidrològic | 0.0 | 0,00% |  |
-| P-E-A | Cessió de sistemes | 1562.31 | 9,75% | 15,00% |
-| P | Sistema d'espais lliures | 781.15 | 4,87% |  |
-| E | Sistema d’equipaments | 781.15 | 4,87% |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 5610.73 | 35,01% |  |  |
+| H | Sistema hidrològic | 0.0 | 0,00% |  |  |
+| P-E-A | Cessió de sistemes | 1562.31 | 9,75% | 15,00% | True |
+| P | Sistema d'espais lliures | 781.15 | 4,87% |  |  |
+| E | Sistema d’equipaments | 781.15 | 4,87% |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

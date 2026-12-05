@@ -22,21 +22,21 @@ Unitat d'Actuació de Sòl urbanitzable ubicat a Arans. Delimitada al nord per l
 
 ## Objectius
 
-Permetre el creixement del nucli històric d'Arans amb una ordenació sensible i coherent amb la seva imatge., Garantir una cessió d'espais lliures que funcioni com a connector transversal pel nou creixement i com a lloc d'estada del nou àmbit
+Permetre el creixement del nucli històric d'Arans amb una ordenació sensible i coherent amb la seva imatge., Garantir una cessió d'espais lliures que funcioni com a connector transversal pel nou creixement i com a lloc d'estada del nou àmbit en desenvolupament.
 
 
 ## Sistemes i zones
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 4682.37 | 26,60% |  |
-| H | Sistema hidrològic | 0.0 | 0,00% |  |
-| P-E-A | Cessió de sistemes | 1937.87 | 11,01% | 15,00% |
-| P | Sistema d'espais lliures | 968.93 | 5,50% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments | 968.93 | 5,50% |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 4682.37 | 26,60% |  |  |
+| H | Sistema hidrològic | 0.0 | 0,00% |  |  |
+| P-E-A | Cessió de sistemes | 1937.87 | 11,01% | 15,00% | True |
+| P | Sistema d'espais lliures | 968.93 | 5,50% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments | 968.93 | 5,50% |  |  |
 
 **Zones**
 

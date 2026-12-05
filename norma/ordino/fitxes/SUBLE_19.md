@@ -22,21 +22,21 @@ Unitat d'Actuació de Sòl urbanitzable ubicada a l'oest de la CG-3 i el seu des
 
 ## Objectius
 
-Permetre el creixement oest d'Ordino amb una ordenació aïllada., Obtenir les cessions de l'àmbit vinculades a la protecció de l'ermita de Santa Bàrbara i al Parc Fluvial, així com també a un aparcament
+Permetre el creixement oest d'Ordino amb una ordenació aïllada., Obtenir les cessions de l'àmbit vinculades a la protecció de l'ermita de Santa Bàrbara i al Parc Fluvial, així com també a un aparcament que doni servei a la banda sud de la Parròquia., Aconseguir i urbanitzar el Parc Fluvial que circula pel límit oest del sector i connecta l'accés des de la CG3 a l'ermita de Santa Bàrbara. Restituir el Camí Ral i l'entorn de l'església de Santa Bàrbara d'Ordino. Recollir la baixada cívica de la UA20 i del carrer de la Clota verda i dirigir-la al Parc Fluvial.
 
 
 ## Sistemes i zones
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 9505.21 | 23,13% |  |
-| H | Sistema hidrològic | 0.0 | 0,00% |  |
-| P-E-A | Cessió de sistemes | 4246.98 | 10,33% | 15,00% |
-| P | Sistema d'espais lliures | 2123.49 | 5,17% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments | 2123.49 | 5,17% |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 9505.21 | 23,13% |  |  |
+| H | Sistema hidrològic | 0.0 | 0,00% |  |  |
+| P-E-A | Cessió de sistemes | 4246.98 | 10,33% | 15,00% | True |
+| P | Sistema d'espais lliures | 2123.49 | 5,17% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments | 2123.49 | 5,17% |  |  |
 
 **Zones**
 

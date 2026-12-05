@@ -22,7 +22,7 @@ Polígon d'Actuació de Sòl urbà ubicat a l'oest del nucli de La Cortinada, al
 
 ## Objectius
 
-Garantir la compleció de la urbanització inacabada del carrer del Solà que dóna accés a dos habitatges unifamilars amb autorització anterior a l'entrada en vigor dels Plans d'Ordenació i Urbanisme Parroquials. Fer efectiva la cessió dels sòls destinats a sistema viari que han de garantir que les parcel·les incloses dins l'àmbit puguin adquirir les condicions de solar d'acord amb la legislació vigent i les
+Garantir la compleció de la urbanització inacabada del carrer del Solà que dóna accés a dos habitatges unifamilars amb autorització anterior a l'entrada en vigor dels Plans d'Ordenació i Urbanisme Parroquials. Fer efectiva la cessió dels sòls destinats a sistema viari que han de garantir que les parcel·les incloses dins l'àmbit puguin adquirir les condicions de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP.
 
 
 ## Sistemes i zones

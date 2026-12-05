@@ -29,14 +29,14 @@ Permetre el creixement del nucli de La Cortinada amb una zona residencial unifam
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 1937.33 | 9,69% |  |
-| H | Sistema hidrològic | 285.73 | 1% |  |
-| P-E-A | Cessió de sistemes | 2665.07 | 13,33% | 15,00% |
-| P | Sistema d'espais lliures | 1332.53 | 6,67% |  |
-| E | Sistema d’equipaments | 1332.53 | 6,67% |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 1937.33 | 9,69% |  |  |
+| H | Sistema hidrològic | 285.73 | 1% |  |  |
+| P-E-A | Cessió de sistemes | 2665.07 | 13,33% | 15,00% | True |
+| P | Sistema d'espais lliures | 1332.53 | 6,67% |  |  |
+| E | Sistema d’equipaments | 1332.53 | 6,67% |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

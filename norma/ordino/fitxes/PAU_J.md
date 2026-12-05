@@ -22,7 +22,7 @@ Polígon d'Actuació de Sòl urbà ubicat al sud del nucli del Serrat, ubicada a
 
 ## Objectius
 
-Garantir la compleció de la urbanització inacabada de la Urbanització Les Salines amb autorització anterior a l'entrada en vigor dels plans d'ordenació i urbanisme parroquials i la cessió dels sòls destinats a sistema viari que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest
+Garantir la compleció de la urbanització inacabada de la Urbanització Les Salines amb autorització anterior a l'entrada en vigor dels plans d'ordenació i urbanisme parroquials i la cessió dels sòls destinats a sistema viari que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP.
 
 
 ## Sistemes i zones

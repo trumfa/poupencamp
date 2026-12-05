@@ -29,14 +29,14 @@ Permetre la colmatació del nucli històric del Serrat amb una ordenació respec
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 765.78 | 18,89% |  |
-| H | Sistema hidrològic | 0.0 | 0% |  |
-| P-E-A | Cessió de sistemes | 493.12 | 12,17% | 15,00% |
-| P | Sistema d'espais lliures | 493.12 | 12,17% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 765.78 | 18,89% |  |  |
+| H | Sistema hidrològic | 0.0 | 0% |  |  |
+| P-E-A | Cessió de sistemes | 493.12 | 12,17% | 15,00% | True |
+| P | Sistema d'espais lliures | 493.12 | 12,17% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

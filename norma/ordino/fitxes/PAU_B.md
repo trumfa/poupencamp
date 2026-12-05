@@ -33,6 +33,12 @@ Garantir la compleció de la urbanització i la cessió dels sòls destinats a s
 |---|---|---|---|
 | C | Sistema de comunicacions | 1561.96 | 14,19% |
 
+**Zones**
+
+| Codi | Nom | Superfície (m²) | % |
+|---|---|---|---|
+| ZU1 i ZU2 | Zona urbana 1 i Zona urbana 2 | 9447.16 | 85,81% |
+
 
 ## Paràmetres
 

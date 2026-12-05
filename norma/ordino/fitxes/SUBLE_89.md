@@ -29,20 +29,20 @@ Permetre el creixement del nucli històric del Serrat amb una ordenació respect
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 3480.38 | 42,35% |  |
-| H | Sistema hidrològic | 0.0 | 0,00% |  |
-| P-E-A | Cessió de sistemes | 710.79 | 8,65% | 15,00% |
-| P | Sistema d'espais lliures |  |  |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments | 710.79 | 8,65% |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 3480.38 | 42,35% |  |  |
+| H | Sistema hidrològic | 0.0 | 0,00% |  |  |
+| P-E-A | Cessió de sistemes | 710.79 | 8,65% | 15,00% | True |
+| P | Sistema d'espais lliures |  |  |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments | 710.79 | 8,65% |  |  |
 
 **Zones**
 
 | Codi | Nom | Superfície (m²) | % |
 |---|---|---|---|
-| Z2C/ | Zona de protecció de nucli antic 2/3 | 4027.84 | 49,01% |
+| Z2C/Z2B | Zona de protecció de nucli antic 2/3 | 4027.84 | 49,01% |
 
 
 ## Paràmetres

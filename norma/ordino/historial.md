@@ -2,6 +2,16 @@
 
 Una entrada per modificació, de la més nova a la més antiga. Vegeu `../INSTRUCCIONS.md` (procediment B).
 
+## 2026-12-05 · Fitxes corregides i croquis de l'annex assignats
+- **Fitxes** (`scripts/ordino/fitxes.py`, tornat a passar sobre el volum II i les fitxes de la 1a modificació): 5 taules
+  de superfícies tenien zones buides o codis tallats (PAU B, ZU1 i ZU2; SUNC 93; SUBLE 02B, 32A i 89); 128 objectius
+  quedaven tallats a la primera línia (p. ex. PAU A). Les files «Cessió de sistemes» i «P-E-A» que sumen el detall es
+  marquen `subtotal`. Ara a les 171 fitxes la suma de sistemes i zones és igual a la superfície de l'àmbit.
+- **Croquis** (`scripts/ordino/figures.py`, després de `genera.py --figures ordino`): les 28 figures de l'annex
+  (pàgines 119–130) eren totes a l'article 275. Ara cada croquis té títol («Croquis N. …») i és a l'article que el
+  regula: 1–5, 15 i 16 a l'art. 142 (alçada màxima); 6 i 9 a l'art. 148; 7 i 8 a l'art. 149; 10 a l'art. 163;
+  11–13 a l'art. 110; 14 a l'art. 113.
+
 ## 2026-12-05 · BOPA oficials, 1a modificació definitiva i 2a modificació
 - **BOPA:** revisió excepcional, decret del 3-11-2025 (BOPA núm. 130 del 3-11-2025); 1a modificació, decret del 30-4-2026
   (BOPA núm. 46 del 13-5-2026; aprovació provisional al BOPA núm. 22 del 4-3-2026); 2a modificació, decret del 26-11-2026

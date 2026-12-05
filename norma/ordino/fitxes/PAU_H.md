@@ -18,7 +18,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 ## Objectius
 
-Garantir la compleció de la urbanització inacabada del nucli antic d'Arans i la cessió dels sòls destinats a sistema viari que han de garantir que la parcel·la inclosa dins l'àmbit pugui adquirir la condició de solar d'acord amb la legislació vigent i les condicions
+Garantir la compleció de la urbanització inacabada del nucli antic d'Arans i la cessió dels sòls destinats a sistema viari que han de garantir que la parcel·la inclosa dins l'àmbit pugui adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP.
 
 
 ## Sistemes i zones

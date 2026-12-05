@@ -29,14 +29,14 @@ Permetre la colmatació del nucli històric d'Arans amb una ordenació sensible 
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 0.0 | 0,00% |  |
-| H | Sistema hidrològic | 0.0 | 0% |  |
-| P-E-A | Cessió de sistemes | 1490.68 | 15,00% | 15,00% |
-| P | Sistema d'espais lliures | 1490.68 | 15,00% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 0.0 | 0,00% |  |  |
+| H | Sistema hidrològic | 0.0 | 0% |  |  |
+| P-E-A | Cessió de sistemes | 1490.68 | 15,00% | 15,00% | True |
+| P | Sistema d'espais lliures | 1490.68 | 15,00% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

@@ -22,7 +22,7 @@ Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del nucli de Sorn�
 
 ## Objectius
 
-Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents
+Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya.
 
 
 ## Sistemes i zones
