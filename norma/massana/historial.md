@@ -2,6 +2,20 @@
 
 Una entrada per modificació, de la més nova a la més antiga. Vegeu `../INSTRUCCIONS.md` (procediment B).
 
+## 2026-12-05 · Perímetres de les unitats, zones exactes i claus en llenguatge planer
+- **Plànol 03 (qualificació del sòl, 1:2.000, 30 fulls escanejats del document 07) situat al mapa** (`data/massana/georef.json`,
+  `scripts/massana/georef03.py`): l'escala real és la del text (la barra d'escala dels fulls és errònia) i el gir, 0,52°.
+  19 fulls per correlació amb el cadastre del Comú (residu 1–3 m) i 11 per la quadrícula regular dels fulls.
+- **Etiquetes de les unitats** llegides als fulls (`data/massana/etiquetes03.json`, `scripts/massana/etiquetes03.py`):
+  178 unitats. Al plànol 03 no tots els límits entre unitats veïnes hi són dibuixats, i el perímetre no se'n pot treure.
+- **Perímetres** (`data/massana/recintes.geojson`, `scripts/massana/perimetres-fitxa.py`) a partir del plànol de cada
+  fitxa, on la unitat surt amb tots els colors i la resta esvaïda: escala del text del plànol, posició per correlació
+  amb el mosaic del plànol 03 (o amb el cadastre) i contorn de la zona no esvaïda. RESUM_PERIMETRES
+- **Zones exactes** de cada unitat (ZR2, ZRD, ZS1, Vp…) del document 06: la web les enllaça amb la seva clau.
+- **Claus:** versió planera dels 75 paràmetres de text que faltaven (148/148, `scripts/massana/planer_claus.py`); el
+  segon «Sistema d'ordenació» de la ZC és «Alineació de carrer»; «Espais lliures» i «Cossos i elements volats» fan servir
+  els noms del vocabulari comú (`../INSTRUCCIONS.md`, secció 7); fora un tros repetit als textos de façanes de ZRB–ZRE.
+
 ## 2026-12-05 · BOPA núm. 122 (28-10-2026) i contrast de les fitxes amb el document 06
 - **Aprovació provisional** de la 2a revisió: decret del 23-10-2026 (BOPA núm. 122). Comporta la **suspensió necessària
   de llicències** (art. 3; art. 91 i 92 de la LGOTU) en els sectors on canvia el règim urbanístic. Avís a la web.

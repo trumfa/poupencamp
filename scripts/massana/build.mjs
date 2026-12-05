@@ -9,7 +9,7 @@ import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
-import { aMercator, formesDeGeoJSON } from '../geo.mjs';
+import { aMercator, simplifica, deltes, formesDeGeoJSON } from '../geo.mjs';
 
 const v8 = t => createHash('sha1').update(t).digest('hex').slice(0, 8);
 const esc = t => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -32,6 +32,9 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
   const fitxes = await llegeix(N('fitxes.json'));
   const articles = await llegeix(N('articles.json'));
   const { claus: CLAUS } = await llegeix(N('claus.json'));
+  // les zones exactes de cada unitat (ZR2, ZRD, ZS1, Vp…), de l'estudi d'edificabilitat global (document 06)
+  const E06 = existsSync(N('edificabilitat.json')) ? await llegeix(N('edificabilitat.json')) : {};
+  const CLAU06 = z => z === 'Vp' ? 'Verd privat' : z;
   // la suspensió de llicències i les modificacions del pla vigent (norma/massana/document.json, estat_tramit)
   const DOCJ = await llegeix(N('document.json'));
   const SUSP = (DOCJ.estat_tramit || []).filter(t => t.tipus === 'suspensio').map(t => t.nota).join(' ');
@@ -88,8 +91,10 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
     if (rg.length) posa('B8', 4, 'Riscos naturals', rg.join('. ') + '.');
     if (f.nota) posa('B7', 10, 'Nota sobre el document', f.nota);
     // les claus de zona de la unitat
+    const z06 = (E06[f.nom] || {}).zones || {};
     const zones = [...new Set([...(f.zonificacions ? f.zonificacions.split(/[\s,\/]+/).filter(z => /^[A-Z]{2,4}\d?\*?$/.test(z)) : []),
-      ...Object.keys(f.zones_m2 || {}).map(z => ZONA[z]).filter(Boolean)])];
+      ...(Object.keys(z06).length ? Object.keys(z06).map(CLAU06) : Object.keys(f.zones_m2 || {}).map(z => ZONA[z]).filter(Boolean))])];
+    if (Object.keys(z06).length) posa('B3', 2.5, 'Zones exactes (estudi d\'edificabilitat)', Object.entries(z06).map(([z, v]) => `${CLAU06(z)}${CLAUS[CLAU06(z)] ? ` (${CLAUS[CLAU06(z)].n.toLowerCase()})` : ''}: ${fmt(v)} m²`).join('; ') + '.');
     const sz = zones.filter(c => claus[c]).map(c => ({ c, n: claus[c].n }));
     const textUsos = sz.map(z => (valors[z.c].find(v => v.p === 'Usos') || {}).no || '').join(' ');
     const us = USOS.filter(([, rx]) => rx.test(textUsos)).map(([k]) => k);
@@ -123,6 +128,22 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
     if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } else c.forEach(amplia); };
   geo.parcelles.features.forEach(f => amplia(f.geometry.coordinates));
   const o = [Math.round((x0 + x1) / 2), Math.round((y0 + y1) / 2)];
+  // el perímetre de cada unitat (data/massana/recintes.geojson, scripts/massana/perimetres-fitxa.py): les dubtoses
+  // (superfície molt diferent de la fitxa, posició poc segura) no es dibuixen
+  const REC = join(ARREL, 'data', 'massana', 'recintes.geojson');
+  const recintes = existsSync(REC) ? JSON.parse(await readFile(REC, 'utf8')) : { features: [] };
+  const nomAId = Object.fromEntries(fitxes.map(f => [f.nom, f.id]));
+  const mapaUa = {}, dubtoses = [];
+  for (const r of recintes.features) {
+    const id = nomAId[r.properties.fitxa]; if (!id) continue;
+    if (r.properties.dubtosa) { dubtoses.push(r.properties.fitxa); continue; }
+    const pols = r.geometry.type === 'Polygon' ? [r.geometry.coordinates] : r.geometry.coordinates;
+    for (const P of pols) {
+      const d = deltes(simplifica(P[0].slice(0, -1).map(c => aMercator(c[0], c[1])), 0.8), o);
+      if (d.length >= 6) (mapaUa[id] ||= []).push(d);
+    }
+  }
+  if (dubtoses.length) console.log(`  La Massana: ${dubtoses.length} unitats sense dibuixar (perímetre dubtós): ${dubtoses.join(', ')}`);
   // sense unitats dibuixades, la vista inicial surt del cadastre (com a scripts/parroquies.mjs): on hi ha més edificis
   const bb = [x0 - o[0], y0 - o[1], x1 - o[0], y1 - o[1]].map(Math.round);
   const primer = c => (Array.isArray(c) && c.length ? (typeof c[0] === 'number' ? c : primer(c[0])) : null);
@@ -157,7 +178,7 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
     home_subtitol: "Consulta què diu la 2a revisió del Pla d'Ordenació i Urbanisme Parroquial de la Massana sobre cada unitat d'actuació, " +
       "en llenguatge planer i amb el cadastre del Comú. Atenció: és la revisió aprovada provisionalment (BOPA núm. 122 del 28-10-2026), encara no vigent, i comporta la suspensió de llicències en els sectors on canvia el règim urbanístic.",
     cerca_placeholder: "Unitat (A-, AE-, N-, E-), codi de parcel·la o adreça",
-    cerca_ajuda: "Busca la unitat pel codi (per exemple «E-040», «N-12» o «A-33»), o una parcel·la o un edifici pel codi, la referència cadastral o l'adreça. Les unitats encara no surten dibuixades al plànol.",
+    cerca_ajuda: "Busca la unitat pel codi (per exemple «E-040», «N-12» o «A-33»), o una parcel·la o un edifici pel codi, la referència cadastral o l'adreça. Les unitats es dibuixen a partir del plànol de cada fitxa; si no surt, és que el perímetre no és segur.",
     peu_credits: "Projecte independent · Dades de la 2a revisió del POUP de la Massana (aprovació provisional, BOPA núm. 122 del 2026, no vigent) i del cadastre del Comú de la Massana",
     ua_intro: '', avis_bopa: "Document en tràmit, no vigent. L'únic text vàlid serà el que es publiqui al BOPA.",
     btn_fitxa_bopa: 'Document original (PDF)',
@@ -176,7 +197,7 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
   ].map(([t, d]) => ({ t, d }));
   const data = { pool: [], cfg: { site_url: `${SITE}/massana`, normativa_pdf: 'normes.pdf' }, T,
     blocs: encampData.blocs, params, claus, variants: {}, valors, arts, ua, convenis: [], glossari,
-    mapa: { o, ua: {}, n: 0, bb, nucli, cerca: `capes/cerca.json?v=${v8(cosCerca)}` }, capes,
+    mapa: { o, ua: mapaUa, n: Object.keys(mapaUa).length, bb, nucli, cerca: `capes/cerca.json?v=${v8(cosCerca)}` }, capes,
     parroquia: { id: 'massana', nom: 'La Massana', de: 'de la Massana', pla: 'POUP', informe: TG, visor: VISOR, font: FONT_CAD, titol, desc },
     generat: new Date().toISOString() };
   await writeFile(join(OUT, 'data.json'), JSON.stringify(data));
@@ -226,5 +247,5 @@ ${P.pr.map(x => `<h2>${esc(x.et)}</h2><p>${esc(x.pl)}</p>`).join('\n')}
 ${[url('/'), url('/explora'), ...ua.map(u => url('/ua/' + encodeURIComponent(u.id)))].join('\n')}
 </urlset>
 `);
-  return { id: 'massana', nom: 'La Massana', unitats: nUA, dibuixades: 0, parcelles: geo.parcelles.features.length };
+  return { id: 'massana', nom: 'La Massana', unitats: nUA, dibuixades: Object.keys(mapaUa).length, parcelles: geo.parcelles.features.length };
 }

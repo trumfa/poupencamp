@@ -10,17 +10,20 @@
     {
      "p": "Condicions especials",
      "a": "Article 99",
-     "no": "En cas que l’edificació existent s’enderroqui o sigui objecte d’un procés de reconstrucció, la nova edificació haurà de complir les condicions que s’especifiquen en els articles posteriors. En cas de rehabilitació o reforma no es podrà modificar el pendent del terreny no edificat. En aquesta mateixa zona, l’aparcament exterior de vehicles queda totalment prohibit. Es permetrà únicament el seu jardinatge o el seu aprofitament agrícola. En tot cas, aquesta zona podrà ser pavimentada en un màxim del 33% de la seva superfície. La zona així definida podrà ser tancada mitjançant una paret d’una alçada no inferior a 1,20 metres i no superior a 2 metres, acabada en la seva totalitat amb pedra natural. La porta o tancament d’accés no superarà en cap cas l’alçada del tancament."
+     "no": "En cas que l’edificació existent s’enderroqui o sigui objecte d’un procés de reconstrucció, la nova edificació haurà de complir les condicions que s’especifiquen en els articles posteriors. En cas de rehabilitació o reforma no es podrà modificar el pendent del terreny no edificat. En aquesta mateixa zona, l’aparcament exterior de vehicles queda totalment prohibit. Es permetrà únicament el seu jardinatge o el seu aprofitament agrícola. En tot cas, aquesta zona podrà ser pavimentada en un màxim del 33% de la seva superfície. La zona així definida podrà ser tancada mitjançant una paret d’una alçada no inferior a 1,20 metres i no superior a 2 metres, acabada en la seva totalitat amb pedra natural. La porta o tancament d’accés no superarà en cap cas l’alçada del tancament.",
+     "pl": "Si l'edifici s'enderroca o es reconstrueix, el nou ha de complir les condicions de la zona. En una rehabilitació no es pot canviar el pendent del terreny lliure. El terreny lliure no pot ser aparcament: només jardí o hort, amb un màxim del 33 % pavimentat; es pot tancar amb una paret de pedra natural d'1,20 a 2 m."
     },
     {
      "p": "Sistema d'ordenació",
      "a": "Article 100",
-     "no": "Sistema d’ordenació. El sistema d’ordenació serà bàsicament el per alineacions de carrer amb les precisions i les modificacions que s’indiquen en els apartats i articles posteriors."
+     "no": "Sistema d’ordenació. El sistema d’ordenació serà bàsicament el per alineacions de carrer amb les precisions i les modificacions que s’indiquen en els apartats i articles posteriors.",
+     "pl": "Els edificis es construeixen alineats al carrer (amb les precisions dels articles següents)."
     },
     {
-     "p": "Sistema d'ordenació",
+     "p": "Alineació de carrer",
      "a": "Article 100",
-     "no": "Alineació de carrer. L’edificació no podrà sobrepassar les alineacions de carrer però podrà recular d’aquestes alineacions. La franja de terreny que resulti de la reculada seguirà sent terreny privat en tots els efectes i haurà de donar continuïtat de l’espai públic quant a l’estètica. Caldrà justificar expressament les solucions adoptades mitjançant el projecte corresponent, en relació al conjunt d’edificacions del voltant. El bon manteniment d’aquest espai serà d’obligat compliment."
+     "no": "Alineació de carrer. L’edificació no podrà sobrepassar les alineacions de carrer però podrà recular d’aquestes alineacions. La franja de terreny que resulti de la reculada seguirà sent terreny privat en tots els efectes i haurà de donar continuïtat de l’espai públic quant a l’estètica. Caldrà justificar expressament les solucions adoptades mitjançant el projecte corresponent, en relació al conjunt d’edificacions del voltant. El bon manteniment d’aquest espai serà d’obligat compliment.",
+     "pl": "L'edifici no pot sobrepassar l'alineació del carrer, però pot recular. El tros que queda davant continua sent privat, però s'ha de mantenir bé i ha de lligar estèticament amb el carrer."
     },
     {
      "p": "Índex d'edificabilitat",
@@ -31,7 +34,8 @@
     {
      "p": "Ocupació màxima de la parcel·la",
      "a": "Article 100",
-     "no": "Ocupació de l’edificació. L’edificació podrà situar-se en qualsevol punt del solar amb les limitacions següents: No podrà situar-se a una distància inferior de 1 metre del límits del sòl qualificat d’espai lliure i qualificat de parc o jardí (clau PJ), però pot tenir façana, o de solars en els quals la seva edificació ha de separar-se forçosament dels seus límits."
+     "no": "Ocupació de l’edificació. L’edificació podrà situar-se en qualsevol punt del solar amb les limitacions següents: No podrà situar-se a una distància inferior de 1 metre del límits del sòl qualificat d’espai lliure i qualificat de parc o jardí (clau PJ), però pot tenir façana, o de solars en els quals la seva edificació ha de separar-se forçosament dels seus límits.",
+     "pl": "L'edifici es pot situar en qualsevol punt del solar, però a 1 m com a mínim dels parcs i jardins públics (clau PJ) i dels solars que s'han de separar dels límits (s'hi pot fer façana)."
     },
     {
      "p": "Alçada màxima",
@@ -48,17 +52,20 @@
     {
      "p": "Cobertes",
      "a": "Article 100",
-     "no": "Cobertes. Les cobertes seran a dues aigües i amb pendents compresos entre el 30% i el 55%, i amb una volada de ràfec mínima de 0,45 metres sobre el carrer o la pròpia parcel·la i un màxim definit pel límit de propietat. Quan l’edifici no estigui situat entre parets mitgeres, el carener estarà orientat de forma perpendicular al pendent del terreny o al vial principal al que doni front l’edificació."
+     "no": "Cobertes. Les cobertes seran a dues aigües i amb pendents compresos entre el 30% i el 55%, i amb una volada de ràfec mínima de 0,45 metres sobre el carrer o la pròpia parcel·la i un màxim definit pel límit de propietat. Quan l’edifici no estigui situat entre parets mitgeres, el carener estarà orientat de forma perpendicular al pendent del terreny o al vial principal al que doni front l’edificació.",
+     "pl": "Teulada a dues aigües, amb un pendent del 30 % al 55 % i un ràfec de 0,45 m com a mínim. Si l'edifici no és entre mitgeres, el carener ha d'anar perpendicular al pendent del terreny o al carrer principal."
     },
     {
      "p": "Composició i acabats de façanes",
      "a": "Article 100",
-     "no": "Façanes. Totes les façanes han d’estar recobertes amb paredat tradicional de pedra, almenys, fins al vuitanta-cinc per cent (85%) de la seva superfície. La superfície restant (15%) es podrà recobrir amb paredats tradicionals, adaptant-se a l’entorn existent. S’exigirà, en conseqüència, que les alçades i formes de les cornises, balcons, finestres, miradors i altres elements, segueixin les normes tradicionals de composició, amb prohibició d’emprar materials i cromatismes que no harmonitzin amb el caràcter peculiar de la zona. Es prohibeix colors fluorescents o saturats. Acabats brillants o sintètics, contrastos cromàtics forts entre edificis contigus i materials que no simulin acabat tradicional"
+     "no": "Façanes. Totes les façanes han d’estar recobertes amb paredat tradicional de pedra, almenys, fins al vuitanta-cinc per cent (85%) de la seva superfície. La superfície restant (15%) es podrà recobrir amb paredats tradicionals, adaptant-se a l’entorn existent. S’exigirà, en conseqüència, que les alçades i formes de les cornises, balcons, finestres, miradors i altres elements, segueixin les normes tradicionals de composició, amb prohibició d’emprar materials i cromatismes que no harmonitzin amb el caràcter peculiar de la zona. Es prohibeix colors fluorescents o saturats. Acabats brillants o sintètics, contrastos cromàtics forts entre edificis contigus i materials que no simulin acabat tradicional",
+     "pl": "Com a mínim el 85 % de cada façana ha de ser de paredat tradicional de pedra. Balcons, finestres i cornises han de seguir la composició tradicional; no s'admeten colors fluorescents o saturats, acabats brillants o sintètics ni contrastos forts amb els veïns."
     },
     {
-     "p": "Cossos i elements volats",
+     "p": "Cossos volats sobre la via pública",
      "a": "Article 100",
-     "no": "Cossos i elements volats. Les volades dels balcons no superaran els 0,40 metres en carrers de 2 a 5 metres d’amplada. En els carrers de major amplada podran estendre’s fins a 0,60 metres. En vials impracticables al trànsit rodat, els cossos i elements volats poden situar-se a partir d’una alçada de 2,50 metres respecte a la rasant del vial."
+     "no": "Cossos i elements volats. Les volades dels balcons no superaran els 0,40 metres en carrers de 2 a 5 metres d’amplada. En els carrers de major amplada podran estendre’s fins a 0,60 metres. En vials impracticables al trànsit rodat, els cossos i elements volats poden situar-se a partir d’una alçada de 2,50 metres respecte a la rasant del vial.",
+     "pl": "Els balcons poden volar fins a 0,40 m en carrers de 2 a 5 m d'amplada i fins a 0,60 m en carrers més amples. En carrers sense cotxes, els volats han d'estar a 2,50 m d'alçada com a mínim."
     },
     {
      "p": "Planta soterrani",
@@ -69,7 +76,8 @@
     {
      "p": "Aparcament",
      "a": "Article 100",
-     "no": "Aparcament. Si el viari al qual es té accés no reuneix condicions per al trànsit de vehicles, es dispensa de l’exigència de fer reserva d’aparcament per a l’edificació."
+     "no": "Aparcament. Si el viari al qual es té accés no reuneix condicions per al trànsit de vehicles, es dispensa de l’exigència de fer reserva d’aparcament per a l’edificació.",
+     "pl": "Si el carrer no permet el pas de cotxes, no cal fer places d'aparcament."
     }
    ]
   },
@@ -86,9 +94,10 @@
      "pl": "El soterrani pot ocupar tota la parcel·la (amb 0,50 m de terra a sobre on hi ha d'haver jardí)."
     },
     {
-     "p": "Espais lliures",
+     "p": "Acabats de la parcel·la lliure d’edificació",
      "a": "Article 102",
-     "no": "Tractament de la superfície no ocupada per l’edificació. La superfície empedrada pot admetre accessos al soterrani, amb el desenvolupament mínim necessari, tractat amb paviment dur."
+     "no": "Tractament de la superfície no ocupada per l’edificació. La superfície empedrada pot admetre accessos al soterrani, amb el desenvolupament mínim necessari, tractat amb paviment dur.",
+     "pl": "El terreny empedrat pot tenir la rampa d'accés al soterrani, amb la mida mínima i paviment dur."
     },
     {
      "p": "Alçades reguladores (nombre de plantes)",
@@ -113,7 +122,8 @@
     {
      "p": "Usos",
      "a": "Article 106",
-     "no": "1. En la zona de casc antic s’admeten, com usos principals:\n- Unihabitatge. Sempre que la façana procedent d’una rehabilitació tingui una llargada igual o inferior a 4,80 metres, serà obligatori l’ús d’unihabitatge.\n- Plurihabitatge\n- Residencial\n- Hoteler (menys els de càmping i caravàning)\n- Oficines\n2. En la zona de casc antic, s’admeten com usos compatibles:\n- Sanitari\n- Sòcio-sanitari\n- Social\n- Educatiu\n- Cultural\n- Restauració\n- Comerç petit\n- Industria artesanal (màxim 50m2 de local)\n- Aparcament\n- Agrícola\n3. En la zona de casc antic de Pal, queden prohibits tots aquells usos de les edificacions o solars que comportin qualsevol mena de destorb o molèstia, ja siguin paisatgístics, acústics o de qualsevol altra mena, i en general que atemptin contra la salut i la seguretat de les persones, la salubritat del medi ambient o els béns de tercers. Les activitats preferents són les relacionades amb l’activitat agrícola, l’hoteleria i la restauració familiars, l’art, l’artesania, el petit comerç i sobretot l’habitatge, preferentment el de residència principal.\n4. Tampoc no es permet l’ocupació de vials i espais públics per estocar materials, ferralla i deixalles de qualsevol tipus. En tot cas, cada veí –sense perjudici dels serveis públics de netejaté l’obligació de mantenir net l’entorn immediat del seu habitatge.\n5. Les construccions complementàries (llenyers, galliners, barraques ...) es tracten amb els mateixos criteris que la resta d’edificacions. Les que no compleixin aquesta condició , han d’adaptar-s’hi en el termini màxim de tres anys. Les obres necessàries per fer-ho són considerades, a efectes d’ajuda, obres de rehabilitació."
+     "no": "1. En la zona de casc antic s’admeten, com usos principals:\n- Unihabitatge. Sempre que la façana procedent d’una rehabilitació tingui una llargada igual o inferior a 4,80 metres, serà obligatori l’ús d’unihabitatge.\n- Plurihabitatge\n- Residencial\n- Hoteler (menys els de càmping i caravàning)\n- Oficines\n2. En la zona de casc antic, s’admeten com usos compatibles:\n- Sanitari\n- Sòcio-sanitari\n- Social\n- Educatiu\n- Cultural\n- Restauració\n- Comerç petit\n- Industria artesanal (màxim 50m2 de local)\n- Aparcament\n- Agrícola\n3. En la zona de casc antic de Pal, queden prohibits tots aquells usos de les edificacions o solars que comportin qualsevol mena de destorb o molèstia, ja siguin paisatgístics, acústics o de qualsevol altra mena, i en general que atemptin contra la salut i la seguretat de les persones, la salubritat del medi ambient o els béns de tercers. Les activitats preferents són les relacionades amb l’activitat agrícola, l’hoteleria i la restauració familiars, l’art, l’artesania, el petit comerç i sobretot l’habitatge, preferentment el de residència principal.\n4. Tampoc no es permet l’ocupació de vials i espais públics per estocar materials, ferralla i deixalles de qualsevol tipus. En tot cas, cada veí –sense perjudici dels serveis públics de netejaté l’obligació de mantenir net l’entorn immediat del seu habitatge.\n5. Les construccions complementàries (llenyers, galliners, barraques ...) es tracten amb els mateixos criteris que la resta d’edificacions. Les que no compleixin aquesta condició , han d’adaptar-s’hi en el termini màxim de tres anys. Les obres necessàries per fer-ho són considerades, a efectes d’ajuda, obres de rehabilitació.",
+     "pl": "Usos principals: habitatge (unifamiliar obligatori si la façana rehabilitada fa 4,80 m o menys), plurifamiliar, residencial, hoteler (no càmping) i oficines. També s'hi admeten usos sanitaris, socials, educatius, culturals, restauració, petit comerç, artesania (fins a 50 m²), aparcament i agrícola. A Pal es prohibeixen les activitats molestes i s'afavoreixen l'agricultura, l'hoteleria familiar, l'artesania, el petit comerç i l'habitatge principal; no es poden ocupar els carrers amb materials o deixalles."
     }
    ]
   },
@@ -132,22 +142,26 @@
     {
      "p": "Alçada de les plantes",
      "a": "Article 108",
-     "no": "Alçada de les plantes. L’alçada màxima de la planta baixa serà de 4,50 metres i la de les plantes pis serà de 3,50 metres."
+     "no": "Alçada de les plantes. L’alçada màxima de la planta baixa serà de 4,50 metres i la de les plantes pis serà de 3,50 metres.",
+     "pl": "La planta baixa pot fer com a màxim 4,50 m d'alçada i cada planta pis, 3,50 m."
     },
     {
      "p": "Composició i acabats de façanes",
      "a": "Article 108",
-     "no": "Tractament de façanes. Es revestiran amb pedra o aplacat de pedra, com a mínim en un 30% de la seva superfície de cada façana. Excepte a les façanes que hagin de ser rehabilitades on es permetrà altres tipus d’acabats."
+     "no": "Tractament de façanes. Es revestiran amb pedra o aplacat de pedra, com a mínim en un 30% de la seva superfície de cada façana. Excepte a les façanes que hagin de ser rehabilitades on es permetrà altres tipus d’acabats.",
+     "pl": "Almenys el 30 % de cada façana ha de ser de pedra o aplacat de pedra (en les rehabilitacions s'admeten altres acabats)."
     },
     {
      "p": "Condicions especials",
      "a": "Article 109",
-     "no": "La coberta de l’edifici haurà de tenir un pendent mínim del 0% i màxim del 100%. Es permet la coberta plana al 100% de la superfície de la coberta."
+     "no": "La coberta de l’edifici haurà de tenir un pendent mínim del 0% i màxim del 100%. Es permet la coberta plana al 100% de la superfície de la coberta.",
+     "pl": "La teulada pot tenir qualsevol pendent (del 0 % al 100 %): s'admet la coberta plana."
     },
     {
      "p": "Usos",
      "a": "Article 113",
-     "no": "1. En la zona urbana, s’admeten com usos principals:\n- Plurihabitatge\n- Residencial\n- Hoteler (menys el de càmping i caravàning)\n- Comercial en totes les modalitats\n- Oficines\n- Aparcament\n2. En la zona urbana, s’admeten com usos compatibles:\n- Sanitari\n- Sòcio-sanitari\n- Social\n- Educatiu\n- Religiós\n- Cultural\n- Restauració\n- Esportiu\n- Recreatiu menys sala de festes i discoteques\n- Tallers de reparació de vehicles\n- Industria compatible\n- Magatzems (màxim 300m2 de local)"
+     "no": "1. En la zona urbana, s’admeten com usos principals:\n- Plurihabitatge\n- Residencial\n- Hoteler (menys el de càmping i caravàning)\n- Comercial en totes les modalitats\n- Oficines\n- Aparcament\n2. En la zona urbana, s’admeten com usos compatibles:\n- Sanitari\n- Sòcio-sanitari\n- Social\n- Educatiu\n- Religiós\n- Cultural\n- Restauració\n- Esportiu\n- Recreatiu menys sala de festes i discoteques\n- Tallers de reparació de vehicles\n- Industria compatible\n- Magatzems (màxim 300m2 de local)",
+     "pl": "Usos principals: pisos, residencial, hoteler (no càmping), comerç, oficines i aparcament. També s'hi admeten usos sanitaris, socials, educatius, religiosos, culturals, restauració, esportius, recreatius (no discoteques), tallers de vehicles, indústria compatible i magatzems de fins a 300 m²."
     }
    ]
   },
@@ -178,12 +192,14 @@
     {
      "p": "Composició i acabats de façanes",
      "a": "Article 110",
-     "no": "Tractament de façanes. Es revestiran amb pedra símil país, com a mínim en un 30% de la seva superfície de cada façana. Excepte a les façanes que hagin de ser rehabilitades on es permetrà altres tipus d’acabats."
+     "no": "Tractament de façanes. Es revestiran amb pedra símil país, com a mínim en un 30% de la seva superfície de cada façana. Excepte a les façanes que hagin de ser rehabilitades on es permetrà altres tipus d’acabats.",
+     "pl": "Almenys el 30 % de cada façana ha de ser de pedra símil país (en les rehabilitacions s'admeten altres acabats)."
     },
     {
      "p": "Usos",
      "a": "Article 113",
-     "no": "1. En la zona urbana, s’admeten com usos principals:\n- Plurihabitatge\n- Residencial\n- Hoteler (menys el de càmping i caravàning)\n- Comercial en totes les modalitats\n- Oficines\n- Aparcament\n2. En la zona urbana, s’admeten com usos compatibles:\n- Sanitari\n- Sòcio-sanitari\n- Social\n- Educatiu\n- Religiós\n- Cultural\n- Restauració\n- Esportiu\n- Recreatiu menys sala de festes i discoteques\n- Tallers de reparació de vehicles\n- Industria compatible\n- Magatzems (màxim 300m2 de local)"
+     "no": "1. En la zona urbana, s’admeten com usos principals:\n- Plurihabitatge\n- Residencial\n- Hoteler (menys el de càmping i caravàning)\n- Comercial en totes les modalitats\n- Oficines\n- Aparcament\n2. En la zona urbana, s’admeten com usos compatibles:\n- Sanitari\n- Sòcio-sanitari\n- Social\n- Educatiu\n- Religiós\n- Cultural\n- Restauració\n- Esportiu\n- Recreatiu menys sala de festes i discoteques\n- Tallers de reparació de vehicles\n- Industria compatible\n- Magatzems (màxim 300m2 de local)",
+     "pl": "Usos principals: pisos, residencial, hoteler (no càmping), comerç, oficines i aparcament. També s'hi admeten usos sanitaris, socials, educatius, religiosos, culturals, restauració, esportius, recreatius (no discoteques), tallers de vehicles, indústria compatible i magatzems de fins a 300 m²."
     }
    ]
   },
@@ -196,7 +212,8 @@
     {
      "p": "Condicions especials",
      "a": "Article 112",
-     "no": "a) Nombre màxim de plantes: en els terrenys qualificats amb la clau ZU* es permetrà la construcció d'una planta addicional respecte del nombre màxim de plantes indicat en els plànols d'ordenació del POUP. Aquesta planta addicional quedarà subjecta a les condicions d’ocupació i d’ordenació de l’edificació establertes en aquest apartat.\nb) Ocupació màxima de l'edificació: l'ocupació màxima de l'edificació en cadascuna de les plantes situades per sobre de la cota de referència de l'avinguda Sant Antoni serà del 80% de la superfície de l'àmbit d'implantació edificable, definit per les alineacions i la fondària edificable màxima aplicables. El 20% restant de la superfície d'aquest àmbit haurà de quedar lliure d'edificació per sobre de la cota de referència de l'avinguda Sant Antoni i es destinarà obligatòriament a la formació d'una franja contínua d'obertura paisatgística, en les condicions establertes en l'apartat següent.\nc) Franja no edificable i obertura paisatgística: la superfície corresponent al 20% no ocupat per l'edificació haurà de configurar-se com una franja contínua destinada a garantir l'obertura visual i la permeabilitat paisatgística entre els edificis, des de l'avinguda Sant Antoni cap a la vall. Aquesta franja haurà de complir les condicions següents:\n1. S'estendrà al llarg de tota la fondària de l'edificació, des de l'alineació de l'avinguda Sant Antoni fins al límit posterior de la fondària edificable.\n2. Tindrà una amplada constant i contínua al llarg de tot el seu recorregut, sense estrenyiments ni interrupcions que redueixin l'obertura paisatgística.\n3. La franja corresponent al 20% no ocupat per l'edificació no podrà ser contigua a cap paret mitgera en cap punt del seu recorregut.\n4. A la cota de l'avinguda Sant Antoni es configurarà com un espai exterior de coberta plana transitable, amb accés directe i a peu pla des de l'avinguda, sense perjudici de les adaptacions necessàries per garantir l'accessibilitat i la seguretat.\n5. La franja no edificable del 20% tindrà caràcter privat d'ús públic, i s'haurà de garantir el dret d'accés i ús públic de l'espai.\n6. La conservació, el manteniment, la neteja i les reparacions ordinàries i extraordinàries d'aquest espai seran a càrrec de la propietat privada, sense perjudici de les facultats de supervisió i control que corresponguin al Comú. Aquesta obligació correspondrà a les persones propietàries de l'immoble o, si escau, a la comunitat de propietaris, i s'haurà de mantenir durant tota la vida ú"
+     "no": "a) Nombre màxim de plantes: en els terrenys qualificats amb la clau ZU* es permetrà la construcció d'una planta addicional respecte del nombre màxim de plantes indicat en els plànols d'ordenació del POUP. Aquesta planta addicional quedarà subjecta a les condicions d’ocupació i d’ordenació de l’edificació establertes en aquest apartat.\nb) Ocupació màxima de l'edificació: l'ocupació màxima de l'edificació en cadascuna de les plantes situades per sobre de la cota de referència de l'avinguda Sant Antoni serà del 80% de la superfície de l'àmbit d'implantació edificable, definit per les alineacions i la fondària edificable màxima aplicables. El 20% restant de la superfície d'aquest àmbit haurà de quedar lliure d'edificació per sobre de la cota de referència de l'avinguda Sant Antoni i es destinarà obligatòriament a la formació d'una franja contínua d'obertura paisatgística, en les condicions establertes en l'apartat següent.\nc) Franja no edificable i obertura paisatgística: la superfície corresponent al 20% no ocupat per l'edificació haurà de configurar-se com una franja contínua destinada a garantir l'obertura visual i la permeabilitat paisatgística entre els edificis, des de l'avinguda Sant Antoni cap a la vall. Aquesta franja haurà de complir les condicions següents:\n1. S'estendrà al llarg de tota la fondària de l'edificació, des de l'alineació de l'avinguda Sant Antoni fins al límit posterior de la fondària edificable.\n2. Tindrà una amplada constant i contínua al llarg de tot el seu recorregut, sense estrenyiments ni interrupcions que redueixin l'obertura paisatgística.\n3. La franja corresponent al 20% no ocupat per l'edificació no podrà ser contigua a cap paret mitgera en cap punt del seu recorregut.\n4. A la cota de l'avinguda Sant Antoni es configurarà com un espai exterior de coberta plana transitable, amb accés directe i a peu pla des de l'avinguda, sense perjudici de les adaptacions necessàries per garantir l'accessibilitat i la seguretat.\n5. La franja no edificable del 20% tindrà caràcter privat d'ús públic, i s'haurà de garantir el dret d'accés i ús públic de l'espai.\n6. La conservació, el manteniment, la neteja i les reparacions ordinàries i extraordinàries d'aquest espai seran a càrrec de la propietat privada, sense perjudici de les facultats de supervisió i control que corresponguin al Comú. Aquesta obligació correspondrà a les persones propietàries de l'immoble o, si escau, a la comunitat de propietaris, i s'haurà de mantenir durant tota la vida ú",
+     "pl": "A l'avinguda Sant Antoni (ZU*) es permet una planta més del que marquen els plànols, però per sobre de la cota de l'avinguda l'edifici només pot ocupar el 80 % del solar: el 20 % restant ha de quedar lliure com una franja contínua que obri la vista cap a la vall, amb les condicions que detalla l'article."
     }
    ]
   },
@@ -209,7 +226,8 @@
     {
      "p": "Sistema d'ordenació",
      "a": "Article 115",
-     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació, però amb la possibilitat que la línia de l’edificació pugui coincidir amb l’alineació del vial al qual dóna front."
+     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació, però amb la possibilitat que la línia de l’edificació pugui coincidir amb l’alineació del vial al qual dóna front.",
+     "pl": "Edificis aïllats dins de cada parcel·la, però la façana pot anar alineada al carrer."
     },
     {
      "p": "Índex d'edificabilitat",
@@ -226,7 +244,8 @@
     {
      "p": "Unitats d'edificació",
      "a": "Article 115",
-     "no": "Unitats d’edificació. L’edificació en una mateixa parcel·la no pot superar 2.000 m2 de sostre computable en edificabilitat. S’entén per unitat d’edificació en la zona d’eixample urbà tot conjunt d’edificació continu o discontinu separat, com a mínim, 6 metres d’una altra edificació."
+     "no": "Unitats d’edificació. L’edificació en una mateixa parcel·la no pot superar 2.000 m2 de sostre computable en edificabilitat. S’entén per unitat d’edificació en la zona d’eixample urbà tot conjunt d’edificació continu o discontinu separat, com a mínim, 6 metres d’una altra edificació.",
+     "pl": "Cada edifici (o conjunt d'edificis a menys de 6 m entre ells) pot tenir com a màxim 2.000 m² de sostre."
     },
     {
      "p": "Separacions a veïns",
@@ -259,14 +278,16 @@
      "pl": "El soterrani pot ocupar tota la parcel·la (amb 0,50 m de terra a sobre on hi ha d'haver jardí)."
     },
     {
-     "p": "Espais lliures",
+     "p": "Acabats de la parcel·la lliure d’edificació",
      "a": "Article 115",
-     "no": "Tractament de la superfície no ocupada per l’edificació. Quedarà totalment enjardinada en el 50%. La resta de la superfície (50%) pot anar pavimentada; també s’admeten accessos al soterrani, amb el desenvolupament mínim necessari, tractat amb paviment dur. La zona enjardinada podrà quedar acabada amb gespa artificial d’alta qualitat, justificada sota certificat de la casa i del col·locador."
+     "no": "Tractament de la superfície no ocupada per l’edificació. Quedarà totalment enjardinada en el 50%. La resta de la superfície (50%) pot anar pavimentada; també s’admeten accessos al soterrani, amb el desenvolupament mínim necessari, tractat amb paviment dur. La zona enjardinada podrà quedar acabada amb gespa artificial d’alta qualitat, justificada sota certificat de la casa i del col·locador.",
+     "pl": "El terreny lliure ha de ser jardí almenys en un 50 % (s'hi admet gespa artificial de qualitat); l'altre 50 % es pot pavimentar, amb la rampa del soterrani."
     },
     {
      "p": "Usos",
      "a": "Article 119",
-     "no": "1. En la zona d’eixample urbà, s’admeten com usos principals:\n- Unihabitatge\n- Plurihabitatge\n- Residencial\n- Hoteler (menys el de càmping i caravaning)\n- Oficines\n- Comercial en totes les modalitats\n- Aparcament\n2. En la zona d’eixample urbà, s’admeten com a usos compatibles:\n- Sanitari\n- Sòcio-sanitari\n- Social\n- Restauració\n- Educatiu\n- Esportiu\n- Cultural\n- Religiós\n- Recreatiu, a excepció de les sales de festes i discoteques\n- Tallers de reparació de vehicles\n- Industria compatible\n- Magatzem (màxim 300m2 de local)\n- Agrícola."
+     "no": "1. En la zona d’eixample urbà, s’admeten com usos principals:\n- Unihabitatge\n- Plurihabitatge\n- Residencial\n- Hoteler (menys el de càmping i caravaning)\n- Oficines\n- Comercial en totes les modalitats\n- Aparcament\n2. En la zona d’eixample urbà, s’admeten com a usos compatibles:\n- Sanitari\n- Sòcio-sanitari\n- Social\n- Restauració\n- Educatiu\n- Esportiu\n- Cultural\n- Religiós\n- Recreatiu, a excepció de les sales de festes i discoteques\n- Tallers de reparació de vehicles\n- Industria compatible\n- Magatzem (màxim 300m2 de local)\n- Agrícola.",
+     "pl": "Usos principals: casa unifamiliar, pisos, residencial, hoteler (no càmping), oficines, comerç i aparcament. També s'hi admeten usos sanitaris, socials, restauració, educatius, esportius, culturals, religiosos, recreatius (no discoteques), tallers de vehicles, indústria compatible, magatzems de fins a 300 m² i agrícola."
     }
    ]
   },
@@ -295,9 +316,10 @@
      "pl": "El soterrani pot ocupar tota la parcel·la."
     },
     {
-     "p": "Espais lliures",
+     "p": "Acabats de la parcel·la lliure d’edificació",
      "a": "Article 118",
-     "no": "Tractament de la superfície no ocupada per l’edificació. Quedarà totalment enjardinada en el 90%. La resta de la superfície (10%) pot anar pavimentada; també s’admeten accessos al soterrani, amb el desenvolupament mínim necessari, tractat amb paviment dur. La zona enjardinada no pot quedar acabada amb gespa artificial."
+     "no": "Tractament de la superfície no ocupada per l’edificació. Quedarà totalment enjardinada en el 90%. La resta de la superfície (10%) pot anar pavimentada; també s’admeten accessos al soterrani, amb el desenvolupament mínim necessari, tractat amb paviment dur. La zona enjardinada no pot quedar acabada amb gespa artificial.",
+     "pl": "El terreny lliure ha de ser jardí en un 90 %, sense gespa artificial; només el 10 % es pot pavimentar, amb la rampa del soterrani."
     },
     {
      "p": "Alçades reguladores (nombre de plantes)",
@@ -308,7 +330,8 @@
     {
      "p": "Usos",
      "a": "Article 119",
-     "no": "1. En la zona d’eixample urbà, s’admeten com usos principals:\n- Unihabitatge\n- Plurihabitatge\n- Residencial\n- Hoteler (menys el de càmping i caravaning)\n- Oficines\n- Comercial en totes les modalitats\n- Aparcament\n2. En la zona d’eixample urbà, s’admeten com a usos compatibles:\n- Sanitari\n- Sòcio-sanitari\n- Social\n- Restauració\n- Educatiu\n- Esportiu\n- Cultural\n- Religiós\n- Recreatiu, a excepció de les sales de festes i discoteques\n- Tallers de reparació de vehicles\n- Industria compatible\n- Magatzem (màxim 300m2 de local)\n- Agrícola."
+     "no": "1. En la zona d’eixample urbà, s’admeten com usos principals:\n- Unihabitatge\n- Plurihabitatge\n- Residencial\n- Hoteler (menys el de càmping i caravaning)\n- Oficines\n- Comercial en totes les modalitats\n- Aparcament\n2. En la zona d’eixample urbà, s’admeten com a usos compatibles:\n- Sanitari\n- Sòcio-sanitari\n- Social\n- Restauració\n- Educatiu\n- Esportiu\n- Cultural\n- Religiós\n- Recreatiu, a excepció de les sales de festes i discoteques\n- Tallers de reparació de vehicles\n- Industria compatible\n- Magatzem (màxim 300m2 de local)\n- Agrícola.",
+     "pl": "Usos principals: casa unifamiliar, pisos, residencial, hoteler (no càmping), oficines, comerç i aparcament. També s'hi admeten usos sanitaris, socials, restauració, educatius, esportius, culturals, religiosos, recreatius (no discoteques), tallers de vehicles, indústria compatible, magatzems de fins a 300 m² i agrícola."
     }
    ]
   },
@@ -321,7 +344,8 @@
     {
      "p": "Sistema d'ordenació",
      "a": "Article 121",
-     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació. Però, la línia d’edificació, pot coincidir amb l’alineació del vial al qual dóna front."
+     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació. Però, la línia d’edificació, pot coincidir amb l’alineació del vial al qual dóna front.",
+     "pl": "Edificis aïllats dins de cada parcel·la, però la façana pot anar alineada al carrer."
     },
     {
      "p": "Índex d'edificabilitat",
@@ -354,19 +378,22 @@
      "pl": "Com a màxim 4 plantes sobre rasant (PB+3), si els plànols d'ordenació no diuen una altra cosa."
     },
     {
-     "p": "Espais lliures",
+     "p": "Acabats de la parcel·la lliure d’edificació",
      "a": "Article 121",
-     "no": "Tractament de la superfície no ocupada per l’edificació. Quedarà totalment enjardinada en el 50%. La superfície restant (50%) pot anar pavimentada; també s’admeten accessos al soterrani, amb el desenvolupament mínim necessari tractat amb paviment dur. En la zona enjardinada es podrà utilitzar la gespa artificial, tot i que es recomana que no s’ocupi la totalitat de la zona enjardinada i que es combini amb la plantació i ús de plantes autòctones adaptades al clima. Unihabitatge: ocupació màxima del 100% de la superfície de la parcel·la en soterrani. Altres usos admesos: ocupació màxima del 100% de la superfície de la parcel·la en soterrani. A la part del soterrani que no es trobi per sota de la projecció de l’edifici, als efectes de l’enjardinament, i que no estigui pavimentada, hi haurà d’haver un gruix mínim de 0,50 metres de terra al damunt."
+     "no": "Tractament de la superfície no ocupada per l’edificació. Quedarà totalment enjardinada en el 50%. La superfície restant (50%) pot anar pavimentada; també s’admeten accessos al soterrani, amb el desenvolupament mínim necessari tractat amb paviment dur. En la zona enjardinada es podrà utilitzar la gespa artificial, tot i que es recomana que no s’ocupi la totalitat de la zona enjardinada i que es combini amb la plantació i ús de plantes autòctones adaptades al clima. Unihabitatge: ocupació màxima del 100% de la superfície de la parcel·la en soterrani. Altres usos admesos: ocupació màxima del 100% de la superfície de la parcel·la en soterrani. A la part del soterrani que no es trobi per sota de la projecció de l’edifici, als efectes de l’enjardinament, i que no estigui pavimentada, hi haurà d’haver un gruix mínim de 0,50 metres de terra al damunt.",
+     "pl": "El terreny lliure ha de ser jardí almenys en un 50 % (es recomana combinar la gespa artificial amb plantes autòctones); la resta es pot pavimentar. El soterrani pot ocupar tota la parcel·la, però fora de la planta de l'edifici hi ha d'haver 0,50 m de terra al damunt."
     },
     {
      "p": "Composició i acabats de façanes",
      "a": "Article 121",
-     "no": "Façanes. La superfície de les façanes s’ha de tractar preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la superfície de cada façana estigui recoberta amb pedra, tret de les especificacions concretes. S’admet reduir del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer, i no intervingui cap altre material o acabat. En façanes a rehabilitar es permetran altres tipus d’acabats."
+     "no": "Façanes. La superfície de les façanes s’ha de tractar preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la superfície de cada façana estigui recoberta amb pedra, tret de les especificacions concretes. S’admet reduir del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer, i no intervingui cap altre material o acabat. En façanes a rehabilitar es permetran altres tipus d’acabats.",
+     "pl": "Almenys el 70 % de cada façana ha de ser de pedra (la resta, preferentment fusta). Es pot baixar al 50 % de pedra si l'altra meitat és tota de fusta natural, aplacat de pedra natural o acer. En rehabilitacions s'admeten altres acabats."
     },
     {
      "p": "Usos",
      "a": "Article 122",
-     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravaning)\n- Residencial\n- Aparcament\n2. Usos compatibles:\n- Comerç petit\n- Oficina\n- Restauració\n- Sanitari\n- Sòcio-sanitari\n- Social\n- Educatiu\n- Cultural\n- Religiós\n- Esportiu\n- Indústria compatible\n- Agrícola\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge."
+     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravaning)\n- Residencial\n- Aparcament\n2. Usos compatibles:\n- Comerç petit\n- Oficina\n- Restauració\n- Sanitari\n- Sòcio-sanitari\n- Social\n- Educatiu\n- Cultural\n- Religiós\n- Esportiu\n- Indústria compatible\n- Agrícola\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.",
+     "pl": "Usos principals: casa unifamiliar, hoteler (no càmping), residencial i aparcament. També s'hi admeten petit comerç, oficina, restauració, usos sanitaris, socials, educatius, culturals, religiosos, esportius, indústria compatible i agrícola. No es pot combinar hotel i habitatge a la mateixa parcel·la."
     }
    ]
   },
@@ -379,7 +406,8 @@
     {
      "p": "Sistema d'ordenació",
      "a": "Article 124",
-     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació."
+     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació.",
+     "pl": "Edificis aïllats dins de cada parcel·la, separats dels límits."
     },
     {
      "p": "Índex d'edificabilitat",
@@ -400,9 +428,10 @@
      "pl": "Les parcel·les noves han de tenir com a mínim 30 m de façana al vial d'accés (15 m per a unihabitatges i plurifamiliars de baixa densitat)."
     },
     {
-     "p": "Espais lliures",
+     "p": "Acabats de la parcel·la lliure d’edificació",
      "a": "Article 124",
-     "no": "Tractament de la superfície no ocupada per l’edificació. Quedarà totalment enjardinada en el 50%. La resta de superfície (fins al 50%) pot ésser pavimentada; també s’admeten els accessos al soterrani, amb el desenvolupament mínim necessari, tractats amb paviment dur. En la zona enjardinada es pot utilitzar la gespa artificial, tot i que es recomana no ocupar-ne la totalitat i combinar-la amb plantes autòctones adaptades al clima. Unihabitatge: ocupació màxima del 100% de la superfície de la parcel·la en soterrani. Altres usos admesos: l’ocupació màxima en soterrani és del 100% de la superfície de la parcel·la. A la part del soterrani que no es trobi per sota de la projecció de l’edifici, als efectes de l’enjardinament, i que no estigui pavimentada, hi haurà d’haver un gruix mínim de 0,50 metres de terra al damunt."
+     "no": "Tractament de la superfície no ocupada per l’edificació. Quedarà totalment enjardinada en el 50%. La resta de superfície (fins al 50%) pot ésser pavimentada; també s’admeten els accessos al soterrani, amb el desenvolupament mínim necessari, tractats amb paviment dur. En la zona enjardinada es pot utilitzar la gespa artificial, tot i que es recomana no ocupar-ne la totalitat i combinar-la amb plantes autòctones adaptades al clima. Unihabitatge: ocupació màxima del 100% de la superfície de la parcel·la en soterrani. Altres usos admesos: l’ocupació màxima en soterrani és del 100% de la superfície de la parcel·la. A la part del soterrani que no es trobi per sota de la projecció de l’edifici, als efectes de l’enjardinament, i que no estigui pavimentada, hi haurà d’haver un gruix mínim de 0,50 metres de terra al damunt.",
+     "pl": "El terreny lliure ha de ser jardí almenys en un 50 % (es recomana combinar la gespa artificial amb plantes autòctones); la resta es pot pavimentar. El soterrani pot ocupar tota la parcel·la, però fora de la planta de l'edifici hi ha d'haver 0,50 m de terra al damunt."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -413,12 +442,14 @@
     {
      "p": "Composició i acabats de façanes",
      "a": "Article 124",
-     "no": "Façanes. La superfície de les façanes hauran de ser tractades preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la seva superfície de cada façana estigui recoberta amb pedra tret de les especificacions concretes. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat. En façanes a rehabilitar es permetran altres tipus d’acabats."
+     "no": "Façanes. La superfície de les façanes hauran de ser tractades preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la seva superfície de cada façana estigui recoberta amb pedra tret de les especificacions concretes. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat. En façanes a rehabilitar es permetran altres tipus d’acabats.",
+     "pl": "Almenys el 70 % de cada façana ha de ser de pedra (la resta, preferentment fusta). Es pot baixar al 50 % de pedra si l'altra meitat és tota de fusta natural, aplacat de pedra natural o acer. En rehabilitacions s'admeten altres acabats."
     },
     {
      "p": "Usos",
      "a": "Article 125",
-     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravaning)\n- Residencial\n- Aparcament\n2. En la zona residencial, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies. Es permet sempre una mínim de 20m2 d’aquests usos.\n- Indústria artesanal (màxim 50m2 de superfície de local)\n- Agrícola.\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge."
+     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravaning)\n- Residencial\n- Aparcament\n2. En la zona residencial, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies. Es permet sempre una mínim de 20m2 d’aquests usos.\n- Indústria artesanal (màxim 50m2 de superfície de local)\n- Agrícola.\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.",
+     "pl": "Usos principals: casa unifamiliar, hoteler (no càmping), residencial i aparcament. També s'hi pot tenir oficina, comerç, ús educatiu o sanitari si no passa del 25 % de l'habitatge o local (sempre se'n permeten 20 m²) i sense magatzem de mercaderies, taller artesà de fins a 50 m² i ús agrícola. No es pot combinar hotel i habitatge a la mateixa parcel·la."
     }
    ]
   },
@@ -437,7 +468,8 @@
     {
      "p": "Usos",
      "a": "Article 127",
-     "no": "1. En la zona residencial 1, s’admeten com a usos principals:\n- Unihabitatge\n2. En la zona residencial 1, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies.\n- Indústria artesanal (màxim 50m2 local)\n- Agrícola."
+     "no": "1. En la zona residencial 1, s’admeten com a usos principals:\n- Unihabitatge\n2. En la zona residencial 1, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies.\n- Indústria artesanal (màxim 50m2 local)\n- Agrícola.",
+     "pl": "Només casa unifamiliar. També s'hi pot tenir oficina, comerç, ús educatiu o sanitari si no passa del 25 % de l'habitatge i sense magatzem de mercaderies, taller artesà de fins a 50 m² i ús agrícola."
     }
    ]
   },
@@ -456,7 +488,8 @@
     {
      "p": "Usos",
      "a": "Article 129",
-     "no": "S’admeten els mateixos usos que la zona residencial 1."
+     "no": "S’admeten els mateixos usos que la zona residencial 1.",
+     "pl": "Els mateixos usos que la zona residencial 1: només casa unifamiliar, amb petites activitats compatibles."
     }
    ]
   },
@@ -481,7 +514,8 @@
     {
      "p": "Usos",
      "a": "Article 131",
-     "no": "En la zona residencial recreativa 3, s’admeten com usos:\n- Esportiu\n- Esportiu-recreatiu\n- Recreatiu\n- Aparcament\n- Restauració\n- Comerç\n- Hoteler\n- Estacions de servei"
+     "no": "En la zona residencial recreativa 3, s’admeten com usos:\n- Esportiu\n- Esportiu-recreatiu\n- Recreatiu\n- Aparcament\n- Restauració\n- Comerç\n- Hoteler\n- Estacions de servei",
+     "pl": "Usos esportius i recreatius, aparcament, restauració, comerç, hoteler i estacions de servei."
     }
    ]
   },
@@ -494,7 +528,8 @@
     {
      "p": "Sistema d'ordenació",
      "a": "Article 133",
-     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació."
+     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació.",
+     "pl": "Edificis aïllats dins de cada parcel·la, separats dels límits."
     },
     {
      "p": "Índex d'edificabilitat",
@@ -527,9 +562,10 @@
      "pl": "Les parcel·les noves han de tenir com a mínim 15 m de façana al vial d'accés."
     },
     {
-     "p": "Espais lliures",
+     "p": "Acabats de la parcel·la lliure d’edificació",
      "a": "Article 133",
-     "no": "Tractament de la superfície no ocupada per l’edificació. La superfície lliure de la parcel·la no ocupada per l’edificació, ni sobre ni sota rasant, haurà de mantenir majoritàriament la permeabilitat natural del sòl. Únicament es permetrà impermeabilitzar o pavimentar un màxim de 200 m² d’aquesta superfície lliure. A aquests efectes, es consideren superfícies impermeabilitzades aquelles tractades amb paviments continus, formigó, asfalt, llambordes sobre base impermeable o qualsevol altra solució constructiva que impedeixi la infiltració natural de l’aigua al terreny."
+     "no": "Tractament de la superfície no ocupada per l’edificació. La superfície lliure de la parcel·la no ocupada per l’edificació, ni sobre ni sota rasant, haurà de mantenir majoritàriament la permeabilitat natural del sòl. Únicament es permetrà impermeabilitzar o pavimentar un màxim de 200 m² d’aquesta superfície lliure. A aquests efectes, es consideren superfícies impermeabilitzades aquelles tractades amb paviments continus, formigó, asfalt, llambordes sobre base impermeable o qualsevol altra solució constructiva que impedeixi la infiltració natural de l’aigua al terreny.",
+     "pl": "El terreny lliure ha de mantenir el sòl natural (que l'aigua s'hi pugui filtrar): com a màxim es poden pavimentar o impermeabilitzar 200 m²."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -540,17 +576,20 @@
     {
      "p": "Planta soterrani",
      "a": "Article 133",
-     "no": "Ocupació de soterranis. L’ocupació màxima en planta soterrani serà de 480m². En qualsevol cas, la superfície ocupada pel soterrani no podrà excedir en més de 240m² l’ocupació màxima de la planta de l’edificació sobre rasant. Aquesta superfície s’haurà de desenvolupar en continuïtat amb l’ocupació de la planta sobre rasant i situada sota aquesta, no admetent-se la implantació independent de superfície soterrada en altres àmbits de la parcel·la."
+     "no": "Ocupació de soterranis. L’ocupació màxima en planta soterrani serà de 480m². En qualsevol cas, la superfície ocupada pel soterrani no podrà excedir en més de 240m² l’ocupació màxima de la planta de l’edificació sobre rasant. Aquesta superfície s’haurà de desenvolupar en continuïtat amb l’ocupació de la planta sobre rasant i situada sota aquesta, no admetent-se la implantació independent de superfície soterrada en altres àmbits de la parcel·la.",
+     "pl": "El soterrani pot ocupar com a màxim 480 m² i no pot sobresortir més de 240 m² de l'ocupació de l'edifici sobre rasant; ha d'estar sota l'edifici i en continuïtat, no en un altre lloc de la parcel·la."
     },
     {
      "p": "Composició i acabats de façanes",
      "a": "Article 133",
-     "no": "Façanes. La superfície de les façanes hauran de ser tractades preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la superfície de cada façana estigui recoberta amb pedra. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat."
+     "no": "Façanes. La superfície de les façanes hauran de ser tractades preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la superfície de cada façana estigui recoberta amb pedra. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat.",
+     "pl": "Almenys el 70 % de cada façana ha de ser de pedra (la resta, preferentment fusta). Es pot baixar al 50 % de pedra si l'altra meitat és tota de fusta natural, aplacat de pedra natural o acer."
     },
     {
      "p": "Usos",
      "a": "Article 134",
-     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravàning)\n- Residencial\n- Aparcament\n2. En la zona residencial, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies. Es permet sempre una mínim de 20m2 d’aquests usos.\n- Indústria artesanal (màxim 50m2 de superfície de local).\n- Agrícola.\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge."
+     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravàning)\n- Residencial\n- Aparcament\n2. En la zona residencial, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies. Es permet sempre una mínim de 20m2 d’aquests usos.\n- Indústria artesanal (màxim 50m2 de superfície de local).\n- Agrícola.\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.",
+     "pl": "Usos principals: casa unifamiliar, hoteler (no càmping), residencial i aparcament. També s'hi pot tenir oficina, comerç, ús educatiu o sanitari si no passa del 25 % de l'habitatge o local (sempre se'n permeten 20 m²) i sense magatzem de mercaderies, taller artesà de fins a 50 m² i ús agrícola. No es pot combinar hotel i habitatge a la mateixa parcel·la."
     }
    ]
   },
@@ -563,7 +602,8 @@
     {
      "p": "Sistema d'ordenació",
      "a": "Article 136",
-     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació."
+     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació.",
+     "pl": "Edificis aïllats dins de cada parcel·la, separats dels límits."
     },
     {
      "p": "Índex d'edificabilitat",
@@ -596,9 +636,10 @@
      "pl": "Les parcel·les noves han de tenir com a mínim 15 m de façana al vial d'accés."
     },
     {
-     "p": "Espais lliures",
+     "p": "Acabats de la parcel·la lliure d’edificació",
      "a": "Article 136",
-     "no": "Tractament de la superfície no ocupada per l’edificació. La superfície lliure de la parcel·la no ocupada per l’edificació, ni sobre ni sota rasant, haurà de mantenir majoritàriament la permeabilitat natural del sòl. Únicament es permetrà impermeabilitzar o pavimentar un màxim de 200 m² d’aquesta superfície lliure. A aquests efectes, es consideren superfícies impermeabilitzades aquelles tractades amb paviments continus, formigó, asfalt, llambordes sobre base impermeable o qualsevol altra solució constructiva que impedeixi la infiltració natural de l’aigua al terreny."
+     "no": "Tractament de la superfície no ocupada per l’edificació. La superfície lliure de la parcel·la no ocupada per l’edificació, ni sobre ni sota rasant, haurà de mantenir majoritàriament la permeabilitat natural del sòl. Únicament es permetrà impermeabilitzar o pavimentar un màxim de 200 m² d’aquesta superfície lliure. A aquests efectes, es consideren superfícies impermeabilitzades aquelles tractades amb paviments continus, formigó, asfalt, llambordes sobre base impermeable o qualsevol altra solució constructiva que impedeixi la infiltració natural de l’aigua al terreny.",
+     "pl": "El terreny lliure ha de mantenir el sòl natural (que l'aigua s'hi pugui filtrar): com a màxim es poden pavimentar o impermeabilitzar 200 m²."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -609,17 +650,20 @@
     {
      "p": "Planta soterrani",
      "a": "Article 136",
-     "no": "Ocupació de soterranis. L’ocupació màxima en planta soterrani serà de 500m². En qualsevol cas, la superfície ocupada pel soterrani no podrà excedir en més de 250m² l’ocupació màxima de la planta de l’edificació sobre rasant. Aquesta superfície s’haurà de desenvolupar en continuïtat amb l’ocupació de la planta sobre rasant i situada sota aquesta, no admetent-se la implantació independent de superfície soterrada en altres àmbits de la parcel·la."
+     "no": "Ocupació de soterranis. L’ocupació màxima en planta soterrani serà de 500m². En qualsevol cas, la superfície ocupada pel soterrani no podrà excedir en més de 250m² l’ocupació màxima de la planta de l’edificació sobre rasant. Aquesta superfície s’haurà de desenvolupar en continuïtat amb l’ocupació de la planta sobre rasant i situada sota aquesta, no admetent-se la implantació independent de superfície soterrada en altres àmbits de la parcel·la.",
+     "pl": "El soterrani pot ocupar com a màxim 500 m² i no pot sobresortir més de 250 m² de l'ocupació de l'edifici sobre rasant; ha d'estar sota l'edifici i en continuïtat, no en un altre lloc de la parcel·la."
     },
     {
      "p": "Composició i acabats de façanes",
      "a": "Article 136",
-     "no": "Façanes. La superfície de les façanes hauran de ser tractades preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la superfície de cada façana estigui recoberta amb pedra. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat. m. uperfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat."
+     "no": "Façanes. La superfície de les façanes hauran de ser tractades preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la superfície de cada façana estigui recoberta amb pedra. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat.",
+     "pl": "Almenys el 70 % de cada façana ha de ser de pedra (la resta, preferentment fusta). Es pot baixar al 50 % de pedra si l'altra meitat és tota de fusta natural, aplacat de pedra natural o acer."
     },
     {
      "p": "Usos",
      "a": "Article 137",
-     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravàning)\n- Residencial\n- Aparcament\n2. En la zona residencial, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies. Es permet sempre una mínim de 20m2 d’aquests usos.\n- Indústria artesanal (màxim 50m2 de superfície de local).\n- Agrícola.\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge."
+     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravàning)\n- Residencial\n- Aparcament\n2. En la zona residencial, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies. Es permet sempre una mínim de 20m2 d’aquests usos.\n- Indústria artesanal (màxim 50m2 de superfície de local).\n- Agrícola.\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.",
+     "pl": "Usos principals: casa unifamiliar, hoteler (no càmping), residencial i aparcament. També s'hi pot tenir oficina, comerç, ús educatiu o sanitari si no passa del 25 % de l'habitatge o local (sempre se'n permeten 20 m²) i sense magatzem de mercaderies, taller artesà de fins a 50 m² i ús agrícola. No es pot combinar hotel i habitatge a la mateixa parcel·la."
     }
    ]
   },
@@ -632,7 +676,8 @@
     {
      "p": "Sistema d'ordenació",
      "a": "Article 139",
-     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació."
+     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació.",
+     "pl": "Edificis aïllats dins de cada parcel·la, separats dels límits."
     },
     {
      "p": "Índex d'edificabilitat",
@@ -665,9 +710,10 @@
      "pl": "Les parcel·les noves han de tenir com a mínim 15 m de façana al vial d'accés."
     },
     {
-     "p": "Espais lliures",
+     "p": "Acabats de la parcel·la lliure d’edificació",
      "a": "Article 139",
-     "no": "Tractament de la superfície no ocupada per l’edificació. La superfície lliure de la parcel·la no ocupada per l’edificació, ni sobre ni sota rasant, haurà de mantenir majoritàriament la permeabilitat natural del sòl. Únicament es permetrà impermeabilitzar o pavimentar un màxim de 200 m² d’aquesta superfície lliure. A aquests efectes, es consideren superfícies impermeabilitzades aquelles tractades amb paviments continus, formigó, asfalt, llambordes sobre base impermeable o qualsevol altra solució constructiva que impedeixi la infiltració natural de l’aigua al terreny."
+     "no": "Tractament de la superfície no ocupada per l’edificació. La superfície lliure de la parcel·la no ocupada per l’edificació, ni sobre ni sota rasant, haurà de mantenir majoritàriament la permeabilitat natural del sòl. Únicament es permetrà impermeabilitzar o pavimentar un màxim de 200 m² d’aquesta superfície lliure. A aquests efectes, es consideren superfícies impermeabilitzades aquelles tractades amb paviments continus, formigó, asfalt, llambordes sobre base impermeable o qualsevol altra solució constructiva que impedeixi la infiltració natural de l’aigua al terreny.",
+     "pl": "El terreny lliure ha de mantenir el sòl natural (que l'aigua s'hi pugui filtrar): com a màxim es poden pavimentar o impermeabilitzar 200 m²."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -678,17 +724,20 @@
     {
      "p": "Planta soterrani",
      "a": "Article 139",
-     "no": "Ocupació de soterranis. L’ocupació màxima en planta soterrani serà de 750 m². En qualsevol cas, la superfície ocupada pel soterrani no podrà excedir en més de 375m² l’ocupació màxima de la planta de l’edificació sobre rasant. Aquesta superfície s’haurà de desenvolupar en continuïtat amb l’ocupació de la planta sobre rasant i situada sota aquesta, no admetent-se la implantació independent de superfície soterrada en altres àmbits de la parcel·la."
+     "no": "Ocupació de soterranis. L’ocupació màxima en planta soterrani serà de 750 m². En qualsevol cas, la superfície ocupada pel soterrani no podrà excedir en més de 375m² l’ocupació màxima de la planta de l’edificació sobre rasant. Aquesta superfície s’haurà de desenvolupar en continuïtat amb l’ocupació de la planta sobre rasant i situada sota aquesta, no admetent-se la implantació independent de superfície soterrada en altres àmbits de la parcel·la.",
+     "pl": "El soterrani pot ocupar com a màxim 750 m² i no pot sobresortir més de 375 m² de l'ocupació de l'edifici sobre rasant; ha d'estar sota l'edifici i en continuïtat, no en un altre lloc de la parcel·la."
     },
     {
      "p": "Composició i acabats de façanes",
      "a": "Article 139",
-     "no": "Façanes. La superfície de les façanes hauran de ser tractades preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la superfície de cada façana estigui recoberta amb pedra. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat. m. superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat."
+     "no": "Façanes. La superfície de les façanes hauran de ser tractades preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la superfície de cada façana estigui recoberta amb pedra. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat. m. superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat.",
+     "pl": "Almenys el 70 % de cada façana ha de ser de pedra (la resta, preferentment fusta). Es pot baixar al 50 % de pedra si l'altra meitat és tota de fusta natural, aplacat de pedra natural o acer."
     },
     {
      "p": "Usos",
      "a": "Article 140",
-     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravàning)\n- Residencial\n- Aparcament\n2. En la zona residencial, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies. Es permet sempre una mínim de 20m2 d’aquests usos.\n- Indústria artesanal (màxim 50m2 de superfície de local).\n- Agrícola.\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge."
+     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravàning)\n- Residencial\n- Aparcament\n2. En la zona residencial, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies. Es permet sempre una mínim de 20m2 d’aquests usos.\n- Indústria artesanal (màxim 50m2 de superfície de local).\n- Agrícola.\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.",
+     "pl": "Usos principals: casa unifamiliar, hoteler (no càmping), residencial i aparcament. També s'hi pot tenir oficina, comerç, ús educatiu o sanitari si no passa del 25 % de l'habitatge o local (sempre se'n permeten 20 m²) i sense magatzem de mercaderies, taller artesà de fins a 50 m² i ús agrícola. No es pot combinar hotel i habitatge a la mateixa parcel·la."
     }
    ]
   },
@@ -701,7 +750,8 @@
     {
      "p": "Sistema d'ordenació",
      "a": "Article 142",
-     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació."
+     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació.",
+     "pl": "Edificis aïllats dins de cada parcel·la, separats dels límits."
     },
     {
      "p": "Índex d'edificabilitat",
@@ -734,9 +784,10 @@
      "pl": "Les parcel·les noves han de tenir com a mínim 15 m de façana al vial d'accés."
     },
     {
-     "p": "Espais lliures",
+     "p": "Acabats de la parcel·la lliure d’edificació",
      "a": "Article 142",
-     "no": "Tractament de la superfície no ocupada per l’edificació. La superfície lliure de la parcel·la no ocupada per l’edificació, ni sobre ni sota rasant, haurà de mantenir majoritàriament la permeabilitat natural del sòl. Únicament es permetrà impermeabilitzar o pavimentar un màxim de 200 m² d’aquesta superfície lliure. A aquests efectes, es consideren superfícies impermeabilitzades aquelles tractades amb paviments continus, formigó, asfalt, llambordes sobre base impermeable o qualsevol altra solució constructiva que impedeixi la infiltració natural de l’aigua al terreny."
+     "no": "Tractament de la superfície no ocupada per l’edificació. La superfície lliure de la parcel·la no ocupada per l’edificació, ni sobre ni sota rasant, haurà de mantenir majoritàriament la permeabilitat natural del sòl. Únicament es permetrà impermeabilitzar o pavimentar un màxim de 200 m² d’aquesta superfície lliure. A aquests efectes, es consideren superfícies impermeabilitzades aquelles tractades amb paviments continus, formigó, asfalt, llambordes sobre base impermeable o qualsevol altra solució constructiva que impedeixi la infiltració natural de l’aigua al terreny.",
+     "pl": "El terreny lliure ha de mantenir el sòl natural (que l'aigua s'hi pugui filtrar): com a màxim es poden pavimentar o impermeabilitzar 200 m²."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -747,17 +798,20 @@
     {
      "p": "Planta soterrani",
      "a": "Article 142",
-     "no": "Ocupació de soterranis. L’ocupació màxima en planta soterrani serà de 880 m². En qualsevol cas, la superfície ocupada pel soterrani no podrà excedir en més de 440m² l’ocupació màxima de la planta de l’edificació sobre rasant. Aquesta superfície s’haurà de desenvolupar en continuïtat amb l’ocupació de la planta sobre rasant i situada sota aquesta, no admetent-se la implantació independent de superfície soterrada en altres àmbits de la parcel·la."
+     "no": "Ocupació de soterranis. L’ocupació màxima en planta soterrani serà de 880 m². En qualsevol cas, la superfície ocupada pel soterrani no podrà excedir en més de 440m² l’ocupació màxima de la planta de l’edificació sobre rasant. Aquesta superfície s’haurà de desenvolupar en continuïtat amb l’ocupació de la planta sobre rasant i situada sota aquesta, no admetent-se la implantació independent de superfície soterrada en altres àmbits de la parcel·la.",
+     "pl": "El soterrani pot ocupar com a màxim 880 m² i no pot sobresortir més de 440 m² de l'ocupació de l'edifici sobre rasant; ha d'estar sota l'edifici i en continuïtat, no en un altre lloc de la parcel·la."
     },
     {
      "p": "Composició i acabats de façanes",
      "a": "Article 142",
-     "no": "Façanes. La superfície de les façanes hauran de ser tractades preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la superfície de cada façana estigui recoberta amb pedra. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat. m. uperfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat."
+     "no": "Façanes. La superfície de les façanes hauran de ser tractades preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la superfície de cada façana estigui recoberta amb pedra. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat.",
+     "pl": "Almenys el 70 % de cada façana ha de ser de pedra (la resta, preferentment fusta). Es pot baixar al 50 % de pedra si l'altra meitat és tota de fusta natural, aplacat de pedra natural o acer."
     },
     {
      "p": "Usos",
      "a": "Article 143",
-     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravàning)\n- Residencial\n- Aparcament\n2. En la zona residencial, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies. Es permet sempre una mínim de 20m2 d’aquests usos.\n- Indústria artesanal (màxim 50m2 de superfície de local).\n- Agrícola.\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge."
+     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravàning)\n- Residencial\n- Aparcament\n2. En la zona residencial, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies. Es permet sempre una mínim de 20m2 d’aquests usos.\n- Indústria artesanal (màxim 50m2 de superfície de local).\n- Agrícola.\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.",
+     "pl": "Usos principals: casa unifamiliar, hoteler (no càmping), residencial i aparcament. També s'hi pot tenir oficina, comerç, ús educatiu o sanitari si no passa del 25 % de l'habitatge o local (sempre se'n permeten 20 m²) i sense magatzem de mercaderies, taller artesà de fins a 50 m² i ús agrícola. No es pot combinar hotel i habitatge a la mateixa parcel·la."
     }
    ]
   },
@@ -770,7 +824,8 @@
     {
      "p": "Sistema d'ordenació",
      "a": "Article 145",
-     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació."
+     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació.",
+     "pl": "Edificis aïllats dins de cada parcel·la, separats dels límits."
     },
     {
      "p": "Índex d'edificabilitat",
@@ -803,9 +858,10 @@
      "pl": "Les parcel·les noves han de tenir com a mínim 15 m de façana al vial d'accés."
     },
     {
-     "p": "Espais lliures",
+     "p": "Acabats de la parcel·la lliure d’edificació",
      "a": "Article 145",
-     "no": "Tractament de la superfície no ocupada per l’edificació. La superfície lliure de la parcel·la no ocupada per l’edificació, ni sobre ni sota rasant, haurà de mantenir majoritàriament la permeabilitat natural del sòl. Únicament es permetrà impermeabilitzar o pavimentar un màxim de 200 m² d’aquesta superfície lliure. A aquests efectes, es consideren superfícies impermeabilitzades aquelles tractades amb paviments continus, formigó, asfalt, llambordes sobre base impermeable o qualsevol altra solució constructiva que impedeixi la infiltració natural de l’aigua al terreny."
+     "no": "Tractament de la superfície no ocupada per l’edificació. La superfície lliure de la parcel·la no ocupada per l’edificació, ni sobre ni sota rasant, haurà de mantenir majoritàriament la permeabilitat natural del sòl. Únicament es permetrà impermeabilitzar o pavimentar un màxim de 200 m² d’aquesta superfície lliure. A aquests efectes, es consideren superfícies impermeabilitzades aquelles tractades amb paviments continus, formigó, asfalt, llambordes sobre base impermeable o qualsevol altra solució constructiva que impedeixi la infiltració natural de l’aigua al terreny.",
+     "pl": "El terreny lliure ha de mantenir el sòl natural (que l'aigua s'hi pugui filtrar): com a màxim es poden pavimentar o impermeabilitzar 200 m²."
     },
     {
      "p": "Ocupació màxima de la parcel·la",
@@ -816,17 +872,20 @@
     {
      "p": "Planta soterrani",
      "a": "Article 145",
-     "no": "Ocupació de soterranis. L’ocupació màxima en planta soterrani serà de 550m². En qualsevol cas, la superfície ocupada pel soterrani no podrà excedir en més de 100m² l’ocupació màxima de la planta de l’edificació sobre rasant. Aquesta superfície s’haurà de desenvolupar en continuïtat amb l’ocupació de la planta sobre rasant i situada sota aquesta, no admetent-se la implantació independent de superfície soterrada en altres àmbits de la parcel·la."
+     "no": "Ocupació de soterranis. L’ocupació màxima en planta soterrani serà de 550m². En qualsevol cas, la superfície ocupada pel soterrani no podrà excedir en més de 100m² l’ocupació màxima de la planta de l’edificació sobre rasant. Aquesta superfície s’haurà de desenvolupar en continuïtat amb l’ocupació de la planta sobre rasant i situada sota aquesta, no admetent-se la implantació independent de superfície soterrada en altres àmbits de la parcel·la.",
+     "pl": "El soterrani pot ocupar com a màxim 550 m² i no pot sobresortir més de 100 m² de l'ocupació de l'edifici sobre rasant; ha d'estar sota l'edifici i en continuïtat, no en un altre lloc de la parcel·la."
     },
     {
      "p": "Composició i acabats de façanes",
      "a": "Article 145",
-     "no": "Façanes. La superfície de les façanes hauran de ser tractades preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la superfície de cada façana estigui recoberta amb pedra. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat. m. uperfície de cada façana estigui recoberta amb pedra. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat."
+     "no": "Façanes. La superfície de les façanes hauran de ser tractades preferentment amb pedra i fusta de manera que, com a mínim, un 70% de la superfície de cada façana estigui recoberta amb pedra. S’admet rebaixar del 70% al 50% la superfície mínima de cada façana amb pedra, sempre que l’altre 50% estigui totalment recobert amb fusta natural, aplacats de pedra natural o acer i no intervingui cap altre material o acabat.",
+     "pl": "Almenys el 70 % de cada façana ha de ser de pedra (la resta, preferentment fusta). Es pot baixar al 50 % de pedra si l'altra meitat és tota de fusta natural, aplacat de pedra natural o acer."
     },
     {
      "p": "Usos",
      "a": "Article 146",
-     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravàning)\n- Residencial\n- Aparcament\n2. En la zona residencial, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies. Es permet sempre una mínim de 20m2 d’aquests usos.\n- Indústria artesanal (màxim 50m2 de superfície de local).\n- Agrícola.\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge."
+     "no": "1. Usos principals:\n- Unihabitatge\n- Hoteler (menys càmping i caravàning)\n- Residencial\n- Aparcament\n2. En la zona residencial, s’admeten com a usos compatibles:\n- Oficina, comerç, educatiu i sanitari, sempre que l’activitat no superi el 25% de la superfície de la unitat immobiliària i sempre que no s’emmagatzemin mercaderies. Es permet sempre una mínim de 20m2 d’aquests usos.\n- Indústria artesanal (màxim 50m2 de superfície de local).\n- Agrícola.\n3. Incompatibilitats. No s’admet, dins una mateixa parcel·la, la combinació de l’ús hoteler amb l’ús d’habitatge.",
+     "pl": "Usos principals: casa unifamiliar, hoteler (no càmping), residencial i aparcament. També s'hi pot tenir oficina, comerç, ús educatiu o sanitari si no passa del 25 % de l'habitatge o local (sempre se'n permeten 20 m²) i sense magatzem de mercaderies, taller artesà de fins a 50 m² i ús agrícola. No es pot combinar hotel i habitatge a la mateixa parcel·la."
     }
    ]
   },
@@ -839,7 +898,8 @@
     {
      "p": "Usos",
      "a": "Article 148",
-     "no": "1. En la zona de serveis, s’admeten com a usos principals :\n- Indústria en totes les modalitats.\n- Magatzem\n- Tallers de reparació de vehicles\n- Comercial\n- Aparcament\n2. En la zona de serveis, s’admeten com a usos compatibles:\n- Recreatiu\n- Esportiu\n- Esportiu-recreatiu\n- Estacions de servei\n- Oficines\n- Restauració\n- S’admet un únic habitatge de 150m2 de sostre màxim per al guarda o conserge de l’activitat."
+     "no": "1. En la zona de serveis, s’admeten com a usos principals :\n- Indústria en totes les modalitats.\n- Magatzem\n- Tallers de reparació de vehicles\n- Comercial\n- Aparcament\n2. En la zona de serveis, s’admeten com a usos compatibles:\n- Recreatiu\n- Esportiu\n- Esportiu-recreatiu\n- Estacions de servei\n- Oficines\n- Restauració\n- S’admet un únic habitatge de 150m2 de sostre màxim per al guarda o conserge de l’activitat.",
+     "pl": "Usos principals: indústria, magatzem, tallers de vehicles, comerç i aparcament. També s'hi admeten usos recreatius i esportius, estacions de servei, oficines, restauració i un sol habitatge de fins a 150 m² per al guarda."
     }
    ]
   },
@@ -852,7 +912,8 @@
     {
      "p": "Sistema d'ordenació",
      "a": "Article 149",
-     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació."
+     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació.",
+     "pl": "Edificis aïllats dins de cada parcel·la, separats dels límits."
     },
     {
      "p": "Índex d'edificabilitat",
@@ -879,14 +940,16 @@
      "pl": "L'edifici pot fer com a màxim 16,00 m d'alçada."
     },
     {
-     "p": "Espais lliures",
+     "p": "Acabats de la parcel·la lliure d’edificació",
      "a": "Article 149",
-     "no": "Superfície no ocupada per l’edificació. Ha d’estar enjardinada en un mínim del 10%. La resta de superfície ha d’estar pavimentada."
+     "no": "Superfície no ocupada per l’edificació. Ha d’estar enjardinada en un mínim del 10%. La resta de superfície ha d’estar pavimentada.",
+     "pl": "Almenys el 10 % del terreny lliure ha de ser jardí; la resta, pavimentada."
     },
     {
      "p": "Usos",
      "a": "Article 150",
-     "no": "S’admeten tots els usos principals i compatibles regulats per la zona de serveis (clau ZS), així com l’ús sanitari com a ús compatible."
+     "no": "S’admeten tots els usos principals i compatibles regulats per la zona de serveis (clau ZS), així com l’ús sanitari com a ús compatible.",
+     "pl": "Els mateixos usos que la zona de serveis (ZS), i a més l'ús sanitari."
     }
    ]
   },
@@ -899,7 +962,8 @@
     {
      "p": "Sistema d'ordenació",
      "a": "Article 151",
-     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació."
+     "no": "Sistema d’ordenació. El sistema d’ordenació serà per edificació aïllada segons parcel·lació.",
+     "pl": "Edificis aïllats dins de cada parcel·la, separats dels límits."
     },
     {
      "p": "Índex d'edificabilitat",
@@ -926,9 +990,10 @@
      "pl": "L'edifici pot fer com a màxim 16,00 m d'alçada."
     },
     {
-     "p": "Espais lliures",
+     "p": "Acabats de la parcel·la lliure d’edificació",
      "a": "Article 151",
-     "no": "Superfície no ocupada per l’edificació. Ha d’estar enjardinada en un mínim del 10%. La resta de superfície ha d’estar pavimentada."
+     "no": "Superfície no ocupada per l’edificació. Ha d’estar enjardinada en un mínim del 10%. La resta de superfície ha d’estar pavimentada.",
+     "pl": "Almenys el 10 % del terreny lliure ha de ser jardí; la resta, pavimentada."
     }
    ]
   },
@@ -941,7 +1006,8 @@
     {
      "p": "Condicions especials",
      "a": "Article 153",
-     "no": "Les autoritzacions de sobrevol de propietats privades i edificis queden supeditades a les següents disposicions:\na) Respectar els gàlibs reglamentaris entre els vehicles de la instal·lació i la construcció existent o per edificar.\nb) L’edifici sobrevolat ha de reunir com a mínim les següents condicions constructives:\nb.1) Justificar mitjançant càlcul que l’estructura de l’edifici i especialment de la seva coberta o terrassa tingui en compte l’impacte d’un possible descarrilament del cable nu sobre l’edifici.\nb.2) El llosat i ràfec incombustible i tallafoc 2 hores com a mínim, certificat per una empresa d’inspecció i control que verifiqui el compliment dels requisits en matèria de seguretat contra incendi a més dels indicats en l’apartat b.3)\nb.3) Instal·lació d’un sistema de detecció d’incendis en les diferents dependències de l’edifici amb una alarma connectada a l’estació motriu de la instal·lació de transport.\nb.4) Realització de plans d’emergència amb la participació de cossos de seguretat, propietaris i/o llogaters dels edificis afectats i personal de l’empresa que explota la instal·lació. A més dels requisits tècnics del propi edifici, cal tenir en compte per part de la propietat de la instal·lació la reserva de les prerrogatives o drets derivats de les necessitats d’intervenció per a la construcció, modificació, reparació, manteniment, salvament d’usuaris (en cas d’evacuacions verticals) així com de les eventuals molèsties produïdes per la pròpia instal·lació (soroll, impacte visual, etc.)"
+     "no": "Les autoritzacions de sobrevol de propietats privades i edificis queden supeditades a les següents disposicions:\na) Respectar els gàlibs reglamentaris entre els vehicles de la instal·lació i la construcció existent o per edificar.\nb) L’edifici sobrevolat ha de reunir com a mínim les següents condicions constructives:\nb.1) Justificar mitjançant càlcul que l’estructura de l’edifici i especialment de la seva coberta o terrassa tingui en compte l’impacte d’un possible descarrilament del cable nu sobre l’edifici.\nb.2) El llosat i ràfec incombustible i tallafoc 2 hores com a mínim, certificat per una empresa d’inspecció i control que verifiqui el compliment dels requisits en matèria de seguretat contra incendi a més dels indicats en l’apartat b.3)\nb.3) Instal·lació d’un sistema de detecció d’incendis en les diferents dependències de l’edifici amb una alarma connectada a l’estació motriu de la instal·lació de transport.\nb.4) Realització de plans d’emergència amb la participació de cossos de seguretat, propietaris i/o llogaters dels edificis afectats i personal de l’empresa que explota la instal·lació. A més dels requisits tècnics del propi edifici, cal tenir en compte per part de la propietat de la instal·lació la reserva de les prerrogatives o drets derivats de les necessitats d’intervenció per a la construcció, modificació, reparació, manteniment, salvament d’usuaris (en cas d’evacuacions verticals) així com de les eventuals molèsties produïdes per la pròpia instal·lació (soroll, impacte visual, etc.)",
+     "pl": "Per poder passar el telecabina per sobre d'un edifici cal respectar els gàlibs i que l'edifici compleixi condicions de seguretat: estructura calculada per a la caiguda del cable, coberta incombustible (2 hores), detecció d'incendis connectada a l'estació i pla d'emergència conjunt."
     }
    ]
   },
@@ -954,7 +1020,8 @@
     {
      "p": "Usos",
      "a": "Article 155",
-     "no": "Els sòls subjectes a aquesta zonificació han de ser preservats de l’edificació i destinats a espais lliures de caràcter privat. Es procurarà la mínima transformació d’aquests sòls, no permetent-se cap actuació que desfiguri el seu caràcter o funcionalitat ecològica. L’enjardinament de qualsevulla modalitat d’espai lliure de nova creació es disposarà amb plantació d’espècies autòctones i adaptades a l’àmbit."
+     "no": "Els sòls subjectes a aquesta zonificació han de ser preservats de l’edificació i destinats a espais lliures de caràcter privat. Es procurarà la mínima transformació d’aquests sòls, no permetent-se cap actuació que desfiguri el seu caràcter o funcionalitat ecològica. L’enjardinament de qualsevulla modalitat d’espai lliure de nova creació es disposarà amb plantació d’espècies autòctones i adaptades a l’àmbit.",
+     "pl": "No s'hi pot edificar: són jardins o espais lliures privats que s'han de mantenir com estan, amb plantes autòctones si s'enjardinen."
     }
    ]
   },
@@ -967,7 +1034,8 @@
     {
      "p": "Condicions especials",
      "a": "Article 178",
-     "no": "1. S’admeten totes les activitats i instal·lacions lligades a l'explotació forestal i que fomentin la preservació, consolidació i continuïtat de la massa forestal.\n2. En aquest tipus de sòl no urbanitzable, seran d’aplicació les prohibicions, i també seran admeses les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU."
+     "no": "1. S’admeten totes les activitats i instal·lacions lligades a l'explotació forestal i que fomentin la preservació, consolidació i continuïtat de la massa forestal.\n2. En aquest tipus de sòl no urbanitzable, seran d’aplicació les prohibicions, i també seran admeses les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU.",
+     "pl": "Només activitats i instal·lacions per a l'explotació i la conservació del bosc, i les actuacions excepcionals que preveu la LGOTU."
     }
    ]
   },
@@ -980,12 +1048,14 @@
     {
      "p": "Usos",
      "a": "Article 180",
-     "no": "1. S’admeten els aprofitaments agropecuaris i forestals.\n2. En aquest tipus de sòl no urbanitzable, seran d’aplicació les prohibicions, i també seran admeses les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU.\n3. S'autoritza la rehabilitació, conservació i millora de les edificacions existents emplaçades en el medi rural de caràcter residencial i edificis auxiliars annexes, amb la possibilitat d'ampliar-les en un 20% del volum actual, seguint les mateixes pautes compositives dels edificis existents."
+     "no": "1. S’admeten els aprofitaments agropecuaris i forestals.\n2. En aquest tipus de sòl no urbanitzable, seran d’aplicació les prohibicions, i també seran admeses les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU.\n3. S'autoritza la rehabilitació, conservació i millora de les edificacions existents emplaçades en el medi rural de caràcter residencial i edificis auxiliars annexes, amb la possibilitat d'ampliar-les en un 20% del volum actual, seguint les mateixes pautes compositives dels edificis existents.",
+     "pl": "Usos agrícoles, ramaders i forestals. Les cases rurals existents es poden rehabilitar i ampliar fins a un 20 % del volum, amb el mateix estil."
     },
     {
      "p": "Condicions especials",
      "a": "Article 181",
-     "no": "1. Les construccions agrícoles i ramaderes que s'autoritzin en aquesta zona hauran de respectar les següents condicions:\na) El tipus d'ordenació serà d'edificació aïllada, seguint les pautes de l'arquitectura tradicional de caràcter rural.\nb) Les edificacions se separaran un mínim de 15 metres de tots els límits de la finca."
+     "no": "1. Les construccions agrícoles i ramaderes que s'autoritzin en aquesta zona hauran de respectar les següents condicions:\na) El tipus d'ordenació serà d'edificació aïllada, seguint les pautes de l'arquitectura tradicional de caràcter rural.\nb) Les edificacions se separaran un mínim de 15 metres de tots els límits de la finca.",
+     "pl": "Les construccions agrícoles i ramaderes han de ser aïllades, d'estil rural tradicional, i a 15 m com a mínim dels límits de la finca."
     }
    ]
   },
@@ -998,7 +1068,8 @@
     {
      "p": "Condicions especials",
      "a": "Article 183",
-     "no": "En aquest tipus de sòl no urbanitzable, seran d'aplicació les prohibicions, les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU."
+     "no": "En aquest tipus de sòl no urbanitzable, seran d'aplicació les prohibicions, les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU.",
+     "pl": "Sòl no urbanitzable: s'hi apliquen les prohibicions i les actuacions excepcionals de la LGOTU (la llei d'urbanisme)."
     }
    ]
   },
@@ -1011,12 +1082,14 @@
     {
      "p": "Condicions especials",
      "a": "Article 185",
-     "no": "1. Tot lo referent al Pla Rector del Parc Natural Comunal de les Valls del Comapedrosa.\n2. No es permet cap tipus d'edificació en els sectors així qualificats, salvat de les excepcions de caràcter general.\n3. Es permetran les obres de consolidació, conservació i millora, necessàries pel bon manteniment de l'edificació existent, en bones condicions d'habitabilitat, amb manteniment dels criteris formals existents i amb l'autorització dels organismes públics competents.\n4. S'admetran ampliacions fins un 20% del volum actual en edificis no inclosos en zones del catàleg, sempre seguint els criteris compositius de l'edificació existent i mantenint l'ús de l'edifici.\n5. Es conservarà l'ordenació actual de l'arbrat, admetent-se modificacions que suposin una millora dels seus valors naturals i una millor adaptació al medi des del punt de vista paisatgístic.\n6. En aquesta zona es podran redactar plans especials amb la finalitat de millorar el medi natural, i la protecció de la flora, la fauna i el paisatge, amb la declaració o no, d’espais protegits, de parcs i de reserves naturals. Aquests plans especials hauran d’adoptar mesures concretes per a la preservació del paisatge i la funcionalitat ecològica (connectivitat, zones forestals, terres agrícoles, etc.).\n7. En la redacció i execució dels Plans Parcials que puguin incidir sobre espais naturals s’hauran de redactar prèviament estudis de detall per avaluar i minimitzar el possible l’impacte que els canvis d’usos del sòl puguin tenir sobre aquestes zones. Aquests estudis hauran de garantir la integració al medi ambient i al paisatge, el manteniment de franges de protecció, i adoptar mesures de preservació concretes i necessàries atenent les prioritats de les zones de protecció.\n8. Es procurarà evitar la canalització de rius que actuïn com a barreres físiques per a la fauna, i mantenir i conservar franges de vegetació de ribera naturals per permetre el manteniment de la diversitat intrínseca d’aquests espais, i afavorir la seva funcionalitat com a connectors faunístics. En aquest sentit s’estableix a efectes de preservació ambiental una franja no construïble per iniciativa privada de 5 m d’amplada en cada un dels marges del riu."
+     "no": "1. Tot lo referent al Pla Rector del Parc Natural Comunal de les Valls del Comapedrosa.\n2. No es permet cap tipus d'edificació en els sectors així qualificats, salvat de les excepcions de caràcter general.\n3. Es permetran les obres de consolidació, conservació i millora, necessàries pel bon manteniment de l'edificació existent, en bones condicions d'habitabilitat, amb manteniment dels criteris formals existents i amb l'autorització dels organismes públics competents.\n4. S'admetran ampliacions fins un 20% del volum actual en edificis no inclosos en zones del catàleg, sempre seguint els criteris compositius de l'edificació existent i mantenint l'ús de l'edifici.\n5. Es conservarà l'ordenació actual de l'arbrat, admetent-se modificacions que suposin una millora dels seus valors naturals i una millor adaptació al medi des del punt de vista paisatgístic.\n6. En aquesta zona es podran redactar plans especials amb la finalitat de millorar el medi natural, i la protecció de la flora, la fauna i el paisatge, amb la declaració o no, d’espais protegits, de parcs i de reserves naturals. Aquests plans especials hauran d’adoptar mesures concretes per a la preservació del paisatge i la funcionalitat ecològica (connectivitat, zones forestals, terres agrícoles, etc.).\n7. En la redacció i execució dels Plans Parcials que puguin incidir sobre espais naturals s’hauran de redactar prèviament estudis de detall per avaluar i minimitzar el possible l’impacte que els canvis d’usos del sòl puguin tenir sobre aquestes zones. Aquests estudis hauran de garantir la integració al medi ambient i al paisatge, el manteniment de franges de protecció, i adoptar mesures de preservació concretes i necessàries atenent les prioritats de les zones de protecció.\n8. Es procurarà evitar la canalització de rius que actuïn com a barreres físiques per a la fauna, i mantenir i conservar franges de vegetació de ribera naturals per permetre el manteniment de la diversitat intrínseca d’aquests espais, i afavorir la seva funcionalitat com a connectors faunístics. En aquest sentit s’estableix a efectes de preservació ambiental una franja no construïble per iniciativa privada de 5 m d’amplada en cada un dels marges del riu.",
+     "pl": "Espai natural (parc del Comapedrosa): no s'hi pot edificar. Els edificis existents es poden conservar i ampliar fins a un 20 % si no són al catàleg; cal mantenir l'arbrat i els plans parcials que l'afectin necessiten estudis ambientals."
     },
     {
      "p": "Usos",
      "a": "Article 186",
-     "no": "Es mantindran els usos existents, admetent-se només canvis en base a les disposicions de caràcter general establertes en aquest Pla, adaptades al tipus d'edificació actual. Aquests canvis no podran suposar modificacions de l'estructura parcel·laria i la seva autorització es farà mitjançant els tràmits previstos a la LGOTU."
+     "no": "Es mantindran els usos existents, admetent-se només canvis en base a les disposicions de caràcter general establertes en aquest Pla, adaptades al tipus d'edificació actual. Aquests canvis no podran suposar modificacions de l'estructura parcel·laria i la seva autorització es farà mitjançant els tràmits previstos a la LGOTU.",
+     "pl": "Es mantenen els usos actuals; els canvis s'han d'autoritzar segons la LGOTU i no poden alterar les parcel·les."
     }
    ]
   },
@@ -1029,7 +1102,8 @@
     {
      "p": "Condicions especials",
      "a": "Article 188",
-     "no": "En aquest tipus de sòl no urbanitzable, seran d'aplicació les prohibicions, les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU."
+     "no": "En aquest tipus de sòl no urbanitzable, seran d'aplicació les prohibicions, les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU.",
+     "pl": "Sòl no urbanitzable: s'hi apliquen les prohibicions i les actuacions excepcionals de la LGOTU (la llei d'urbanisme)."
     }
    ]
   },
@@ -1042,7 +1116,8 @@
     {
      "p": "Condicions especials",
      "a": "Article 190",
-     "no": "En aquest tipus de sòl no urbanitzable, seran d'aplicació les prohibicions, les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU."
+     "no": "En aquest tipus de sòl no urbanitzable, seran d'aplicació les prohibicions, les actuacions excepcionals i les actuacions no sotmeses a autorització previstes a la LGOTU.",
+     "pl": "Sòl no urbanitzable: s'hi apliquen les prohibicions i les actuacions excepcionals de la LGOTU (la llei d'urbanisme)."
     }
    ]
   },

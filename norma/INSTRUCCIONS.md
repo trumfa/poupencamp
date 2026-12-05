@@ -250,7 +250,8 @@ Usos · Parcel·la mínima · Front mínim de parcel·la · Coeficient màxim d'
 Ocupació màxima de la parcel·la · Alçades reguladores · Aplicació de les alçades reguladores · Separació a vial ·
 Separacions a veïns · Dimensió màxima en planta · Planta soterrani · Planta sota coberta · Modificació del terreny ·
 Acabats de la parcel·la lliure d’edificació · Edificacions auxiliars · Composició i acabats de façanes · Cobertes ·
-Cossos volats sobre la via pública
+Cossos volats sobre la via pública · Sistema d'ordenació · Alineació de carrer · Alçada de les plantes ·
+Unitats d'edificació · Aparcament · Condicions especials
 
 Si una parròquia regula alguna cosa que no hi és, s'hi afegeix aquí el nom nou abans de fer-lo servir.
 
@@ -261,7 +262,7 @@ Si una parròquia regula alguna cosa que no hi és, s'hi afegeix aquí el nom no
 | Canillo | 171 articles (M05 refós) | 10 | 251 | sí | model de referència |
 | Ordino | 275 articles (POUP 2025 + M01) | 17 | 171 | sí | |
 | Encamp | 91 articles (POUPE 2021 + M01–M05) | 51 | 483 (397 UA) | sí | la font són les taules de `norma/encamp/taules/` i `web/` (abans, el full de càlcul); `articles.json`, `claus.json` i `fitxes.json` els genera `scripts/encamp/norma.py` |
-| La Massana | 222 articles (2a revisió, **aprovació provisional, no vigent**) | 30 (73/148 paràmetres en planer) | 236 (OCR) | cadastre | web a urbacad.ad/massana (scripts/massana/build.mjs) amb avís de document en tràmit; perímetres pendents (plànols 07) |
+| La Massana | 222 articles (2a revisió, **aprovació provisional, no vigent**, BOPA 122/2026) | 30 (148/148 paràmetres en planer) | 236 (OCR, contrastades amb el document 06) | sí (fitxes georeferenciades amb el plànol 03) | web a urbacad.ad/massana (scripts/massana/build.mjs) amb avís de document en tràmit i de suspensió de llicències |
 | Andorra la Vella | 192 articles (vol. 3a) + ordinacions 4a (30) i 4b (12); **vigència per confirmar** | 12 | 67 | cadastre | web a urbacad.ad/andorra-la-vella; perímetres pendents (vol. 2b) |
 | Escaldes-Engordany, Sant Julià de Lòria | — | — | — | — | |
 | Normes generals | LGOTU (184), Reglament urbanístic (132), Reglament d'urbanització (43), Reglament de construcció 2026 (148) | | | | text consolidat del Portal jurídic (sense caràcter oficial) |

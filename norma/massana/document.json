@@ -134,9 +134,9 @@
   "altres_documents": "Memòries (01, 02, 03), atles d'informació (04), estudi ambiental (08) i de mobilitat (09): al Drive, carpeta https://drive.google.com/drive/folders/1QkSp_l6W3Z62wph3feX6kDBQCWAKmfVP. No són normatius.",
   "dades": {
     "articles": "articles.json",
-    "claus": "claus.json (scripts/massana/claus.py, articles de zona del capítol 6 i 9)",
+    "claus": "claus.json (scripts/massana/claus.py, articles de zona dels capítols 6 i 9; versió planera dels textos: scripts/massana/planer_claus.py)",
     "fitxes": "fitxes.json (scripts/massana/fitxes.py: OCR de les pàgines escanejades; «_revisar» marca el que no és segur)",
-    "planols": "pendent (07)",
+    "planols": "data/massana/: georef.json (els 30 fulls del plànol 03 situats al mapa, scripts/massana/georef03.py), etiquetes03.json (codis de les unitats llegits als fulls, scripts/massana/etiquetes03.py), recintes.geojson (perímetre de cada unitat a partir del plànol de la seva fitxa, scripts/massana/perimetres-fitxa.py)",
     "edificabilitat": "edificabilitat.json (scripts/massana/edificabilitat.py, del document 06: referència per contrastar les fitxes)"
   },
   "guions": {
@@ -144,7 +144,11 @@
     "claus": "scripts/massana/claus.py",
     "fitxes": "scripts/massana/fitxes.py",
     "edificabilitat": "scripts/massana/edificabilitat.py",
-    "contrast": "scripts/massana/contrasta-06.py (corregeix codis i superfícies de fitxes.json amb el document 06)"
+    "contrast": "scripts/massana/contrasta-06.py (corregeix codis i superfícies de fitxes.json amb el document 06)",
+    "georef": "scripts/massana/georef03.py",
+    "etiquetes": "scripts/massana/etiquetes03.py",
+    "perimetres": "scripts/massana/perimetres-fitxa.py",
+    "planer": "scripts/massana/planer_claus.py"
   },
   "estat_tramit": [
     {
