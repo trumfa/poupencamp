@@ -10,8 +10,8 @@
    "cadastre": true
   },
   "ordino": {
-   "poup": false,
-   "cadastre": false
+   "poup": true,
+   "cadastre": true
   },
   "massana": {
    "poup": true,
