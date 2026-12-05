@@ -2,6 +2,19 @@
 
 Una entrada per modificació, de la més nova a la més antiga. Vegeu `../INSTRUCCIONS.md` (procediment B).
 
+## 2026-12-05 · BOPA oficials, 1a modificació definitiva i 2a modificació
+- **BOPA:** revisió excepcional, decret del 3-11-2025 (BOPA núm. 130 del 3-11-2025); 1a modificació, decret del 30-4-2026
+  (BOPA núm. 46 del 13-5-2026; aprovació provisional al BOPA núm. 22 del 4-3-2026); 2a modificació, decret del 26-11-2026
+  (BOPA núm. 141 del 2-12-2026; aprovació provisional al BOPA núm. 107 del 23-9-2026).
+- **1a modificació definitiva:** el text de les normes publicat al BOPA núm. 46 és el mateix que el document de febrer
+  que ja teníem (275 articles comparats). Faltava aplicar-ne un punt: les UA 14a i 14b s'uneixen en la 14a i la fitxa
+  de la 14b s'elimina. Queda a `fitxes.json` amb `derogada` i la web ja no la publica.
+- **2a modificació** (`scripts/ordino/modificacions.py`; text en imatge, transcrit a mà): a les zones ZU1 i ZU2 els
+  habitatges unifamiliars poden modificar el terreny natural segons el croquis 5, amb una alçada màxima 3 m més baixa
+  (art. 110.7 i 111.7); s'hi afegeixen ZU1 i ZU2 a l'art. 142.8 (amb un paràgraf nou) i a l'art. 148.5. El text anterior
+  queda a `historial` de cada article. El croquis 5 també passa a citar ZU1 i ZU2 (la figura no canvia).
+- `ultim-bopa.json`: BOPA núm. 141 del 2-12-2026.
+
 ## 2026-12-03 · Càrrega inicial: revisió excepcional 2025 + 1a modificació
 - Fonts: POUP2025-I (volum I, normes urbanístiques), POUP2025-II (volum II, fitxes), M01 (1a modificació).
 - 275 articles, 17 claus de zona, 171 fitxes.

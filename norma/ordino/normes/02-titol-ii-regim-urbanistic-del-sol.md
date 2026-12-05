@@ -1,7 +1,7 @@
 ---
 parroquia: ordino
 pla: POUPO
-versio: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)
+versio: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)
 titol: "Títol II. Règim urbanístic del sòl"
 articles: 25-38
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol II. Règim urbanístic del sòl
 
-*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)*
+*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)*
 
 ## Capítol 1. Disposicions comunes
 
@@ -30,7 +30,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4.** El sòl no urbanitzable consta delimitat en els plànols a escala 1/5.000 i 1/20.000.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 18*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 18*
 
 ## Capítol 2. Règim del sòl urbà
 
@@ -41,7 +41,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2.** D’acord amb allò que estableix el Reglament urbanístic, la construcció de carreteres i vials de connexió entre poblacions no atorga per sí mateixa la condició de sòl urbà a les finques confrontants.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 18*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 18*
 
 <a id="art-27"></a>
 #### Article 27. Sòl urbà consolidat
@@ -54,7 +54,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4.** Aquesta no s’indica a través d’una identificació numèrica sinó a través de la delimitació del seu perímetre com a SUC als plànols d’ordenació .
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 18*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 18*
 
 <a id="art-28"></a>
 #### Article 28. Sòl urbà no consolidat
@@ -67,7 +67,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4.** Per al desenvolupament i execució de les unitats d’actuació en sòl urbà no consolidat és necessària la formulació i execució del pla parcial o especial corresponent.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 18*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 18*
 
 <a id="art-29"></a>
 #### Article 29. Solars
@@ -82,14 +82,14 @@ D’acord amb allò que disposa l’[article 9 del Reglament urbanístic](../../
 
 **d)** Que tinguin fixades alineacions i rasants. Aquest precepte no s’aplica als terrenys classificats en el Pla d’ordenació i urbanisme parroquial com a sòl urbanitzable o com a sòl no urbanitzable que confrontin amb carreteres i vies de connexió interlocal i amb vials que delimitin el sòl urbà.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 18*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 18*
 
 <a id="art-30"></a>
 #### Article 30. Cessions en sòl urbà
 
 Els propietaris de sòl urbà estan obligats a cedir tots els terrenys necessaris per a vialitat que estableixi el POUP o, si fa al cas, el planejament derivat. A més, estan obligats a cedir el 5% en el sòl urbà consolidat de gestió directa; i el 15% en el sòl urbà no consolidat de l’hàbitat urbà i el 10% en el sòl urbà no consolidat de l’hàbitat rural del sòl de la unitat d’actuació amb destinació a sòls de sistema urbanístic públic (sistema d’espais lliures, equipaments comunitaris, aparcaments, habitatge de protecció pública, i altres dotacions i serveis tècnics de naturalesa pública).
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 19*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 19*
 
 ## Capítol 3. Règim del sòl urbanitzable
 
@@ -102,28 +102,28 @@ Els propietaris de sòl urbà estan obligats a cedir tots els terrenys necessari
 
 **3.** El sòl urbanitzable esdevé sòl urbà mitjançant l’aprovació i execució dels plans parcials o especials corresponents, essent d’aplicació a partir d’aquells allò que s’ha establert per al règim del sòl urbà.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 19*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 19*
 
 <a id="art-32"></a>
 #### Article 32. Sòl urbanitzable
 
 El POUP classifica com a unitats d’actuació en sòl urbanitzable 34 UA de l’hàbitat urbà i 106 UA de l’hàbitat rural.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 19*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 19*
 
 <a id="art-33"></a>
 #### Article 33. Desenvolupament mitjançant planejament derivat
 
 Les unitats d’actuació en sòl urbanitzable es desenvolupen mitjançant la formulació, tramitació i aprovació del pla parcial o especial corresponent.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 19*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 19*
 
 <a id="art-34"></a>
 #### Article 34. Cessions de vialitat
 
 Les cessions per a vialitat previstes en els futurs plans parcials i especials també han d’incloure les reserves per a aparcament de vehicles a la via pública que s’executin en el mateix vial. Aquest espai de vialitat destinat a aparcament no té la naturalesa urbanística de sistema d’aparcament (clau A), sinó de sistema viari (claus C1 i C2).
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 19*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 19*
 
 <a id="art-35"></a>
 #### Article 35. Cessions per a dotacions, parcs urbans i altres sistemes
@@ -132,7 +132,7 @@ Es fixa en un percentatge % de cessió obligatòria i gratuïta destinada a sòl
 
 En tot cas es vetllarà a reagrupar els sòls de cessió de forma que les parcel·les resultants puguin ser de la major dimensió i/o disposició, 400m², garantint la seva funcionalitat segons els que s’indica a les corresponents fitxes i plànols d’estructura general. En cas que aquesta sigui inferior degut a les dimensions de la unitat d’actuació, la cessió s’agruparà en una única parcel·la en una posició que garanteixi la funcionalitat de les mateixes. En aquells àmbits que, en el moment del planejament derivat, no es pugui garantir la funcionalitat de la cessió obligatòria i gratuïta en relació a l’interès públic dins la xarxa de sistemes públics d’acord amb el model del POUP, caldrà que aquesta es concentri en una parcel·la de superfície mínima d’acord la regulació de l’àmbit. En l’hàbitat rural, cas que la superfície de l’àmbit, descomptada vialitat i aplicat el percentatge de cessió, no sigui suficient per assolir una parcel·la mínima, la cessió tindrà la consideració de sistemes destinats a la consolidació del parc fluvial, espais lliures vinculats a connectors i valors naturals, portes i espais articuladors d'itineraris de muntanya, altres serveis tècnics de naturalesa pública. Tot sense perjudici de que, a criteri del Comú i d’acord amb les determinacions del Pla Parcial d’iniciativa privada sotmès a aprovació, es pugui destinar a altres equipament de caràcter públic que el desenvolupament de l’àmbit aconselli. A l’empara del que disposa la LGOTU i als fins d’expropiació, quan un sòl sigui qualificat com a sistema es podrà efectuar la declaració d’utilitat pública i la necessitat d’ocupació, així com de les obres, edificis o instal·lacions que contingui. A l’entrada en vigor d’aquest nou Pla d’Urbanisme, els equipaments existents, i que siguin de titularitat i domini privats, podran mantenir aquesta situació mentre no es modifiqui el destí o ús dels terrenys. En cas de modificació de destí o ús, el present planejament estableix la prioritat d’incorporació al domini públic, per mitjà de qualsevol mecanisme legals que procedeixi i previst per la normativa general i urbanística.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 19*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 19*
 
 <a id="art-36"></a>
 #### Article 36. Obres i construccions en sòl urbanitzable
@@ -141,7 +141,7 @@ En tot cas es vetllarà a reagrupar els sòls de cessió de forma que les parcel
 
 **2.** En el supòsit que s’aprovi un pla parcial únicament als efectes de la garantia d’aprofitament urbanístic prevista a l’[article 19 de la LGOTU](../../andorra/lgotu/normes/01-titol-i-disposicions-generals.md#art-19), el pla parcial ha de preveure el règim d’obres i usos provisionals fins que siguin executades totalment les obres d’urbanització.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 20*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 20*
 
 <a id="art-37"></a>
 #### Article 37. Execució, urbanització i edificació
@@ -154,7 +154,7 @@ En tot cas es vetllarà a reagrupar els sòls de cessió de forma que les parcel
 
 **4.** El Comú podrà admetre l’edificació simultània a la urbanització en els casos en què es compleixin els requisits fixats al Reglament de Construcció.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 20*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 20*
 
 ## Capítol 4. Règim del sòl no urbanitzable
 
@@ -167,4 +167,4 @@ En tot cas es vetllarà a reagrupar els sòls de cessió de forma que les parcel
 
 **3.** Tanmateix, el sòl no urbanitzable inclou els terrenys definits a l’[article 42 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-42): sòl forestal, sòl agrícola i ramader, zones de protecció d’aigües, zones de protecció natural, itineraris d’interès, zones exposades a riscos naturals i sòl sense designació específica.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 20*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 20*

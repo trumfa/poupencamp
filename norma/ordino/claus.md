@@ -5,7 +5,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Claus de zona · Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP)
 
-*Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)*
+*Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)*
 
 <a id="clau-z1"></a>
 ## Clau Z1. Nucli antic

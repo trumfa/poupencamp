@@ -1,7 +1,7 @@
 ---
 parroquia: ordino
 pla: POUPO
-versio: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)
+versio: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)
 titol: "Títol IX. Protecció de la legalitat urbanística"
 articles: 271-275
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol IX. Protecció de la legalitat urbanística
 
-*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)*
+*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)*
 
 ## Capítol 11. Llicències de parcel·lació
 
@@ -18,7 +18,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 D’acord amb allò que estableix l’article 154.1 de la LGOTU, constitueix infracció urbanística tota vulneració, per acció o omissió, de les disposicions contingudes a la LGOTU, dels seus reglaments i dels instruments d’ordenació urbanística i de la construcció del Govern i dels Comuns, inclosos els reglaments i les normes tecnològiques respectives. D’acord amb el que s’ha expressat, també constitueix infracció urbanística tota vulneració del que estableixen aquestes ordinacions i les normes i ordinacions que desenvolupin el planejament derivat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 116*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 116*
 
 <a id="art-272"></a>
 #### Article 272. Classes d’infraccions
@@ -31,14 +31,14 @@ D’acord amb allò que estableix l’article 154.1 de la LGOTU, constitueix inf
 
 **4.** Són infraccions lleus totes les que no tinguin caràcter de molt greu o de greu. En tot cas, constitueix sempre infracció lleu, sens perjudici de poder-la qualificar de greu o molt greu en aplicació dels dos apartats anteriors, l’execució o la realització d’obres, treballs o activitats a què es refereix la normativa urbanística, legal i reglamentària, sense disposar de la llicència preceptiva.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 116*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 116*
 
 <a id="art-273"></a>
 #### Article 273. Responsables de les infraccions
 
 Són responsables de les accions o omissions tipificades com a infracció urbanística les persones intervinents d’acord amb allò que estableix l’[article 157 de la LGOTU](../../andorra/lgotu/normes/11-titol-xi-proteccio-de-la-legalitat-urbanistica.md#art-157).
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 116*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 116*
 
 <a id="art-274"></a>
 #### Article 274. Sancions
@@ -51,7 +51,7 @@ Les infraccions urbanístiques seran sancionades amb les multes següents:
 
 **c)** Infraccions lleus, multa de 1.000 euros fins a 5.000 euros. Per a la graduació de les sancions es tindrà en compte allò que disposa l’[article 159 de la LGOTU](../../andorra/lgotu/normes/11-titol-xi-proteccio-de-la-legalitat-urbanistica.md#art-159).
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 116*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 116*
 
 <a id="art-275"></a>
 #### Article 275. Prescripció de les infraccions
@@ -132,4 +132,4 @@ i. Les infraccions urbanístiques qualificades de molt greus prescriuen al cap d
 
 ![Figura de la pàgina 130](../figures/p130-1.webp)
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 116*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 116*

@@ -2,18 +2,29 @@
   "parroquia": "Ordino",
   "nom": "Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP)",
   "pla": "POUPO",
-  "versio": "Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)",
-  "vigent_des_de": "2026-02",
+  "versio": "Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)",
+  "vigent_des_de": "2026-12-02",
   "normes_pdf": "static/ordino/normes.pdf",
   "desfasament_pagines": 0,
   "fonts": [
     {
+      "id": "REV2025",
+      "titol": "Decret del 3-11-2025 pel qual es fa pública l'aprovació definitiva de la revisió excepcional del POUP d'Ordino",
+      "tipus": "aprovació definitiva",
+      "bopa": {
+        "num": "130",
+        "data": "2025-11-03"
+      },
+      "url": "https://drive.google.com/file/d/1iXgX_iuivHYHEVFmiHIAY70soaGfV6OD/view"
+    },
+    {
       "id": "POUP2025-I",
-      "titol": "Volum I. Normes urbanístiques (amb la 1a modificació)",
+      "titol": "Volum I. Normes urbanístiques (text refós de la 1a modificació)",
       "tipus": "normes",
       "bopa": {
-        "num": null,
-        "data": "2026-02"
+        "num": "46",
+        "data": "2026-05-13",
+        "nota": "text de la 1a modificació, aprovada definitivament pel decret del 30-4-2026; és el mateix que el document de febrer del 2026 (comprovat article per article)"
       },
       "url": "https://drive.google.com/file/d/1sVFr2zffQmoudYkNmcLRpULlblOC-zgt/view",
       "extracte_local": {
@@ -26,20 +37,40 @@
       "titol": "Volum II. Normes urbanístiques. Fitxes de les unitats d'actuació",
       "tipus": "fitxes",
       "bopa": {
-        "num": null,
-        "data": "2025-10"
+        "num": "130",
+        "data": "2025-11-03",
+        "nota": "revisió excepcional aprovada definitivament (decret del 3-11-2025)"
       },
       "url": "https://drive.google.com/drive/folders/18Lba7ZmO10rImCJUP-WSWRLNX0ed7Rcd"
     },
     {
       "id": "M01",
-      "titol": "1a modificació del POUP (substitueix les fitxes de les UA 14a i 14c)",
+      "titol": "1a modificació del POUP: unifica les UA 14a i 14b (s'elimina la fitxa 14b), modifica la fitxa 14c i corregeix els articles 1, 93, 96, 113 i 127",
       "tipus": "modificació",
       "bopa": {
-        "num": null,
-        "data": "2026-02"
+        "num": "46",
+        "data": "2026-05-13",
+        "provisional": {
+          "num": "22",
+          "data": "2026-03-04"
+        }
       },
-      "url": "https://drive.google.com/drive/folders/18Lba7ZmO10rImCJUP-WSWRLNX0ed7Rcd"
+      "url": "https://drive.google.com/file/d/1BvW1DU1lhzU2kFa2JLfzFpR3mjMU55ki/view"
+    },
+    {
+      "id": "M02",
+      "titol": "2a modificació del POUP: modificació del terreny per a habitatges unifamiliars a ZU1 i ZU2 (articles 110, 111, 142 i 148, croquis 5)",
+      "tipus": "modificació",
+      "bopa": {
+        "num": "141",
+        "data": "2026-12-02",
+        "provisional": {
+          "num": "107",
+          "data": "2026-09-23"
+        }
+      },
+      "url": "https://drive.google.com/file/d/1SZO_ojFscWjpeNLQZ-mndHpgSK8diFLD/view",
+      "nota": "text en imatge (pàgines 2–6), transcrit a mà: scripts/ordino/modificacions.py"
     }
   ],
   "dades": {
@@ -52,6 +83,7 @@
     "articles": "scripts/ordino/normes.py",
     "claus": "scripts/ordino/claus.py",
     "fitxes": "scripts/ordino/fitxes.py",
-    "actius": "scripts/ordino/actius.py"
+    "actius": "scripts/ordino/actius.py",
+    "modificacions": "scripts/ordino/modificacions.py"
   }
 }

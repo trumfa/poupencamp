@@ -1,7 +1,7 @@
 ---
 parroquia: ordino
 pla: POUPO
-versio: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)
+versio: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)
 titol: "Títol VI. Ordinacions de construcció"
 articles: 137-188
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol VI. Ordinacions de construcció
 
-*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)*
+*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)*
 
 ## Capítol 1. Naturalesa de les ordinacions
 
@@ -18,7 +18,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 Les determinacions que s’estableixen tenen el caràcter de normativa mínima obligatòria, d’aplicació general, sens perjudici que les ordinacions reguladores de cada zona, o per a cada ús, puguin establir condicions més restrictives.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 68*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 68*
 
 ## Capítol 2. Condicions generals de construcció i usos en els edificis
 
@@ -27,7 +27,7 @@ Les determinacions que s’estableixen tenen el caràcter de normativa mínima o
 
 S’ha d’evitar tot procés de degradació o ús perjudicial del sòl que impliqui una manca de protecció del medi ambient i de la conservació de la natura, dins els usos admesos en el POUP i en la interpretació d’aquestes ordinacions.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 68*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 68*
 
 <a id="art-139"></a>
 #### Article 139. Cobertes dels edificis
@@ -50,14 +50,14 @@ S’ha d’evitar tot procés de degradació o ús perjudicial del sòl que impl
 
 **9.** En cobertes d’edificis existents subjectes a canvi d’ús o reforma, sense augment de volumetria o superfície a nivell de la planta sota coberta, es pot mantenir el pendent de coberta actual.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 68*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 68*
 
 <a id="art-140"></a>
 #### Article 140. Capellines
 
 Les capellines o llucanes han de respectar el pendent mínim del 40% i no poden comportar una ocupació superior al 18% de la superfície total de la planta de la coberta.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 68*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 68*
 
 <a id="art-141"></a>
 #### Article 141. Cossos volats
@@ -68,7 +68,7 @@ Les capellines o llucanes han de respectar el pendent mínim del 40% i no poden 
 
 **3.** A les zones de nucli antic clau Z1, es prohibeixen exceptuant els elements que pugui definir el catàleg de patrimoni.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 68*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 68*
 
 <a id="art-142"></a>
 #### Article 142. Alçades màximes
@@ -91,13 +91,13 @@ Les capellines o llucanes han de respectar el pendent mínim del 40% i no poden 
 
 **7.** A les zones ZP1b, ZP2 i ZP3 l’alçada màxima (AM) queda regulada segons condicions definides als punt 4, 5, 6 i 8.
 
-**8.** Excepcionalment a les zones ZR, ZA, ZP1b, ZP2 i ZP3, per habitatge unifamiliar o bifamiliar per sobre d’un vial, es podrà prendre l’AM sobre la terrassa, que haurà de situar-se a una alçada màxima de 3m de la rasant del carrer. El pla de façana de l’edificació haurà de recular-se un mínim de 4m respecte el vial (si dona front a la CG-3, el mínim serà 6m), tal com recull el croquis annex número 5.
+**8.** Excepcionalment a les zones ZU1, ZU2, ZR, ZA, ZP1b, ZP2 i ZP3, per habitatge unifamiliar o bifamiliar per sobre d’un vial, es podrà prendre l’AM sobre la terrassa, que haurà de situar-se a una alçada màxima de 3m de la rasant del carrer. El pla de façana de l’edificació haurà de recular-se un mínim de 4m respecte el vial (si dona front a la CG-3, el mínim serà 6m), tal com recull el croquis annex número 5. En el cas de les zones ZU1 i ZU2, l’aplicació del croquis annex número 5 suposa la reducció de 3 metres respecte a l’AM de la clau, tal com es regula als articles 110, punt 3.7, i 111, punt 3.7.
 
 **9.** En actuacions provisionals l’alçada màxima (AM) fins a carener és de 10,50m respecte al punt més baix de la façana que dona al vial o al pla natural del terreny. L’AM es mesurarà des del nivell més baix del terreny en contacte amb l’edificació.
 
 **10.** Veure Croquis annex número 15 alçades claus POUP.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 68*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 68* · *Modificat per: M02*
 
 <a id="art-143"></a>
 #### Article 143. Alçada interior
@@ -114,7 +114,7 @@ Les capellines o llucanes han de respectar el pendent mínim del 40% i no poden 
 
 **6.** El carener exterior de la coberta s’ha de situar, com a màxim, a 4,50 m de l’ultima planta edificada.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 69*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 69*
 
 <a id="art-144"></a>
 #### Article 144. Tractament de façanes
@@ -129,21 +129,21 @@ Les capellines o llucanes han de respectar el pendent mínim del 40% i no poden 
 
 **5.** En relació a les obertures, a la zona Z1 i Z2: en reformes caldrà limitar la quantitat d’obertures a les façanes i mantenir-ne les dimensions i composició aleatòria. En noves edificacions es mantindrà una composició d’obertures a la façana en què predomini la verticalitat i que l’alçada sigui com a mínim igual a un cop i mig la seva amplada. Es procurarà situar els tancament de fusta retirats, com a mínim entre 15 i 20cm del pla de façana exterior per mantenir la lleugeresa dels murs de façana. També convé que hi hagi uniformitat en la materialitat de les fusteries i que preferiblement siguin de fusta natural.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 69*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 69*
 
 <a id="art-145"></a>
 #### Article 145. Tractament de mitgeres
 
 En el cas d’edificis amb parets mitgeres com a conseqüència d’una diferència d’alçada o de profunditats edificables, aquestes parets s’han d’acabar amb els mateixos materials que els determinats per a la façana. En determinats casos i a partir de la presentació del corresponent projecte es pot admetre el cobriment d’aquestes mitgeres amb murs vegetats.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 70*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 70*
 
 <a id="art-146"></a>
 #### Article 146. Celoberts
 
 S’aplicaran els articles 14 i 51 del Reglament de construcció. En tots els casos, però, la superfície mínima dels celoberts és de 12m² i la longitud del costat inferior és, com a mínim, de 2 m.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 70*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 70*
 
 <a id="art-147"></a>
 #### Article 147. Soterranis
@@ -162,7 +162,7 @@ S’aplicaran els articles 14 i 51 del Reglament de construcció. En tots els ca
 
 **7.** El sostre de les plantes subterrànies tindrà el mateix acabat que el sòl lliure d’edificació, es a dir, estarà enjardinat. Caldrà garantir la possible plantació d’arbrat en el percentatge de parcel·la definit a cada zona.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 70*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 70*
 
 <a id="art-148"></a>
 #### Article 148. Modificació del nivell natural del terreny
@@ -191,11 +191,11 @@ S’aplicaran els articles 14 i 51 del Reglament de construcció. En tots els ca
 
 **4.** En l’acabat de revestiment de pedra dels murs, es podrà proposar alguna alternativa o variant sempre que es justifiqui amb un menor impacte visual i una millor integració.
 
-**5.** En habitatges unifamiliars per sobre d’un vial (terreny ascendent) es podrà modificar el terreny natural, tal com recull el croquis annex número 5 (aplicable a ZR, ZA, ZP1b, ZP2, ZP3).
+**5.** En habitatges unifamiliars per sobre d’un vial (terreny ascendent) es podrà modificar el terreny natural, tal com recull el croquis annex número 5 (aplicable a ZU1, ZU2, ZR, ZA, ZP1b, ZP2, ZP3).
 
 **6.** A efectes de les llicències d’obra d’edificació, s’entén per terreny original el terreny natural previ a qualsevol llicència de modificació del terreny.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 70*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 70* · *Modificat per: M02*
 
 <a id="art-149"></a>
 #### Article 149. Sòl lliure d’edificació
@@ -216,7 +216,7 @@ S’aplicaran els articles 14 i 51 del Reglament de construcció. En tots els ca
 
 **8.** En els edificis d’ús turístic cal respectar la quantitat d’arbres existents a la parcel·la abans del començament de les obres d’edificació.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 71*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 71*
 
 <a id="art-150"></a>
 #### Article 150. Regulació de les tanques
@@ -233,7 +233,7 @@ S’aplicaran els articles 14 i 51 del Reglament de construcció. En tots els ca
 
 **e)** Per tal de millorar els connectors ecològics, és recomanable evitar la instal·lació de tancaments impermeables per la micro i mesofauna, emprant malla de pas superior a 100mm i garantir un mínim d’espai permeable entre edificis, constituït per enjardinament sense tanques infranquejables.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 71*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 71*
 
 <a id="art-151"></a>
 #### Article 151. Regulació de la densitat d’habitatge
@@ -254,7 +254,7 @@ La densitat d’habitatge s’adaptarà a les normes disposades en aquest articl
 
 **4.** Els habitatges de protecció d’iniciativa pública quedaran exempts de l’aplicació del paràmetre de les densitats anteriorment descrits. El nombre màxim d’habitatges per parcel·la serà el que arrodonit a l’enter més petit resulti de dividir la superfície construïda destinada a ús habitatge per 40 m²st.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 71*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 71*
 
 <a id="art-152"></a>
 #### Article 152. Construccions auxiliars
@@ -273,7 +273,7 @@ La densitat d’habitatge s’adaptarà a les normes disposades en aquest articl
 
 **c)** Les pèrgoles que siguin obertes a l’aire lliure, tant pels costats com per la coberta. - Es poden efectuar construccions auxiliars a una distància mínima al límit de propietat de 4m a les zones ZU1, ZU2 i ZU3, ZA, ZAE i de 3m a les zones ZR i ZP, sempre que aquest límit no confronti amb un vial. - Les façanes estaran revestides de pedra i/o de fusta. La coberta ha de tenir un pendent mínim del 20% i ha d’estar recoberta amb llosa i equipada amb un sistema de recollida d’aigües pluvials a excepció de les pèrgoles que hauran de ser obertes a l’aire lliure tant pels costats com per la coberta. B) Es considera construcció auxiliar adossada la que: - Vinculada a l’edificació principal es destina a ús de barbacoa, llenyer, caseta d’animal domèstic, casetes d’útils de jardineria, casetes per al camp, pèrgoles, porxos i locals d’instal·lacions. - Quan l’ús de les construccions auxiliars no impliqui lucre comercial en habitatges unifamiliars i plurifamiliars. - Es tractin de mòduls adossats de l’edificació principal. Aquestes construccions es regiran pels següents paràmetres: - L’alçada màxima no podrà superar els 4m. - Les condicions d’edificabilitat i ocupació de totes les edificacions auxiliars computaran a efectes d’edificabilitat i ocupació excepte les casetes prefabricades que es poden considerar com construccions mòbils i sempre que no superin la superfície de 4m² i les pèrgoles que siguin obertes a l’aire lliure tant pels costats com per la coberta. - Es poden efectuar construccions auxiliars adossades a una distància mínima al límit de propietat de 4m a les zones ZU1, ZU2 i ZU3, ZA, ZAE i de 3m a les zones ZR i ZP, sempre que aquest límit no confronti amb un vial. - Les façanes estaran revestides de pedra i/o de fusta. La coberta ha de tenir un pendent mínim del 20% i ha d’estar recoberta amb llosa i equipada amb un sistema de recollida d’aigües pluvials a excepció de les pèrgoles que hauran de ser obertes a l’aire lliure tant pels costats com per la coberta. - Les barbacoes podran construir-se enganxades a l’edifici, sempre que quedi respectada la distància legal a veí, i la xemeneia conduirà els fums per sobre del punt més elevat de la coberta. C) Construcció de barbacoes en edificis plurifamiliars: - Hauran d’estar obligatòriament integrades en la volumetria de l’habitatge, formaran part del mateix, i el seu funcionament s’adequarà en particular a allò previst a l’article 41 del Reglament de Construcció sobre xemeneies de fums i ventilació, així com també al que disposa l’article 113 de les presents ordinacions.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 72*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 72*
 
 <a id="art-153"></a>
 #### Article 153. Xemeneies de fums, ventilació i climatització
@@ -284,7 +284,7 @@ La densitat d’habitatge s’adaptarà a les normes disposades en aquest articl
 
 **3.** Les xemeneies compliran tanmateix els requisits de l’article 41 del Reglament de construcció.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 73*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 73*
 
 <a id="art-154"></a>
 #### Article 154. Antenes
@@ -295,7 +295,7 @@ La densitat d’habitatge s’adaptarà a les normes disposades en aquest articl
 
 **3.** Queda expressament prohibida la instal·lació d’antenes de qualsevol tipus en balcons, terrasses, façanes i altres parts d’edificació que no siguin la coberta.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 73*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 73*
 
 <a id="art-155"></a>
 #### Article 155. Aigües pluvials i neu
@@ -306,7 +306,7 @@ La densitat d’habitatge s’adaptarà a les normes disposades en aquest articl
 
 **3.** En finalitzar la construcció de l’edifici i sol·licitar el final d’obra, al propietari li caldrà adjuntar l’informe del passatge de càmera per la xarxa d’aigües pluvials i de neu; a més, és obligat fer una arqueta registrable a l’exterior de l’edifici fins a la connexió a la xarxa general. L’arqueta ha de tenir els anagrames del Comú i s’haurà de sol·licitar al mateix Comú.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 73*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 73*
 
 <a id="art-156"></a>
 #### Article 156. Aigües residuals
@@ -317,14 +317,14 @@ La densitat d’habitatge s’adaptarà a les normes disposades en aquest articl
 
 **3.** En els casos en què la solució del tractament de les aigües residuals sigui la connexió amb la xarxa pública, per obtenir la llicència de primera ocupació i ús, és requisit que qui la sol·liciti aporti al Comú un informe de passatge de càmera per la xarxa realitzat per una empresa autoritzada a realitzar aquesta activitat, així com acreditar que ha realitzat una arqueta registrable a l’exterior de l’edifici. Aquesta arqueta s’haurà de sol·licitar i serà lliurada pel Comú.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 73*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 73*
 
 <a id="art-157"></a>
 #### Article 157. Serveis comunals
 
 Quan es tracti de carrers o passatges particulars, els serveis comunals (higiene pública, recollida d’escombraries, etc.) només es presten fins al límit de la via pública. Tampoc no es presten aquests serveis en els terrenys que no confronten amb vial públic.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 73*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 73*
 
 <a id="art-158"></a>
 #### Article 158. Elements d’eficiència ambiental
@@ -339,7 +339,7 @@ Les edificacions podran obtenir llicència per a la instal·lació d’elements 
 
 **d)** En el cas d’instal·lació de panells solars en coberta s’eximirà a l’espai ocupat s’eximirà de la necessitat d’estar recobert de pissarra. Les definicions per a l’establiment de paràmetres reguladors es completa amb allò que disposa l’article 7 del Reglament de construcció.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 73*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 73*
 
 ## Capítol 3. Regulació específica usos i activitats
 
@@ -366,7 +366,7 @@ Les edificacions podran obtenir llicència per a la instal·lació d’elements 
 
 **7.** En els edificis ja existents, s’admetrà l’adequació de façanes i sotacobertes a les necessitats que responguin a l’optimització de l’ús permès, sempre que responguin a l’ús permès i a les finalitats del punt 6, sempre que no es produeixi augment de superfície i volum i es garanteixi la seva integració amb l’entorn. En qualsevol cas, l’habitació mínima tindrà una superfície útil de 15m². - En els aparthotels caldrà disposar d’espais comuns (recepció, sala d’esbarjo, sala de reunions, etc.) mínims de 5m² útils per unitat d’apartament. - La superfície mínima de cada apartament turístic ha de ser de 50m² i cal una zona de recepció o atenció al públic suficientment atesa amb una superfície mínima de 4m². - Si les edificacions tenen una superfície en planta superior a la que permet la clau tal i com permet aquest article, no podrà modificar-se el seu ús sense adaptació a la normativa.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 74*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 74*
 
 <a id="art-160"></a>
 #### Article 160. Centres assistencials
@@ -377,7 +377,7 @@ Les edificacions podran obtenir llicència per a la instal·lació d’elements 
 
 **2.** En el cas que la superfície en planta de l’edificació sigui superior a la determinada a la zona d’ubicació, el coeficient d’ocupació a aplicar és del 30% per a la zona residencial i del 55% per a la resta de zones. Amb excepció de les claus ZP on aplicaran les determinacions fixades per aquesta clau. - Si les edificacions tenen una superfície en planta superior a la que permet la clau tal i com permet aquest article, no podrà modificar-se el seu ús sense adaptació a la normativa.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 75*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 75*
 
 <a id="art-161"></a>
 #### Article 161. Estacions de servei
@@ -396,7 +396,7 @@ Les estacions de servei es poden ubicar d’acord amb la normativa específica a
 
 **f)** Caldrà que prevegin els espais i requeriments pels nous tipus de combustibles, com pot ser la recàrrega de vehicles elèctrics o el subministrament de gas natura.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 75*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 75*
 
 <a id="art-162"></a>
 #### Article 162. Càmpings, glàmpings i bungalous
@@ -421,7 +421,7 @@ Les estacions de servei es poden ubicar d’acord amb la normativa específica a
 
 **6.** Es poden implantar glàmpings en el sòl urbanitzable en parcel·les de més de 3000m² i sempre que així ho estableixi expressament el POUP. L’autorització d’usos temporals a precari de glàmping es limiten a una ocupació de 20m², a construccions de pedra, fusta o tela, aèries i sense fonaments, en parcel·la mínima de 3.000m², i a les claus on el POUP hi estableixi aquest ús com a ús principal.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 75*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 75*
 
 ## Capítol 4. Regulació específica usos provisionals
 
@@ -436,7 +436,7 @@ Les estacions de servei es poden ubicar d’acord amb la normativa específica a
 
 **4.** S’adjunta model de com bastir una caseta de camp de pedra o fusta a l’annex número 10.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 75*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 75*
 
 <a id="art-164"></a>
 #### Article 164. Condicions usos temporals, usos provisionals i actuacions excepcionals
@@ -539,14 +539,14 @@ Les estacions de servei es poden ubicar d’acord amb la normativa específica a
 
 **4.** Tractament dels vials d’accés: El projecte haurà de preveure un tractament naturalitzat dels vials d’accés amb les dimensions mínimes previstes a la llei i sense condicionar la vialitat futura pel desenvolupament de la UA.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 76*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 76*
 
 <a id="art-165"></a>
 #### Article 165. Bordes i altres instal·lacions pròpies de l’activitat agrícola i ramadera
 
 En sòl urbà no consolidat, sòl urbanitzable i sòl no urbanitzable es permetrà la reconstrucció o rehabilitació de bordes i altres instal·lacions pròpies de l’activitat agrícola i ramadera enrunades segons la tipologia, les dimensions i els acabats tradicionals, respectant la seva antiga ocupació i com a habitatge no permanent.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 79*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 79*
 
 ## Capítol 5. Les condicions d’habitabilitat en els edificis d’habitatge
 
@@ -557,14 +557,14 @@ En sòl urbà no consolidat, sòl urbanitzable i sòl no urbanitzable es permetr
 
 **2.** Un habitatge es considera complet quan està compost com a mínim per una sala, una o més habitacions i una cambra higiènica, i es considera reduït quan està compost com a mínim per una sala i una cambra higiènica i no conté cap habitació. En ambdós casos hi haurà també un equip de cuina que pot estar integrat a la sala o constituir un espai específic.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 79*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 79*
 
 <a id="art-167"></a>
 #### Article 167. Projectes d’habitatges
 
 A la documentació dels projectes bàsics d’habitatges s’ha de fer constar, per a cada habitatge, la classificació segons sigui habitatge complet o reduït, la seva superfície útil i el nombre de peces que conté.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 79*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 79*
 
 <a id="art-168"></a>
 #### Article 168. Definició de les peces de l’habitatge
@@ -587,14 +587,14 @@ D’acord amb el que estableix el Reglament de construcció, es defineixen les p
 
 **8.** Zona de rentat: és l’espai destinat a la neteja de la roba domèstica per mitjans manuals o mecànics. Aquest espai pot estar incorporat a la cuina o a altres zones d’ús no definit (passadissos, distribuïdors...) sempre que la seva diferenciació sigui suficientment clara.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 79*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 79*
 
 <a id="art-169"></a>
 #### Article 169. Requisits mínims d’habitabilitat
 
 Els requisits mínims que assenyalen aquestes ordinacions s’exigeixen a tots els habitatges de nova edificació, als creats per reconversió d’antiga edificació o als obtinguts com a conseqüència d’obres de gran rehabilitació. S’entén per obres de gran rehabilitació les que constitueixen una actuació global a tot l’edifici que n’afecta l’estructura o la configuració interior, d’acord amb el que disposa el Reglament de construcció.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 80*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 80*
 
 <a id="art-170"></a>
 #### Article 170. Superfície útil
@@ -603,7 +603,7 @@ Els requisits mínims que assenyalen aquestes ordinacions s’exigeixen a tots e
 
 **2.** La superfície útil de l’habitatge s’ha d’expressar necessàriament separant la part corresponent a la superfície interior de la part que correspon a la superfície d’espais exteriors d’ús privatiu. En tot cas, s’ha d’entendre que les superfícies mínimes que es regulen en aquestes ordinacions es refereixen a la superfície útil interior. La superfície útil d’un habitatge ha d’ésser la suma de totes les parts que formen l’habitatge.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 80*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 80*
 
 <a id="art-171"></a>
 #### Article 171. Condicions de l’habitatge
@@ -618,7 +618,7 @@ Els requisits mínims que assenyalen aquestes ordinacions s’exigeixen a tots e
 
 **5.** No es poden construir ni habilitar habitatges en plantes subterrànies.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 80*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 80*
 
 <a id="art-172"></a>
 #### Article 172. Condicions d’habitabilitat
@@ -681,14 +681,14 @@ Condicions de les sales:
 
 **h)** Els desnivells que puguin representar un perill per a les persones han d’estar coberts amb elements protectors o baranes resistents als cops, que no siguin escalables, d’una alçada mínima de 0,95m. Si la barana està composta per brèndoles, entre brèndola i brèndola no pot haver-hi una separació superior a 0,12m.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 80*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 80*
 
 <a id="art-173"></a>
 #### Article 173. Requisits mínims en habitatges usats
 
 En els habitatges usats s’han d’exigir els requisits mínims que assenyalen les ordinacions per al procediment d’obtenció de la cèdula d’habitabilitat i del certificat d’habitabilitat en habitatges. D’HABITATGES
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 81*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 81*
 
 ## Capítol 6. Les condicions dels espais comuns d’accés en els edificis
 
@@ -749,7 +749,7 @@ Espai d’accés – Vestíbuls a) L’accés a l’habitatge s’ha de fer a tr
 
 **k)** Les obres d’urbanització que es deriven de l’execució del planejament no s’han de considerar acabades sense la construcció de la zona de contenidors de recollida selectiva i la construcció que els acull.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 81*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 81*
 
 <a id="art-175"></a>
 #### Article 175. En edificis diferents dels d’habitatges
@@ -758,7 +758,7 @@ Espai d’accés – Vestíbuls a) L’accés a l’habitatge s’ha de fer a tr
 
 **2.** A tots els edificis destinats a altres usos que es desenvolupin en espais compartimentats que requereixin espais comuns d’accés i de serveis s’han de complir els mínims establerts per als edificis d’habitatge que els siguin aplicables, sens perjudici de les exigències més estrictes que pugui establir la normativa específica.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 83*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 83*
 
 ## Capítol 7. Les condicions de la resta d’edificis
 
@@ -767,7 +767,7 @@ Espai d’accés – Vestíbuls a) L’accés a l’habitatge s’ha de fer a tr
 
 Quan es tracti d’edificacions o locals destinats a activitats comercials, només es permetrà el petit o mitjà comerç d’una superfície màxima destinada a venda de 550m².
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 83*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 83*
 
 <a id="art-177"></a>
 #### Article 177. Comerços i despatxos
@@ -784,7 +784,7 @@ Quan es tracti d’edificacions o locals destinats a activitats comercials, nom�
 
 **6.** Els locals destinats a oficines i despatxos han de tenir una superfície mínima de 32m² i han de disposar d’un vàter i un lavabo amb una superfície mínima de 2m² per cada 100m² de superfície o fracció.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 83*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 83*
 
 ## Capítol 8. Condicions dels aparcaments
 
@@ -793,7 +793,7 @@ Quan es tracti d’edificacions o locals destinats a activitats comercials, nom�
 
 S’entén per aparcament l’espai destinat a estacionar o guardar els vehicles automòbils. En els edificis de nova planta de la zona de casc antic Z1 i Z2 i en els casos que no sigui possible complir amb la previsió d’aparcaments establerts en la present normativa, de manera justificada, podran substituir-se per d’altres situats dins d’un radi de 300 metres a l’entorn de l’edificació. A les promocions unitàries d’habitatges en filera de més de tres habitatges (Z2) s’hauran de preveure espais comuns d’aparcament de forma que es redueixi en tot allò que sigui possible el nombre d’accessos de vehicles al conjunt de l’edificació. A la resta de projectes d’obres de nova planta han de preveure a l’interior del solar en què s’ubiquin ja sigui en soterrani, en altres plantes de l’edificació o en espais no edificats del solar, places d’aparcament i d’espais per a la càrrega i descàrrega, d’acord amb les condicions d’ordenació definides. Cal establir punts segurs d’aparcament de bicicletes en els principals nuclis, especialment en l’accés als principals equipaments de la Parròquia, com centres sanitaris, serveis de tipus administratiu, centres educatius o zones centrals de nucli amb presència rellevant d’establiments comercials.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 83*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 83*
 
 <a id="art-179"></a>
 #### Article 179. Nombre mínim de places d’aparcament en els edificis
@@ -834,7 +834,7 @@ S’entén per aparcament l’espai destinat a estacionar o guardar els vehicles
 
 **10.** En el còmput de places d’aparcament no sumarà com a superfície construïda la pròpia de l’aparcament.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 83*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 83*
 
 <a id="art-180"></a>
 #### Article 180. Condicions dels aparcaments
@@ -865,21 +865,21 @@ S’entén per aparcament l’espai destinat a estacionar o guardar els vehicles
 
 **13.** S’haurà de preveure un punt de recàrrega de vehicles elèctrics cada 40 places. En els aparcaments d’habitatges s’haurà de preveure la instal·lació per a que els usuaris puguin instal·lar el seu sistema de recàrrega.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 84*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 84*
 
 <a id="art-181"></a>
 #### Article 181. Aparcaments soterranis mancomunats
 
 Amb la finalitat de disminuir el nombre d’accessos als aparcaments subterranis des del carrer i també la superfície de rampes interiors dels aparcaments, es poden mancomunar els aparcaments corresponents a diferents solars, de manera que l’accés situat en una determinada parcel·la ho sigui també per als subterranis de les altres parcel·les mancomunades. En tot cas, els aparcaments han de respectar les mesures d’evacuació -nombre i distàncies de sortides i compartimentació dels aparcaments- contingudes en la normativa de seguretat contra incendis. La distància entre la porta d’accés de l’aparcament i l’últim nucli de comunicacions verticals no pot excedir els 50m de distància. No es pot accedir des de l’últim nucli de comunicacions verticals al jardí i després des del jardí a altres blocs d’edificació més llunyans.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 85*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 85*
 
 <a id="art-182"></a>
 #### Article 182. Edificis d’aparcament
 
 Els projectes per a la creació i construcció d’aparcaments de caràcter rotatori amb una capacitat superior a les 150 places requereixen un estudi sobre la capacitat dels carrers per absorbir l’increment del trànsit que poden motivar els moviments d’accés o de sortida. L’estudi ha de demostrar que la creació de l’aparcament contribueix positivament a la mobilitat i a l’accessibilitat en el conjunt del sector urbà implicat. Aquest estudi s’ha de realitzar tant si es tracta d’aparcaments d’iniciativa privada com pública. Els aparcaments garantiran la disponibilitat de punts de recàrrega per a vehicles elèctrics (a raó d’un cada 40 places). Així mateix preveuran espais habilitats per a l’aparcament segur de bicicletes.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 85*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 85*
 
 ## Capítol 9. Ordinacions de seguretat
 
@@ -888,7 +888,7 @@ Els projectes per a la creació i construcció d’aparcaments de caràcter rota
 
 Tots els edificis resten subjectes a les condicions determinades a la normativa legal i reglamentària vigent en matèria de seguretat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 85*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 85*
 
 <a id="art-184"></a>
 #### Article 184. Ancoratges sota la via pública
@@ -901,7 +901,7 @@ Quan s’ha de recórrer a l’ús d’ancoratges i aquests afectin el subsòl d
 
 **3.** La utilització d’ancoratges només es pot autoritzar amb caràcter provisional.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 85*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 85*
 
 <a id="art-185"></a>
 #### Article 185. Tanques de protecció
@@ -912,25 +912,25 @@ Quan s’ha de recórrer a l’ús d’ancoratges i aquests afectin el subsòl d
 
 **3.** A l’exterior de les parcel·les en les quals s’hi realitzi un acopi temporal, s’ha de disposar d’una tanca amb una alçada mínima de 2 metres, preferible d’elements vegetals, que impedeixi la vista de l’exterior i que disminueixi l’impacte visual d’aquests usos en el paisatge. Les autoritzacions d’ús excepcional en sòl no urbanitzable, provisional i temporal en urbà no consolidat o urbanitzable han d’establir les condicions abans esmentades. La llicència que autoritza aquest dipòsit temporal, serà per un termini màxim d’1 any que podrà ser prorrogable pel Comú a demanda del sol·licitant, a comptar de la data de la resolució. Transcorregut aquest termini comporta la caducitat de la llicència.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 85*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 85*
 
 <a id="art-186"></a>
 #### Article 186. Normes tecnològiques de la construcció
 
 Les característiques tècniques de tots els edificis queden subjectes a les normes tecnològiques dictades pel Govern d’Andorra i molt especialment pel que fa a la major eficiència energètica, menor producció de residus de la construcció i major respecte pel medi ambient. El Comú podrà redactar una ordinació especifica en aquestes matèries.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 85*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 85*
 
 <a id="art-187"></a>
 #### Article 187. Normativa d’higiene
 
 Tots els immobles, edificis i locals destinats a habitatges, despatxos, usos públics o col·lectius, així com els seus serveis generals, queden subjectes a les condicions i els requisits d’higiene que, en cada cas, siguin imposats per les lleis i reglamentacions vigents, del Consell General i del Govern.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 86*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 86*
 
 <a id="art-188"></a>
 #### Article 188. Normativa d’accessibilitat
 
 Tots els immobles, edificis i locals destinats a habitatges, despatxos, usos públics o col·lectius, així com els seus serveis generals, queden subjectes a les condicions i els requisits d’accessibilitat que, en cada cas, siguin imposats per les lleis i reglamentacions vigents, del Consell General i del Govern. ELEMENTS D’INTERÈS CULTURAL, NATURAL I PAISATGÍSTIC
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 86*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 86*

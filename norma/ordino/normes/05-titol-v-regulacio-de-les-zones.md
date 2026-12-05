@@ -1,7 +1,7 @@
 ---
 parroquia: ordino
 pla: POUPO
-versio: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)
+versio: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)
 titol: "Títol V. Regulació de les zones"
 articles: 104-136
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol V. Regulació de les zones
 
-*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)*
+*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)*
 
 ## Capítol 1. Zones en sòl urbà i urbanitzable
 
@@ -18,7 +18,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 El POUP estableix, per a totes les unitats d’actuació de sòl urbà i urbanitzable, la zonificació següent: ZONES Sòl urbà i urbanitzable Z1 Zona de nucli antic Z2 Zona de protecció del nucli antic Z2A Casc antic Z2B Entre casc antic i zones pròximes Z2C Zona de protecció pròxima a entorns naturals o topografies accidentades ZU1 Zona urbana 1 ZU2 Zona urbana 2 ZU3 Zona urbana 3 ZR Zona residencial ZA Zona aïllada ZAE Zona Àrea especialitzada ZP Zona de protecció rural ZP1 Protecció rural del fons de vall A i B (ZP1a, ZP1b) ZP2 Protecció rural de mitja vessant ZP3 Protecció rural de muntanya
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 42*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 42*
 
 <a id="art-105"></a>
 #### Article 105. Zona de nucli antic, clau Z1
@@ -41,7 +41,7 @@ El POUP estableix, per a totes les unitats d’actuació de sòl urbà i urbanit
 
 **5.** Usos admesos a la zona Hi són admesos tots els usos, inclòs l’ús industrial compatible, a excepció dels expressament prohibits següents: industrial, agrícola “excepte hivernacles”, forestal i ramader. L’ús industrial compatible (art.69) s’admet limitat a edificacions pròpies de l’activitat rural tals com assecadors o similars.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 42*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 42*
 
 <a id="art-106"></a>
 #### Article 106. Zona de protecció de nucli antic, clau Z2
@@ -52,7 +52,7 @@ El POUP estableix, per a totes les unitats d’actuació de sòl urbà i urbanit
 
 **b)** Z2B. Zona de protecció entre el casc antic i zones pròximes c) Z2C.Zona de protecció pròxima a entorns naturals o a topografies accidentades. Dins d’aquestes zones cobren especial interès els Béns d’Interès Cultural i Béns inventariats, els assentaments històrics remuntats a abans dels anys 60 i els elements de paisatge (rius, arbredes, topografia…) que conserven i potencien l’enclavament del casc antic.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 43*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 43*
 
 <a id="art-107"></a>
 #### Article 107. Zona de protecció del casc antic. Clau Z2A
@@ -83,7 +83,7 @@ El POUP estableix, per a totes les unitats d’actuació de sòl urbà i urbanit
 
 **10.** Tractament de la superfície no ocupada per l’edificació. Quedarà totalment enjardinada en el 20%. La superfície restant, el 80%, pot anar pavimentada. També s’admeten accessos al soterrani, amb el desenvolupament mínim necessari tractat amb paviment dur. En la zona enjardinada es recomana l’ús de plantes autòctones adaptades al clima.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 43*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 43*
 
 <a id="art-108"></a>
 #### Article 108. Zona de protecció entre el casc antic i zones pròximes, Clau Z2B
@@ -116,7 +116,7 @@ El POUP estableix, per a totes les unitats d’actuació de sòl urbà i urbanit
 
 **11.** Tractament de la superfície no ocupada per l’edificació. Quedarà totalment enjardinada en el 50%. La superfície restant (50%) pot anar pavimentada; també s’admeten accessos al soterrani, amb el desenvolupament mínim necessari tractat amb paviment dur. En la zona enjardinada es recomana que l’ús de plantes autòctones adaptades al clima.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 44*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 44*
 
 <a id="art-109"></a>
 #### Article 109. Zona de protecció pròxima a entorns naturals o a topografies
@@ -149,7 +149,7 @@ accidentades. Clau 2C
 
 **10.** Tractament de la superfície no ocupada per l’edificació. Quedarà totalment enjardinada en el 80%. La superfície restant (20%) pot anar pavimentada; també s’admeten accessos al soterrani, amb el desenvolupament mínim necessari tractat amb paviment dur. En la zona enjardinada es recomana que l’ús de plantes autòctones adaptades al clima.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 45*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 45*
 
 <a id="art-110"></a>
 #### Article 110. Zona urbana 1, clau ZU1
@@ -176,7 +176,7 @@ accidentades. Clau 2C
 
 **a)** La parcel·la es trobi per sobre de vial o per sota de vial amb pendent de 0 a 40%.
 
-**b)** L’edificació total de la parcel·la sigui superior a 165m² de superfície en planta. L’alçada màxima fins a carener serà de 13,5m en un màxim del 66% de l’ocupació de la planta resultant i de 10,5m en un mínim de 33% de la mateixa, implicant així una variabilitat volumètrica visible des de la via pública. Aquesta variació volumètrica ha de coincidir amb els reculades de façana del punt 3 del present article. Veure referència orientativa dels Croquis 1, 2 i 3 i Article 142 Alçades Màximes de la present normativa subsidiària. El nombre màxim de plantes serà de 4 (PB+3P) i de 3 (PB+2P), respectivament, per als dos supòsits d’alçada màxima, inclosa la planta baixa. - Excepcionalment, en les edificacions existents abans de l’entrada en vigor d’aquesta ordinació, l’alçada màxima reguladora podrà augmentar de 40 cm, amb l’únic objectiu de millorar l’aïllament tèrmic o l’eficiència energètica de les mateixes. Aquesta mesura, però, no servirà per a regular edificis anteriorment construïts i que no sigui per aquesta finalitat.
+**b)** L’edificació total de la parcel·la sigui superior a 165m² de superfície en planta. L’alçada màxima fins a carener serà de 13,5m en un màxim del 66% de l’ocupació de la planta resultant i de 10,5m en un mínim de 33% de la mateixa, implicant així una variabilitat volumètrica visible des de la via pública. Aquesta variació volumètrica ha de coincidir amb els reculades de façana del punt 3 del present article. Veure referència orientativa dels Croquis 1, 2 i 3 i Article 142 Alçades Màximes de la present normativa subsidiària. El nombre màxim de plantes serà de 4 (PB+3P) i de 3 (PB+2P), respectivament, per als dos supòsits d’alçada màxima, inclosa la planta baixa. - Excepcionalment, en les edificacions existents abans de l’entrada en vigor d’aquesta ordinació, l’alçada màxima reguladora podrà augmentar de 40 cm, amb l’únic objectiu de millorar l’aïllament tèrmic o l’eficiència energètica de les mateixes. Aquesta mesura, però, no servirà per a regular edificis anteriorment construïts i que no sigui per aquesta finalitat. - Es permet la modificació de terreny natural tal com recull el Croquis annex número 5, únicament en cas d’habitatges unifamiliars, amb el condicionant que l’alçada màxima permesa es vegi reduïda 3 metres respecte a l’alçada màxima de la clau. En aquest cas, el nombre màxim de plantes serà de 3 (PB+2).
 
 **8.** Usos admesos en zona clau U1 Hi són admesos tots els usos, a excepció dels expressament prohibits següents: agrícola “excepte hivernacles”, forestal i ramader. En el cas d’un ús temporal i d’usos provisionals, es podran fer l’agrícola i el ramader durant el temps que duri el seu ús temporal o provisional. Es permet l’ús industrial compatible. No és admès l’ús industrial.
 
@@ -184,7 +184,7 @@ accidentades. Clau 2C
 
 **10.** Llicències anteriors Per les edificacions amb llicència atorgada anteriorment a juliol del 2022, es mantenen els paràmetres de l’ordinació construïts o vigents a la llicència i es permeten obres de rehabilitació o reforma. En cas d’enderroc per a realitzar una nova construcció o ampliacions les llicències s’ hauran d’acollir a la nova normativa i garantir les condicions d’urbanització
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 46*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 46* · *Modificat per: M02*
 
 <a id="art-111"></a>
 #### Article 111. Zona urbana 2, clau ZU2
@@ -211,7 +211,7 @@ accidentades. Clau 2C
 
 **a)** La parcel·la es trobi per sobre de vial o per sota de vial amb pendent de 0 a 40%.
 
-**b)** L’edificació total de la parcel·la sigui superior a 165 m² de superfície en planta. L’alçada màxima fins a carener serà de 10,5m en un màxim del 66% de l’ocupació de la planta resultant i de 13,5m en un màxim de 33% de la mateixa, implicant així una variabilitat volumètrica visible des de la via pública. Aquesta variació volumètrica ha de coincidir amb els reculades de façana del punt 3 del present article. Veure referència orientativa dels Croquis 1, 2 i 3. - Excepcionalment, en les edificacions existents abans de l’entrada en vigor d’aquesta Ordinació, l’alçada màxima reguladora podrà augmentar de 40 cm, amb l’únic objectiu de millorar l’aïllament tèrmic o l’eficiència energètica de les mateixes. Aquesta mesura, però, no servirà per a regular edificis anteriorment construïts i que no sigui per aquesta finalitat.
+**b)** L’edificació total de la parcel·la sigui superior a 165 m² de superfície en planta. L’alçada màxima fins a carener serà de 10,5m en un màxim del 66% de l’ocupació de la planta resultant i de 13,5m en un màxim de 33% de la mateixa, implicant així una variabilitat volumètrica visible des de la via pública. Aquesta variació volumètrica ha de coincidir amb els reculades de façana del punt 3 del present article. Veure referència orientativa dels Croquis 1, 2 i 3. - Excepcionalment, en les edificacions existents abans de l’entrada en vigor d’aquesta Ordinació, l’alçada màxima reguladora podrà augmentar de 40 cm, amb l’únic objectiu de millorar l’aïllament tèrmic o l’eficiència energètica de les mateixes. Aquesta mesura, però, no servirà per a regular edificis anteriorment construïts i que no sigui per aquesta finalitat. - Es permet la modificació de terreny natural tal com recull el Croquis annex número 5, únicament en cas d’habitatges unifamiliars, amb el condicionant que l’alçada màxima permesa es vegi reduïda 3 metres respecte a l’alçada màxima de la clau. En aquest cas, el nombre màxim de plantes serà de 2 (PB+1) com a caràcter general, excepte per al supòsit del segon punt, en què el nombre màxim de plantes serà de 2 en un màxim del 66% de l’ocupació de la planta resultant (PB+1), i de 3 plantes en un màxim del 33% de la mateixa (PB+2).
 
 **8.** Usos admesos Hi són admesos tots els usos, a excepció dels expressament prohibits següents: agrícola “excepte hivernacles”, forestal i ramader. En el cas d’un ús temporal i usos provisionals, es podran fer l’agrícola i el ramader, en el temps que duri el seu ús temporal o provisional. Es permet l’ús industrial compatible. No és admès l’ús industrial. Donades les condicions d’accessibilitat i secció es prohibeix l’ús plurifamiliar a les parcel·les reconegudes amb la ZU2* del Carrer del Turer.
 
@@ -219,7 +219,7 @@ accidentades. Clau 2C
 
 **10.** Llicències anteriors Per les edificacions amb llicència atorgada anteriorment a juliol del 2022, es mantenen els paràmetres de l’ordinació construïts o vigents a la llicència i es permeten obres de rehabilitació o reforma. En cas d’enderroc per a realitzar una nova construcció o ampliacions les llicències s’ hauran d’acollir a la nova normativa i garantir les condicions d’urbanització
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 48*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 48* · *Modificat per: M02*
 
 <a id="art-112"></a>
 #### Article 112. Zona urbana 3, clau ZU3
@@ -250,7 +250,7 @@ accidentades. Clau 2C
 
 **8.** Tractament de la superfície no ocupada per l’edificació Els espais lliures entre edificacions i entre l’edifici i els límits de parcel·la, seran destinats a jardí arbrat, sense impermeabilització o tractament artificial del sòl no edificat. En qualsevol cas, s’haurien de mantenir taques arbrades relacionades entre elles i a l’entorn dels arbres i arbredes singulars i dels camins existents. La superfície verda serà d’un mínim del 70%. D'aquesta superfície com a mínim el 50% serà arbrada a fi de proporcionar ombra i confort. La superfície restant (30%) pot anar pavimentada; també s’admeten accessos al soterrani, amb el desenvolupament mínim necessari tractat amb paviment dur. A la zona enjardinada s'emprarà vegetació autòctona adaptada a les condicions edafoclimàtiques, que requereixen menys consum hídric.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 49*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 49*
 
 <a id="art-113"></a>
 #### Article 113. Zona residencial, clau ZR
@@ -295,7 +295,7 @@ accidentades. Clau 2C
 
 **10.** Usos admesos a la zona L’ús residencial unihabitatge és l’ús característic i principal de la zona. S’admet l’habitatge bifamiliar condicionat a que es a que es disposi en plantes diferents. Es poden admetre altres usos sempre que es puguin desenvolupar sense destorb o perjudicis per a la zona i els seus estadants, llevat dels usos de plurihabitatge, comerç gran, magatzem i industrial, que queden prohibits. La possibilitat d’establir usos diferent del residencial i unihabitatge o bifamiliar ha d’ésser degudament i a bastament justificada en el planejament derivat, justificant les prescripcions del present article.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 51*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 51*
 
 <a id="art-114"></a>
 #### Article 114. Zona aïllada, clau ZA
@@ -324,7 +324,7 @@ accidentades. Clau 2C
 
 **9.** Llicències anteriors Per les edificacions amb llicència atorgada anteriorment a juliol del 2022, es mantenen els paràmetres de l’ordinació construïts o vigents a la llicència i es permeten obres de rehabilitació o reforma. En cas d’enderroc per a realitzar una nova construcció o ampliacions, les llicències s’hauran d’acollir a la nova normativa i garantir les condicions d’urbanització.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 53*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 53*
 
 <a id="art-115"></a>
 #### Article 115. Zona àrea especialitzada, clau ZAE
@@ -349,7 +349,7 @@ accidentades. Clau 2C
 
 **7.** Usos admesos a la zona: hi són exclosos els usos residencials habitatge i ramaders.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 54*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 54*
 
 <a id="art-116"></a>
 #### Article 116. Zona de protecció rural, clau ZP
@@ -360,7 +360,7 @@ accidentades. Clau 2C
 
 **b)** ZP2. Zona de protecció rural de mitja vessant c) ZP3. Zona de protecció rural de muntanya d) A les zones ZP1, ZP2 i ZP3 l’exclusió del procés de transformació de part dels sòls privats es preveu a través de l’agrupació de l’aprofitament sobre els sòls més idonis. Aquest fet podrà implicar que s'inscriguin al registre parcel·les sense dret a edificació. Aquestes finques podran tenir superfícies menors a la superfície de parcel·la mínima i es regularan segons la zona de verd privat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 55*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 55*
 
 <a id="art-117"></a>
 #### Article 117. Zona de protecció rural del fons de vall, clau ZP1
@@ -371,7 +371,7 @@ accidentades. Clau 2C
 
 **b)** ZP1b. Zona de protecció rural del fons de Vall B
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 55*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 55*
 
 <a id="art-118"></a>
 #### Article 118. Zona de protecció rural del fons de Vall, clau ZP1a
@@ -412,7 +412,7 @@ accidentades. Clau 2C
 
 **14.** Usos admesos a la zona Hi són permesos amb caràcter principal els usos unihabitatge i plurihabitatge, residencial, els usos hotelers tipus allotjament rural (casa rural-borda-agroturisme) i càmpings (excepte glàmping), restauració, petit comerç, educatiu, cultural, esportiu i recreatiu, sociosanitari i assistencial, social, aparcament i estacionament, oficines, rurals tipus artesania i tallers, i les instal·lacions pròpies de caràcter forestal, agrícoles i ramaderes. No s’admeten l’ús industrial no compatible i el glàmping.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 55*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 55*
 
 <a id="art-119"></a>
 #### Article 119. Zona de protecció rural adjacent al fons de Vall. B, clau ZP1b
@@ -425,7 +425,7 @@ La Zona de Protecció Rural del Fons de Vall B comprèn les àrees definides en 
 
 **3.** Paràmetres generals d’ordenació Els paràmetres d’ordenació de la clau ZP1b seran els mateixos que els de la clau ZP2, Zona de protecció rural de mitja vessant, excepte per allò establert als punts: Tractament de la superfície no ocupada per l’edificació i Tanques, que es regularan segons les condicions establertes per la Clau ZP1a i Clau ZP1a*.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 57*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 57*
 
 <a id="art-120"></a>
 #### Article 120. Zona de protecció rural de mitja vessant, clau ZP2
@@ -466,7 +466,7 @@ La Zona de Protecció Rural del Fons de Vall B comprèn les àrees definides en 
 
 **14.** Usos admesos a la zona Hi són permesos amb caràcter principal els usos unihabitatge i plurihabitatge, residencial, els usos hotelers tipus allotjament rural (casa rural-borda-agroturisme) i càmpings (excepte glàmping ), restauració, petit comerç, educatiu, cultural, esportiu i recreatiu, sociosanitari i assistencial, social, aparcament i estacionament, oficines, rurals tipus artesania i tallers, i les instal·lacions pròpies de caràcter forestal, agrícoles i ramaderes. No s’admeten l’ús industrial no compatible i el glàmping.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 58*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 58*
 
 <a id="art-121"></a>
 #### Article 121. Zona de protecció rural de muntanya, clau ZP3
@@ -507,14 +507,14 @@ La Zona de Protecció Rural del Fons de Vall B comprèn les àrees definides en 
 
 **14.** Usos admesos a la zona Hi són permesos els usos unihabitatge, els usos hotelers tipus allotjament rural (casa rural-borda-agroturisme), i càmpings (només en tipologia de glàmping), restauració, petit comerç, educatiu, cultural, esportiu i recreatiu, sociosanitari i assistencial, social, i les instal·lacions pròpies de caràcter forestal, agrícoles i ramaderes. No s’admeten l’ús industrial no compatible i el càmping.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 60*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 60*
 
 <a id="art-122"></a>
 #### Article 122. Verd privat
 
 Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qualificació amb trama verda en els quals es manté l’ús i la propietat privada del sòl, però han de quedar lliures d’edificació atenent als valors paisatgístics, ambientals o d’inundabilitat. El Pla preveu la possible concentració de la seva edificabilitat en les àrees confrontants o el trasllat de la mateixa a altres sòls dintre de la UA. Aquests espais podran ser destinats a espais lliures de caràcter privat. Excepcionalment en les zones incloses dins les UA de sòl urbanitzable rural es permetrà la implantació de les activitats, usos i activitats agrícoles i ramaderes que els hi puguin ser pròpies, sense habitatge adscrit a l’activitat, d’acord amb l’article 116 i ss (Zona de protecció rural). En el cas dels espais lliures privats s'admetran les construccions del tipus d'eines de cultiu, així com les construccions rurals imprescindibles per a la viabilitat econòmica de l'activitat ramadera. Aquestes construccions i edificacions procuraran la mínima transformació d’aquest tipus de sòl, no permetent-se cap actuació que pugui afectar al seu caràcter i funcionalitat ecològica. Especialment, respecte les obres i actuacions a l’espai fluvial (llera del riu, zona d’influència d’aquesta i zona adscrita al parc fluvial), aquestes seguiran el que estableixin els criteris i directrius de la normativa sectorial i les seves limitacions. L’enjardinament d’aquest tipus d’espais lliures d’edificació de nova creació haurà de ser amb espècies autòctones i adaptades a l’àmbit.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 61*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 61*
 
 ## Capítol 2. Àmbits de desenvolupament
 
@@ -553,7 +553,7 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 ![Figura de la pàgina 61](../figures/p061-1.webp)
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 61*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 61*
 
 <a id="art-124"></a>
 #### Article 124. Relació de les Unitats d’Actuació en sòl urbà no consolidat
@@ -598,7 +598,7 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 **4.** Les fitxes de les unitats d’actuació urbanística es recullen en el Volum II d’aquestes normes urbanístiques.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 62*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 62*
 
 <a id="art-125"></a>
 #### Article 125. Relació de les Unitats d’Actuació en sòl urbanitzable
@@ -885,7 +885,7 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 ![Figura de la pàgina 63](../figures/p063-1.webp)
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 62*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 62*
 
 ## Capítol 3. Zones en sòl no urbanitzable
 
@@ -894,7 +894,7 @@ Comprèn les zones de sòl urbà i urbanitzable delimitades als plànols de qual
 
 El POUP estableix, per a totes les unitats d’actuació de sòl no urbanitzable, la zonificació següent: ZONES Sòl no urbanitzable PA Zona de protecció d'aigües F Zona forestal PNRV Zona de protecció natural del Riu Valira PN Zona de protecció natural RN Zona de riscos naturals / Zones exposades a perillositats naturals AR Zona agrícola i ramadera ARP Zona agrícola i ramadera d'interès paisatgístic II Zona d'itineraris d'interès
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 64*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 64*
 
 <a id="art-127"></a>
 #### Article 127. Zona PA:  Zona de protecció d’aigües
@@ -903,56 +903,56 @@ Es qualifiquen de zones de Protecció d'Aigües els indrets i espais ocupats per
 
 ![Figura de la pàgina 64](../figures/p064-1.webp)
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 64*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 64*
 
 <a id="art-128"></a>
 #### Article 128. Zona F: Zona forestal
 
 Es qualifiquen de sòl forestal els terrenys que, per ser suport de masses arbòries, s'han de preservar per tal d'assegurar-ne el manteniment en superfície i qualitat de tal forma que conservin llurs funcions ecològiques, protectores, productores i de creació de paisatge. En particular, inclou la capa de Boscos provinent de Govern, escollint d'entre aquests les categories més comunes: els boscos d'alzines, d'avets i les pinedes.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 65*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 65*
 
 <a id="art-129"></a>
 #### Article 129. Zona PN-RV: Zona de protecció natural del Riu Valira
 
 Es qualifiquen de zones de Protecció Natural del Riu Valira els terrenys i llocs naturals que, constituïts per formacions físiques, geològiques, biològiques o bé grups d'aquestes formacions, tenen un valor universal des del punt de vista estètic o científic i donen continuïtat al riu. En particular, inclou les zones vulnerables de quedar afectades per desbordaments Q100 anys, les Zones d'Especial Interès Fluvial relacionades amb el Riu Valira i els prats i boscos de ribera que ajuden a teixir l'agent principal de la infraestructura blava.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 65*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 65*
 
 <a id="art-130"></a>
 #### Article 130. Zona PN:  Zona de protecció natural
 
 Es qualifiquen de zones de Protecció Natural els terrenys i llocs naturals que, constituïts per formacions físiques, geològiques, biològiques o bé grups d'aquestes formacions, tenen un valor universal des del punt de vista estètic o científic i donen continuïtat al riu. En particular, inclou la capa de Boscos provinent de Govern, escollint d'entre aquests les categories més valuoses i escasses: l'avellaner, el bosc mixt, el bosc de ribera, les salzedes i les rouredes; inclou també els roquissars, tarteres i zones nues del Mapa de cobertes del sòl d'Andorra; els connectors ecològics transversals i els boscos protectors d'allaus.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 65*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 65*
 
 <a id="art-131"></a>
 #### Article 131. Zona RN: Zona de riscos naturals / Zones exposades a perillositats naturals
 
 S'integren en aquesta categoria de Protecció dels Riscos Naturals les zones exposades a perillositats naturals així qualificades pels estudis geològics i geotècnics, i per la cartografia d'allaus, de despreniments i d'altres perillositats naturals que aprovi i publiqui el Govern, previ el tràmit d’informació pública corresponent. En particular, inclou de la categoria “zones reglamentàries de perillositat alta R1” pel que fa als allaus, i el “nivell alt” de perillositat geològica de grans moviments, caiguda de blocs, esllavissades superficials i corrents d'arrossegalls, representat en el “mapa de perillositat màxima”. La zonificació oficial de les zones exposades a perillositats naturals és la que es troba dipositada al Ministeri encarregat de l’ordenament del territori. Davant qualsevol divergència entre la documentació del present POUP i la zonificació oficial prevaldrà en tots els casos la zonificació aprovada per Govern.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 65*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 65*
 
 <a id="art-132"></a>
 #### Article 132. Zona AR: Zona agrícola i ramadera d'interès Paisatgístic
 
 Es qualifiquen de sòl Agrícola i Ramader d'interès Paisatgístic els terrenys de qualitat agrícola, avalada per llurs característiques edàfiques o pel fet d'haver-hi prats i pastures aprofitables per a la ramaderia. A més, ha d'haver-hi alguna construcció d'arquitectura de paisatge, com ara bé murs de pedra seca o bancals. En particular, inclou matollars, prats herbassars i conreus, d'elevada qualitat visual i paisatgística; murs i elements d'arquitectura de paisatge.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 65*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 65*
 
 <a id="art-133"></a>
 #### Article 133. Zona ARP: Zona agrícola i ramadera
 
 Es qualifiquen de sòl agrícola i ramader els terrenys de qualitat agrícola, avalada per llurs característiques edàfiques o pel fet d'haver-hi prats i pastures aprofitables per a la ramaderia. En particular, inclou matollars, prats herbassars i conreus.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 65*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 65*
 
 <a id="art-134"></a>
 #### Article 134. Zona II: Zona d'Itineraris d'Interès
 
 S'integren en aquesta categoria d'Itineraris d'Interès els espais ocupats per recs i llurs voreres agençades com a passeig, els camins i senders de muntanya aptes per a l'excursionisme, els camins ramaders i els passos de pescador de les vores dels rius. En particular, inclou de la xarxa de camins actuals, els de jerarquia 1 i els de gran recorregut (GR).
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 65*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 65*
 
 <a id="art-135"></a>
 #### Article 135. Obres i construccions en sòl no urbanitzable
@@ -995,11 +995,11 @@ S'integren en aquesta categoria d'Itineraris d'Interès els espais ocupats per r
 
 **7.** Si, per qualsevol motiu, cessa definitivament l’activitat per a la qual ha estat autoritzada una instal·lació en aplicació dels anteriors apartats 4 o 5 de l’[article 51 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-51) o no es pot autoritzar un canvi d’ús per qualsevol altra actuació excepcional inclosa en aquest mateix article en aplicació de l’anterior apartat 6, la persona titular de la llicència d’edificació o el seu drethavent disposa d’un termini de com a màxim dos anys per enderrocar la instal·lació a les seves costes i reposar el terreny en l’estat inicial. No obstant això, els comuns poden atorgar a la persona titular o al seu drethavent una pròrroga, de com a màxim dos anys més, mitjançant una sol·licitud motivada prèvia.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 65*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 65*
 
 <a id="art-136"></a>
 #### Article 136. Accions no sotmeses a autorització en sòls forestal i agrícola i ramader
 
 Són actuacions permeses en sòls forestal i agrícola i ramader, sense necessitat d’obtenir autorització prèvia, la crema de vegetació i el desbrossament per aprofitar la llenya que no comporti la tala d’arbres. La crema de vegetació s’ha d’ajustar a les condicions establertes en la reglamentació reguladora de la matèria.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 67*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 67*

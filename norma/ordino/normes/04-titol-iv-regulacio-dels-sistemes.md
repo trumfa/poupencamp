@@ -1,7 +1,7 @@
 ---
 parroquia: ordino
 pla: POUPO
-versio: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)
+versio: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)
 titol: "Títol IV. Regulació dels sistemes"
 articles: 86-103
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol IV. Regulació dels sistemes
 
-*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)*
+*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)*
 
 ## Capítol 3. Règim dels usos
 
@@ -24,7 +24,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **4.** El POUP divideix els sistemes en la classificació següent: Clau SISTEMA C i T SISTEMA DE COMUNICACIONS I TRANSPORT C1 Xarxa viària territorial Principal Secundària C2 Xarxa viària urbana Principal Secundària C3 Xarxa de vies cíviques i de vianants Vies cíviques/prioritat invertida _ calçada única/connexions transversals vianants C4 Xarxa viària rural (SNU) Camí Ral/Pt Parc fluvial Jerarquia 1 GR Jerarquia 2 (categoria 2 i 3) T1 Sistema de transport públic segregat T2 Sistema de transport públic per cable A SISTEMA D'APARCAMENTS H SISTEMA HIDROLÒGIC E SISTEMA D'EQUIPAMENTS COMUNITARIS E Sense ús definit. Reserva Es Sanitari, assistencial, social Ec Cultural Ed Educatiu Ee Esportiu i lleure Ea Administratiu i serveis Ef Cementiri i serveis funeraris Er Religiós P SISTEMA D'ESPAIS LLIURES Pt Parc territorial. Parc natural Sorteny i Parc fluvial Pu Parc urbà Pp Places i passeigs Pa Altres espais lliures HP SISTEMA D'HABITATGES DE PROTECCIÓ PÚBLICA ST SISTEMA DE SERVEIS TÈCNICS
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 32*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 32*
 
 <a id="art-87"></a>
 #### Article 87. Sistemes locals
@@ -33,7 +33,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **2.** Dins d’aquests sistemes s’inclouen aquells que el POUP i els plans parcials o especials preveuen al servei de la població en general o de la unitat d’actuació o sector, per a les finalitats que s’han relacionat a l’article 86 Sistemes urbanístics d’aquestes ordinacions, finalitats que comprenen en tot cas les establertes al Reglament urbanístic.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 32*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 32*
 
 <a id="art-88"></a>
 #### Article 88. Sistemes generals
@@ -52,7 +52,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **e)** Protecció dels sistemes generals.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 32*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 32*
 
 <a id="art-89"></a>
 #### Article 89. Sistema de comunicacions (C)
@@ -89,7 +89,7 @@ Definició El sistema de comunicacions comprèn les instal·lacions i els espais
 
 **5.** Aquest POUP identifica amb un Polígon d’Actuació A, B, G, F, i I els següents àmbits de possible gestió de vials privats.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 33*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 33*
 
 <a id="art-90"></a>
 #### Article 90. Condicions d’ordenació i ús  de les vies  territorials C1
@@ -100,7 +100,7 @@ Definició El sistema de comunicacions comprèn les instal·lacions i els espais
 
 **c)** El POUP defineix les alineacions de les vies territorials i integra les polítiques nacionals amb atenció a les necessitats parroquials. Es grafia de forma diferenciada els desviaments existents i previstos.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 34*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 34*
 
 <a id="art-91"></a>
 #### Article 91. Condicions d’ordenació i ús de les vies urbanes C2
@@ -137,7 +137,7 @@ Definició El sistema de comunicacions comprèn les instal·lacions i els espais
 
 **m)** Els vials següents s’acoten segons les seves característiques particulars: - La Urbanització del Cap del Pui al Coll d’Ordino seran segons el projecte viari determinat en la informació gràfica del POUP, 7,5 metres d’ample en els vials interiors de la Urbanització existent. - La Urbanització Xalets de la Cortinada seran segons el projecte viari determinat en la informació gràfica del POUP, 7,5 metres d’ample en els vials interiors de la Urbanització existent i 10 en els exteriors. - El carrer Urb. Cabanes tindrà un vial mínim de 7,5m d’ample degut a la seva preexistència. - El carrer de Baró tindrà un vial mínim de 6m d’ample degut a la seva preexistència i manca de continuïtat del mateix. - El vial de les Escoles Velles d’Ordino es conforma com a vial de sentit únic amb 6 metres mínim d’ample, considerat com un carrer peatonal. - En el Conjunt residencial Balcó d'Ordino, el Carrer Bony de Sant Quiri seran de 8 metres d’ample en els vials interiors de la Urbanització existent. - La Carretera de Segudet CS-345, d’extensió i ampliació del casc antic la secció es conformarà com a vial de 6m, a fi de mantenir el caràcter del nucli antic. - El vials al perímetre del nucli antic de Segudet de connexió amb la CS-345 es podran conformar com a vial de 3,5m mínim, a fi de mantenir el caràcter del nucli antic. - El carrer del Solà a La Cortinada mantindrà la seva amplada degut a la seva preexistència i manca de continuïtat del mateix. Es preveu mantenir caràcter nucli antic amb accés restringit a veïns i funcionalitat de vianants. - El camí de les Tallades al Serrat tindrà un vial mínim de 6m d’ample i mantindrà l’amplada del pont degut a la seva preexistència.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 34*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 34*
 
 <a id="art-92"></a>
 #### Article 92. Condicions d’ordenació i ús de les vies cíviques i de vianants C3
@@ -152,7 +152,7 @@ Definició El sistema de comunicacions comprèn les instal·lacions i els espais
 
 **5.** Els carrers de vianants dissenyats pel planejament de nova planta han de tenir una amplada mínima de 6m. No es poden admetre cossos volats superiors, com ara balcons, tribunes, terrasses, etc., que no respectin aquesta mínima dimensió entre ells, entenent- se com a tals els ubicats en costats oposats d'un carrer de vianants.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 35*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 35*
 
 <a id="art-93"></a>
 #### Article 93. Condicions d’ordenació i ús  de les vies rurals C4
@@ -179,7 +179,7 @@ Definició El sistema de comunicacions comprèn les instal·lacions i els espais
 
 **8.** La pavimentació haurà de ser de terra compactada i s’hauran de preveure tots els drenatges corresponents. En cas que s’hagin d’instal·lar baranes hauran de ser adequades a l’entorn.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 35*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 35*
 
 <a id="art-94"></a>
 #### Article 94. Sistema de transport  (T)
@@ -190,7 +190,7 @@ Definició Queden inclosos en el sistema de transports tots els sòls destinats 
 
 **2.** Xarxa de transport per cable (T2) El sistema de transport per cable inclou tots els sòls ocupats actualment o en el futur per ginys mecànics de cable destinats al transport de persones per l’interior i d’accés al camp de neu d’Ordino-Arcalís. També queden inclosos en aquest sistema els sòls destinats a la protecció d’aquest tipus de transport.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 36*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 36*
 
 <a id="art-95"></a>
 #### Article 95. Sistema d’aparcaments (A)
@@ -209,7 +209,7 @@ Definició Queden compresos en aquest sistema els sòls públics destinats de fo
 
 **2.** La titularitat pública dels aparcaments no exclou la possibilitat de la concessió administrativa com a sistema de gestió privada d’un ús públic, quan aquesta forma de gestió sigui compatible amb la naturalesa de l’aparcament.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 36*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 36*
 
 <a id="art-96"></a>
 #### Article 96. Sistema hidrològic (H)
@@ -240,7 +240,7 @@ Definició i identificació
 
 **2.** Hi són també aplicables les disposicions específiques contingudes a la Llei de policia i protecció de les aigües i reglament de construcció.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 37*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 37*
 
 <a id="art-97"></a>
 #### Article 97. Sistema d’equipaments comunitaris (E)
@@ -307,7 +307,7 @@ Definició i classificació
 
 **5.** En les qualificacions d’equipaments, s’admet que les plantes soterrani ocupin el 100% del subsòl de la parcel·la a excepció de les zones d’hàbitat rural on aplicarà la normativa de la clau ZP
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 38*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 38*
 
 <a id="art-98"></a>
 #### Article 98. Sistema Ee “Camp de Neu”: Règim especial de la zona de camp de neu d’Ordino-Arcalís
@@ -320,7 +320,7 @@ Definició i classificació
 
 **4.** Es consideren obligatòries les previsions d’aparcaments previstes en aquest POUP. Per raons físiques o econòmiques justificades, es podrà reduir el nombre de places i fins i tot suprimir en els petits equipaments. En tot cas, en les qualificacions d’equipaments s’admetrà l’ús d’aparcament a les plantes soterrani.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 39*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 39*
 
 <a id="art-99"></a>
 #### Article 99. Sistema d’espais lliures (P)
@@ -341,21 +341,21 @@ Definició El sistema d’espais lliures d’Ordino comprèn tots aquells sòls 
 
 **c)** La regulació específica dels usos i les condicions de l’edificació que s’hi permetin. Condicions d’ordenació i edificació dels espais lliures L’edificació dels espais lliures, només admissible dins la categoria de parcs urbans i parcs territorials dins els sòl urbà i urbanitzable es regeix per una edificabilitat neta màxima de 0,2m²st/m²s. En aquests àmbits només s'admetran els edificis, culturals o destinats a restauració, que no ocupin més del cinc per cent (5%) de la superfície total de l’espai lliure. Les instal·lacions per a la pràctica esportiva podran ocupar fins a un vint per cent (20%) de la superfície d’aquest espai lliure i aquest percentatge pot augmentar a un trenta-cinc per cent (35%) en cas d’aparcament en superfície preferentment no artificial i camps de futbol. De forma excepcional, i per requeriments del programa funcional d’interès públic, aquests percentatges es podran incrementar condicionats al respecte dels valors ambientals i paisatgístics. Aquestes instal·lacions no perjudicaran ni limitaran el gaudiment del parc pels ciutadans, ni la qualitat de la jardineria, ni les vistes panoràmiques internes o sobre l’àrea urbana contigua. En les places, passeigs i jardins locals no s'admet cap tipus d’edificació, a excepció de les instal·lacions accessòries de joc i esbarjo, de restauració i quioscs, sempre que no ultrapassin el cinc per cent (5%) de la superfície de la plaça o jardí urbà. Aquestes instal·lacions no perjudicaran ni limitaran en cap cas la utilització d’aquests espais i contribuiran a la formalització i al disseny adequat d’aquests. Els sòls destinats a places i jardins no superaran un pendent del vint per cent (20%) ni podran disgregar-se en franges sense identitat. Es tendirà a assolir el major nivell de concentració dels terrenys per tal de poder inscriure-hi, com a mínim, una circumferència de dotze metres (12 m) de radi. En cas que es projecti un aparcament soterrani caldrà garantir l’enjardinament i l’arbrat [almenys un (1) arbre d’ombra cada seixanta metres quadrats (60 m²)] d’aquests espais i els drenatges adequats. Els accessos de vehicles no podran ocupar en superfície aquests espais lliures, més enllà d'una franja de cinc (5) metres paral·lela al carrer. L’ocupació màxima del subsòl serà del noranta per cent (90%). L’enjardinament de qualsevulla modalitat d’espai lliure de nova creació es disposarà amb plantació d’espècies autòctones i adaptades a l’àmbit. Condicions d’ordenació dels Parcs territorials (Pt) Els parcs territorials s’ordenaran mantenint el caràcter rural i/o natural del seu entorn. Mitjançant la figura del Pla Estratègic d’ordenació i gestió es regularà l’ordenació d’aquests grans espais establint les condicions d’ordenació i d’ús específics per a cada un dels parcs delimitats
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 39*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 39*
 
 <a id="art-100"></a>
 #### Article 100. Pla Estratègic del parc territorial Parc Fluvial
 
 Es persegueix consolidar un parc territorial al llarg del fons de vall del riu Valira a través d’una xarxa articulada de sistemes públics que, associats al Camí Ral i al recurs fluvial i en coherència amb el PSIVA (Pla sectorial d’infraestructures verdes), en facilitin l’ús públic i social tot potenciant i preservant els valors patrimonials de la vall. Totes les actuacions tindran com a principi rector la protecció, conservació i millora del medi físic i rural i del paisatge fluvial, no permetent-se cap que desfiguri el seu caràcter o funcionalitat ecològica. En aquest sentit s'haurà de preservar la configuració geològica, la flora, la fauna i els ecosistemes que formen el fons de la vall. De la mateixa manera es preservaran tots aquells elements que testimonien l'actuació històrica de l'home sobre el territori, dins de la consideració d'aquest com un sistema complex de relacions entre l'home i el seu medi natural (com per exemple bancals, murs de pedra, fileres i masses arbrades, vistes panoràmiques i de proximitat al riu Valira). S'admeten els usos agrícoles i ramaders, sempre que no comportin contaminació de les aigües i abocament de terres o altres materials al llit fluvial. En el cas dels espais lliures privats s'admetran les construccions del tipus ramader i la implantació de construccions del tipus d'eines de cultiu, així com les construccions rurals imprescindibles per a la viabilitat econòmica de l'activitat. Aquestes construccions i edificacions hauran d'adequar-se als paràmetres edificatoris i condicions definides en Article 122 Zona de verd privat. Es procurarà la mínima transformació d'aquests sòls i, en tot cas, les obres i actuacions a l’espai fluvial (llera i/o zona d’influència d’aquesta) seguiran l’establert a la Llei de policia i protecció de les aigües i als criteris i directrius fixats pel present POUP i pel ministeri competent. Les plantacions es realitzaran amb arbres i arbustos autòctons, preferentment procedents de vivers locals que produeixin varietats de planta pròpies de la conca del riu Valira.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 40*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 40*
 
 <a id="art-101"></a>
 #### Article 101. Pla Estratègic del parc territorial del Parc del Sorteny
 
 L’àmbit del parc territorial es regularà d’acord amb les ordinacions reguladores pròpies del Parc Natural de la vall de Sorteny.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 40*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 40*
 
 <a id="art-102"></a>
 #### Article 102. Sistema de serveis tècnics i ambientals (ST)
@@ -376,7 +376,7 @@ Definició Aquest sistema comprèn els sòls que actualment o en el futur tenen 
 
 **g)** Altres sistemes d’energia i espais: benzineres. Condicions d’ordenació i edificació Les condicions d’ordenació i edificació s’ajustaran a les definides pel sistema d’equipaments i s’adaptaran als requeriments funcionals de les instal·lacions que hagin d’acollir, d’acord amb la seva reglamentació específica. En cas de cessament d’una activitat privada qualificada com a servei tècnic , i en absència de determinacions específiques al planejament derivat, s’aplicaran les condicions d’ordenació i edificació de les zones circumdants.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 40*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 40*
 
 <a id="art-103"></a>
 #### Article 103. Sistema d’habitatge de protecció  pública o social (HP)
@@ -407,4 +407,4 @@ Definició Aquest sistema comprèn els sòls que actualment o en el futur tenen 
 
 **d)** En les qualificacions habitatges de protecció, s’admet que les plantes soterrani ocupin el 100% del subsòl de la parcel·la a excepció de les zones d’hàbitat rural on aplicarà la normativa de la clau ZP.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 41*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 41*

@@ -1,7 +1,7 @@
 ---
 parroquia: ordino
 pla: POUPO
-versio: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)
+versio: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)
 titol: "Títol III. Disposicions comuns d’ordenació i ús"
 articles: 39-85
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol III. Disposicions comuns d’ordenació i ús
 
-*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)*
+*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)*
 
 ## Capítol 1. Disposicions comuns
 
@@ -22,35 +22,35 @@ La qualificació del sòl és l’instrument bàsic que concreta el destí públ
 
 **b)** Es defineixen com a zones aquells àmbits de sòl susceptibles d’edificació i utilització privada, continus o discontinus, sotmesos a un règim d’usos, intensitats i paràmetres edificadors uniformes i qualificats amb la mateixa clau urbanística, d’acord amb allò que estableix el Reglament urbanístic.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 21*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 21*
 
 <a id="art-40"></a>
 #### Article 40. Sistemes i zones
 
 El conjunt de sistemes i zones en que el Pla ordena el territori són: SISTEMES C i T SISTEMA DE COMUNICACIONS I TRANSPORT C1 Xarxa viària territorial Principal Secundària C2 Xarxa viària urbana Principal Secundària C3 Vies cíviques i de vianants Vies cíviques/connexions transversals vianants/prioritat invertida C4 Xarxa viària rural (SNU) Camí Ral/Pt Parc fluvial Jerarquia 1 GR Jerarquia 2 (categoria 2 i 3) T1 Sistema de transport públic segregat T2 Sistema de transport públic per cable A SISTEMA D'APARCAMENTS H SISTEMA HIDROLÒGIC E SISTEMA D'EQUIPAMENTS COMUNITARIS E Sense ús definit. Reserva Es Sanitari, assistencial, social Ec Cultural Ed Educatiu Ee Esportiu i lleure Ea Administratiu i serveis Ef Cementiri i serveis funeraris Er Religiós P SISTEMA D'ESPAIS LLIURES Pt Parc territorial. Parc natural Sorteny i Parc fluvial Pu Parc urbà Pp Places i passeigs Pa Altres espais lliures HP SISTEMA D'HABITATGES DE PROTECCIÓ PÚBLICA ST SISTEMA DE SERVEIS TÈCNICS ZONES Sòl urbà i urbanitzable Z1 Zona de nucli antic Z2 Zona de protecció del nucli antic ZU1 Zona urbana 1 ZU2 Zona urbana 2 ZU3 Zona urbana 3 ZR Zona residencial ZA Zona aïllada ZAE Zona Àrea especialitzada ZP Zona de protecció rural Sòl no urbanitzable PA Zona de protecció d'aigües F Zona forestal PNRV Zona de protecció natural PN Zona de protecció natural del Riu Valira RN Zona de riscos naturals / Zones exposades a perillositats naturals AR Zona agrícola i ramadera ARP Zona agrícola i ramadera d'interès paisatgístic II Zona d'itineraris d'interès
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 21*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 21*
 
 <a id="art-41"></a>
 #### Article 41. Estructura general del territori
 
 Els elements fonamentals de l'estructura general els estableix el present Pla d’Ordenació Urbanística Parroquial en els plànols d’Estructura general del territori.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 22*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 22*
 
 <a id="art-42"></a>
 #### Article 42. Obtenció de terrenys per a sistemes urbanístics
 
 És obligatòria la cessió de sistemes viaris urbanístics generals o locals, segons allò que estableix l’[article 31 del Reglament urbanístic](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-31), quan siguin utilitzats per a l’establiment d’elements d’urbanització necessaris per a edificar els predis adjacents. En tot cas, el Comú està facultat, dins l’àmbit de les seves competències, per a l’obtenció dels terrenys destinats a sistemes per qualsevol procediment admès en dret.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 22*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 22*
 
 <a id="art-43"></a>
 #### Article 43. Límit de les zones
 
 El límit de les zones és establert en els plànols a escala 1/2.000 i 1/5.000.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 22*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 22*
 
 <a id="art-44"></a>
 #### Article 44. Tipus d’ordenació de l’edificació
@@ -83,7 +83,7 @@ D’acord amb el Reglament de construcció, es distingeixen com a sistemes d’o
 
 **5.** El Comú podrà modificar el sistema d’ordenació a una ordenació per definició volumètrica de les unitats d’actuació sempre que es justifiqui un interès urbanístic i públic. La fitxa urbanística de les unitats d’actuació que es regularan pel sistema de edificació per definició volumètrica recollirà allò establert en els plans parcials ja aprovats o establirà els paràmetres específics d’aquest sistema. La nova fitxa urbanística mantindrà l’índex d’edificabilitat i els usos que hagi fixat el planejament.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 22*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 22*
 
 <a id="art-45"></a>
 #### Article 45. Caracterització dels sòls de transformació. Hàbitat urbà i hàbitat rural
@@ -96,7 +96,7 @@ La caracterització del sòl es realitza mitjançant la seva qualificació en zo
 
 **2.** En l’hàbitat rural, la caracterització dels sòls per a la transformació d’acord amb el Model té per objecte conservar les característiques del territori, salvaguardar l’estructura verda i blava d’Ordino i preservar els elements fonamentals del patrimoni de la parròquia. Busca minimitzar la transformació del territori compatibilitzant el desenvolupament amb la preservació del caràcter rural i els valors del territori, i consolidar i articular el Parc Fluvial del Valira i els itineraris de muntanya.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 22*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 22*
 
 ## Capítol 2. Definicions
 
@@ -107,14 +107,14 @@ La caracterització del sòl es realitza mitjançant la seva qualificació en zo
 
 **2.** Índex d’edificabilitat neta: és l’índex màxim d’edificabilitat, expressat en m²st/m²s (metres quadrats de sostre/metres quadrats de sòl), per a cada parcel·la neta edificable, ja sigui per a usos públics o privats, essent la relació existent entre la superfície de sostre edificable i la màxima superfície de sòl per edificar, una vegada deduïts els sòls de cessió obligatòria.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 23*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 23*
 
 <a id="art-47"></a>
 #### Article 47. Sòl net
 
 Es considera sòl net d’un desenvolupament el sòl aportat un cop restades les cessions de sistema viari i cessions d’aprofitament previstos a la legislació.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 23*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 23*
 
 <a id="art-48"></a>
 #### Article 48. Parcel·la
@@ -125,7 +125,7 @@ Es considera sòl net d’un desenvolupament el sòl aportat un cop restades les
 
 **3.** Parcel·la mínima: és aquella superfície de sòl mínima susceptible d’ésser edificada.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 23*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 23*
 
 <a id="art-49"></a>
 #### Article 49. Ocupació
@@ -134,14 +134,14 @@ Es considera sòl net d’un desenvolupament el sòl aportat un cop restades les
 
 **2.** Ocupació en soterrani: percentatge de superfície de la parcel·la corresponent a la projecció horitzontal de l’envolupant de les diverses plantes soterrani de l’edifici, inclosos patis de parcel·la.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 23*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 23*
 
 <a id="art-50"></a>
 #### Article 50. Sostre
 
 **1.** Sostre edificable: és la unitat de compte de l’edificabilitat, expressada en m²st (metres quadrats de sostre).
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 23*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 23*
 
 <a id="art-51"></a>
 #### Article 51. Densitat
@@ -152,7 +152,7 @@ Es considera sòl net d’un desenvolupament el sòl aportat un cop restades les
 
 **3.** Densitat màxima: expressa el nombre màxim d’establiments, ja siguin habitatges o d’un altre ús, que es poden ubicar en un àmbit delimitat determinat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 23*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 23*
 
 <a id="art-52"></a>
 #### Article 52. Superfície
@@ -165,14 +165,14 @@ Es considera sòl net d’un desenvolupament el sòl aportat un cop restades les
 
 **4.** Superfície útil: superfície corresponent a la projecció horitzontal de l’envolupant interior dels elements constructius de cada una de les dependències i espais d’ús comú de l’edifici amb alçada lliure igual o superior a 1,80 m.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 23*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 23*
 
 <a id="art-53"></a>
 #### Article 53. Pati de parcel·la
 
 **1.** Pati de parcel·la: espai lliure d’edificació en l’interior de les parcel·les per proporcionar llum i ventilació als espais interiors de l’edificació.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 23*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 23*
 
 <a id="art-54"></a>
 #### Article 54. Cos volat
@@ -185,14 +185,14 @@ Es considera sòl net d’un desenvolupament el sòl aportat un cop restades les
 
 **4.** Cos volat obert: cos volat en el qual cap dels costats que sobrepassa la línia de façana disposa de tancament.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 23*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 23*
 
 <a id="art-55"></a>
 #### Article 55. Tanques
 
 **1.** Tanques: són els elements que delimiten els espais no edificats corresponents a parcel·les contigües o la separació entre aquestes i els vials.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 24*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 24*
 
 ## Capítol 3. Règim dels usos
 
@@ -205,14 +205,14 @@ Es considera sòl net d’un desenvolupament el sòl aportat un cop restades les
 
 **3.** Els usos aquí definits, ho són a efectes urbanístics i no d’aplicació dels reglaments corresponents.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 24*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 24*
 
 <a id="art-57"></a>
 #### Article 57. Classes segons la seva permissivitat
 
 Als efectes de les presents ordinacions i del planejament derivat que resulti de l’execució del POUP, s’estableixen les classes d’usos següents: - Usos admesos i usos prohibits. - Ús principal, usos compatibles i usos complementaris. - Usos temporals i usos provisionals.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 24*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 24*
 
 <a id="art-58"></a>
 #### Article 58. Classificació dels usos per permissibilitat
@@ -227,7 +227,7 @@ Als efectes de les presents ordinacions i del planejament derivat que resulti de
 
 **d)** Ús prohibit: el que el POUP prohibeix explícitament emplaçar en una determinada zona, subzona o sistema, per ser contradictori amb la finalitat o objectius del sòl. A les activitats existents que resultin incompatibles els és d’aplicació el règim transitori previst en aquesta normativa.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 24*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 24*
 
 <a id="art-59"></a>
 #### Article 59. Usos admesos i usos prohibits
@@ -246,7 +246,7 @@ Als efectes de les presents ordinacions i del planejament derivat que resulti de
 
 **d)** Són prohibits aquells usos que, sobre la base la classificació del sòl, així ho estableixen la LGOTU, el Reglament urbanístic i el Reglament de construcció.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 24*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 24*
 
 <a id="art-60"></a>
 #### Article 60. Regulació dels usos per  zones
@@ -255,7 +255,7 @@ Als efectes de les presents ordinacions i del planejament derivat que resulti de
 
 ![Figura de la pàgina 25](../figures/p025-1.webp)
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 24*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 24*
 
 <a id="art-61"></a>
 #### Article 61. Usos temporals i usos provisionals
@@ -270,7 +270,7 @@ Als efectes de les presents ordinacions i del planejament derivat que resulti de
 
 **5.** No s’admeten en els àmbits reconeguts per aquest POUP com a verd privat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 26*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 26*
 
 <a id="art-62"></a>
 #### Article 62. Classificació dels usos per idoneïtat. Ús principal, usos compatibles i usos complementaris
@@ -285,7 +285,7 @@ Als efectes de les presents ordinacions i del planejament derivat que resulti de
 
 **d)** Per usos complementaris s’entenen aquells que només s’admeten en la mesura que complementin l’ús principal de la zona. Els plans estableixen les condicions específiques que han de complir els usos admesos a la zona. Pel que fa als usos compatibles, es poden establir limitacions a la seva proporció o condicions relatives a la seva situació per assegurar que no afectin el desenvolupament de l’ús considerat principal. Així mateix, els usos complementaris podran ésser objecte de limitacions a fi que no excedeixin el seu paper de complement de l’ús principal.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 26*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 26*
 
 <a id="art-63"></a>
 #### Article 63. Classes d’usos en el planejament urbanístic
@@ -294,7 +294,7 @@ Als efectes de les presents ordinacions i del planejament derivat que resulti de
 
 **2.** El POUP, els plans parcials o especials i les ordinacions reguladores de la normativa subsidiària poden establir subdivisions en alguns dels usos considerats, a l’efecte d’elaborar una regulació més precisa.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 26*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 26*
 
 <a id="art-64"></a>
 #### Article 64. Ús d’habitatge
@@ -309,14 +309,14 @@ Als efectes de les presents ordinacions i del planejament derivat que resulti de
 
 **4.** Habitatge no permanent: seran considerats habitatges no permanents, les cabanes i bordes de tipologia de muntanya reconstruïdes i rehabilitades que no estiguin en sòl urbà consolidat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 26*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 26*
 
 <a id="art-65"></a>
 #### Article 65. Ús residencial
 
 Comprèn els allotjaments col·lectius, exceptuats els equipaments comunitaris i els hotelers, destinats a residència d’una pluralitat o comunitat de persones, com per exemple albergs de joventut, residències d’estudiants, residències de la tercera edat, religioses i altres similars.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 26*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 26*
 
 <a id="art-66"></a>
 #### Article 66. Ús hoteler o d’allotjament turístic (Llei 16/2017 general de l’allotjament turístic i modificacions posteriors i reglament)
@@ -379,7 +379,7 @@ Són establiments d’allotjament turístic els locals i les instal·lacions obe
 
 **2.** Refugis guardats Els refugis guardats són de titularitat pública i poden ser explotats directament o indirectament per l’Administració titular, i en aquest darrer supòsit sota règim de concessió o altre conegut en dret per als béns de titularitat pública, i han d’estar inscrits al Registre de Comerç. Han de comptar amb subministrament d’aigua, lliteres, banys i servei de restauració. Es classifiquen en dos o més categories, que s’identifiquen per estrelles, les quals es poden subdividir en àrees d’avaluació, que s’han de definir reglamentàriament. A l’efecte de classificació, es considera la capacitat dels establiments, així com les característiques, els llocs en què estiguin instal·lats, les condicions, l’equipament i la prestació i la qualitat dels serveis. La modificació de la categoria d’un refugi de muntanya es pot produir a petició del propietari o representant legal, sempre que acrediti el compliment dels requisits que permeten el canvi sol·licitat, o bé d’ofici, en seguiment d’una inspecció efectuada pels serveis tècnics dels ministeris competents, en compliment d’una resolució adoptada en el marc d’un expedient sancionador obert a aquest efecte, o de resultes de qualsevol altra causa prevista a la legislació vigent. En qualsevol cas, l’ús hoteler o d’allotjament turístic es regularà d’acord amb la normativa vigent en aquesta matèria en cada moment.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 26*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 26*
 
 <a id="art-67"></a>
 #### Article 67. Ús comercial
@@ -390,77 +390,77 @@ Comprèn els locals oberts al públic, destinats a la venda de productes de cons
 
 **b)** Comerç mitjà: són aquells establiments individuals o col·lectius destinats a la venda o prestació de serveis al detall i a l’engròs, amb una superfície de venda igual o superior als 150m² i inferior als 550m². Hauran de disposar de les places d’aparcament mínimes regulades a l’article 179, Nombre mínim de places d’aparcament en els edificis apartat 6 d’aquestes ordinacions.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 30*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 30*
 
 <a id="art-68"></a>
 #### Article 68. Ús d’oficines
 
 Comprèn totes aquelles activitats administratives i burocràtiques de caràcter públic o privat, institucions financeres o bancàries, companyies d’assegurances, gestories administratives, serveis als particulars i a les empreses, oficines vinculades al comerç i a la indústria. També comprèn aquelles activitats relacionades amb els oficis artesanals (ceràmica, pell, joieria, etc.) i amb les professions liberals (despatxos d’advocats, arquitectes, veterinaris, enginyers, etc.), així com aquelles activitats relacionades amb l’art en qualsevol de les seves categories (música, fotografia, literatura, cinema, escultura, teatre, dansa, pintura, etc.) i en qualsevol de les seves fases de creació, els espais d’investigació i desenvolupament o similars.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 30*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 30*
 
 <a id="art-69"></a>
 #### Article 69. Ús industrial
 
 Comprèn les activitats destinades al tractament o la transformació de matèries primeres o secundàries per a l’elaboració i venda de productes. L’ús industrial compatible és el que es pot desenvolupar simultàniament amb l’ús principal mentre no afecti negativament el desenvolupament d’aquest ús. Comprèn aquelles activitats que, per no produir efectes molestos, es consideren compatibles amb l’habitatge. La llicència d’edificació comunal podrà condicionar-se a que s’estableixin les restriccions necessàries en la intensitat o en la forma de l’ús perquè puguin concórrer en el mateix sòl, edifici o lloc. S’estableix en els límits màxims següents: - Potència total màxima de 20kw i densitat de la potència de 0.075kw/m². - Límits de sonors a l’exterior màxim 60dB de dia i 50dB de nit, i a l’interior màxim de 40dB de dia i 30dB de nit. L’ús industrial es regula mitjançant la normativa sectorial corresponent. L’ús extractiu és prohibit a tot el territori, sigui de pedra, roca, àrids o materials naturals anàlegs.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 30*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 30*
 
 <a id="art-70"></a>
 #### Article 70. Ús de restauració
 
 Comprèn els locals destinats a les activitats del sector de la restauració, com són els restaurants, bars, cafeteries, gelateries, granges i altres de característiques similars. En el supòsit que aquests locals vagin associats a discoteques, bars musicals o similars, han d’estar adscrits a l’ús recreatiu.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 30*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 30*
 
 <a id="art-71"></a>
 #### Article 71. Ús educatiu
 
 Comprèn els locals destinats a l’ensenyament de totes les disciplines i en tots els graus i modalitats que s’imparteixin en centres públics o privats.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 30*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 30*
 
 <a id="art-72"></a>
 #### Article 72. Ús cultural
 
 Comprèn els locals destinats a les activitats de tipus cultural desenvolupades en sales d’art, museus, biblioteques, sales de conferències, arxius, centres culturals, teatres, auditoris i altres de característiques similars. S’inclouen també les seus d’associacions de caràcter cultural, cívic o social.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 30*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 30*
 
 <a id="art-73"></a>
 #### Article 73. Ús recreatiu
 
 Comprèn els locals destinats a les manifestacions comunitàries de lleure no compreses en altres qualificacions. S’inclouen en aquest ús activitats o espectacles no inclosos en l’ús cultural, com els desenvolupats en discoteques, bars musicals, sales de festes, bingos, sales de joc i altres de característiques similars.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 30*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 30*
 
 <a id="art-74"></a>
 #### Article 74. Ús esportiu
 
 Comprèn els locals destinats a les activitats relacionades amb la pràctica esportiva i les instal·lacions a l’aire lliure que es requereixin per al seu desenvolupament.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 30*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 30*
 
 <a id="art-75"></a>
 #### Article 75. Ús esportivorecreatiu
 
 Comprèn els espais a l’aire lliure destinats a les activitats de tipus esportiu o recreatiu que es desenvolupen fonamentalment en espais exteriors i els locals que es requereixen per al seu desenvolupament, com ara pistes d’esquí, camps de golf, zones hípiques, parcs naturals i altres de característiques similars.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 30*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 30*
 
 <a id="art-76"></a>
 #### Article 76. Ús sanitari
 
 Comprèn els locals destinats a les activitats relacionades amb el tractament de malalts, independentment que puguin implicar el seu allotjament, com ara clíniques, hospitals, consultoris o altres de característiques similars.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 31*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 31*
 
 <a id="art-77"></a>
 #### Article 77. Ús religiós
 
 Comprèn els locals destinats a les activitats de culte o directament vinculades.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 31*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 31*
 
 <a id="art-78"></a>
 #### Article 78. Ús sociosanitari i assistencial
@@ -471,7 +471,7 @@ Comprèn els locals destinats a les activitats relacionades amb el tractament m�
 
 **b)** D’atenció residencial: residències assistides, centres assistencials o altres de característiques similars. Es consideren inclosos en l’ús residencial.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 31*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 31*
 
 <a id="art-79"></a>
 #### Article 79. Ús social
@@ -482,42 +482,42 @@ Comprèn els locals destinats a les activitats relacionades amb l’atenció soc
 
 **b)** D’atenció social residencial: centres d’acollida d’infants, llars residencials, habitatges tutelats o altres de característiques similars. Es consideren inclosos en l’ús residencial.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 31*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 31*
 
 <a id="art-80"></a>
 #### Article 80. Ús de magatzem
 
 Comprèn els locals destinats a dipòsit de mercaderies per a la seva distribució.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 31*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 31*
 
 <a id="art-81"></a>
 #### Article 81. Ús d’estacionament
 
 Comprèn els espais a l’aire lliure de la xarxa viària destinats a l’estacionament de vehicles en cordó o en bateria.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 31*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 31*
 
 <a id="art-82"></a>
 #### Article 82. Ús d’aparcament
 
 Comprèn els locals i espais a l’aire lliure, llevat de la xarxa viària, destinats a l’estacionament de vehicles.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 31*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 31*
 
 <a id="art-83"></a>
 #### Article 83. Tallers de reparació de vehicles
 
 Comprèn els locals destinats al manteniment de vehicles en els rams de mecànica i d’electricitat com a activitat mixta d’indústria i servei (rentat, oli, pneumàtics, accessoris).
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 31*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 31*
 
 <a id="art-84"></a>
 #### Article 84. Ús d’estacions de servei
 
 Comprèn les instal·lacions de venda al públic de benzines, gasoil i lubricants, així com la prestació de serveis immediats per a vehicles (aigua, aire, rentat, recanvis).
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 31*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 31*
 
 <a id="art-85"></a>
 #### Article 85. Usos rurals
@@ -532,4 +532,4 @@ Usos propis de l’espai no urbanitzat. Es distingeixen els següents:
 
 **d)** Ús de protecció: Comprèn les activitats encaminades a la protecció dels valors naturals o culturals dels terrenys. Les pràctiques agrícoles vetllaran per no malmetre els marges, amb llur vegetació i, sobretot, els murets de pedra i/o altres elements que estabilitzen els talussos. Semblantment, es respectaran els entorns fluvials de les afeccions directes, ja sigui directament (desarrelament, tala o rompuda de bosc de ribera, etc.) o indirecta (abocaments directes o difusos, etc.). Es consideren també pròpies de l’ús rural les activitats d’artesania i tallers que comprenen les activitats de transformació, reparació, manteniment o reutilització de productes, a petita escala, vinculades a l’activitat rural, no susceptibles de causar molèsties a l’entorn i compatibles amb l’habitatge, amb un límit de superfície en planta de fins a 600m². Seran activitats que per les seves característiques no molestin per emanació de gasos, pols, olors, o donin lloc a sorolls i vibracions que puguin ser causa de molèsties pels habitatges veïns. Inclou els tallers i les petites indústries artesanals, obradors d’alimentació, tallers d’artistes, tallers de reparació d’electrodomèstics o maquinària petita, i similars.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 31*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 31*
