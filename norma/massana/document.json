@@ -137,7 +137,9 @@
     "claus": "claus.json (scripts/massana/claus.py, articles de zona dels capítols 6 i 9; versió planera dels textos: scripts/massana/planer_claus.py)",
     "fitxes": "fitxes.json (scripts/massana/fitxes.py: OCR de les pàgines escanejades; «_revisar» marca el que no és segur)",
     "planols": "data/massana/: georef.json (els 30 fulls del plànol 03 situats al mapa, scripts/massana/georef03.py), etiquetes03.json (codis de les unitats llegits als fulls, scripts/massana/etiquetes03.py), recintes.geojson (perímetre de cada unitat a partir del plànol de la seva fitxa, scripts/massana/perimetres-fitxa.py)",
-    "edificabilitat": "edificabilitat.json (scripts/massana/edificabilitat.py, del document 06: referència per contrastar les fitxes)"
+    "edificabilitat": "edificabilitat.json (scripts/massana/edificabilitat.py, del document 06: referència per contrastar les fitxes)",
+    "fitxes_pdf": "static/massana/fitxes/<id>.pdf (scripts/massana/fitxes-pdf.py: pàgines a 120 ppp)",
+    "cataleg": "cataleg.json (scripts/massana/cataleg.py, document 10)"
   },
   "guions": {
     "articles": "scripts/massana/normes.py",
@@ -148,7 +150,9 @@
     "georef": "scripts/massana/georef03.py",
     "etiquetes": "scripts/massana/etiquetes03.py",
     "perimetres": "scripts/massana/perimetres-fitxa.py",
-    "planer": "scripts/massana/planer_claus.py"
+    "planer": "scripts/massana/planer_claus.py",
+    "fitxes_pdf": "scripts/massana/fitxes-pdf.py",
+    "cataleg": "scripts/massana/cataleg.py"
   },
   "estat_tramit": [
     {
@@ -173,5 +177,7 @@
       ],
       "nota": "El pla vigent (1a revisió) s'ha modificat en aquesta unitat: les xifres d'edificabilitat dels lòbuls 3, 6A, 6B, 6C i 7 tornen a les de la 1a revisió del 2016, segons la fitxa annexa a l'edicte. Aprovació definitiva, en vigor des del 28-10-2026 (BOPA núm. 122). Les xifres d'aquesta pàgina són les de la 2a revisió en tràmit, no les del pla vigent."
     }
-  ]
+  ],
+  "portal_oficial": "https://www.lamassana.ad/portal-poup",
+  "enllacos": "Els documents oficials es poden consultar al portal del Comú (portal_oficial), que cita el decret d'aprovació provisional (BOPA núm. 122/2026). Els «url» de les fonts són còpies de treball al Drive; la web no les enllaça: serveix ella mateixa les normes (static/massana/normes.pdf) i cada fitxa (static/massana/fitxes/)."
 }

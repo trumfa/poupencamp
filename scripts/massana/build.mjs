@@ -23,7 +23,7 @@ const FONT_CAD = 'Comú de la Massana · cadastre';
 const TIPUS = { SUC: 'UA de sòl urbà consolidat', SUNC: 'UA de sòl urbà no consolidat', SUBLE: 'UA de sòl urbanitzable' };
 // les zones de la taula de les fitxes → la clau de zona de les normes
 const ZONA = { 'Casc antic': 'ZC', Urbana: 'ZU', 'Eixample urbà': 'ZE', Intermitja: 'ZI', Residencial: 'ZR', Serveis: 'ZS', Telecabina: 'ZT' };
-const DRIVE = { SUC: '1lvW7jYJ22xjLPKP2q7mnbGwg4YEugNsG', SUNC: '1zMGPX0U-ZisYF86hF-eTtXYvRSIXEjx0', SUBLE: '15a24CJuVBPOFJOcuH1zCJrKMt78oi_dW' };
+// les fitxes en PDF les serveix la web (static/massana/fitxes/<id>.pdf, scripts/massana/fitxes-pdf.py)
 
 export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, appFitxers }) {
   const N = p => join(ARREL, 'norma', 'massana', p);
@@ -33,6 +33,13 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
   const articles = await llegeix(N('articles.json'));
   const { claus: CLAUS } = await llegeix(N('claus.json'));
   // les zones exactes de cada unitat (ZR2, ZRD, ZS1, Vp…), de l'estudi d'edificabilitat global (document 06)
+  // el catàleg de béns protegits (norma/massana/cataleg.json, document 10): llista a cada unitat i capa del plànol
+  const CAT = existsSync(N('cataleg.json')) ? (await llegeix(N('cataleg.json'))).bens : [];
+  const catUA = {};
+  for (const b of CAT) for (const u of b.ua || []) (catUA[u] ||= []).push(b);
+  const GEO_CAT = { type: 'FeatureCollection', features: CAT.filter(b => b.lon).map(b => ({ type: 'Feature',
+    properties: { nom: b.nom, codi: b.codi, tipus: b.tipus, categoria: b.categoria || '', 'protecció': b.nivell || '', quart: b.quart || '' },
+    geometry: { type: 'Point', coordinates: [b.lon, b.lat] } })) };
   const E06 = existsSync(N('edificabilitat.json')) ? await llegeix(N('edificabilitat.json')) : {};
   const CLAU06 = z => z === 'Vp' ? 'Verd privat' : z;
   // la suspensió de llicències i les modificacions del pla vigent (norma/massana/document.json, estat_tramit)
@@ -87,6 +94,8 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
     }
     posa('B8', 2, 'Consideracions mediambientals', f.consideracions_mediambientals);
     posa('B8', 3, 'Proximitat a béns d\'interès cultural / espais de presumpció arqueològica', f.proximitat_bic_epa);
+    const bc = catUA[f.nom] || [];
+    if (bc.length) posa('B8', 3.5, 'Béns del catàleg dins la unitat', bc.map(b => `${b.nom} (${b.codi}${b.categoria ? ', ' + b.categoria : ''}${b.nivell ? ', ' + b.nivell.toLowerCase().replace('nivell', 'protecció de nivell') : ''})`).join('; ') + '. Les intervencions en aquests béns han de seguir la seva fitxa del catàleg comunal.');
     const rg = [f.riscos_geologics ? `Riscos geològics: ${f.riscos_geologics}` : '', f.riscos_allaus ? `Risc d'allaus: ${f.riscos_allaus}` : ''].filter(Boolean);
     if (rg.length) posa('B8', 4, 'Riscos naturals', rg.join('. ') + '.');
     if (f.nota) posa('B7', 10, 'Nota sobre el document', f.nota);
@@ -109,7 +118,7 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
     if (f.cls === 'SUBLE') av.push({ to: 'atencio', x: 'Sòl urbanitzable: abans de construir-hi cal aprovar un pla parcial i fer la reparcel·lació i la urbanització de la unitat.' });
     if (f.cls === 'SUNC') av.push({ to: 'atencio', x: "Sòl urbà no consolidat: abans d'edificar cal un pla parcial i completar la urbanització i les cessions de la unitat." });
     ua.push({ id: f.id, n: f.nom, tf: TIPUS[f.cls],
-      fx: [{ idf: f.id, m: 'REV2', v: f.cls, vig: true, b: FASE, fase: FASE, pg: (f.pagines || [f.pagina]).join(', '), loc: false, pdf: DRIVE[f.cls] }],
+      fx: [{ idf: f.id, m: 'REV2', v: f.cls, vig: true, b: FASE, fase: FASE, pg: (f.pagines || [f.pagina]).join(', '), loc: true }],
       parts: [{ vol: f.cls, idf: f.id, np: f.nom, cls: f.cls, tf: TIPUS[f.cls], sup: sup ? fmt(sup) : '', cob: '', edif: '',
         z: [], sz, clau: zones.join(' / '), raw: { o: '', u: '', g: f.desenvolupament || '' }, av, pr, res, um: '', us }] });
   }
@@ -119,10 +128,11 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
   const CAPES = [
     { i: 'parcelles', n: 'Parcel·les del cadastre', c: '#8C6A4F', o: 20, m: 2, p: true, k: true, e: false, cerca: ['codi', 'referència cadastral', 'adreça', 'nom'] },
     { i: 'edificis', n: 'Edificis del cadastre', c: '#55606E', o: 21, m: 3, p: true, k: true, e: false, cerca: ['codi', 'referència cadastral', 'adreça', 'nom'] },
+    { i: 'cataleg', n: 'Béns del catàleg (2a revisió)', c: '#B3412B', o: 35, m: 6, p: true, k: false, e: false, cerca: ['codi', 'nom'] },
     { i: 'codis', n: 'Codis cadastrals', c: '#3B3F45', o: 30, m: 30, p: true, k: false, e: true, a: ['parcelles'] },
   ];
   const geo = {};
-  for (const c of CAPES) geo[c.i] = JSON.parse(await readFile(join(ARREL, 'data', 'massana', 'cadastre', `${c.i}.geojson`), 'utf8'));
+  for (const c of CAPES) geo[c.i] = c.i === 'cataleg' ? GEO_CAT : JSON.parse(await readFile(join(ARREL, 'data', 'massana', 'cadastre', `${c.i}.geojson`), 'utf8'));
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
   const amplia = c => { if (typeof c[0] === 'number') { const [x, y] = aMercator(c[0], c[1]);
     if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } else c.forEach(amplia); };
@@ -157,11 +167,11 @@ export async function generaMassana({ ARREL, DIST, SITE, plantilla, encampData, 
   for (const c of CAPES) {
     const cos = JSON.stringify(formesDeGeoJSON(geo[c.i], o, c.i));
     await writeFile(join(OUT, 'capes', `${c.i}.json`), cos);
-    capes.push({ i: c.i, n: c.n, c: c.c, o: c.o, p: c.p, m: c.m, a: c.a || [], k: c.k, f: FONT_CAD, e: c.e, u: `capes/${c.i}.json?v=${v8(cos)}` });
+    capes.push({ i: c.i, n: c.n, c: c.c, o: c.o, p: c.p, m: c.m, a: c.a || [], k: c.k, f: c.i === 'cataleg' ? 'POUP de la Massana, 2a revisió: catàleg comunal de béns protegits (document 10)' : FONT_CAD, e: c.e, u: `capes/${c.i}.json?v=${v8(cos)}` });
     if (!c.cerca) continue;
     for (const ft of geo[c.i].features) {
       const pr = ft.properties || {}, g = ft.geometry || {};
-      const an = g.type === 'Polygon' ? g.coordinates[0] : g.type === 'MultiPolygon' ? g.coordinates[0][0] : null;
+      const an = g.type === 'Polygon' ? g.coordinates[0] : g.type === 'MultiPolygon' ? g.coordinates[0][0] : g.type === 'Point' ? [g.coordinates] : null;
       if (!an || !an.length) continue;
       const lon = an.reduce((s, p) => s + p[0], 0) / an.length, lat = an.reduce((s, p) => s + p[1], 0) / an.length;
       const [mx, my] = aMercator(lon, lat);

@@ -1,0 +1,2881 @@
+{
+ "_nota": "Catàleg comunal de béns protegits de la 2a revisió del POUP de la Massana (document 10, aprovació provisional). Generat per scripts/massana/cataleg.py. «lon/lat»: coordenades de la fitxa; «ua»: unitat d'actuació dibuixada que el conté.",
+ "bens": [
+  {
+   "codi": "00.ANY.1.CA",
+   "nom": "UIP de Sant Cristòfol d'Anyós",
+   "tipus": "Conjunt arquitectònic (unitat d'interès patrimonial)",
+   "categoria": "Altres",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 20,
+   "quart": "Anyós"
+  },
+  {
+   "codi": "00.ANY.2.CA",
+   "nom": "UIP de Sant Antoni de la Grella",
+   "tipus": "Conjunt arquitectònic (unitat d'interès patrimonial)",
+   "categoria": "Altres",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 26,
+   "quart": "Anyós"
+  },
+  {
+   "codi": "00.ERT.CA",
+   "nom": "UIP de Sant Romà d'Erts",
+   "tipus": "Conjunt arquitectònic (unitat d'interès patrimonial)",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 31,
+   "quart": "Erts"
+  },
+  {
+   "codi": "00.LAM.1.CA",
+   "nom": "UIP de Sant Iscle i Santa Victòria de la Massana",
+   "tipus": "Conjunt arquitectònic (unitat d'interès patrimonial)",
+   "categoria": "Altres",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 37,
+   "quart": "La Massana (Cap de Parròquia)"
+  },
+  {
+   "codi": "00.LAM.2.CA",
+   "nom": "UIP de la Farga Rossell",
+   "tipus": "Conjunt arquitectònic (unitat d'interès patrimonial)",
+   "categoria": "Altres",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 44,
+   "quart": "La Massana (Cap de Parròquia)"
+  },
+  {
+   "codi": "00.LAM.3.CA",
+   "nom": "UIP de l'Hostal Palanques",
+   "tipus": "Conjunt arquitectònic (unitat d'interès patrimonial)",
+   "categoria": "Altres",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 48,
+   "quart": "La Massana (Cap de Parròquia)"
+  },
+  {
+   "codi": "00.PAL.CA",
+   "nom": "UIP de Sant Climent de Pal",
+   "tipus": "Conjunt arquitectònic (unitat d'interès patrimonial)",
+   "categoria": "Altres",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 52,
+   "quart": "Pal"
+  },
+  {
+   "codi": "00.SIS.1.CA",
+   "nom": "UIP de Sant Joan de Sispony",
+   "tipus": "Conjunt arquitectònic (unitat d'interès patrimonial)",
+   "categoria": "Altres",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 60,
+   "quart": "Sispony"
+  },
+  {
+   "codi": "00.SIS.2.CA",
+   "nom": "UIP de la Casa Rull",
+   "tipus": "Conjunt arquitectònic (unitat d'interès patrimonial)",
+   "categoria": "Altres",
+   "nivell": "Nivell",
+   "pagina": 63,
+   "quart": "Sispony"
+  },
+  {
+   "codi": "ANY.01.BAMP",
+   "nom": "Els Cortals d'Anyós",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1047
+  },
+  {
+   "codi": "ANY.01.BARP",
+   "nom": "EPA del Nucli d'Anyós",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": "EPA",
+   "nivell": "Nivell 6. AEA",
+   "pagina": 940
+  },
+  {
+   "codi": "ANY.01.BSE",
+   "nom": "La Benedicció de Vehicles de Sant Cristòfol d'Anyós",
+   "tipus": "Bé sociocultural o etnològic",
+   "categoria": "BIC",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 992
+  },
+  {
+   "codi": "ANY.01.EA",
+   "nom": "Església de Sant Cristòfol",
+   "tipus": "Element arquitectònic",
+   "categoria": "BIC",
+   "nivell": "Nivell 1. Integral",
+   "pagina": 68,
+   "quart": "Anyós",
+   "lon": 1.524476,
+   "lat": 42.534969,
+   "ua": [
+    "A-37"
+   ]
+  },
+  {
+   "codi": "ANY.02.BAMP",
+   "nom": "Camí del Solà - Cortals d'Anyós - Collada de l'Estall",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1055
+  },
+  {
+   "codi": "ANY.02.BARP",
+   "nom": "EPA (Ruïnes) de l'Església de Sant Cristòfol",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": "EPA",
+   "nivell": "Nivell 6. AEA",
+   "pagina": 943
+  },
+  {
+   "codi": "ANY.02.EA",
+   "nom": "Pont de Sant Antoni de la Grella",
+   "tipus": "Element arquitectònic",
+   "categoria": "BIC",
+   "nivell": "Nivell 1. Integral",
+   "pagina": 75,
+   "quart": "La Massana (Obac d'anyós)",
+   "lon": 1.522456,
+   "lat": 42.527645,
+   "ua": null
+  },
+  {
+   "codi": "ANY.03.BAMP",
+   "nom": "Collada de Beixalís - Bony de les Neres",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1065
+  },
+  {
+   "codi": "ANY.03.EA",
+   "nom": "Pont d'Anyós",
+   "tipus": "Element arquitectònic",
+   "categoria": "BI",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 81,
+   "quart": "Anyós",
+   "lon": 1.521848,
+   "lat": 42.534913,
+   "ua": [
+    "A-38"
+   ]
+  },
+  {
+   "codi": "ANY.04.EA",
+   "nom": "Casa del Quart d'Anyós",
+   "tipus": "Element arquitectònic",
+   "categoria": "BI",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 86,
+   "quart": "Anyós",
+   "lon": 1.524905,
+   "lat": 42.534675,
+   "ua": [
+    "A-37"
+   ]
+  },
+  {
+   "codi": "ANY.05.EA",
+   "nom": "Cal Mabero",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 92,
+   "quart": "Anyós",
+   "lon": 1.524686,
+   "lat": 42.534718,
+   "ua": [
+    "A-37"
+   ]
+  },
+  {
+   "codi": "ANY.06.EA",
+   "nom": "Era de Casa Martí",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 96,
+   "quart": "Anyós",
+   "lon": 1.524401,
+   "lat": 42.534185,
+   "ua": [
+    "A-37"
+   ]
+  },
+  {
+   "codi": "ANY.07.EA",
+   "nom": "Era de Bringué",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 101,
+   "quart": "Anyós",
+   "lon": 1.525396,
+   "lat": 42.534417,
+   "ua": [
+    "A-37"
+   ]
+  },
+  {
+   "codi": "ANY.08.EA",
+   "nom": "Borda de més avall (Capdevila)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 107,
+   "quart": "Anyós / Capdevila",
+   "lon": 1.524715,
+   "lat": 42.534367,
+   "ua": [
+    "A-37"
+   ]
+  },
+  {
+   "codi": "ANY.09.EA",
+   "nom": "Casa Martí",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 112,
+   "quart": "Anyós",
+   "lon": 1.52457,
+   "lat": 42.534249,
+   "ua": [
+    "A-37"
+   ]
+  },
+  {
+   "codi": "ANY.10.EA",
+   "nom": "Era de Cal Frare",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 116,
+   "quart": "Anyós",
+   "lon": 1.524825,
+   "lat": 42.534323,
+   "ua": [
+    "A-37"
+   ]
+  },
+  {
+   "codi": "ANY.11.EA",
+   "nom": "Casa Masover",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 122,
+   "quart": "Anyós",
+   "lon": 1.524602,
+   "lat": 42.534618,
+   "ua": [
+    "A-37"
+   ]
+  },
+  {
+   "codi": "ANY.12.EA",
+   "nom": "Església de Sant Antoni de la Grella",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 126,
+   "quart": "Anyós / Obac d'Anyós",
+   "lon": 1.520655,
+   "lat": 42.527641,
+   "ua": null
+  },
+  {
+   "codi": "ANY.13.EA",
+   "nom": "Oratori de Sant Antoni",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 132,
+   "quart": "Anyós / Obac d'Anyós",
+   "lon": 1.520375,
+   "lat": 42.524903,
+   "ua": null
+  },
+  {
+   "codi": "ANY.14.EA",
+   "nom": "Era i Cort de Cal Coma",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 136,
+   "quart": "Anyós",
+   "lon": 1.524736,
+   "lat": 42.534601,
+   "ua": [
+    "A-37"
+   ]
+  },
+  {
+   "codi": "ANY.15.EA",
+   "nom": "Molins d'Anyós",
+   "tipus": "Element arquitectònic",
+   "categoria": "Altres",
+   "nivell": "Nivell 5. Documental",
+   "pagina": 141,
+   "quart": "Anyós",
+   "lon": 1.521325,
+   "lat": 42.53301,
+   "ua": [
+    "A-38"
+   ]
+  },
+  {
+   "codi": "ANY.16.EA",
+   "nom": "Els Cortals d'Anyós / Borda Maestre",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 146,
+   "quart": "Anyós / Solà del Quart Mitger"
+  },
+  {
+   "codi": "ANY.17.EA",
+   "nom": "Font de l'Oratori de Sant Antoni",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 151,
+   "quart": "Anyós",
+   "lon": 1.520486,
+   "lat": 42.527532,
+   "ua": null
+  },
+  {
+   "codi": "ARI.01.BAMP",
+   "nom": "Estany de Montmantell - Pic del Pla de l'Estany",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1074
+  },
+  {
+   "codi": "ARI.01.BARP",
+   "nom": "Sant Andreu del Prat del Campanar",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": "EPA",
+   "nivell": "Nivell 6. AEA",
+   "pagina": 946
+  },
+  {
+   "codi": "ARI.01.EA",
+   "nom": "Església de Sant Andreu",
+   "tipus": "Element arquitectònic",
+   "categoria": "BIC",
+   "nivell": "Nivell 1. Integral",
+   "pagina": 155,
+   "quart": "Arinsal",
+   "lon": 1.483307,
+   "lat": 42.572102,
+   "ua": [
+    "E-014",
+    "E-168"
+   ]
+  },
+  {
+   "codi": "ARI.02.BAMP",
+   "nom": "Pista del Pla de l'Estany",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1084
+  },
+  {
+   "codi": "ARI.02.EA",
+   "nom": "Molí del Cap del Pont",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 161,
+   "quart": "Arinsal",
+   "lon": 1.483833,
+   "lat": 42.571953,
+   "ua": [
+    "E-168"
+   ]
+  },
+  {
+   "codi": "ARI.03.BAMP",
+   "nom": "Arinsal - Percanella -Les Fonts - Pla de l'Estany - Arinsal",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1093
+  },
+  {
+   "codi": "ARI.03.EA",
+   "nom": "Casa Casí",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 166,
+   "quart": "Arinsal",
+   "lon": 1.484183,
+   "lat": 42.572154,
+   "ua": null
+  },
+  {
+   "codi": "ARI.04.BAMP",
+   "nom": "Estanys Forcats - Pic de Medacorba",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1106
+  },
+  {
+   "codi": "ARI.04.EA",
+   "nom": "Borda de Casa Moles",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 171,
+   "quart": "Arinsal",
+   "lon": 1.484292,
+   "lat": 42.572191,
+   "ua": null
+  },
+  {
+   "codi": "ARI.05.BAMP",
+   "nom": "Pic de Coma Pedrosa (nom històric i tradicional)",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1117
+  },
+  {
+   "codi": "ARI.05.EA",
+   "nom": "Cal Jubany",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 176,
+   "quart": "Arinsal",
+   "lon": 1.484985,
+   "lat": 42.572295,
+   "ua": [
+    "E-015"
+   ]
+  },
+  {
+   "codi": "ARI.06.BAMP",
+   "nom": "Portella de Sanfons - Pic de Sanfons",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1130
+  },
+  {
+   "codi": "ARI.06.EA",
+   "nom": "Casa Moles",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 181,
+   "quart": "Arinsal",
+   "lon": 1.484292,
+   "lat": 42.572191,
+   "ua": null
+  },
+  {
+   "codi": "ARI.07.BAMP",
+   "nom": "Parc Natural Comunal de les Valls del Comapadrosa",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1141
+  },
+  {
+   "codi": "ARI.07.EA",
+   "nom": "Cal Poblador",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 185,
+   "quart": "Arinsal",
+   "lon": 1.484374,
+   "lat": 42.572471,
+   "ua": null
+  },
+  {
+   "codi": "ARI.08.EA",
+   "nom": "Casa Martinet",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3.",
+   "pagina": 190,
+   "quart": "Arinsal",
+   "lon": 1.484302,
+   "lat": 42.572398,
+   "ua": null
+  },
+  {
+   "codi": "ARI.09.EA",
+   "nom": "Cal Martinal",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 195,
+   "quart": "Arinsal",
+   "lon": 1.484073,
+   "lat": 42.572216,
+   "ua": null
+  },
+  {
+   "codi": "ARI.10.EA",
+   "nom": "Casa Martí",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 200,
+   "quart": "Arinsal",
+   "lon": 1.484217,
+   "lat": 42.572361,
+   "ua": null
+  },
+  {
+   "codi": "ARI.11.EA",
+   "nom": "Era de Moixó",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 204,
+   "quart": "Arinsal",
+   "lon": 1.483974,
+   "lat": 42.572287,
+   "ua": null
+  },
+  {
+   "codi": "ARI.12.EA",
+   "nom": "Era de Casa Martí",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 209,
+   "quart": "Arinsal",
+   "lon": 1.484118,
+   "lat": 42.572442,
+   "ua": null
+  },
+  {
+   "codi": "ARI.13.EA",
+   "nom": "La Borda del Poblador",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 214,
+   "quart": "Arinsal",
+   "lon": 1.485053,
+   "lat": 42.572665,
+   "ua": [
+    "E-015"
+   ]
+  },
+  {
+   "codi": "ARI.14.EA",
+   "nom": "Casa del Quart d'Arinsal",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 219,
+   "quart": "Arinsal",
+   "lon": 1.483992,
+   "lat": 42.572792,
+   "ua": null
+  },
+  {
+   "codi": "ARI.15.EA",
+   "nom": "Molí de la Plaça",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 223,
+   "quart": "Arinsal",
+   "lon": 1.483932,
+   "lat": 42.57271,
+   "ua": null
+  },
+  {
+   "codi": "ARI.16.EA",
+   "nom": "Aigua Font d'Arinsal",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 5. Documental",
+   "pagina": 227,
+   "quart": "Arinsal",
+   "lon": 1.483275,
+   "lat": 42.573524,
+   "ua": [
+    "A-04"
+   ]
+  },
+  {
+   "codi": "ARI.17.EA",
+   "nom": "Sant Andreu del Prat del Campanar",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 233,
+   "quart": "Arinsal",
+   "lon": 1.481702,
+   "lat": 42.575438,
+   "ua": [
+    "A-04"
+   ]
+  },
+  {
+   "codi": "ARI.18.EA",
+   "nom": "Era Besolí",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 237,
+   "quart": "Arinsal /  El Mas de la Ribafeta",
+   "lon": 1.48941,
+   "lat": 42.569359,
+   "ua": [
+    "A-06"
+   ]
+  },
+  {
+   "codi": "ARI.19.EA",
+   "nom": "Cal Gandina",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 242,
+   "quart": "Arinsal / El Mas de la Ribafeta",
+   "lon": 1.489292,
+   "lat": 42.569043,
+   "ua": [
+    "A-06"
+   ]
+  },
+  {
+   "codi": "ARI.20.EA",
+   "nom": "Palanca",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 246,
+   "quart": "Arinsal / El Mas de la Ribafeta",
+   "lon": 1.489309,
+   "lat": 42.569565,
+   "ua": [
+    "A-06"
+   ]
+  },
+  {
+   "codi": "ARI.21.EA",
+   "nom": "Casa Besolí",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 250,
+   "quart": "Arinsal / El Mas de la Ribafeta",
+   "lon": 1.489408,
+   "lat": 42.569503,
+   "ua": [
+    "A-06"
+   ]
+  },
+  {
+   "codi": "ARI.22.EA",
+   "nom": "Era Besolí",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 254,
+   "quart": "Arinsal /  El Mas de la Ribafeta",
+   "lon": 1.489397,
+   "lat": 42.569377,
+   "ua": [
+    "A-06"
+   ]
+  },
+  {
+   "codi": "ARI.23.EA",
+   "nom": "Era de Causes Pies",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 259,
+   "quart": "Arinsal"
+  },
+  {
+   "codi": "ARI.24.EA",
+   "nom": "Cementiri d'Arinsal",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 264,
+   "quart": "Arinsal",
+   "lon": 1.486601,
+   "lat": 42.570831,
+   "ua": [
+    "A-06"
+   ]
+  },
+  {
+   "codi": "ARI.25.EA",
+   "nom": "Cal Aimà i Era",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 268,
+   "quart": "Arinsal",
+   "lon": 1.484532,
+   "lat": 42.572445,
+   "ua": null
+  },
+  {
+   "codi": "ARI.26.EA",
+   "nom": "Safareig d'Arinsal",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 273,
+   "quart": "Arinsal",
+   "lon": 1.483894,
+   "lat": 42.572773,
+   "ua": null
+  },
+  {
+   "codi": "ERT.01.BARP",
+   "nom": "EPA (Ruïnes) de l'Església de Sant Romà",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": "EPA",
+   "nivell": "Nivell 6. AEA",
+   "pagina": 949
+  },
+  {
+   "codi": "ERT.01.BN",
+   "nom": "Cova de la Canya dels Moros",
+   "tipus": "Bé natural",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 1015
+  },
+  {
+   "codi": "ERT.01.EA",
+   "nom": "Església de Sant Romà",
+   "tipus": "Element arquitectònic",
+   "categoria": "BIC",
+   "nivell": "Nivell 1. Integral",
+   "pagina": 277,
+   "quart": "Erts",
+   "lon": 1.497272,
+   "lat": 42.561723,
+   "ua": null
+  },
+  {
+   "codi": "ERT.02.BARP",
+   "nom": "EPA del nucli d'Erts",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": "EPA",
+   "nivell": "Nivell 6. AEA",
+   "pagina": 952
+  },
+  {
+   "codi": "ERT.02.EA",
+   "nom": "Bordes de Cal Torner",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 283,
+   "quart": "Arinsal / Pujol del Pui / Solà d'Erts",
+   "lon": 1.493169,
+   "lat": 42.564347,
+   "ua": [
+    "A-08"
+   ]
+  },
+  {
+   "codi": "ERT.03.EA",
+   "nom": "Cal Torner",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 288,
+   "quart": "Erts (Pujol del Pui / Solà d'Erts)",
+   "lon": 1.49328,
+   "lat": 42.564258,
+   "ua": [
+    "A-08"
+   ]
+  },
+  {
+   "codi": "ERT.04.EA",
+   "nom": "Borda de Casa Areny",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 292,
+   "quart": "Erts",
+   "lon": 1.495903,
+   "lat": 42.562118,
+   "ua": [
+    "A-08"
+   ]
+  },
+  {
+   "codi": "ERT.05.EA",
+   "nom": "Cal Areny d'Erts",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 297,
+   "quart": "Erts",
+   "lon": 1.496133,
+   "lat": 42.562155,
+   "ua": null
+  },
+  {
+   "codi": "ERT.06.EA",
+   "nom": "Borda Raubert",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 302,
+   "quart": "Erts",
+   "lon": 1.503712,
+   "lat": 42.559107,
+   "ua": null
+  },
+  {
+   "codi": "LAL.01.BAMP",
+   "nom": "Ordino - l'Aldosa per la Gonarda",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1153
+  },
+  {
+   "codi": "LAL.01.EA",
+   "nom": "Església de Sant Ermengol",
+   "tipus": "Element arquitectònic",
+   "categoria": "BIC",
+   "nivell": "Nivell 1. Integral",
+   "pagina": 306,
+   "quart": "L'Aldosa",
+   "lon": 1.522511,
+   "lat": 42.543514,
+   "ua": [
+    "A-28"
+   ]
+  },
+  {
+   "codi": "LAL.02.EA",
+   "nom": "Casa Farrero",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 311,
+   "quart": "L'Aldosa",
+   "lon": 1.52243,
+   "lat": 42.543225,
+   "ua": null
+  },
+  {
+   "codi": "LAL.03.EA",
+   "nom": "Era Casa Coix",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 316,
+   "quart": "L'Aldosa",
+   "lon": 1.522492,
+   "lat": 42.543153,
+   "ua": null
+  },
+  {
+   "codi": "LAL.04.EA",
+   "nom": "Edifici residencial",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 321,
+   "quart": "L'Aldosa",
+   "lon": 1.522626,
+   "lat": 42.543118,
+   "ua": [
+    "A-29"
+   ]
+  },
+  {
+   "codi": "LAL.05.EA",
+   "nom": "Eres Casa Aldosa",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 325,
+   "quart": "L'Aldosa",
+   "lon": 1.522661,
+   "lat": 42.543254,
+   "ua": null
+  },
+  {
+   "codi": "LAL.06.EA",
+   "nom": "Era de la Plaça - Casa Aldosa",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 330,
+   "quart": "L'Aldosa",
+   "lon": 1.522647,
+   "lat": 42.543398,
+   "ua": [
+    "A-28"
+   ]
+  },
+  {
+   "codi": "LAL.07.EA",
+   "nom": "Casa Aldosa",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 335,
+   "quart": "L'Aldosa",
+   "lon": 1.522855,
+   "lat": 42.543282,
+   "ua": null
+  },
+  {
+   "codi": "LAL.08.EA",
+   "nom": "Casa Palès",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 339,
+   "quart": "L'Aldosa",
+   "lon": 1.52301,
+   "lat": 42.543508,
+   "ua": [
+    "A-28"
+   ]
+  },
+  {
+   "codi": "LAL.09.EA",
+   "nom": "Era Palès",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 343,
+   "quart": "L'Aldosa",
+   "lon": 1.523094,
+   "lat": 42.543617,
+   "ua": [
+    "A-28"
+   ]
+  },
+  {
+   "codi": "LAL.10.EA",
+   "nom": "Era de la Font - Casa Jep",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 348,
+   "quart": "L'Aldosa",
+   "lon": 1.5233,
+   "lat": 42.543726,
+   "ua": [
+    "A-28"
+   ]
+  },
+  {
+   "codi": "LAL.11.EA",
+   "nom": "Cobert Casa Jep",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 353,
+   "quart": "L'Aldosa",
+   "lon": 1.523178,
+   "lat": 42.543734,
+   "ua": [
+    "A-28"
+   ]
+  },
+  {
+   "codi": "LAL.12.EA",
+   "nom": "Casa Jep",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 358,
+   "quart": "L'Aldosa",
+   "lon": 1.522994,
+   "lat": 42.543814,
+   "ua": [
+    "A-28"
+   ]
+  },
+  {
+   "codi": "LAL.13.EA",
+   "nom": "Era Casa Carlos",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 363,
+   "quart": "L'Aldosa",
+   "lon": 1.522957,
+   "lat": 42.543841,
+   "ua": [
+    "A-28"
+   ]
+  },
+  {
+   "codi": "LAL.14.EA",
+   "nom": "Era Casa Xaupera (I)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 368,
+   "quart": "L'Aldosa",
+   "lon": 1.522884,
+   "lat": 42.543885,
+   "ua": [
+    "A-28"
+   ]
+  },
+  {
+   "codi": "LAL.15.EA",
+   "nom": "Era Casa Xaupera",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 373,
+   "quart": "L'Aldosa",
+   "lon": 1.522869,
+   "lat": 42.544038,
+   "ua": [
+    "A-28"
+   ]
+  },
+  {
+   "codi": "LAL.16.EA",
+   "nom": "Xaupera (I)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 379,
+   "quart": "L'Aldosa"
+  },
+  {
+   "codi": "LAL.17.EA",
+   "nom": "Casa Xaupera",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 384,
+   "quart": "L'Aldosa",
+   "lon": 1.522692,
+   "lat": 42.543695,
+   "ua": [
+    "A-28"
+   ]
+  },
+  {
+   "codi": "LAL.18.EA",
+   "nom": "Conjunt de Cal Giberga",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 389,
+   "quart": "L'Aldosa",
+   "lon": 1.52217,
+   "lat": 42.543574,
+   "ua": [
+    "A-28"
+   ]
+  },
+  {
+   "codi": "LAL.19.EA",
+   "nom": "Habitatge unifamiliar",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 394,
+   "quart": "L'Aldosa",
+   "lon": 1.524378,
+   "lat": 42.546839,
+   "ua": [
+    "A-24"
+   ]
+  },
+  {
+   "codi": "LAL.20.EA",
+   "nom": "Habitatge unifamiliar",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 398,
+   "quart": "L'Aldosa",
+   "lon": 1.525296,
+   "lat": 42.546468,
+   "ua": [
+    "E-094"
+   ]
+  },
+  {
+   "codi": "LAM.01.BAMP",
+   "nom": "Camí del Coll de les Cases",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1163
+  },
+  {
+   "codi": "LAM.01.BARP",
+   "nom": "Gravats del Pui de La Massana",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 955
+  },
+  {
+   "codi": "LAM.01.BN",
+   "nom": "Les Molleres",
+   "tipus": "Bé natural",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1021
+  },
+  {
+   "codi": "LAM.01.BSE",
+   "nom": "La Farga Rossell",
+   "tipus": "Bé sociocultural o etnològic",
+   "categoria": "BIC",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 996
+  },
+  {
+   "codi": "LAM.01.EA",
+   "nom": "Església de Sant Iscle i Santa Victòria",
+   "tipus": "Element arquitectònic",
+   "categoria": "BIC",
+   "nivell": "Nivell 1. Integral",
+   "pagina": 402,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.513907,
+   "lat": 42.545259,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.02.BAMP",
+   "nom": "Camí del Jou - Roc de la Cauba",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1172
+  },
+  {
+   "codi": "LAM.02.BARP",
+   "nom": "EPA del Pui de La Massana",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 958
+  },
+  {
+   "codi": "LAM.02.BN",
+   "nom": "Hàbitats de conservació prioritària",
+   "tipus": "Bé natural",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1026
+  },
+  {
+   "codi": "LAM.02.BSE",
+   "nom": "Hostal Palanques",
+   "tipus": "Bé sociocultural o etnològic",
+   "categoria": "Altres",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 1001
+  },
+  {
+   "codi": "LAM.02.EA",
+   "nom": "Farga Rossell",
+   "tipus": "Element arquitectònic",
+   "categoria": "BIC",
+   "nivell": "Nivell 1. Integral",
+   "pagina": 408,
+   "quart": "La Massana (Santa Caterina)",
+   "lon": 1.521004,
+   "lat": 42.546104,
+   "ua": [
+    "A-23"
+   ]
+  },
+  {
+   "codi": "LAM.03.BAMP",
+   "nom": "Pic dels Llacs",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1182
+  },
+  {
+   "codi": "LAM.03.BARP",
+   "nom": "EPA del nucli de La Massana",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 961
+  },
+  {
+   "codi": "LAM.03.BN",
+   "nom": "Zones d'interès fluvials",
+   "tipus": "Bé natural",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 1031
+  },
+  {
+   "codi": "LAM.03.EA",
+   "nom": "Hostal Palanques",
+   "tipus": "Element arquitectònic",
+   "categoria": "BI",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 414,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.514387,
+   "lat": 42.545731,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.04.BAMP",
+   "nom": "Camí de les Marrades i vial del Beç",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1192
+  },
+  {
+   "codi": "LAM.04.BARP",
+   "nom": "EPA de l'església de Sant Iscle i Sant Victòria",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 964
+  },
+  {
+   "codi": "LAM.04.BN",
+   "nom": "Arbres i arbredes d'interès",
+   "tipus": "Bé natural",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1037
+  },
+  {
+   "codi": "LAM.04.EA",
+   "nom": "Escoles de La Massana",
+   "tipus": "Element arquitectònic",
+   "categoria": "BI",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 420,
+   "quart": "La Massana",
+   "lon": 1.513902,
+   "lat": 42.544737,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.05.BAMP",
+   "nom": "Camí Vell d'Escàs",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1198
+  },
+  {
+   "codi": "LAM.05.BARP",
+   "nom": "Farga Rossell",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 967
+  },
+  {
+   "codi": "LAM.05.EA",
+   "nom": "Antiga Casa Comuna de la Massana",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 425,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.513545,
+   "lat": 42.545023,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.06.BAMP",
+   "nom": "Fonts Naturals",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1205
+  },
+  {
+   "codi": "LAM.06.BARP",
+   "nom": "Bony de les Planes",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 970
+  },
+  {
+   "codi": "LAM.06.EA",
+   "nom": "Rectoria de la Massana",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 429,
+   "quart": "La Massana",
+   "lon": 1.513624,
+   "lat": 42.545437,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.07.BAMP",
+   "nom": "Abeuradors",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": null,
+   "nivell": null,
+   "pagina": 1214
+  },
+  {
+   "codi": "LAM.07.EA",
+   "nom": "Cal Giraut",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 433,
+   "quart": "La Massana / Escàs"
+  },
+  {
+   "codi": "LAM.08.EA",
+   "nom": "Cal Robert",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 437,
+   "quart": "La Massana / Escàs",
+   "lon": 1.508908,
+   "lat": 42.546788,
+   "ua": null
+  },
+  {
+   "codi": "LAM.09.EA",
+   "nom": "Cal Nyerro i Era",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 441,
+   "quart": "La Massana / Escàs",
+   "lon": 1.50904,
+   "lat": 42.546897,
+   "ua": null
+  },
+  {
+   "codi": "LAM.10.EA",
+   "nom": "La Borda Xica",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 445,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.512179,
+   "lat": 42.545184,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.11.EA",
+   "nom": "Cal",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 450,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.512692,
+   "lat": 42.545079,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.12.EA",
+   "nom": "Forn de Cal Palanques",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 455,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.512935,
+   "lat": 42.545108,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.13.EA",
+   "nom": "Cal Parrot",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 459,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.513032,
+   "lat": 42.545136,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.14.EA",
+   "nom": "Cal Masover (Palanques)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 463,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.512923,
+   "lat": 42.545126,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.15.EA",
+   "nom": "Cal Guifré",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 467,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.512848,
+   "lat": 42.545251,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.16.EA",
+   "nom": "Casa Nova Cec",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 471,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.513128,
+   "lat": 42.545218,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.17.EA",
+   "nom": "Cal Cec",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 475,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.513128,
+   "lat": 42.545209,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.18.EA",
+   "nom": "Cal Armengol (tadora)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 479,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.513238,
+   "lat": 42.545236,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.19.EA",
+   "nom": "Les Moles i la resclosa de les Fontetes",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 483,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.515317,
+   "lat": 42.546314,
+   "ua": [
+    "A-21",
+    "A-26",
+    "N-12"
+   ]
+  },
+  {
+   "codi": "LAM.20.EA",
+   "nom": "Estació Transformadora i Repartidora (ETR)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 489,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.515185,
+   "lat": 42.546169,
+   "ua": [
+    "A-21",
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.21.EA",
+   "nom": "Cal Armengol (tadora)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 493,
+   "quart": "La Massana",
+   "lon": 1.513274,
+   "lat": 42.545282,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.22.EA",
+   "nom": "Cal Mateu",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 497,
+   "quart": "La Massana",
+   "lon": 1.513565,
+   "lat": 42.545293,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.23.EA",
+   "nom": "Cal Grillaire",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 501,
+   "quart": "La Massana",
+   "lon": 1.513782,
+   "lat": 42.545465,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.24.EA",
+   "nom": "Casa Benefici",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 505,
+   "quart": "La Massana",
+   "lon": 1.51399,
+   "lat": 42.545431,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.25.EA",
+   "nom": "Casa Sabater",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 509,
+   "quart": "La Massana",
+   "lon": 1.514038,
+   "lat": 42.545449,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.26.EA",
+   "nom": "Cal Ferrer / Cal Vidal",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 513,
+   "quart": "La Massana",
+   "lon": 1.514111,
+   "lat": 42.545459,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.27.EA",
+   "nom": "Era de Cal Ferrer",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 517,
+   "quart": "La Massana",
+   "lon": 1.514061,
+   "lat": 42.54553,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.28.EA",
+   "nom": "Cal Quico",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 522,
+   "quart": "La Massana",
+   "lon": 1.514377,
+   "lat": 42.545569,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.29.EA",
+   "nom": "Casa Palanques (I)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 526,
+   "quart": "La Massana",
+   "lon": 1.514641,
+   "lat": 42.545841,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.30.EA",
+   "nom": "Casa Palanques (II)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 531,
+   "quart": "La Massana",
+   "lon": 1.514519,
+   "lat": 42.545912,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.31.EA",
+   "nom": "Cal Mestre Jan",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 535,
+   "quart": "La Massana",
+   "lon": 1.514908,
+   "lat": 42.545942,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.32.EA",
+   "nom": "Borda de Cal Mestre Jan",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 539,
+   "quart": "La Massana",
+   "lon": 1.514785,
+   "lat": 42.545986,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.33.EA",
+   "nom": "Era de Cal Farrer Negre",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 544,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.514688,
+   "lat": 42.54603,
+   "ua": [
+    "A-21",
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.34.EA",
+   "nom": "Cal Mestre Jan (I)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 549,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.514992,
+   "lat": 42.545996,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.35.EA",
+   "nom": "Era de Cal Tureta",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 553,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.515028,
+   "lat": 42.546024,
+   "ua": [
+    "A-21",
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.36.EA",
+   "nom": "Borda de Cal Palanques",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 558,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.515187,
+   "lat": 42.546007,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.37.EA",
+   "nom": "Era de Cal Carlos",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 562,
+   "quart": "La Massana (Cap de Parròquia)",
+   "lon": 1.51303,
+   "lat": 42.545262,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.38.EA",
+   "nom": "Central Telefònica \"Sord-Muda\" de la Massana",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 567,
+   "quart": "La Massana (Cap de la Parròquia)",
+   "lon": 1.517214,
+   "lat": 42.5446,
+   "ua": [
+    "A-51",
+    "A-62"
+   ]
+  },
+  {
+   "codi": "LAM.39.EA",
+   "nom": "Punt d'Informació Turística de la Massana",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 571,
+   "quart": "La Massana (Cap de la Parròquia)",
+   "lon": 1.514597,
+   "lat": 42.545498,
+   "ua": [
+    "A-26"
+   ]
+  },
+  {
+   "codi": "LAM.40.EA",
+   "nom": "Casa de Joan Rou",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 576,
+   "quart": "Erts / El Pui",
+   "lon": 1.515105,
+   "lat": 42.547581,
+   "ua": [
+    "A-60"
+   ]
+  },
+  {
+   "codi": "LAM.41.EA",
+   "nom": "Casa Colat",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 580,
+   "quart": "Erts / El Pul",
+   "lon": 1.515625,
+   "lat": 42.547801,
+   "ua": [
+    "A-60"
+   ]
+  },
+  {
+   "codi": "LAM.42.EA",
+   "nom": "Era de Casa Colat (I)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 585,
+   "quart": "Erts / El Pui",
+   "lon": 1.51555,
+   "lat": 42.547954,
+   "ua": [
+    "A-60"
+   ]
+  },
+  {
+   "codi": "LAM.43.EA",
+   "nom": "Era de Casa Colat (II)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 590,
+   "quart": "Erts / El Pul",
+   "lon": 1.515506,
+   "lat": 42.547593,
+   "ua": [
+    "A-60"
+   ]
+  },
+  {
+   "codi": "LAM.44.EA",
+   "nom": "Era de Casa Colat (III)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 595,
+   "quart": "Erts / El Pul",
+   "lon": 1.51536,
+   "lat": 42.547637,
+   "ua": [
+    "A-60"
+   ]
+  },
+  {
+   "codi": "PAL.01.BAMP",
+   "nom": "Pic Alt de la Capa",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1224
+  },
+  {
+   "codi": "PAL.01.BARP",
+   "nom": "Balma de la Tuta (Solà de Pal)",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": "EPA",
+   "nivell": "Nivell 6. AEA",
+   "pagina": 973
+  },
+  {
+   "codi": "PAL.01.BN",
+   "nom": "Freixera del Cementiri de Pal",
+   "tipus": "Bé natural",
+   "categoria": "BIC",
+   "nivell": "Nivell 1. Integral",
+   "pagina": 1043
+  },
+  {
+   "codi": "PAL.01.BSE",
+   "nom": "La Benedicció de les Guardes Comunes de Setúria",
+   "tipus": "Bé sociocultural o etnològic",
+   "categoria": "BIC",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 1005
+  },
+  {
+   "codi": "PAL.01.EA",
+   "nom": "Església de Sant Climent",
+   "tipus": "Element arquitectònic",
+   "categoria": "BIC",
+   "nivell": "Nivell 1. Integral",
+   "pagina": 600,
+   "quart": "Pal",
+   "lon": 1.475141,
+   "lat": 42.545947,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.02.BAMP",
+   "nom": "Camí del Cardemeller",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1236
+  },
+  {
+   "codi": "PAL.02.BARP",
+   "nom": "EPA de l'església de Sant Climent",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": "EPA",
+   "nivell": "Nivell 6. AEA",
+   "pagina": 976
+  },
+  {
+   "codi": "PAL.02.EA",
+   "nom": "Cementiri de Pal",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 607,
+   "quart": "Pal",
+   "lon": 1.598733,
+   "lat": 42.546205,
+   "ua": null
+  },
+  {
+   "codi": "PAL.03.BARP",
+   "nom": "Epa del nucli de Pal",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": "EPA",
+   "nivell": "Nivell 6. AEA",
+   "pagina": 979
+  },
+  {
+   "codi": "PAL.03.EA",
+   "nom": "Era de Camp",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 611,
+   "quart": "Pal",
+   "lon": 1.475677,
+   "lat": 42.545924,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.04.EA",
+   "nom": "Casa Pobladó",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 616,
+   "quart": "Pal",
+   "lon": 1.476083,
+   "lat": 42.545648,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.05.EA",
+   "nom": "Casa Trenella",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 621,
+   "quart": "Pal",
+   "lon": 1.475961,
+   "lat": 42.545638,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.06.EA",
+   "nom": "Ereta Torres",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 625,
+   "quart": "Pal",
+   "lon": 1.475107,
+   "lat": 42.545821,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.07.EA",
+   "nom": "Era Torres (B)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 631,
+   "quart": "Pal",
+   "lon": 1.474949,
+   "lat": 42.545756,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.08.EA",
+   "nom": "Casa Honorable Quart",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 637,
+   "quart": "Pal",
+   "lon": 1.474693,
+   "lat": 42.545781,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.09.EA",
+   "nom": "Casa Torres",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 642,
+   "quart": "Pal",
+   "lon": 1.474874,
+   "lat": 42.5459,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.10.EA",
+   "nom": "Casa Nicolau",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 647,
+   "quart": "Pal",
+   "lon": 1.474582,
+   "lat": 42.545898,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.11.EA",
+   "nom": "Casa Nova",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 652,
+   "quart": "Pal",
+   "lon": 1.47452,
+   "lat": 42.546023,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.12.EA",
+   "nom": "Casa Esclusa",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 657,
+   "quart": "Pal",
+   "lon": 1.474387,
+   "lat": 42.545914,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.13.EA",
+   "nom": "Antiga Casa Quico",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 662,
+   "quart": "Pal",
+   "lon": 1.473793,
+   "lat": 42.545757,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.14.EA",
+   "nom": "Era Esclusa",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 667,
+   "quart": "Pal",
+   "lon": 1.474295,
+   "lat": 42.545544,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.15.EA",
+   "nom": "Eulari",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 672,
+   "quart": "Pal",
+   "lon": 1.474113,
+   "lat": 42.54548,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.16.EA",
+   "nom": "Era del Tit",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 676,
+   "quart": "Pal",
+   "lon": 1.47376,
+   "lat": 42.545495,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.17.EA",
+   "nom": "Era del Tit (B)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 681,
+   "quart": "Pal",
+   "lon": 1.473759,
+   "lat": 42.545549,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.18.EA",
+   "nom": "Casa Rei",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 686,
+   "quart": "Pal",
+   "lon": 1.473189,
+   "lat": 42.545437,
+   "ua": [
+    "A-42",
+    "AN-06"
+   ]
+  },
+  {
+   "codi": "PAL.19.EA",
+   "nom": "Era Rei",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 691,
+   "quart": "Pal",
+   "lon": 1.473333,
+   "lat": 42.545573,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.20.EA",
+   "nom": "Era Quico",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 696,
+   "quart": "Pal",
+   "lon": 1.473333,
+   "lat": 42.545573,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.21.EA",
+   "nom": "Casa Quico",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 701,
+   "quart": "Pal",
+   "lon": 1.473513,
+   "lat": 42.545772,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.22.EA",
+   "nom": "Casa Tit",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 705,
+   "quart": "Pal",
+   "lon": 1.473843,
+   "lat": 42.545676,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.23.EA",
+   "nom": "Era Garibaldi",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 710,
+   "quart": "Pal",
+   "lon": 1.473682,
+   "lat": 42.545828,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.24.EA",
+   "nom": "Antiga Era Quico",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 716,
+   "quart": "Pal",
+   "lon": 1.47394,
+   "lat": 42.545695,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.25.EA",
+   "nom": "Casa Garibaldi",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 721,
+   "quart": "Pal",
+   "lon": 1.473987,
+   "lat": 42.545794,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.26.EA",
+   "nom": "Era del Tit",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 726,
+   "quart": "Pal",
+   "lon": 1.474122,
+   "lat": 42.545714,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.27.EA",
+   "nom": "Era i Ereta Nicolau",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 731,
+   "quart": "Pal",
+   "lon": 1.474438,
+   "lat": 42.54578,
+   "ua": [
+    "A-42"
+   ]
+  },
+  {
+   "codi": "PAL.28.EA",
+   "nom": "Bordes de Setúria",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 737,
+   "quart": "Pal / Setúria"
+  },
+  {
+   "codi": "PAL.29.EA",
+   "nom": "Església de Setúria",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 5. Documental",
+   "pagina": 741,
+   "quart": "Pal / Setúria"
+  },
+  {
+   "codi": "SIS.01.BAMP",
+   "nom": "Tram del Camí Ral d'Andorra la Vella a la Massana",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1248
+  },
+  {
+   "codi": "SIS.01.BARP",
+   "nom": "EPA (Ruïnes) de l'església de Sant Joan",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": "EPA",
+   "nivell": "Nivell 6. AEA",
+   "pagina": 982
+  },
+  {
+   "codi": "SIS.01.BSE",
+   "nom": "Casa Rull",
+   "tipus": "Bé sociocultural o etnològic",
+   "categoria": "BIC",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 1010,
+   "lon": 1.514214,
+   "lat": 42.5324,
+   "ua": null
+  },
+  {
+   "codi": "SIS.01.EA",
+   "nom": "Església de Sant Joan",
+   "tipus": "Element arquitectònic",
+   "categoria": "BIC",
+   "nivell": "Nivell 1. Integral",
+   "pagina": 744,
+   "quart": "Sispony",
+   "lon": 1.516084,
+   "lat": 42.533638,
+   "ua": [
+    "E-080"
+   ]
+  },
+  {
+   "codi": "SIS.02.BAMP",
+   "nom": "Valls dels Cortals de Sispony",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1261
+  },
+  {
+   "codi": "SIS.02.BARP",
+   "nom": "EPA de la Casa Rull",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": "EPA",
+   "nivell": "Nivell 6. AEA",
+   "pagina": 985
+  },
+  {
+   "codi": "SIS.02.EA",
+   "nom": "Casa Rull",
+   "tipus": "Element arquitectònic",
+   "categoria": "BIC",
+   "nivell": "Nivell 1. Integral",
+   "pagina": 750,
+   "quart": "Sispony",
+   "lon": 1.514214,
+   "lat": 42.5324,
+   "ua": null
+  },
+  {
+   "codi": "SIS.03.BAMP",
+   "nom": "Camí de la Collada de Montaner",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1271
+  },
+  {
+   "codi": "SIS.03.BARP",
+   "nom": "Ruïnes de l'església de Sant Joan",
+   "tipus": "Bé arqueològic o paleontològic",
+   "categoria": "EPA",
+   "nivell": "Nivell 6. AEA",
+   "pagina": 988
+  },
+  {
+   "codi": "SIS.03.EA",
+   "nom": "Casa Quart de Sispony",
+   "tipus": "Element arquitectònic",
+   "categoria": "BI",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 757,
+   "quart": "Sispony",
+   "lon": 1.516345,
+   "lat": 42.533208,
+   "ua": null
+  },
+  {
+   "codi": "SIS.04.BAMP",
+   "nom": "Collada de Montaner - Pic d'Enclar",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1282
+  },
+  {
+   "codi": "SIS.04.EA",
+   "nom": "Cal Joan Fonta",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 762,
+   "quart": "Sispony",
+   "lon": 1.516202,
+   "lat": 42.533936,
+   "ua": null
+  },
+  {
+   "codi": "SIS.05.BAMP",
+   "nom": "Sispony - Escàs per les Marrades",
+   "tipus": "Bé ambiental o paisatgístic",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 1292
+  },
+  {
+   "codi": "SIS.05.EA",
+   "nom": "Era de Cal Joanet",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 767,
+   "quart": "Sispony",
+   "lon": 1.516042,
+   "lat": 42.534034,
+   "ua": null
+  },
+  {
+   "codi": "SIS.06.EA",
+   "nom": "Cal Joanet",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 773,
+   "quart": "Sispony",
+   "lon": 1.516044,
+   "lat": 42.533926,
+   "ua": null
+  },
+  {
+   "codi": "SIS.07.EA",
+   "nom": "Era de Ca l'Ampandre",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 778,
+   "quart": "Sispony",
+   "lon": 1.515604,
+   "lat": 42.534021,
+   "ua": null
+  },
+  {
+   "codi": "SIS.08.EA",
+   "nom": "Borda de Casa Querol",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 783,
+   "quart": "Sispony",
+   "lon": 1.515643,
+   "lat": 42.533833,
+   "ua": [
+    "E-080"
+   ]
+  },
+  {
+   "codi": "SIS.09.EA",
+   "nom": "Casa Querol",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 788,
+   "quart": "Sispony",
+   "lon": 1.515498,
+   "lat": 42.533796,
+   "ua": null
+  },
+  {
+   "codi": "SIS.10.EA",
+   "nom": "Ca l'Andreu",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 793,
+   "quart": "Sispony",
+   "lon": 1.515434,
+   "lat": 42.534011,
+   "ua": null
+  },
+  {
+   "codi": "SIS.11.EA",
+   "nom": "Corteta de Ca l'Andreu",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 798,
+   "quart": "Sispony",
+   "lon": 1.515448,
+   "lat": 42.533912,
+   "ua": null
+  },
+  {
+   "codi": "SIS.12.EA",
+   "nom": "Era de Ca l'Andreu",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 803,
+   "quart": "Sispony",
+   "lon": 1.515109,
+   "lat": 42.533748,
+   "ua": null
+  },
+  {
+   "codi": "SIS.13.EA",
+   "nom": "Cal Jaume",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 808,
+   "quart": "Sispony",
+   "lon": 1.514951,
+   "lat": 42.533711,
+   "ua": null
+  },
+  {
+   "codi": "SIS.14.EA",
+   "nom": "Ca la Tita",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 812,
+   "quart": "Sispony",
+   "lon": 1.514831,
+   "lat": 42.533629,
+   "ua": null
+  },
+  {
+   "codi": "SIS.15.EA",
+   "nom": "Borda del Jaume",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 817,
+   "quart": "Sispony",
+   "lon": 1.514797,
+   "lat": 42.533439,
+   "ua": null
+  },
+  {
+   "codi": "SIS.16.EA",
+   "nom": "Casa Jubellà",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 822,
+   "quart": "Sispony",
+   "lon": 1.514711,
+   "lat": 42.533475,
+   "ua": null
+  },
+  {
+   "codi": "SIS.17.EA",
+   "nom": "Cal Pardo",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 827,
+   "quart": "Sispony",
+   "lon": 1.514565,
+   "lat": 42.533492,
+   "ua": null
+  },
+  {
+   "codi": "SIS.18.EA",
+   "nom": "Cort de Jubellà",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 832,
+   "quart": "Sispony",
+   "lon": 1.51442,
+   "lat": 42.533383,
+   "ua": null
+  },
+  {
+   "codi": "SIS.19.EA",
+   "nom": "Era de Cal Jubellà",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 837,
+   "quart": "Sispony",
+   "lon": 1.51453,
+   "lat": 42.533383,
+   "ua": null
+  },
+  {
+   "codi": "SIS.20.EA",
+   "nom": "Casa Ansep",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 842,
+   "quart": "Sispony",
+   "lon": 1.514303,
+   "lat": 42.53304,
+   "ua": null
+  },
+  {
+   "codi": "SIS.21.EA",
+   "nom": "Casa Joan Gros",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 847,
+   "quart": "Sispony",
+   "lon": 1.514524,
+   "lat": 42.532879,
+   "ua": null
+  },
+  {
+   "codi": "SIS.22.EA",
+   "nom": "Era de Joan Gros",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 852,
+   "quart": "Sispony",
+   "lon": 1.514648,
+   "lat": 42.532718,
+   "ua": [
+    "E-080"
+   ]
+  },
+  {
+   "codi": "SIS.23.EA",
+   "nom": "Era de Can Fonta",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 857,
+   "quart": "Sispony",
+   "lon": 1.514577,
+   "lat": 42.532583,
+   "ua": [
+    "E-080"
+   ]
+  },
+  {
+   "codi": "SIS.24.EA",
+   "nom": "Cal Fonta",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 862,
+   "quart": "Sispony",
+   "lon": 1.514518,
+   "lat": 42.532438,
+   "ua": null
+  },
+  {
+   "codi": "SIS.25.EA",
+   "nom": "Casa Mandicó",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 867,
+   "quart": "Sispony",
+   "lon": 1.514094,
+   "lat": 42.5323,
+   "ua": null
+  },
+  {
+   "codi": "SIS.26.EA",
+   "nom": "Casa Bordoll",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 871,
+   "quart": "Sispony",
+   "lon": 1.514058,
+   "lat": 42.532246,
+   "ua": null
+  },
+  {
+   "codi": "SIS.27.EA",
+   "nom": "Era Rull",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 876,
+   "quart": "Sispony",
+   "lon": 1.513818,
+   "lat": 42.532028,
+   "ua": null
+  },
+  {
+   "codi": "SIS.28.EA",
+   "nom": "Cal Xarret",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 882,
+   "quart": "Sispony",
+   "lon": 1.514907,
+   "lat": 42.533377,
+   "ua": null
+  },
+  {
+   "codi": "SIS.29.EA",
+   "nom": "Corts i Paller Cal Xarret",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 887,
+   "quart": "Sispony",
+   "lon": 1.515018,
+   "lat": 42.533279,
+   "ua": null
+  },
+  {
+   "codi": "SIS.30.EA",
+   "nom": "Oratori de la Mare de Déu dels Dolors",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 892,
+   "quart": "Sispony / Casa Teixidor",
+   "lon": 1.516452,
+   "lat": 42.536152,
+   "ua": [
+    "E-077"
+   ]
+  },
+  {
+   "codi": "SIS.31.EA",
+   "nom": "Mas Juvell (teixidor)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 897,
+   "quart": "Sispony",
+   "lon": 1.51655,
+   "lat": 42.536071,
+   "ua": [
+    "E-077"
+   ]
+  },
+  {
+   "codi": "SIS.32.EA",
+   "nom": "Era Juvell (teixidor)",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 903,
+   "quart": "Sispony",
+   "lon": 1.516492,
+   "lat": 42.535891,
+   "ua": null
+  },
+  {
+   "codi": "SIS.33.EA",
+   "nom": "Cal Cintet",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 909,
+   "quart": "Sispony",
+   "lon": 1.516392,
+   "lat": 42.533397,
+   "ua": null
+  },
+  {
+   "codi": "SIS.34.EA",
+   "nom": "Molins de Sispony",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 4. Ambiental",
+   "pagina": 914,
+   "quart": "Sispony"
+  },
+  {
+   "codi": "SIS.35.EA",
+   "nom": "Cementiri de Sispony",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 2. Conservació",
+   "pagina": 919,
+   "quart": "Sispony",
+   "lon": 1.517328,
+   "lat": 42.531622,
+   "ua": null
+  },
+  {
+   "codi": "SIS.36.EA",
+   "nom": "Bordes dels Fenerols",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 923,
+   "quart": "Sispony"
+  },
+  {
+   "codi": "SIS.37.EA",
+   "nom": "Cortals de Sispony",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 928,
+   "quart": "Sispony"
+  },
+  {
+   "codi": "SIS.38.EA",
+   "nom": "Ca l'Ampandre i Paller",
+   "tipus": "Element arquitectònic",
+   "categoria": "BPU",
+   "nivell": "Nivell 3. Parcial",
+   "pagina": 933,
+   "quart": "Sispony"
+  }
+ ]
+}
