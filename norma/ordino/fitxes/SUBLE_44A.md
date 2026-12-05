@@ -29,14 +29,14 @@ Permetre el creixement del nucli de La Cortinada amb una ordenació aïllada. Ga
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 3965.81 | 23,82% |  |
-| H | Sistema hidrològic | 84.09 | 1% |  |
-| P-E-A | Cessió de sistemes | 1890.25 | 11,35% | 15,00% |
-| P | Sistema d'espais lliures | 1890.25 | 11,35% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 3965.81 | 23,82% |  |  |
+| H | Sistema hidrològic | 84.09 | 1% |  |  |
+| P-E-A | Cessió de sistemes | 1890.25 | 11,35% | 15,00% | True |
+| P | Sistema d'espais lliures | 1890.25 | 11,35% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

@@ -29,14 +29,14 @@ Permetre el creixement del nucli històric d'Arans amb una ordenació sensible i
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 2211.45 | 20,95% |  |
-| H | Sistema hidrològic | 0.0 | 0,00% |  |
-| P-E-A | Cessió de sistemes | 1251.79 | 11,86% | 15,00% |
-| P | Sistema d'espais lliures | 375.54 | 3,56% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments | 876.26 | 8,30% |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 2211.45 | 20,95% |  |  |
+| H | Sistema hidrològic | 0.0 | 0,00% |  |  |
+| P-E-A | Cessió de sistemes | 1251.79 | 11,86% | 15,00% | True |
+| P | Sistema d'espais lliures | 375.54 | 3,56% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments | 876.26 | 8,30% |  |  |
 
 **Zones**
 

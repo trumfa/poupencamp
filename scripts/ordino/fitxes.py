@@ -54,6 +54,9 @@ def columna(L, x0, x1, labx, valx):
             tanca(); sec = re.sub(r'^\d\.\s+', '', t).strip(); out.setdefault(sec, {'_text': []}); ultim_y = y; continue
         if sec is None: continue
         llarg = b > valx + 60
+        d_ = out.get(sec, {}).get('_text', [])
+        if not llarg and not labtxt and d_ and (t[:1].islower() or (t.rstrip().endswith('.') and re.search(r'\b(aquest|al|als|de|del|el|la|les|els|en|i|amb|per|a)$', d_[-1].strip()))) and y - ultim_y < 13 and not re.search(r'[.:;!?]\s*$', d_[-1]):
+            d_[-1] += ' ' + t; ultim_y = y; continue          # final curt d'un paràgraf («aquest POUP.»), no una etiqueta
         if a < valx - 8 and not llarg:                      # etiqueta (pot ocupar dues línies)
             if labtxt and ((not vals and y - ultim_lab_y < 14) or (t[:1].islower() and y - ultim_lab_y < 14)): labtxt.append(t)
             else: tanca(); labtxt = [t]
@@ -91,8 +94,14 @@ def taula(L, x1, valL=190):
         if "Sòl d'aprofitament privat" in txt: actual = 'zon'; continue
         if re.match(r'^\d\.\s', txt): break
         if not fi_taula:
-            codi = next((t for a, t in c if a < valL - 4 and not t.startswith('Total')), '')
-            nom = next((t for a, t in c if valL - 4 <= a < valL + 205), '')
+            # codi i nom: de vegades el codi és doble («ZU1 i ZU2», «Z2C/ Z2B», «ZAE / E») i va enganxat al nom
+            # o desplaçat de columna: s'ajunten i se separen pel patró dels codis
+            junt = ' '.join(t for a, t in c if a < valL + 205 and not t.startswith('Total')).strip()
+            mc = re.match(r'^((?:[A-Z][A-Z0-9]*[a-z]?\s*(?:/|\bi\b)?\s*)+?)\s+((?:Zona|Sistema|Total|Zones|TOTAL)\b.*)$', junt)
+            if mc: codi, nom = re.sub(r'\s*/\s*', '/', mc.group(1).strip()), mc.group(2).strip()
+            else:
+                codi = next((t for a, t in c if a < valL - 4 and not t.startswith('Total')), '')
+                nom = next((t for a, t in c if valL - 4 <= a < valL + 205), '')
             nums = [t for a, t in c if a >= valL + 205]
             sup = next((m2(t) for t in nums if 'm²' in t or 'm2' in t), None)
             pcts = [t for t in nums if '%' in t]
@@ -110,6 +119,10 @@ def taula(L, x1, valL=190):
         if nom and len(nom) > 60 and not val: params[(grup or '') + ' (text)'] = nom
         elif nom: params[nom] = val
         elif lab and val: params[lab] = val
+    # «Cessió de sistemes» (P-E-A) és la suma de les files P, E i A quan aquestes hi són amb superfície; si no, és l'única fila
+    det = [f for f in sistemes if f['codi'] in ('P', 'E', 'A') and f.get('sup')]
+    for f in sistemes:
+        if det and (f['nom'].startswith('Cessió de sistemes') or re.match(r'^[A-Z](-[A-Z])+$', f['codi'])): f['subtotal'] = True
     return {'sistemes': sistemes, 'zones': zones}, params
 
 def capcalera(LL):

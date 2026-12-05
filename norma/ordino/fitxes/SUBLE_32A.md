@@ -38,6 +38,12 @@ Permetre la implantació d'una activitat d'activació econòmica de la Parròqui
 | E | Sistema d’equipaments |  |  |  |
 | A | Sistema d’aparcaments |  |  |  |
 
+**Zones**
+
+| Codi | Nom | Superfície (m²) | % |
+|---|---|---|---|
+| ZAE/E | Zona d'Activitat Econòmica / Equipament | 24415.04 | 58,97% |
+
 
 ## Paràmetres
 

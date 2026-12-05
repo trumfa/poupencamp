@@ -29,14 +29,14 @@ Permetre la colmatació del nucli històric de la Cortinada amb una ordenació s
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 3209.37 | 43,97% |  |
-| H | Sistema hidrològic | 89.25 | 1,22% |  |
-| P-E-A | Cessió de sistemes | 600.18 | 8,22% | 15,00% |
-| P | Sistema d'espais lliures | 600.18 | 8,22% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 3209.37 | 43,97% |  |  |
+| H | Sistema hidrològic | 89.25 | 1,22% |  |  |
+| P-E-A | Cessió de sistemes | 600.18 | 8,22% | 15,00% | True |
+| P | Sistema d'espais lliures | 600.18 | 8,22% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

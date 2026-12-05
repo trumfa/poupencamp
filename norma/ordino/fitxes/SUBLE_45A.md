@@ -25,14 +25,14 @@ Unitat d'Actuació de Sòl urbanitzable ubicada al sud de La Cortinada, delimita
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 0.0 | 0,00% |  |
-| H | Sistema hidrològic | 0.0 | 0,00% |  |
-| P-E-A | Cessió de sistemes | 475.83 | 15,00% | 15,00% |
-| P | Sistema d'espais lliures | 475.83 | 15,00% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 0.0 | 0,00% |  |  |
+| H | Sistema hidrològic | 0.0 | 0,00% |  |  |
+| P-E-A | Cessió de sistemes | 475.83 | 15,00% | 15,00% | True |
+| P | Sistema d'espais lliures | 475.83 | 15,00% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

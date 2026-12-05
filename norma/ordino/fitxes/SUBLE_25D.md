@@ -22,21 +22,21 @@ Unitat d'Actuació de Sòl urbanitzable situada al sud d'Ordino. Delimita al nor
 
 ## Objectius
 
-Permetre el creixement sud d'Ordino mitjançant una ordenació residencial aïllada., Connectar al carrer de la Covanella amb el carrer del Pradàs mitjançant un viari en anella. Proposar un sistema viari rodat que garanteixi la funcionalitat de l'àmbit evitant els culs de sac., Obtenir una cessió d'espais lliures que garanteixi la protecció del curs fluvial existent i alhora permeti la connexió dels verds urbans i
+Permetre el creixement sud d'Ordino mitjançant una ordenació residencial aïllada., Connectar al carrer de la Covanella amb el carrer del Pradàs mitjançant un viari en anella. Proposar un sistema viari rodat que garanteixi la funcionalitat de l'àmbit evitant els culs de sac., Obtenir una cessió d'espais lliures que garanteixi la protecció del curs fluvial existent i alhora permeti la connexió dels verds urbans i terriotrials i la protecció del Camí rural existent.
 
 
 ## Sistemes i zones
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 735.26 | 7,11% |  |
-| H | Sistema hidrològic | 493.82 | 4,78% |  |
-| P-E-A | Cessió de sistemes | 1366.7 | 13,22% | 15,00% |
-| P | Sistema d'espais lliures | 1366.7 | 13,22% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 735.26 | 7,11% |  |  |
+| H | Sistema hidrològic | 493.82 | 4,78% |  |  |
+| P-E-A | Cessió de sistemes | 1366.7 | 13,22% | 15,00% | True |
+| P | Sistema d'espais lliures | 1366.7 | 13,22% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

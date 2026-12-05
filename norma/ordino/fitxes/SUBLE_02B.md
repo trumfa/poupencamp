@@ -29,14 +29,20 @@ Permetre la colmatació de la zona sud-est del nucli històric del Segudet i ord
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 1351.25 | 8,57% |  |
-| H | Sistema hidrològic | 677.58 | 4,30% |  |
-| P-E-A | Cessió de sistemes | 2061.95 | 13,07% | 15,00% |
-| P | Sistema d'espais lliures | 1030.97 | 6,54% |  |
-| E | Sistema d’equipaments | 1030.97 | 6,54% |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 1351.25 | 8,57% |  |  |
+| H | Sistema hidrològic | 677.58 | 4,30% |  |  |
+| P-E-A | Cessió de sistemes | 2061.95 | 13,07% | 15,00% | True |
+| P | Sistema d'espais lliures | 1030.97 | 6,54% |  |  |
+| E | Sistema d’equipaments | 1030.97 | 6,54% |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
+
+**Zones**
+
+| Codi | Nom | Superfície (m²) | % |
+|---|---|---|---|
+| Z2B i Z2C | Zona de protecció nucli antic 2 i 3 | 11684.36 | 74,07% |
 
 
 ## Paràmetres

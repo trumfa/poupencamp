@@ -22,21 +22,21 @@ Unitat d'Actuació de Sòl urbà no consolidat ubicada al nucli d'Arans. Delimit
 
 ## Objectius
 
-Permetre la colmatació del nucli històric d'Arans amb una ordenació sensible i coherent amb la seva imatge., Obtenir una cessió per a espai lliure la cruïlla entre el carrer del Cap del Poble i el carrer la Callissa que completi l'estructura d'espais
+Permetre la colmatació del nucli històric d'Arans amb una ordenació sensible i coherent amb la seva imatge., Obtenir una cessió per a espai lliure la cruïlla entre el carrer del Cap del Poble i el carrer la Callissa que completi l'estructura d'espais lliures del nucli.
 
 
 ## Sistemes i zones
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 0.0 | 0,00% |  |
-| H | Sistema hidrològic | 0.0 | 0,00% |  |
-| P-E-A | Cessió de sistemes | 1338.28 | 15,00% | 15,00% |
-| P | Sistema d'espais lliures | 669.14 | 7,50% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments | 669.14 | 7,50% |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 0.0 | 0,00% |  |  |
+| H | Sistema hidrològic | 0.0 | 0,00% |  |  |
+| P-E-A | Cessió de sistemes | 1338.28 | 15,00% | 15,00% | True |
+| P | Sistema d'espais lliures | 669.14 | 7,50% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments | 669.14 | 7,50% |  |  |
 
 **Zones**
 

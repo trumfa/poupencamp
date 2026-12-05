@@ -29,14 +29,14 @@ Ordenar un sector mixte residencial i no residencial al centre d'Ordino., Millor
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 5107.0 | 26,71% |  |
-| H | Sistema hidrològic | 0.0 | 0,00% |  |
-| P-E-A | Cessió de sistemes | 2101.55 | 10,99% | 15,00% |
-| P | Sistema d'espais lliures |  |  |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments | 2101.55 | 10,99% | 15,00% |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 5107.0 | 26,71% |  |  |
+| H | Sistema hidrològic | 0.0 | 0,00% |  |  |
+| P-E-A | Cessió de sistemes | 2101.55 | 10,99% | 15,00% | True |
+| P | Sistema d'espais lliures |  |  |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments | 2101.55 | 10,99% | 15,00% |  |
 
 **Zones**
 

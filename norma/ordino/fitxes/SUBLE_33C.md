@@ -22,21 +22,21 @@ Unitat d'Actuació de Sòl urbanitzable ubicada al nord del nucli d'Ordino, deli
 
 ## Objectius
 
-Permetre el creixement nord d'Ordino al límit amb la CG3 amb una ordenació aïllada. Obtenir una cessió d'espais lliures que permeti aconseguir el separador entre el nucli consolidat d'Ordino i el cementiri i el sud de
+Permetre el creixement nord d'Ordino al límit amb la CG3 amb una ordenació aïllada. Obtenir una cessió d'espais lliures que permeti aconseguir el separador entre el nucli consolidat d'Ordino i el cementiri i el sud de Sornàs.
 
 
 ## Sistemes i zones
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 512.23 | 8,33% |  |
-| H | Sistema hidrològic | 0.0 | 0,00% |  |
-| P-E-A | Cessió de sistemes | 845.69 | 13,75% | 15,00% |
-| P | Sistema d'espais lliures | 845.69 | 13,75% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 512.23 | 8,33% |  |  |
+| H | Sistema hidrològic | 0.0 | 0,00% |  |  |
+| P-E-A | Cessió de sistemes | 845.69 | 13,75% | 15,00% | True |
+| P | Sistema d'espais lliures | 845.69 | 13,75% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

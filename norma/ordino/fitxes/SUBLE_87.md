@@ -22,7 +22,7 @@ Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord-est del nucli de E
 
 ## Objectius
 
-Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major
+Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social.
 
 
 ## Sistemes i zones

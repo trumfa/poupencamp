@@ -29,14 +29,14 @@ Permetre la colmatació de la zona nord del nucli històric de La Cortinada amb 
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 626.09 | 19,69% |  |
-| H | Sistema hidrològic | 0.0 | 0% |  |
-| P-E-A | Cessió de sistemes | 383.06 | 12,05% | 15,00% |
-| P | Sistema d'espais lliures | 383.06 | 12,05% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 626.09 | 19,69% |  |  |
+| H | Sistema hidrològic | 0.0 | 0% |  |  |
+| P-E-A | Cessió de sistemes | 383.06 | 12,05% | 15,00% | True |
+| P | Sistema d'espais lliures | 383.06 | 12,05% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

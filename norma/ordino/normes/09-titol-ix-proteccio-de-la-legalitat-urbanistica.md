@@ -23,7 +23,7 @@ D’acord amb allò que estableix l’article 154.1 de la LGOTU, constitueix inf
 <a id="art-272"></a>
 #### Article 272. Classes d’infraccions
 
-**1.** D’acord amb allò que estableix l’[article 155 de la LGOTU](../../andorra/lgotu/normes/11-titol-xi-proteccio-de-la-legalitat-urbanistica.md#art-155), les infraccions urbanístiques poden ser, molt greus, greus i lleus.
+**1.** D’acord amb allò que estableix l’article 155 de la LGOTU, les infraccions urbanístiques poden ser, molt greus, greus i lleus.
 
 **2.** Són infraccions molt greus les accions o omissions que constitueixen incompliment de les disposicions relatives a parcel·lacions urbanístiques, obres d’urbanització o d’edificació que siguin contràries a la planificació, o que afectin superfície destinada a domini públic, infraestructures, equipaments socials, serveis públics, zones verdes o llocs, espais i béns protegits.
 
@@ -36,7 +36,7 @@ D’acord amb allò que estableix l’article 154.1 de la LGOTU, constitueix inf
 <a id="art-273"></a>
 #### Article 273. Responsables de les infraccions
 
-Són responsables de les accions o omissions tipificades com a infracció urbanística les persones intervinents d’acord amb allò que estableix l’[article 157 de la LGOTU](../../andorra/lgotu/normes/11-titol-xi-proteccio-de-la-legalitat-urbanistica.md#art-157).
+Són responsables de les accions o omissions tipificades com a infracció urbanística les persones intervinents d’acord amb allò que estableix l’article 157 de la LGOTU.
 
 *Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 116*
 
@@ -49,7 +49,7 @@ Les infraccions urbanístiques seran sancionades amb les multes següents:
 
 **b)** Infraccions greus, multa de 5.001 euros fins a 50.000 euros.
 
-**c)** Infraccions lleus, multa de 1.000 euros fins a 5.000 euros. Per a la graduació de les sancions es tindrà en compte allò que disposa l’[article 159 de la LGOTU](../../andorra/lgotu/normes/11-titol-xi-proteccio-de-la-legalitat-urbanistica.md#art-159).
+**c)** Infraccions lleus, multa de 1.000 euros fins a 5.000 euros. Per a la graduació de les sancions es tindrà en compte allò que disposa l’article 159 de la LGOTU.
 
 *Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 116*
 
@@ -75,61 +75,5 @@ i. Les infraccions urbanístiques qualificades de molt greus prescriuen al cap d
 **a)** Dos murs de pedra vista fins a 2m d’alçada separats 6m mínim per plataforma amb pendent màxim del 5%.
 
 **b)** Un talús amb un pendent màxim del 100% d’alçada màxima 3m. A continuació podrà haver-hi una terrassa amb un pendent de 10% màxim. Els talussos podran estar acabats en terra, pedres o vegetació. CROQUIS 10. MODEL D’EXEMPLE CASETA DE CAMP CROQUIS 11. ESQUEMA EN PLANTA ORIENTATIU DEL RECULADA VOLUMÈTRIC DE L’EDIFICACIÓ Aplicació claus ZU1, ZU2 CROQUIS 12. SECCIÓ DE LA CARRETERA GENERAL 3. TRAM DE LA CORTINADA A EL SERRAT CROQUIS 13. SECCIÓ DE LA CARRETERA GENERAL 3. TRAM D’ORDINO A LA CORTINADA En el tram de transició del PK 11 486,27 al PK 11 + 532,26, el límit d’edificació se situarà a 10m de l’eix de la CG3. CROQUIS 14. SECCIÓ DE LA CARRETERA GENERAL 3. APLICACIÓ A LES CLAUS ZR – ZA - ZAE CROQUIS 15. SECCIÓ DE LA CARRETERA GENERAL 3. APLICACIÓ A LES CLAUS ZP TRAM D’ORDINO A LA CORTINADA TRAM DE LA CORTINADA A EL SERRAT TRAM D’ORDINO A LA CORTINADA TRAM DE LA CORTINADA A EL SERRAT CROQUIS 16. ALÇADES MÀXIMES SEGONS CLAU * AL només a efectes de dibuix
-
-![Figura de la pàgina 119](../figures/p119-1.webp)
-
-![Figura de la pàgina 119](../figures/p119-2.webp)
-
-![Figura de la pàgina 119](../figures/p119-3.webp)
-
-![Figura de la pàgina 120](../figures/p120-1.webp)
-
-![Figura de la pàgina 120](../figures/p120-2.webp)
-
-![Figura de la pàgina 121](../figures/p121-1.webp)
-
-![Figura de la pàgina 121](../figures/p121-2.webp)
-
-![Figura de la pàgina 121](../figures/p121-3.webp)
-
-![Figura de la pàgina 122](../figures/p122-1.webp)
-
-![Figura de la pàgina 122](../figures/p122-2.webp)
-
-![Figura de la pàgina 122](../figures/p122-3.webp)
-
-![Figura de la pàgina 123](../figures/p123-1.webp)
-
-![Figura de la pàgina 123](../figures/p123-2.webp)
-
-![Figura de la pàgina 124](../figures/p124-1.webp)
-
-![Figura de la pàgina 124](../figures/p124-2.webp)
-
-![Figura de la pàgina 125](../figures/p125-1.webp)
-
-![Figura de la pàgina 125](../figures/p125-2.webp)
-
-![Figura de la pàgina 126](../figures/p126-1.webp)
-
-![Figura de la pàgina 126](../figures/p126-2.webp)
-
-![Figura de la pàgina 127](../figures/p127-1.webp)
-
-![Figura de la pàgina 127](../figures/p127-2.webp)
-
-![Figura de la pàgina 128](../figures/p128-1.webp)
-
-![Figura de la pàgina 128](../figures/p128-2.webp)
-
-![Figura de la pàgina 128](../figures/p128-3.webp)
-
-![Figura de la pàgina 128](../figures/p128-4.webp)
-
-![Figura de la pàgina 129](../figures/p129-1.webp)
-
-![Figura de la pàgina 129](../figures/p129-2.webp)
-
-![Figura de la pàgina 130](../figures/p130-1.webp)
 
 *Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 116*

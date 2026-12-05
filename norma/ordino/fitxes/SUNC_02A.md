@@ -29,14 +29,14 @@ Permetre la colmatació del nucli històric d'Ordino amb una ordenació sensible
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 22.65 | 1,50% |  |
-| H | Sistema hidrològic | 0.0 | 0,00% |  |
-| P-E-A | Cessió de sistemes | 223.83 | 14,78% | 15,00% |
-| P | Sistema d'espais lliures | 223.83 | 14,78% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 22.65 | 1,50% |  |  |
+| H | Sistema hidrològic | 0.0 | 0,00% |  |  |
+| P-E-A | Cessió de sistemes | 223.83 | 14,78% | 15,00% | True |
+| P | Sistema d'espais lliures | 223.83 | 14,78% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

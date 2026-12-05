@@ -22,7 +22,7 @@ Polígon d'Actuació de Sòl urbà ubicat al nord del nucli de La Cortinada, i u
 
 ## Objectius
 
-Garantir la compleció de la urbanització de la carretera general 3 i la cessió dels sòls destinats a sistema viari, que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir les condicions de solar d'acord amb la legislació vigent i les condicions
+Garantir la compleció de la urbanització de la carretera general 3 i la cessió dels sòls destinats a sistema viari, que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir les condicions de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP.
 
 
 ## Sistemes i zones

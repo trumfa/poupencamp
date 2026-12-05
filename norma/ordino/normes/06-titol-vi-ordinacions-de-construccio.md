@@ -97,6 +97,40 @@ Les capellines o llucanes han de respectar el pendent mínim del 40% i no poden 
 
 **10.** Veure Croquis annex número 15 alçades claus POUP.
 
+![Croquis A i B. Determinació dels punts de regulació A i B](../figures/p119-1.webp)
+
+![Croquis 1. Alçada màxima en parcel·la per sota vial. Pendent del terreny de 0-40%](../figures/p119-2.webp)
+
+![Croquis 1. Alçada màxima en parcel·la per sota vial. Pendent del terreny de 0-40%](../figures/p119-3.webp)
+
+![Croquis 1. Alçada màxima en parcel·la per sota vial. Pendent del terreny de 0-40% (continuació)](../figures/p120-1.webp)
+
+![Croquis 1. Alçada màxima en parcel·la per sota vial. Pendent del terreny de 0-40% (continuació)](../figures/p120-2.webp)
+
+![Croquis 2. Alçada màxima en parcel·la per sota vial. Pendent del terreny de més del 40%](../figures/p121-1.webp)
+
+![Croquis 2. Alçada màxima en parcel·la per sota vial. Pendent del terreny de més del 40%](../figures/p121-2.webp)
+
+![Croquis 2. Alçada màxima en parcel·la per sota vial. Pendent del terreny de més del 40%](../figures/p121-3.webp)
+
+![Croquis 3. Alçada màxima en parcel·la per sobre vial o entre vials](../figures/p122-1.webp)
+
+![Croquis 3. Alçada màxima en parcel·la per sobre vial o entre vials](../figures/p122-2.webp)
+
+![Croquis 3. Alçada màxima en parcel·la per sobre vial o entre vials](../figures/p122-3.webp)
+
+![Croquis 3. Alçada màxima en parcel·la per sobre vial o entre vials (continuació)](../figures/p123-1.webp)
+
+![Croquis 3. Alçada màxima en parcel·la per sobre vial o entre vials (continuació)](../figures/p123-2.webp)
+
+![Croquis 4. Esglaonament de l'edifici en carrers en pendent o interior de parcel·la](../figures/p124-1.webp)
+
+![Croquis 5. Regulació de l'AM per a habitatge unifamiliar per sobre d'un vial (zones ZU1, ZU2, ZR, ZA, ZP1b, ZP2 i ZP3, des de la 2a modificació)](../figures/p124-2.webp)
+
+![Croquis 15. Secció de la Carretera General 3. Aplicació a les claus ZP](../figures/p129-2.webp)
+
+![Croquis 16. Alçades màximes segons clau](../figures/p130-1.webp)
+
 *Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 68* · *Modificat per: M02*
 
 <a id="art-143"></a>
@@ -195,6 +229,10 @@ S’aplicaran els articles 14 i 51 del Reglament de construcció. En tots els ca
 
 **6.** A efectes de les llicències d’obra d’edificació, s’entén per terreny original el terreny natural previ a qualsevol llicència de modificació del terreny.
 
+![Croquis 6. Modificació del nivell natural del terreny per edificació per sota d'un vial en totes les zones](../figures/p125-1.webp)
+
+![Croquis 9. Modificació del terreny natural](../figures/p126-2.webp)
+
 *Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 70* · *Modificat per: M02*
 
 <a id="art-149"></a>
@@ -215,6 +253,10 @@ S’aplicaran els articles 14 i 51 del Reglament de construcció. En tots els ca
 **7.** El projecte d’edificació ha d’incloure la documentació necessària que defineixi el tractament dels espais lliures de la parcel·la.
 
 **8.** En els edificis d’ús turístic cal respectar la quantitat d’arbres existents a la parcel·la abans del començament de les obres d’edificació.
+
+![Croquis 7. Sòl lliure d'edificació en parcel·les per sota d'un vial](../figures/p125-2.webp)
+
+![Croquis 8. Sòl lliure d'edificació en parcel·les per sobre d'un vial](../figures/p126-1.webp)
 
 *Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 71*
 
@@ -436,12 +478,14 @@ Les estacions de servei es poden ubicar d’acord amb la normativa específica a
 
 **4.** S’adjunta model de com bastir una caseta de camp de pedra o fusta a l’annex número 10.
 
+![Croquis 10. Model d'exemple de caseta de camp](../figures/p127-1.webp)
+
 *Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 75*
 
 <a id="art-164"></a>
 #### Article 164. Condicions usos temporals, usos provisionals i actuacions excepcionals
 
-(articles 27, 30, 51 LGOTU) A. Poden acollir-se a la condició d’usos provisionals en sòl urbà no consolidat aquells determinats a l’[article 27 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-27):
+(articles 27, 30, 51 LGOTU) A. Poden acollir-se a la condició d’usos provisionals en sòl urbà no consolidat aquells determinats a l’article 27 de la LGOTU:
 
 **1.** Mentre el sòl urbà no consolidat no hagi obtingut la qualificació d’urbà consolidat, hi són permesos, en règim d’obres i actuacions provisionals, d’acord amb la normativa sectorial vigent, els projectes destinats a ús d’habitatge unifamiliar, a ús hoteler en forma d’allotjament turístic del tipus borda rural o agroturisme, a ús de restauració en forma de construccions rústiques, a ús de magatzem, a la construcció de bordes i cabanes de tipologia de muntanya, en les condicions següents:
 
@@ -485,13 +529,13 @@ Les estacions de servei es poden ubicar d’acord amb la normativa específica a
 
 **i)** Instal·lacions destinades ús esportiu i esportivorecreatiu. Espais per a la pràctica esportiva sempre que les obres i instal·lacions necessàries per desenvolupar els usos corresponguin a activitats a l’aire lliure o tinguin un màxim de 800m² de sostre edificats.
 
-**3.** Les instal·lacions destinades a usos forestals, agrícoles i apícoles, ha de garantir una superfície d’ocupació de com a mínim 400 metres quadrats i de com a màxim 500 metres quadrats. La superfície de les parcel·les en les quals s’implantin les instal·lacions destinades a usos forestals, agrícoles i apícoles ha de ser, com a mínim, equivalent al doble de la superfície d’ocupació en planta de l’edifici. Per a les instal·lacions destinades a usos ramaders, és a dir, en les quals es preveu desenvolupar la cria i, donat el cas, l’engreix d’animals de renda de les espècies declarades d’interès general (boví, equí, oví i cabrum), la normativa comunal ha de garantir que la superfície d’ocupació sigui com a mínim l’equivalent a les ràtios establertes en l’annex I de la LGTOU. La superfície destinada a la cria i, donat el cas, a l’engreix d’animals de renda de les espècies declarades d’interès general (boví, equí, oví i cabrum) de les parcel·les en les quals s’implantin instal·lacions ramaderes ha de ser, com a mínim, del doble de la superfície d’ocupació en planta de l’edifici. En tot cas, es pot construir una instal·lació de, com a màxim, 1.200 metres quadrats de superfície. Les instal·lacions forestals i agropecuàries són autoritzades només amb planta baixa i planta sotacoberta. En el cas de les instal·lacions que es destinin al desenvolupament d’activitats ramaderes, és a dir, a la cria i, si escau, l’engreix de bestiar de les espècies animals considerades d’interès general i que sobrepassin els 800 metres quadrats de superfície d’ocupació, únicament es poden autoritzar amb una planta única. Els espais de les instal·lacions forestals i agropecuàries que es puguin destinar al tractament o a la transformació de les matèries primeres procedents de l’activitat que s’hi desenvolupi a títol principal, així com els espais que es dediquen a comercialitzar els productes que se’n puguin obtenir, computen en el càlcul de la superfície construïble total. B. Poden acollir-se a la condició d’usos provisionals en sòl urbanitzable aquells determinats a l’[article 30 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-30):
+**3.** Les instal·lacions destinades a usos forestals, agrícoles i apícoles, ha de garantir una superfície d’ocupació de com a mínim 400 metres quadrats i de com a màxim 500 metres quadrats. La superfície de les parcel·les en les quals s’implantin les instal·lacions destinades a usos forestals, agrícoles i apícoles ha de ser, com a mínim, equivalent al doble de la superfície d’ocupació en planta de l’edifici. Per a les instal·lacions destinades a usos ramaders, és a dir, en les quals es preveu desenvolupar la cria i, donat el cas, l’engreix d’animals de renda de les espècies declarades d’interès general (boví, equí, oví i cabrum), la normativa comunal ha de garantir que la superfície d’ocupació sigui com a mínim l’equivalent a les ràtios establertes en l’annex I de la LGTOU. La superfície destinada a la cria i, donat el cas, a l’engreix d’animals de renda de les espècies declarades d’interès general (boví, equí, oví i cabrum) de les parcel·les en les quals s’implantin instal·lacions ramaderes ha de ser, com a mínim, del doble de la superfície d’ocupació en planta de l’edifici. En tot cas, es pot construir una instal·lació de, com a màxim, 1.200 metres quadrats de superfície. Les instal·lacions forestals i agropecuàries són autoritzades només amb planta baixa i planta sotacoberta. En el cas de les instal·lacions que es destinin al desenvolupament d’activitats ramaderes, és a dir, a la cria i, si escau, l’engreix de bestiar de les espècies animals considerades d’interès general i que sobrepassin els 800 metres quadrats de superfície d’ocupació, únicament es poden autoritzar amb una planta única. Els espais de les instal·lacions forestals i agropecuàries que es puguin destinar al tractament o a la transformació de les matèries primeres procedents de l’activitat que s’hi desenvolupi a títol principal, així com els espais que es dediquen a comercialitzar els productes que se’n puguin obtenir, computen en el càlcul de la superfície construïble total. B. Poden acollir-se a la condició d’usos provisionals en sòl urbanitzable aquells determinats a l’article 30 de la LGOTU:
 
-**1.** Mentre el sòl urbanitzable no hagi obtingut la qualificació d’urbà consolidat s’hi permeten les mateixes actuacions d’excepció i en les mateixes condicions que en el sòl no urbanitzable. Nogensmenys, les actuacions previstes als apartats 4, 5 i 6 de l’[article 51 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-51) només s’hi poden dur a terme en règim d’autorització provisional.
+**1.** Mentre el sòl urbanitzable no hagi obtingut la qualificació d’urbà consolidat s’hi permeten les mateixes actuacions d’excepció i en les mateixes condicions que en el sòl no urbanitzable. Nogensmenys, les actuacions previstes als apartats 4, 5 i 6 de l’article 51 de la LGOTU només s’hi poden dur a terme en règim d’autorització provisional.
 
-**2.** Igualment hi són permeses, en règim d’obres i actuacions provisionals, i en les mateixes condicions, les obres i les instal·lacions indicades als apartats 2 de l’[article 27 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-27), així com les instal·lacions previstes a l’apartat 3 del mateix article, diferents de les instal·lacions forestals i agropecuàries. C. Poden acollir-se a la condició d’usos provisionals en sòl no urbanitzable aquells determinats a l’[article 51 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-51):
+**2.** Igualment hi són permeses, en règim d’obres i actuacions provisionals, i en les mateixes condicions, les obres i les instal·lacions indicades als apartats 2 de l’article 27 de la LGOTU, així com les instal·lacions previstes a l’apartat 3 del mateix article, diferents de les instal·lacions forestals i agropecuàries. C. Poden acollir-se a la condició d’usos provisionals en sòl no urbanitzable aquells determinats a l’article 51 de la LGOTU:
 
-**1.** Constitueixen excepcions a les prohibicions de caràcter general establertes en el règim del sòl no urbanitzable, previst a l’[article 39 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-39), l’execució de projectes d’interès nacional definits a l’[article 61 de la LGOTU](../../andorra/lgotu/normes/03-titol-iii-instruments-d-ordenacio-del-govern.md#art-61), i els treballs necessaris per dotar d’accés i serveis al sòl que la planificació hagi qualificat d’urbanitzable.
+**1.** Constitueixen excepcions a les prohibicions de caràcter general establertes en el règim del sòl no urbanitzable, previst a l’article 39 de la LGOTU, l’execució de projectes d’interès nacional definits a l’article 61 de la LGOTU, i els treballs necessaris per dotar d’accés i serveis al sòl que la planificació hagi qualificat d’urbanitzable.
 
 **2.** També constitueixen excepcions, conforme a les condicions regulades en els plans d’ordenació i urbanisme parroquial corresponents, i en el cas de la propietat privada, un cop obtinguda l’autorització pertinent segons el procediment fixat al títol IX de la LGOTU, les actuacions següents:
 
@@ -513,17 +557,17 @@ Les estacions de servei es poden ubicar d’acord amb la normativa específica a
 
 **4.** Únicament les instal·lacions pròpies de les activitats forestals i agropecuàries ressenyades es permeten en règim d’obres i actuacions permanents, sempre que s’hi desenvolupi de forma efectiva una activitat directament vinculada a la producció forestal o a la producció agropecuària que tinguin com a finalitat la producció de productes agraris i alimentaris, segons el que estableix la normativa vigent en matèria d’agricultura i de producció ecològica i de productes agraris i alimentaris sota règims de producció de qualitat controlada que els sigui aplicable, i que compleixin les condicions següents:
 
-**a)** Les instal·lacions han de complir els requisits establerts als apartats 3 i 3 bis de l’[article 27 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-27) que els resultin aplicables.
+**a)** Les instal·lacions han de complir els requisits establerts als apartats 3 i 3 bis de l’article 27 de la LGOTU que els resultin aplicables.
 
 **b)** El punt des del qual es regula l’alçada i les plantes és sempre la cota mitjana del perímetre de l’edificació.
 
 **c)** No es permet construir nous accessos a través de terreny comunal, ni dels quarts. Es permeten treballs de manteniment i petites millores dels accessos existents que no n’alterin la fesomia actual. No es permet la construcció d’elements de contenció de terres (murs, esculleres, gabions o elements similars), la construcció d’elements d’estabilització de terrenys (ancoratges, bulons, malles, xarxes o elements similars), cunetes formigonades ni pavimentació. Es pot preveure un accés pavimentat des del límit de parcel·la fins a la instal·lació autoritzada. La rasant no pot variar, en cada punt, més de mig metre respecte a la rasant actual. Els desmunts i terraplenats no poden incrementar, en cada punt, en més d’un metre l’alçada actual i han de ser vegetalitzats, si és que el terreny no es pot revegetalitzar per sí mateix.
 
-**5.** El canvi d’ús de qualsevol de les instal·lacions autoritzades en règim permanent en aplicació de l’anterior apartat 4 d’aquest [article 51 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-51) es pot atorgar, també en règim permanent, per desenvolupar qualsevol altra activitat forestal o agropecuària, sempre que sigui possible l’adequació i la posada en conformitat prèvia d’aquestes instal·lacions per complir els requisits establerts per al nou ús sol·licitat.
+**5.** El canvi d’ús de qualsevol de les instal·lacions autoritzades en règim permanent en aplicació de l’anterior apartat 4 d’aquest article 51 de la LGOTU es pot atorgar, també en règim permanent, per desenvolupar qualsevol altra activitat forestal o agropecuària, sempre que sigui possible l’adequació i la posada en conformitat prèvia d’aquestes instal·lacions per complir els requisits establerts per al nou ús sol·licitat.
 
-**6.** El canvi d’ús posterior de qualsevol de les instal·lacions autoritzades en règim permanent en aplicació de l’anterior apartat 5 de l’[article 51 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-51) es pot atorgar, en règim provisional, per desenvolupar qualsevol altra actuació excepcional inclosa als apartats 2 o 3 d’aquest article de la LGOTU i sempre que sigui possible l’adequació i la posada en conformitat prèvia d’aquestes instal·lacions per complir els requisits establerts per al nou ús sol·licitat.
+**6.** El canvi d’ús posterior de qualsevol de les instal·lacions autoritzades en règim permanent en aplicació de l’anterior apartat 5 de l’article 51 de la LGOTU es pot atorgar, en règim provisional, per desenvolupar qualsevol altra actuació excepcional inclosa als apartats 2 o 3 d’aquest article de la LGOTU i sempre que sigui possible l’adequació i la posada en conformitat prèvia d’aquestes instal·lacions per complir els requisits establerts per al nou ús sol·licitat.
 
-**7.** Si, per qualsevol motiu, cessa definitivament l’activitat per a la qual ha estat autoritzada una instal·lació en aplicació dels anteriors apartats 4 o 5 de l’[article 51 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-51) o no es pot autoritzar un canvi d’ús per qualsevol altra actuació excepcional inclosa en aquest mateix article en aplicació de l’anterior apartat 6, la persona titular de la llicència d’edificació o el seu drethavent disposa d’un termini de com a màxim dos anys per enderrocar la instal·lació a les seves costes i reposar el terreny en l’estat inicial. No obstant això, els comuns poden atorgar a la persona titular o al seu drethavent una pròrroga, de com a màxim dos anys més, mitjançant una sol·licitud motivada prèvia. D. Altrament, d’acord amb el POUP:
+**7.** Si, per qualsevol motiu, cessa definitivament l’activitat per a la qual ha estat autoritzada una instal·lació en aplicació dels anteriors apartats 4 o 5 de l’article 51 de la LGOTU o no es pot autoritzar un canvi d’ús per qualsevol altra actuació excepcional inclosa en aquest mateix article en aplicació de l’anterior apartat 6, la persona titular de la llicència d’edificació o el seu drethavent disposa d’un termini de com a màxim dos anys per enderrocar la instal·lació a les seves costes i reposar el terreny en l’estat inicial. No obstant això, els comuns poden atorgar a la persona titular o al seu drethavent una pròrroga, de com a màxim dos anys més, mitjançant una sol·licitud motivada prèvia. D. Altrament, d’acord amb el POUP:
 
 **a)** El límit d’edificació se situa a 3m del límit de propietat per a edificis agrícoles, a 10m del límit de propietat per edificis ramaders i a 4m edificacions destinades a ús hoteler en forma d’allotjament turístic del tipus borda rural.
 

@@ -72,9 +72,9 @@ generat: scripts/norma/genera.py (no editar a mà)
 <a id="art-29"></a>
 #### Article 29. Solars
 
-D’acord amb allò que disposa l’[article 9 del Reglament urbanístic](../../andorra/reglament-urbanistic/normes/02-titol-ii-regim-juridic-del-sol.md#art-9), tenen la consideració de solar terrenys compresos en unitats d’actuació de sòl urbà consolidat que d’acord amb la zonificació efectuada pel planejament siguin aptes per a l’edificació i que compleixin els requisits següents:
+D’acord amb allò que disposa l’article 9 del Reglament urbanístic, tenen la consideració de solar terrenys compresos en unitats d’actuació de sòl urbà consolidat que d’acord amb la zonificació efectuada pel planejament siguin aptes per a l’edificació i que compleixin els requisits següents:
 
-**a)** Que estiguin urbanitzats d’acord amb les normes mínimes fixades pel planejament o, si aquest no ho determina, que posseeixin els serveis urbanístics bàsics definits en l’[article 25 de la Llei general d’ordenació del territori i urbanisme](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-25).
+**a)** Que estiguin urbanitzats d’acord amb les normes mínimes fixades pel planejament o, si aquest no ho determina, que posseeixin els serveis urbanístics bàsics definits en l’article 25 de la Llei general d’ordenació del territori i urbanisme.
 
 **b)** Que tinguin dimensions adequades a les normes de parcel·lació establertes pel planejament vigent.
 
@@ -98,7 +98,7 @@ Els propietaris de sòl urbà estan obligats a cedir tots els terrenys necessari
 
 **1.** Constitueixen el sòl urbanitzable els terrenys que el POUP delimita en unitats d’actuació d’aquest tipus de sòl, pel fet de requerir obres d’urbanització en més del 60% de la seva superfície i que no es classifiquen com a sòl no urbanitzable.
 
-**2.** També, d’acord amb la legislació, les unitats d’actuació amb pla parcial aprovat i elevat a públic (amb les cessions a públic corresponents), que no han executat els treballs d’urbanització i que d’acord amb l’[article 19 de la LGOTU](../../andorra/lgotu/normes/01-titol-i-disposicions-generals.md#art-19) gaudien de garantia d’aprofitament urbanístic però no havien complert la condició de l’article 35.2 de la LGOTU d’execució efectiva, han estat classificades com a sòl urbanitzable, mantenint-se la reparcel·lació i vialitat aprovada, sense perjudici d’eventuals modificacions dels plans parcials aprovats en el seu dia que els propietaris puguin decidir i sotmetre a aprovació del Comú. No obstant, de conformitat amb la filosofia del planejament revisat, el seu aprofitament urbanístic ha estat reduït fins al màxim que permet i determina el predit article 35.3 de la LGOTU (0,8% i 33% d’ocupació).
+**2.** També, d’acord amb la legislació, les unitats d’actuació amb pla parcial aprovat i elevat a públic (amb les cessions a públic corresponents), que no han executat els treballs d’urbanització i que d’acord amb l’article 19 de la LGOTU gaudien de garantia d’aprofitament urbanístic però no havien complert la condició de l’article 35.2 de la LGOTU d’execució efectiva, han estat classificades com a sòl urbanitzable, mantenint-se la reparcel·lació i vialitat aprovada, sense perjudici d’eventuals modificacions dels plans parcials aprovats en el seu dia que els propietaris puguin decidir i sotmetre a aprovació del Comú. No obstant, de conformitat amb la filosofia del planejament revisat, el seu aprofitament urbanístic ha estat reduït fins al màxim que permet i determina el predit article 35.3 de la LGOTU (0,8% i 33% d’ocupació).
 
 **3.** El sòl urbanitzable esdevé sòl urbà mitjançant l’aprovació i execució dels plans parcials o especials corresponents, essent d’aplicació a partir d’aquells allò que s’ha establert per al règim del sòl urbà.
 
@@ -139,7 +139,7 @@ En tot cas es vetllarà a reagrupar els sòls de cessió de forma que les parcel
 
 **1.** Mentre no es produeixi la seva transformació en sòl urbà mitjançant l’aprovació del planejament derivat corresponent i l’execució de les obres d’urbanització, les obres, construccions i activitats en sòl urbanitzable estan subjectes a les mateixes limitacions i règim d’usos que el sòl no urbanitzable, sense perjudici d’allò que preveuen els articles 30 i 27 de la LGOTU.
 
-**2.** En el supòsit que s’aprovi un pla parcial únicament als efectes de la garantia d’aprofitament urbanístic prevista a l’[article 19 de la LGOTU](../../andorra/lgotu/normes/01-titol-i-disposicions-generals.md#art-19), el pla parcial ha de preveure el règim d’obres i usos provisionals fins que siguin executades totalment les obres d’urbanització.
+**2.** En el supòsit que s’aprovi un pla parcial únicament als efectes de la garantia d’aprofitament urbanístic prevista a l’article 19 de la LGOTU, el pla parcial ha de preveure el règim d’obres i usos provisionals fins que siguin executades totalment les obres d’urbanització.
 
 *Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 20*
 
@@ -148,7 +148,7 @@ En tot cas es vetllarà a reagrupar els sòls de cessió de forma que les parcel
 
 **1.** L’execució i gestió urbanística de les unitats d’actuació de sòl urbanitzable serà preferentment privada, d’acord amb allò que estableix el Reglament urbanístic.
 
-**2.** D’acord amb l’[article 88 del Reglament Urbanístic](../../andorra/reglament-urbanistic/normes/04-titol-iv-l-execucio-del-planejament.md#art-88), el projecte d’urbanització de la unitat d’actuació podrà ser tramitat i aprovat simultàniament al Pla parcial, amb subjecció a les prescripcions establertes a l’article 111.3 del Reglament Urbanístic. L’execució material de la urbanització es realitza posteriorment, en la fase d’execució dels plans parcials o especials, amb subjecció a les condicions establertes en el planejament i en el projecte de reparcel·lació.
+**2.** D’acord amb l’article 88 del Reglament Urbanístic, el projecte d’urbanització de la unitat d’actuació podrà ser tramitat i aprovat simultàniament al Pla parcial, amb subjecció a les prescripcions establertes a l’article 111.3 del Reglament Urbanístic. L’execució material de la urbanització es realitza posteriorment, en la fase d’execució dels plans parcials o especials, amb subjecció a les condicions establertes en el planejament i en el projecte de reparcel·lació.
 
 **3.** El Comú ha d’establir i/o corregir les qualitats d’urbanització que ha de preveure el planejament derivat d’acord amb els criteris previstos en aquestes normes. En qualsevol cas, el mobiliari urbà que s’utilitzi en les obres d’urbanització ha d’ésser l’homologat pel Comú.
 
@@ -165,6 +165,6 @@ En tot cas es vetllarà a reagrupar els sòls de cessió de forma que les parcel
 
 **2.** També constitueixen sòl no urbanitzable tots els terrenys dels comuns i dels quarts, llevat que es tracti de terrenys inclosos en unitats d’actuació de sòl urbà o de sòl urbanitzable que hagin estat adquirits pels comuns per destinar-los a equipaments col·lectius, habitatges de protecció pública i serveis públics.
 
-**3.** Tanmateix, el sòl no urbanitzable inclou els terrenys definits a l’[article 42 de la LGOTU](../../andorra/lgotu/normes/02-titol-ii-regim-del-sol.md#art-42): sòl forestal, sòl agrícola i ramader, zones de protecció d’aigües, zones de protecció natural, itineraris d’interès, zones exposades a riscos naturals i sòl sense designació específica.
+**3.** Tanmateix, el sòl no urbanitzable inclou els terrenys definits a l’article 42 de la LGOTU: sòl forestal, sòl agrícola i ramader, zones de protecció d’aigües, zones de protecció natural, itineraris d’interès, zones exposades a riscos naturals i sòl sense designació específica.
 
 *Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 20*

@@ -22,21 +22,21 @@ Unitat d'Actuació discontínua de Sòl urbanitzable ubicada al sud del Serrat, 
 
 ## Objectius
 
-Permetre la colmatació del nucli històric del Serrat amb una ordenació respectuosa i coherent amb la seva imatge., Obtenir una cessió d'espais lliures que garanteixi la protecció de Sant Pere del Serrat i una zona d'aparcament que asseguri l'accessibilitat
+Permetre la colmatació del nucli històric del Serrat amb una ordenació respectuosa i coherent amb la seva imatge., Obtenir una cessió d'espais lliures que garanteixi la protecció de Sant Pere del Serrat i una zona d'aparcament que asseguri l'accessibilitat del nucli.
 
 
 ## Sistemes i zones
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 2889.16 | 20,75% |  |
-| H | Sistema hidrològic | 0.0 | 0,00% |  |
-| P-E-A | Cessió de sistemes | 2086.34 | 15,0% | 15,00% |
-| P | Sistema d'espais lliures | 1649.71 | 11,85% |  |
-| E | Sistema d’equipaments | 436.63 | 3,14% |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 2889.16 | 20,75% |  |  |
+| H | Sistema hidrològic | 0.0 | 0,00% |  |  |
+| P-E-A | Cessió de sistemes | 2086.34 | 15,0% | 15,00% | True |
+| P | Sistema d'espais lliures | 1649.71 | 11,85% |  |  |
+| E | Sistema d’equipaments | 436.63 | 3,14% |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

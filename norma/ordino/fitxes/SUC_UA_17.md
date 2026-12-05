@@ -22,7 +22,7 @@ Situada a Ordino, confronta al Nord amb sòl urbà consolidat, a l'Est amb sol u
 
 ## Objectius
 
-La unitat d’actuació es situa al sud de la parròquia, és de dimensions mitjanes i necessitarà del desenvolupament d'altres unitats
+La unitat d’actuació es situa al sud de la parròquia, és de dimensions mitjanes i necessitarà del desenvolupament d'altres unitats properes per la seva total urbanització. Es permet la sectorització de la unitat pel seu desenvolupament per fases successives.
 
 
 ## Sistemes i zones

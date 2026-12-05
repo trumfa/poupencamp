@@ -29,14 +29,14 @@ Permetre la colmatació del nucli històric de Sornàs amb una ordenació sensib
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % | pct_ch |
-|---|---|---|---|---|
-| C | Sistema de comunicacions | 668.64 | 8,90% |  |
-| H | Sistema hidrològic | 271.1 | 3,61% |  |
-| P-E-A | Cessió de sistemes | 986.13 | 13,12% | 15,00% |
-| P | Sistema d'espais lliures | 986.13 | 13,12% |  |
-| E | Sistema d’equipaments |  |  |  |
-| A | Sistema d’aparcaments |  |  |  |
+| Codi | Nom | Superfície (m²) | % | pct_ch | subtotal |
+|---|---|---|---|---|---|
+| C | Sistema de comunicacions | 668.64 | 8,90% |  |  |
+| H | Sistema hidrològic | 271.1 | 3,61% |  |  |
+| P-E-A | Cessió de sistemes | 986.13 | 13,12% | 15,00% | True |
+| P | Sistema d'espais lliures | 986.13 | 13,12% |  |  |
+| E | Sistema d’equipaments |  |  |  |  |
+| A | Sistema d’aparcaments |  |  |  |  |
 
 **Zones**
 

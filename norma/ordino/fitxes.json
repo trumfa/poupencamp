@@ -10,7 +10,7 @@
   "descripcio": "Polígon d'Actuació de Sòl urbà ubicat a l'oest del nucli d'Ordino, i ubicada a l'est de la Carretera del Coll d'Ordino, des de la que hi té accés.  Es correspon amb l'àmbit de la urbanització Bony de l'Àrtic.",
   "superficie_m2": 1228.66,
   "objectius": [
-   "Garantir la compleció de la urbanització i la cessió dels sòls destinats a sistema viari que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir les condicions de solar d'acord amb la legislació vigent i les condicions mínimes previstes en"
+   "Garantir la compleció de la urbanització i la cessió dels sòls destinats a sistema viari que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir les condicions de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP."
   ],
   "taula": {
    "sistemes": [
@@ -86,7 +86,15 @@
      "pct_ch": null
     }
    ],
-   "zones": []
+   "zones": [
+    {
+     "codi": "ZU1 i ZU2",
+     "nom": "Zona urbana 1 i Zona urbana 2",
+     "sup": 9447.16,
+     "pct": "85,81%",
+     "pct_ch": null
+    }
+   ]
   },
   "parametres": {
    "Edificabilitat (text)": "Es regularà segons els paràmetres definits a la clau corresponent de les normes urbanístiques.",
@@ -194,7 +202,7 @@
   "descripcio": "Polígon d'Actuació de Sòl urbà ubicat al nord del nucli de La Cortinada, i ubicada  a l'oest de la CG-3 des de la que hi té accés.",
   "superficie_m2": 3705.75,
   "objectius": [
-   "Garantir la compleció de la urbanització de la carretera general 3 i la cessió dels sòls destinats a sistema viari, que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir les condicions de solar d'acord amb la legislació vigent i les condicions"
+   "Garantir la compleció de la urbanització de la carretera general 3 i la cessió dels sòls destinats a sistema viari, que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir les condicions de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP."
   ],
   "taula": {
    "sistemes": [
@@ -380,7 +388,7 @@
   "descripcio": "Polígon d'Actuació de Sòl urbà ubicat al nucli d'Arans amb accés des del carrer de Goyda.",
   "superficie_m2": 1345.51,
   "objectius": [
-   "Garantir la compleció de la urbanització inacabada del nucli antic d'Arans i la cessió dels sòls destinats a sistema viari que han de garantir que la parcel·la inclosa dins l'àmbit pugui adquirir la condició de solar d'acord amb la legislació vigent i les condicions"
+   "Garantir la compleció de la urbanització inacabada del nucli antic d'Arans i la cessió dels sòls destinats a sistema viari que han de garantir que la parcel·la inclosa dins l'àmbit pugui adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP."
   ],
   "taula": {
    "sistemes": [
@@ -445,7 +453,7 @@
   "descripcio": "Polígon d'Actuació de Sòl urbà ubicat al nord del nucli de Llorts, i ubicada a l'oest de la CG-3 des de la que hi té accés. Es correspon",
   "superficie_m2": 9944.49,
   "objectius": [
-   "Garantir la compleció de la urbanització inacabada de la Urbanització La Closa amb autorització anterior a l'entrada en vigor dels plans d'ordenació i urbanisme parroquials i la cessió dels sòls destinats a sistema viari que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest"
+   "Garantir la compleció de la urbanització inacabada de la Urbanització La Closa amb autorització anterior a l'entrada en vigor dels plans d'ordenació i urbanisme parroquials i la cessió dels sòls destinats a sistema viari que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP."
   ],
   "taula": {
    "sistemes": [
@@ -509,7 +517,7 @@
   "descripcio": "Polígon d'Actuació de Sòl urbà ubicat al sud del nucli del Serrat, ubicada a l'est de la CG-3 des de la que hi té accés. Es correspon",
   "superficie_m2": 5106.61,
   "objectius": [
-   "Garantir la compleció de la urbanització inacabada de la Urbanització Les Salines amb autorització anterior a l'entrada en vigor dels plans d'ordenació i urbanisme parroquials i la cessió dels sòls destinats a sistema viari que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest"
+   "Garantir la compleció de la urbanització inacabada de la Urbanització Les Salines amb autorització anterior a l'entrada en vigor dels plans d'ordenació i urbanisme parroquials i la cessió dels sòls destinats a sistema viari que han de garantir que totes les parcel·les incloses dins l'àmbit puguin adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP."
   ],
   "taula": {
    "sistemes": [
@@ -573,7 +581,7 @@
   "descripcio": "Polígon d'Actuació de Sòl urbà ubicat a l'est del nucli de Sornàs, ubicat a l'est de la CG-3 des de la que hi té accés.",
   "superficie_m2": 564.54,
   "objectius": [
-   "Garantir la compleció de la urbanització inacabada de la parcel·la de l'Edifici agrícola Terra dels Perecals, amb autorització anterior a l'entrada en vigor dels Plans d'Ordenació i Urbanisme Parroquials, i la cessió dels sòls destinats a sistema viari que han de garantir que la parcel·la inclosa dins l'àmbit pugui adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes"
+   "Garantir la compleció de la urbanització inacabada de la parcel·la de l'Edifici agrícola Terra dels Perecals, amb autorització anterior a l'entrada en vigor dels Plans d'Ordenació i Urbanisme Parroquials, i la cessió dels sòls destinats a sistema viari que han de garantir que la parcel·la inclosa dins l'àmbit pugui adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP."
   ],
   "taula": {
    "sistemes": [
@@ -637,7 +645,7 @@
   "descripcio": "Polígon d'Actuació de Sòl urbà ubicat a l'oest del nucli de La Cortinada, al final del carrer del Solà.",
   "superficie_m2": 1682.57,
   "objectius": [
-   "Garantir la compleció de la urbanització inacabada del carrer del Solà que dóna accés a dos habitatges unifamilars amb autorització anterior a l'entrada en vigor dels Plans d'Ordenació i Urbanisme Parroquials. Fer efectiva la cessió dels sòls destinats a sistema viari que han de garantir que les parcel·les incloses dins l'àmbit puguin adquirir les condicions de solar d'acord amb la legislació vigent i les"
+   "Garantir la compleció de la urbanització inacabada del carrer del Solà que dóna accés a dos habitatges unifamilars amb autorització anterior a l'entrada en vigor dels Plans d'Ordenació i Urbanisme Parroquials. Fer efectiva la cessió dels sòls destinats a sistema viari que han de garantir que les parcel·les incloses dins l'àmbit puguin adquirir les condicions de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP."
   ],
   "taula": {
    "sistemes": [
@@ -701,7 +709,7 @@
   "descripcio": "Polígon d'Actuació de Sòl urbà ubicat al nord del nucli d'Arans, ubicat a l'est de la CG-3 des de la que hi té accés.",
   "superficie_m2": 476.02,
   "objectius": [
-   "Garantir la compleció de la urbanització inacabada de la parcel·la de la Borda Molines, amb autorització anterior a l'entrada en vigor dels Plans d'Ordenació i Urbanisme Parroquials, i la cessió dels sòls destinats a sistema viari que han de garantir que la parcel·la inclosa dins l'àmbit pugui adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest"
+   "Garantir la compleció de la urbanització inacabada de la parcel·la de la Borda Molines, amb autorització anterior a l'entrada en vigor dels Plans d'Ordenació i Urbanisme Parroquials, i la cessió dels sòls destinats a sistema viari que han de garantir que la parcel·la inclosa dins l'àmbit pugui adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP."
   ],
   "taula": {
    "sistemes": [
@@ -853,7 +861,8 @@
      "nom": "Cessió de sistemes",
      "sup": 223.83,
      "pct": "14,78%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -964,7 +973,8 @@
      "nom": "Cessió de sistemes",
      "sup": 379.66,
      "pct": "14,60%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -1076,7 +1086,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1148.63,
      "pct": "12,00%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -1188,7 +1199,8 @@
      "nom": "Cessió de sistemes",
      "sup": 207.7,
      "pct": "10,63%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -1299,7 +1311,8 @@
      "nom": "Cessió de sistemes",
      "sup": 788.57,
      "pct": "14,67%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -1411,7 +1424,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1403.08,
      "pct": "12,25%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -1526,7 +1540,8 @@
      "nom": "Cessió de sistemes",
      "sup": 383.06,
      "pct": "12,05%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -1615,7 +1630,7 @@
   "superficie_m2": 8921.86,
   "objectius": [
    "Permetre la colmatació del nucli històric d'Arans amb una ordenació sensible i coherent amb la seva imatge.",
-   "Obtenir una cessió per a espai lliure la cruïlla entre el carrer del Cap del Poble i el carrer la Callissa que completi l'estructura d'espais"
+   "Obtenir una cessió per a espai lliure la cruïlla entre el carrer del Cap del Poble i el carrer la Callissa que completi l'estructura d'espais lliures del nucli."
   ],
   "taula": {
    "sistemes": [
@@ -1638,7 +1653,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1338.28,
      "pct": "15,00%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -1749,7 +1765,8 @@
      "nom": "Cessió de sistemes",
      "sup": 707.52,
      "pct": "11,22%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -1861,7 +1878,8 @@
      "nom": "Cessió de sistemes",
      "sup": 493.12,
      "pct": "12,17%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -1974,7 +1992,8 @@
      "nom": "Cessió de sistemes",
      "sup": 2101.55,
      "pct": "10,99%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -2085,7 +2104,8 @@
      "nom": "Cessió de sistemes",
      "sup": 622.02,
      "pct": "11,14%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -2196,7 +2216,8 @@
      "nom": "Cessió de sistemes",
      "sup": 281.62,
      "pct": "15,00%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -2284,7 +2305,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbà no consolidat rural ubicada al sud del nucli del Serrat, a la banda est i oest de la CG3.",
   "superficie_m2": 3851.64,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -2369,7 +2390,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbà no consolidat rural ubicada a l'est del nucli de El Serrat.",
   "superficie_m2": 2868.09,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -2454,7 +2475,8 @@
   "descripcio": "Unitat d'Actuació de Sòl urbà no consolidat ubicada al Serrat, delimitada a nord, sud i oest amb el desviament de la CG-3 previst pel PSNIV, i a est pel casc antic del Serrat. Correspon a la urbanització històrica de la Prada del Serrat.",
   "superficie_m2": 90465.67,
   "objectius": [
-   "Permetre el creixement del nucli històric del Serrat amb una ordenació respectuosa i coherent amb la seva imatge. Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia, mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic"
+   "Permetre el creixement del nucli històric del Serrat amb una ordenació respectuosa i coherent amb la seva imatge. Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia, mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones.",
+   "Aconseguir una cessió d'aparcaments i parcs vinculats al Parc Fluvial del Valira i a l'estructra del nucli històric del Serrat, que garanteixi la consolidació de l'accessibilitat d'espais de trobada dins del nucli."
   ],
   "taula": {
    "sistemes": [
@@ -2501,7 +2523,22 @@
      "pct_ch": null
     }
    ],
-   "zones": []
+   "zones": [
+    {
+     "codi": "Z2C/Z2B",
+     "nom": "Zona de protecció del nucli antic 2/3",
+     "sup": 7023.18,
+     "pct": "7,76%",
+     "pct_ch": null
+    },
+    {
+     "codi": "ZP2",
+     "nom": "Zona de protecció rural 2",
+     "sup": 65432.79,
+     "pct": "72,33%",
+     "pct_ch": null
+    }
+   ]
   },
   "parametres": {
    "Edificabilitat (text)": "Es regularà segons els paràmetres definits a la clau corresponent de les normes urbanístiques.",
@@ -2576,7 +2613,8 @@
      "nom": "Cessió de sistemes",
      "sup": 2061.95,
      "pct": "13,07%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -2600,7 +2638,15 @@
      "pct_ch": null
     }
    ],
-   "zones": []
+   "zones": [
+    {
+     "codi": "Z2B i Z2C",
+     "nom": "Zona de protecció nucli antic 2 i 3",
+     "sup": 11684.36,
+     "pct": "74,07%",
+     "pct_ch": null
+    }
+   ]
   },
   "parametres": {
    "Edificabilitat neta segons clau": "1,05 m²st/m²s",
@@ -2681,7 +2727,8 @@
      "nom": "Cessió de sistemes",
      "sup": 761.36,
      "pct": "11,15%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -2791,7 +2838,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1135.17,
      "pct": "14,03%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -2902,7 +2950,8 @@
      "nom": "Cessió de sistemes",
      "sup": 648.69,
      "pct": "13,45%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -3014,7 +3063,8 @@
      "nom": "Cessió de sistemes",
      "sup": 897.56,
      "pct": "12,10%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -3103,7 +3153,7 @@
   "superficie_m2": 13921.0,
   "objectius": [
    "Permetre la colmatació del nucli històric del Serrat amb una ordenació respectuosa i coherent amb la seva imatge.",
-   "Obtenir una cessió d'espais lliures que garanteixi la protecció de Sant Pere del Serrat i una zona d'aparcament que asseguri l'accessibilitat"
+   "Obtenir una cessió d'espais lliures que garanteixi la protecció de Sant Pere del Serrat i una zona d'aparcament que asseguri l'accessibilitat del nucli."
   ],
   "taula": {
    "sistemes": [
@@ -3126,7 +3176,8 @@
      "nom": "Cessió de sistemes",
      "sup": 2086.34,
      "pct": "15,0%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -3244,7 +3295,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1143.15,
      "pct": "11,93%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -3333,7 +3385,7 @@
   "superficie_m2": 16564.49,
   "objectius": [
    "Permetre el creixement sud d'Ordino mitjançant una ordenació residencial aïllada.",
-   "Donar continuitat al carrer urbanitzat de la UA 18B fins a la carretera del Coll d'Ordino, i garantir la funcionalitat en anella del sistema"
+   "Donar continuitat al carrer urbanitzat de la UA 18B fins a la carretera del Coll d'Ordino, i garantir la funcionalitat en anella del sistema viari del nucli. Obtenir una cessió d'espais lliures que permeti connectar el camí rural que limita la UA18B amb el vial proposat a l'àmbit, i una altra en continuitat amb l'espai lliure proposat a la UA22."
   ],
   "taula": {
    "sistemes": [
@@ -3356,7 +3408,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1765.08,
      "pct": "10,66%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -3470,7 +3523,8 @@
   "superficie_m2": 41093.74,
   "objectius": [
    "Permetre el creixement oest d'Ordino amb una ordenació aïllada.",
-   "Obtenir les cessions de l'àmbit vinculades a la protecció de l'ermita de Santa Bàrbara i al Parc Fluvial, així com també a un aparcament"
+   "Obtenir les cessions de l'àmbit vinculades a la protecció de l'ermita de Santa Bàrbara i al Parc Fluvial, així com també a un aparcament que doni servei a la banda sud de la Parròquia.",
+   "Aconseguir i urbanitzar el Parc Fluvial que circula pel límit oest del sector i connecta l'accés des de la CG3 a l'ermita de Santa Bàrbara. Restituir el Camí Ral i l'entorn de l'església de Santa Bàrbara d'Ordino. Recollir la baixada cívica de la UA20 i del carrer de la Clota verda i dirigir-la al Parc Fluvial."
   ],
   "taula": {
    "sistemes": [
@@ -3493,7 +3547,8 @@
      "nom": "Cessió de sistemes",
      "sup": 4246.98,
      "pct": "10,33%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -3591,7 +3646,7 @@
   "objectius": [
    "Permetre el creixement oest d'Ordino al límit amb la CG3 amb una ordenació aïllada.",
    "Connectar el carrer de l'Anglada amb el carrer de la Clota Verda, i el carrer Narciso Yepes.",
-   "Obtenir una cessió d'espais lliures i/o equipaments que complementi el pol equipat format pel Centre d'Alt Rendiment i l'escola"
+   "Obtenir una cessió d'espais lliures i/o equipaments que complementi el pol equipat format pel Centre d'Alt Rendiment i l'escola andorrana. Preveure una baixada per a vianants que connecti l'àmbit amb les UA27 i UA19."
   ],
   "taula": {
    "sistemes": [
@@ -3614,7 +3669,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1562.31,
      "pct": "9,75%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -3928,7 +3984,7 @@
   "objectius": [
    "Permetre el creixement sud d'Ordino mitjançant una ordenació residencial aïllada.",
    "Connectar al carrer de la Covanella amb el carrer del Pradàs mitjançant un viari en anella. Proposar un sistema viari rodat que garanteixi la funcionalitat de l'àmbit evitant els culs de sac.",
-   "Obtenir una cessió d'espais lliures que garanteixi la protecció del curs fluvial existent i alhora permeti la connexió transversal per a"
+   "Obtenir una cessió d'espais lliures que garanteixi la protecció del curs fluvial existent i alhora permeti la connexió transversal per a vianants de l'àmbit amb el centre d'Ordino."
   ],
   "taula": {
    "sistemes": [
@@ -3951,7 +4007,8 @@
      "nom": "Cessió de sistemes",
      "sup": 2705.25,
      "pct": "11,24%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -4154,7 +4211,7 @@
   "objectius": [
    "Permetre el creixement sud d'Ordino mitjançant una ordenació residencial aïllada.",
    "Connectar al carrer de la Covanella amb el carrer del Pradàs mitjançant un viari en anella. Proposar un sistema viari rodat que garanteixi la funcionalitat de l'àmbit evitant els culs de sac.",
-   "Obtenir una cessió d'espais lliures que garanteixi la protecció del curs fluvial existent i alhora permeti la connexió dels verds urbans i"
+   "Obtenir una cessió d'espais lliures que garanteixi la protecció del curs fluvial existent i alhora permeti la connexió dels verds urbans i terriotrials i la protecció del Camí rural existent."
   ],
   "taula": {
    "sistemes": [
@@ -4177,7 +4234,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1366.7,
      "pct": "13,22%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -4265,7 +4323,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable ubicada a l'oest del casc antic d'Ordino, delimitada a nord amb el riu Valira, a sud i a est amb la CG-3 i sòl urbà consolidat, i a oest amb el desviament de la CG-3 previst pel PSNIV.",
   "superficie_m2": 41444.82,
   "objectius": [
-   "Permetre el creixement oest d'Ordino amb una ordenació aïllada. Obtenir una cessió d'equipaments destinada a aparcaments que garanteixi l'accessibilitat al nucli d'Ordino. Obtenir una cessió d'espai lliure vinculat a l'ermita de Santa Bàrbara que garanteixi la seva protecció i funcioni com a porta del nucli al"
+   "Permetre el creixement oest d'Ordino amb una ordenació aïllada. Obtenir una cessió d'equipaments destinada a aparcaments que garanteixi l'accessibilitat al nucli d'Ordino. Obtenir una cessió d'espai lliure vinculat a l'ermita de Santa Bàrbara que garanteixi la seva protecció i funcioni com a porta del nucli al Parc Fluvial. Aconseguir la reurbanització del carrer de Santa Bàrbara com a recorregut cívic de qualitat des del centre d'Ordino fins el Parc Fluvial. Obtenir i urbanitzar el Parc Fluvial que circula pel nord-oest del sector. Garantir una connexió des del sector cap el nucli antic d'Ordino."
   ],
   "taula": {
    "sistemes": [
@@ -4288,7 +4346,8 @@
      "nom": "Cessió de sistemes",
      "sup": 4824.67,
      "pct": "11,64%",
-     "pct_ch": null
+     "pct_ch": null,
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -4399,7 +4458,8 @@
      "nom": "Cessió de sistemes",
      "sup": 514.96,
      "pct": "14,25%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -4534,7 +4594,15 @@
      "pct_ch": null
     }
    ],
-   "zones": []
+   "zones": [
+    {
+     "codi": "ZAE/E",
+     "nom": "Zona d'Activitat Econòmica / Equipament",
+     "sup": 24415.04,
+     "pct": "58,97%",
+     "pct_ch": null
+    }
+   ]
   },
   "parametres": {
    "Edificabilitat neta segons clau": "1,65 m²st/m²s",
@@ -4590,7 +4658,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable ubicada al nord del nucli d'Ordino, delimitada a nord i a sud per Sòl no urbanitzable, a est per",
   "superficie_m2": 6150.14,
   "objectius": [
-   "Permetre el creixement nord d'Ordino al límit amb la CG3 amb una ordenació aïllada. Obtenir una cessió d'espais lliures que permeti aconseguir el separador entre el nucli consolidat d'Ordino i el cementiri i el sud de"
+   "Permetre el creixement nord d'Ordino al límit amb la CG3 amb una ordenació aïllada. Obtenir una cessió d'espais lliures que permeti aconseguir el separador entre el nucli consolidat d'Ordino i el cementiri i el sud de Sornàs."
   ],
   "taula": {
    "sistemes": [
@@ -4613,7 +4681,8 @@
      "nom": "Cessió de sistemes",
      "sup": 845.69,
      "pct": "13,75%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -4724,7 +4793,8 @@
      "nom": "Cessió de sistemes",
      "sup": 986.13,
      "pct": "13,12%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -4838,7 +4908,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1890.25,
      "pct": "11,35%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -4952,7 +5023,8 @@
      "nom": "Cessió de sistemes",
      "sup": 475.83,
      "pct": "15,00%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -5064,7 +5136,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1709.77,
      "pct": "11,16%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -5174,7 +5247,8 @@
      "nom": "Cessió de sistemes",
      "sup": 2665.07,
      "pct": "13,33%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -5286,7 +5360,8 @@
      "nom": "Cessió de sistemes",
      "sup": 3689.97,
      "pct": "12,53%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -5397,7 +5472,8 @@
      "nom": "Cessió de sistemes",
      "sup": 467.02,
      "pct": "13,27%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -5509,7 +5585,8 @@
      "nom": "Cessió de sistemes",
      "sup": 600.18,
      "pct": "8,22%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -5621,7 +5698,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1490.68,
      "pct": "15,00%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -5717,7 +5795,7 @@
   "superficie_m2": 17601.49,
   "objectius": [
    "Permetre el creixement del nucli històric d'Arans amb una ordenació sensible i coherent amb la seva imatge.",
-   "Garantir una cessió d'espais lliures que funcioni com a connector transversal pel nou creixement i com a lloc d'estada del nou àmbit"
+   "Garantir una cessió d'espais lliures que funcioni com a connector transversal pel nou creixement i com a lloc d'estada del nou àmbit en desenvolupament."
   ],
   "taula": {
    "sistemes": [
@@ -5740,7 +5818,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1937.87,
      "pct": "11,01%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -5859,7 +5938,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1251.79,
      "pct": "11,86%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -5977,7 +6057,8 @@
      "nom": "Cessió de sistemes",
      "sup": 1565.06,
      "pct": "12,90%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -6089,7 +6170,8 @@
      "nom": "Cessió de sistemes",
      "sup": 710.79,
      "pct": "8,65%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -6115,7 +6197,7 @@
    ],
    "zones": [
     {
-     "codi": "Z2C/",
+     "codi": "Z2C/Z2B",
      "nom": "Zona de protecció de nucli antic 2/3",
      "sup": 4027.84,
      "pct": "49,01%",
@@ -6201,7 +6283,8 @@
      "nom": "Cessió de sistemes",
      "sup": 2606.36,
      "pct": "12,00%",
-     "pct_ch": "15,00%"
+     "pct_ch": "15,00%",
+     "subtotal": true
     },
     {
      "codi": "P",
@@ -6289,7 +6372,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural al nord del nucli del Segudet.",
   "superficie_m2": 7504.9,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -6374,7 +6457,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord-oest del nucli del Segudet.",
   "superficie_m2": 6177.13,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -6459,7 +6542,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord del nucli del Segudet.",
   "superficie_m2": 8730.2,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -6544,7 +6627,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli d'Ordino, a la zona de la Gonarda.",
   "superficie_m2": 7643.74,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -6629,7 +6712,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli d'Ordino, a la zona de la Gonarda.",
   "superficie_m2": 47823.3,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -6714,7 +6797,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli d'Ordino, a la zona de la Gonarda.",
   "superficie_m2": 19171.9,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -6799,7 +6882,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli d'Ordino, a la zona de la Gonarda.",
   "superficie_m2": 17858.12,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -6887,7 +6970,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli d'Ordino, a la zona de la Gonarda.",
   "superficie_m2": 4095.83,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -6972,7 +7055,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural a l'oest del nucli d'Ordino, ubicada al fons de vall.",
   "superficie_m2": 206941.59,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -7058,7 +7141,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural a l'oest del nucli d'Ordino, ubicada al fons de vall.",
   "superficie_m2": 102540.37,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -7148,7 +7231,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural a l'oest del nucli d'Ordino, ubicada a mitja vessant al límite amb el Comú de La Massana",
   "superficie_m2": 2449.18,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -7236,7 +7319,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli d'Ordino.",
   "superficie_m2": 9464.49,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -7321,7 +7404,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli d'Ordino.",
   "superficie_m2": 5272.5,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -7406,7 +7489,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli d'Ordino.",
   "superficie_m2": 11011.88,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -7491,7 +7574,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sudest del nucli d'Ordino.",
   "superficie_m2": 17974.09,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -7576,7 +7659,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sudest del nucli d'Ordino.",
   "superficie_m2": 6443.53,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -7661,7 +7744,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del nucli d'Ordino.",
   "superficie_m2": 26947.12,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -7746,7 +7829,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del nucli d'Ordino.",
   "superficie_m2": 64224.8,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -7831,7 +7914,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del nucli de Segudet.",
   "superficie_m2": 35467.23,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -7916,7 +7999,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del nucli de Segudet.",
   "superficie_m2": 13667.07,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -8001,7 +8084,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del nucli de Segudet.",
   "superficie_m2": 46228.48,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -8086,7 +8169,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre els nuclis d'Ordino i Sornàs, a la zona de la Uïna.",
   "superficie_m2": 21398.3,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -8171,7 +8254,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre els nuclis d'Ordino i Sornàs, a la zona de la Uïna.",
   "superficie_m2": 39753.79,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -8256,7 +8339,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest del nucli de Sornàs, a la zona de la Llonga.",
   "superficie_m2": 31758.78,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -8341,7 +8424,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest del nucli de Sornàs, a la zona del fons de vall.",
   "superficie_m2": 4773.62,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -8429,7 +8512,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest del nucli de Sornàs, a la zona del fons de vall.",
   "superficie_m2": 15040.25,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -8514,7 +8597,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord del nucli d'Ordino.",
   "superficie_m2": 70945.78,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -8599,7 +8682,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre el nucli d'Ordino i el de Sornàs.",
   "superficie_m2": 3154.45,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -8684,7 +8767,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del nucli de Sornàs, a la part alta.",
   "superficie_m2": 86421.41,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -8769,7 +8852,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord del nucli de Sornàs.",
   "superficie_m2": 42767.27,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -8854,7 +8937,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli de Sornàs.",
   "superficie_m2": 7142.46,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -8939,7 +9022,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest del nucli d'Ansalonga, amb accés des de la CG-3.",
   "superficie_m2": 45231.47,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -9024,7 +9107,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest del casc antic d'Ansalonga, amb accés des de la CG3.",
   "superficie_m2": 26390.18,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -9109,7 +9192,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre els nuclis de La Cortinada i Ansalonga.",
   "superficie_m2": 41306.27,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -9197,7 +9280,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre els nuclis de Sornàs i Ansalonga, al fons de vall, amb accés directe des de",
   "superficie_m2": 30757.7,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -9282,7 +9365,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre els nuclis de Sornàs i Ansalonga, al fons de vall, amb accés directe des de",
   "superficie_m2": 9333.51,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -9367,7 +9450,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del casc antic d'Ansalonga.",
   "superficie_m2": 6955.67,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -9452,7 +9535,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord del casc antic de Sornàs.",
   "superficie_m2": 57397.94,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -9537,7 +9620,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord de Sornàs, a la zona de Les Planes.",
   "superficie_m2": 110899.39,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -9622,7 +9705,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord d'Ansalonga.",
   "superficie_m2": 28105.02,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -9710,7 +9793,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli de La Cortinada, amb accés des de la CG3.",
   "superficie_m2": 20470.24,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -9795,7 +9878,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli de La Cortinada, al fons de vall, amb accés des de la CG3.",
   "superficie_m2": 17412.7,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -9880,7 +9963,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a la zona de les Masanelles, al sud de La Cortinada.",
   "superficie_m2": 17653.97,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -9965,7 +10048,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a la zona de les Masanelles, al sud de la Cortinada.",
   "superficie_m2": 28715.92,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -10050,7 +10133,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del casc antic de La Cortinada.",
   "superficie_m2": 23703.04,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -10135,7 +10218,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del nucli de la Cortinada, a la zona de la Trava.",
   "superficie_m2": 13884.49,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -10220,7 +10303,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest del casc antic de La Cortinada.",
   "superficie_m2": 16162.98,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -10308,7 +10391,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est de La Cortinada.",
   "superficie_m2": 28877.71,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -10393,7 +10476,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest de la zona dels xalets de la Cortinada.",
   "superficie_m2": 22496.32,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -10478,7 +10561,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest del nucli d'Arans.",
   "superficie_m2": 17289.0,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -10563,7 +10646,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest del nucli d'Arans.",
   "superficie_m2": 9125.73,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -10648,7 +10731,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del nucli d'Arans, al fons de vall, amb accés des de la CG3.",
   "superficie_m2": 26142.89,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -10733,7 +10816,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre el casc antic d'Arans i el de Llorts, a l'est de la CG3, a la zona de fons de vall i",
   "superficie_m2": 57585.95,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -10818,7 +10901,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre el casc antic d'Arans i el de Llorts, a l'est de la CG3, a la zona de mitja vessant.",
   "superficie_m2": 85442.06,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -10903,7 +10986,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre el casc antic d'Arans i el de Llorts, a l'est de la CG3, a la zona de fons de vall.",
   "superficie_m2": 37776.72,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -10988,7 +11071,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre el casc antic d'Arans i el de Llorts, a l'est de la CG3.",
   "superficie_m2": 11732.59,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -11073,7 +11156,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord d'Arans, amb accés des del carrer de les Ribes.",
   "superficie_m2": 31780.18,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -11158,7 +11241,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada l'est del casc antic d'Arans, al fons de vall, amb accés des de la CG3.",
   "superficie_m2": 73742.9,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -11246,7 +11329,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre el casc antic d'Arans i el de Llorts, a la banda oest de la CG3 i amb accés des",
   "superficie_m2": 29969.61,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -11331,7 +11414,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre el casc antic d'Arans i el de Llorts, al fons de vall i amb accés des de la CG3. Àmbit amb Pla Parcial aprovat el 30 d'abril de 2015, publicat al bopa el 13 de maig de 2015,  i elevat a públic.",
   "superficie_m2": 32640.44,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -11416,7 +11499,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del casc antic de Llorts, a la zona del Vilaró, al fons de vall.",
   "superficie_m2": 25544.18,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -11501,7 +11584,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del casc antic de Llorts, a la zona del Vilaró, al fons de vall.",
   "superficie_m2": 5584.56,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -11586,7 +11669,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord-est del nucli d'Ordino camí del Casamanya.",
   "superficie_m2": 40283.53,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -11671,7 +11754,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord-est del nucli d'Ordino.",
   "superficie_m2": 33410.32,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -11756,7 +11839,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord-est del nucli d'Ordino.",
   "superficie_m2": 38493.0,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -11841,7 +11924,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord-est del nucli d'Ordino.",
   "superficie_m2": 41507.67,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -11926,7 +12009,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural al nord-oest del nucli de La Cortinada.",
   "superficie_m2": 1254.43,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -12011,7 +12094,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest dels xalets de la Cortinada.",
   "superficie_m2": 35905.87,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -12095,7 +12178,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest del casc antic d'Arans, a la plana del Grau.",
   "superficie_m2": 30298.38,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -12183,7 +12266,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre el casc antic d'Arans i el de Llorts, a la zona dels camps de la Cortinada, a la",
   "superficie_m2": 124859.65,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -12268,7 +12351,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre el casc antic d'Arans i el de Llorts, a la zona est de la CG3, a la part alta de la",
   "superficie_m2": 285854.18,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -12353,7 +12436,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del casc antic de Llorts, amb accés des de la CG3.",
   "superficie_m2": 10155.58,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -12438,7 +12521,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud-est del casc antic de Llorts,  al fons de vall.",
   "superficie_m2": 21687.62,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -12523,7 +12606,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest del casc antic de Llorts.",
   "superficie_m2": 46034.4,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -12611,7 +12694,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del casc antic de Llorts.",
   "superficie_m2": 22891.23,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -12696,7 +12779,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest del casc antic de Llorts.",
   "superficie_m2": 24453.34,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -12781,7 +12864,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural lubicada a l'est del casc antic de Llorts, al fons de vall i amb accés des de la CG3.",
   "superficie_m2": 31652.82,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -12866,7 +12949,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural lubicada a l'est del casc antic de Llorts, al fons de vall i amb accés des de la CG3.",
   "superficie_m2": 11511.1,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -12951,7 +13034,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord-est del casc antic de Llorts.",
   "superficie_m2": 13952.11,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -13036,7 +13119,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord oest del nucli de Llorts, a la zona de fons de vall.",
   "superficie_m2": 10754.25,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -13121,7 +13204,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada l'est del casc antic Llorts.",
   "superficie_m2": 26938.82,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -13206,7 +13289,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est de Les Salines, a la banda est de la CG3.",
   "superficie_m2": 76851.51,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -13290,7 +13373,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est de Les Salines, a la banda est de la CG3.",
   "superficie_m2": 25845.38,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -13375,7 +13458,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli del Serrat, a la banda est de la CG3.",
   "superficie_m2": 25634.28,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -13460,7 +13543,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord-oest del casc antic Llorts, a la part alta de la vessant.",
   "superficie_m2": 82432.85,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -13545,7 +13628,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord-est del nucli de Llorts i de la urbanització de la Closa.",
   "superficie_m2": 68092.9,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -13630,7 +13713,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada entre Llorts i les Salines, a la banda oest de la CG3.",
   "superficie_m2": 26637.65,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori d'alta muntanya - constituit majoritariament per paisatges forestals i de pastura - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones d'alta muntanya."
   ],
   "taula": {
    "sistemes": [
@@ -13715,7 +13798,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud de la urbanització Les Salines, al fons de vall.",
   "superficie_m2": 27277.69,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -13800,7 +13883,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud de la urbanització Les Salines, al fons de vall.",
   "superficie_m2": 15629.08,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -13885,7 +13968,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud de la urbanització Les Salines.",
   "superficie_m2": 8077.29,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -13970,7 +14053,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud la urbanització Les Salines.",
   "superficie_m2": 15156.73,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -14055,7 +14138,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud la urbanització Les Salines.",
   "superficie_m2": 6058.81,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -14140,7 +14223,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud-est la urbanització Les Salines, a la banda est de la CG3.",
   "superficie_m2": 24758.52,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -14225,7 +14308,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli del Serrat. Àmbit amb Pla Parcial aprovat el 30 de juny de 2016, publicat al bopa el 6 de juliol de 2016,  i elevat a públic.",
   "superficie_m2": 20790.99,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -14313,7 +14396,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del nucli del Serrat, al fons de vall.",
   "superficie_m2": 14907.63,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -14398,7 +14481,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'oest del nucli de El Serrat.",
   "superficie_m2": 7989.96,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -14486,7 +14569,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud-oest del casc antic de El Serrat.",
   "superficie_m2": 27649.36,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -14571,7 +14654,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al sud del casc antic de El Serrat.",
   "superficie_m2": 37706.88,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -14656,7 +14739,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del nucli de El Serrat.",
   "superficie_m2": 13807.18,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -14741,7 +14824,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del nucli de El Serrat.",
   "superficie_m2": 46511.92,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -14829,7 +14912,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord-est del nucli de El Serrat, direcció Sorteny.",
   "superficie_m2": 57344.71,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -14914,7 +14997,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord-est del nucli de El Serrat.",
   "superficie_m2": 6665.31,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major"
+   "Ordenar l'àmbit respectant els valors del fons de Vall i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl, el manteniment del model polinuclear i la presevació el riu Valira com a element de major valor identitari d'Ordino. Consolidar el Parc Fluvial del Valira associat al Camí Ral i al riu i potenciar i preservar els seus valors patrimonials alhora que es facilitita el seu ús públic i social."
   ],
   "taula": {
    "sistemes": [
@@ -14999,7 +15082,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord del nucli de El Serrat.",
   "superficie_m2": 28735.14,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -15084,7 +15167,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada a l'est del nucli de El Serrat, al camí de l'Encodina.",
   "superficie_m2": 24087.29,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -15169,7 +15252,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord del nucli de El Serrat.",
   "superficie_m2": 13604.45,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -15254,7 +15337,7 @@
   "descripcio": "Unitat d'Actuació de Sòl urbanitzable rural ubicada al nord-oest del nucli de El Serrat, a la zona d'Arcalís.",
   "superficie_m2": 3212.26,
   "objectius": [
-   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents"
+   "Ordenar l'àmbit respectant els valors del territori de mitja vessant - constituïts majoritàriament per paisatges agraris de muntanya i forestals - i l'estructura verda i blava de la Parròquia mitjançant un creixement controlat que garanteixi la reducció de l'ocupació del sòl i transformació del territori i la presevació dels recursos naturals i dels paisatges d'alt valor cultural, ambiental o paisatgístic preexistents en aquestes zones."
   ],
   "taula": {
    "sistemes": [
@@ -15340,7 +15423,7 @@
   "descripcio": "Situada a Ordino, confronta al Nord amb sòl urbà consolidat, a l'Est amb sol urbà consolidat, al Sud amb sòl no urbanitzable i a l’Oest",
   "superficie_m2": 19211.7,
   "objectius": [
-   "La unitat d’actuació es situa al sud de la parròquia, és de dimensions mitjanes i necessitarà del desenvolupament d'altres unitats"
+   "La unitat d’actuació es situa al sud de la parròquia, és de dimensions mitjanes i necessitarà del desenvolupament d'altres unitats properes per la seva total urbanització. Es permet la sectorització de la unitat pel seu desenvolupament per fases successives."
   ],
   "taula": {
    "sistemes": [

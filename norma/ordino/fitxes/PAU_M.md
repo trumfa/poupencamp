@@ -22,7 +22,7 @@ Polígon d'Actuació de Sòl urbà ubicat al nord del nucli d'Arans, ubicat a l'
 
 ## Objectius
 
-Garantir la compleció de la urbanització inacabada de la parcel·la de la Borda Molines, amb autorització anterior a l'entrada en vigor dels Plans d'Ordenació i Urbanisme Parroquials, i la cessió dels sòls destinats a sistema viari que han de garantir que la parcel·la inclosa dins l'àmbit pugui adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest
+Garantir la compleció de la urbanització inacabada de la parcel·la de la Borda Molines, amb autorització anterior a l'entrada en vigor dels Plans d'Ordenació i Urbanisme Parroquials, i la cessió dels sòls destinats a sistema viari que han de garantir que la parcel·la inclosa dins l'àmbit pugui adquirir la condició de solar d'acord amb la legislació vigent i les condicions mínimes previstes en aquest POUP.
 
 
 ## Sistemes i zones

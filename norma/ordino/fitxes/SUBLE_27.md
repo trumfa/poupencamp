@@ -22,21 +22,21 @@ Unitat d'Actuació de Sòl urbanitzable ubicada a l'oest del casc antic d'Ordino
 
 ## Objectius
 
-Permetre el creixement oest d'Ordino amb una ordenació aïllada. Obtenir una cessió d'equipaments destinada a aparcaments que garanteixi l'accessibilitat al nucli d'Ordino. Obtenir una cessió d'espai lliure vinculat a l'ermita de Santa Bàrbara que garanteixi la seva protecció i funcioni com a porta del nucli al
+Permetre el creixement oest d'Ordino amb una ordenació aïllada. Obtenir una cessió d'equipaments destinada a aparcaments que garanteixi l'accessibilitat al nucli d'Ordino. Obtenir una cessió d'espai lliure vinculat a l'ermita de Santa Bàrbara que garanteixi la seva protecció i funcioni com a porta del nucli al Parc Fluvial. Aconseguir la reurbanització del carrer de Santa Bàrbara com a recorregut cívic de qualitat des del centre d'Ordino fins el Parc Fluvial. Obtenir i urbanitzar el Parc Fluvial que circula pel nord-oest del sector. Garantir una connexió des del sector cap el nucli antic d'Ordino.
 
 
 ## Sistemes i zones
 
 **Sistemes**
 
-| Codi | Nom | Superfície (m²) | % |
-|---|---|---|---|
-| C | Sistema de comunicacions | 8180.36 | 19,74% |
-| H | Sistema hidrològic | 1100.0 | 2,65% |
-| P-E-A | Cessió de sistemes | 4824.67 | 11,64% |
-| P | Sistema d'espais lliures | 2412.33 | 5,82% |
-| E | Sistema d’equipaments |  |  |
-| A | Sistema d’aparcaments | 2412.33 | 5,82% |
+| Codi | Nom | Superfície (m²) | % | subtotal |
+|---|---|---|---|---|
+| C | Sistema de comunicacions | 8180.36 | 19,74% |  |
+| H | Sistema hidrològic | 1100.0 | 2,65% |  |
+| P-E-A | Cessió de sistemes | 4824.67 | 11,64% | True |
+| P | Sistema d'espais lliures | 2412.33 | 5,82% |  |
+| E | Sistema d’equipaments |  |  |  |
+| A | Sistema d’aparcaments | 2412.33 | 5,82% |  |
 
 **Zones**
 
