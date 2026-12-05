@@ -7130,7 +7130,12 @@
   "cls": "SUBLE",
   "codi": "14b",
   "nom": "SUBLE 14b",
-  "id": "SUBLE_14b"
+  "id": "SUBLE_14b",
+  "derogada": {
+   "per": "M01",
+   "data": "2026-05-13",
+   "nota": "La 1a modificació (BOPA núm. 46 del 13-5-2026) uneix les UA 14a i 14b en una sola unitat, la 14a: la fitxa de la 14b s'elimina."
+  }
  },
  {
   "capcalera": "UA 14c",

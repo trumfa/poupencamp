@@ -1,7 +1,7 @@
 ---
 parroquia: ordino
 pla: POUPO
-versio: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)
+versio: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)
 titol: "Títol VII. Ordinacions de rehabilitació i de protecció i conservació dels elements d’interès cultural, natural i paisatgístic"
 articles: 189-206
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol VII. Ordinacions de rehabilitació i de protecció i conservació dels elements d’interès cultural, natural i paisatgístic
 
-*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)*
+*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)*
 
 ## Capítol 1. Ordinacions de rehabilitació
 
@@ -26,7 +26,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3.** La reconstrucció de cabanes i bordes en ruïna, de les quals s’infereix el volum històric, o que es puguin documentar, s’entendrà com una obra de rehabilitació o de reforma sempre que no s’excedeixi la volumetria històrica que s’ha de substituir.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 87*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 87*
 
 <a id="art-190"></a>
 #### Article 190. Obres d’ampliació
@@ -37,7 +37,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **3.** Les obres d’ampliació poden autoritzar-se quan es compleixin els requisits establerts per al conjunt de l’edificació derivats dels usos a què es destini l’edifici, excepte els requisits d’aparcament, que es podran satisfer per alguna de les vies definides en les exigències d’aparcament per ampliacions i canvi d’ús en edificis existents.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 87*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 87*
 
 <a id="art-191"></a>
 #### Article 191. Obres de rehabilitació o reforma
@@ -60,7 +60,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **5.** En obres de rehabilitació o reforma d’edificis que es trobin inscrits a l’Inventari general del patrimoni cultural d’Andorra, en què el compliment de les determinacions establertes en les normes bàsiques i reglaments vigents suposi l’alteració dels valors pels quals s’hagi inscrit l’edifici en aquest inventari, es podran adoptar mesures alternatives a les establertes prèvia justificació.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 87*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 87*
 
 <a id="art-192"></a>
 #### Article 192. Règim de fora d’ordenació
@@ -81,7 +81,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 **8.** En les edificacions o instal·lacions que total o parcialment es trobin en zones exposades a risc natural qualificat amb perillositat alta en les cartografies oficials aprovades per Govern, només es poden atorgar llicències per a les actuacions excepcionals en sòl no urbanitzable en zones exposades a riscos naturals i per a les obres que tinguin per objecte, exclusivament, reparacions necessàries per conservar l’edifici i treballs que siguin exigibles per a la seguretat, la salubritat i l’adequació de l’edificació a les disposicions de la Llei d’accessibilitat. CATALOGATS
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 88*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 88*
 
 ## Capítol 2. Ordinacions de protecció i conservació dels elements d’interès
 
@@ -90,7 +90,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 Segons les disposicions de l’[article 77 de la LGOTU](../../andorra/lgotu/normes/04-titol-iv-instruments-d-ordenacio-dels-comuns.md#art-77) i de l’article 53.e del Reglament d’Urbanisme, el POUP incorpora el Catàleg comunal d’edificis, espais o elements d’interès històric, monumental, cultural o ambiental, i els itineraris d’interès amb la informació i documentació especificada. Així mateix, es podran redactar i executar programes de Protecció per salvaguardar els paisatges, jardins i elements d'interès del territori, la protecció dels quals no quedi expressament consolidada pel POUP, d’acord a les disposicions dels articles 77 al 80 del RU. El patrimoni cultural i l’edificació a l’entorn de monuments es regularà per la legislació sectorial vigent sobre la protecció del patrimoni cultural i natural d’Andorra. En aquest sentit aquest POUP contribueix a la preservació del patrimoni a través de la integració del llistat del Catàleg de patrimoni comunal al procés de transformació i ordenació del territori, la determinació de nivells de protecció i intervenció diferenciat per als béns inclosos dins del Catàleg comunal, i la determinació de necessitat de redacció d’un Pla Especial de protecció del patrimoni que ampliï i reguli d’una forma més detallada el catàleg existent. La inclusió d’un edifici en el Catàleg pot implicar la prohibició d’enderrocar-lo, transformar- lo o de canviar-ne les característiques, tant de l’edifici com de l’entorn ambiental, o només la protecció de certs elements o cossos de l’edifici. Mentre aquest Pla especial no hagi estat aprovat, les llicències es resoldran després de l’informe preceptiu dels Serveis Tècnics comunals i, si s’escau, del Servei de Patrimoni Cultural.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 88*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 88*
 
 <a id="art-194"></a>
 #### Article 194. Nivells de protecció
@@ -107,7 +107,7 @@ La protecció dels elements d’interès catalogats i dels seus entorns es deter
 
 **5.** A banda es defineixen com a conjunts arquitectònics els nuclis històrics d’Ordino, Segudet, Sornàs, Ansalonga, la Cortinada, el Mas d’en Soler, Arans, Llorts, i el Serrat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 89*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 89*
 
 <a id="art-195"></a>
 #### Article 195. Pla Especial de preservació i recuperació del patrimoni
@@ -192,7 +192,7 @@ Aquest POUP contribueix a la preservació del patrimoni a través de:
 
 ![Figura de la pàgina 94](../figures/p094-1.webp)
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 89*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 89*
 
 ## Capítol 3. Ordinacions de protecció i conservació dels valors ambientals,
 
@@ -215,7 +215,7 @@ Aquest POUP contribueix a la preservació dels valors ambientals, naturals i pai
 
 ![Figura de la pàgina 95](../figures/p095-1.webp)
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 95*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 95*
 
 <a id="art-197"></a>
 #### Article 197. Actuacions en les àrees vinculades al Riu Valira i zones d’especial interès fluvial
@@ -234,7 +234,7 @@ En les àrees vinculades al Riu Valira i zones d’especial interès fluvial, am
 
 **6.** Les zones verdes confrontants amb la vegetació de ribera estaran destinades de manera preferent a ampliar la franja de vegetació natural de ribera. En tot cas, en la seva part més allunyada del curs fluvial es poden situar espais i estructures pel gaudi dels ciutadans, sempre encaminades al passeig i a la contemplació, estudi i interpretació dels ecosistemes de ribera.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 96*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 96*
 
 <a id="art-198"></a>
 #### Article 198. Actuacions en àmbits vinculats a els rius, rieres,  torrents i molleres
@@ -247,7 +247,7 @@ En les àrees vinculades al Riu Valira i zones d’especial interès fluvial, am
 
 **4.** Per a les zones d’aigües s’estableix un perímetre de protecció obligatòria i, sense perjudici d’allò regulat en la present Llei, hi són aplicables les disposicions específiques contingudes a la Llei de policia i protecció de les aigües. A les molleres el perímetre de protecció obligatori ha de garantir el manteniment del subministrament d’aigua a la mollera i la connectivitat ecològica entre aquesta i els hàbitats naturals circumdants. La mollera les Salines (ZH 02061010) hauria de ser considerada com a zona de protecció íntegra.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 96*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 96*
 
 <a id="art-199"></a>
 #### Article 199. Actuacions en àmbits vinculats als boscos singulars i altres elements
@@ -268,7 +268,7 @@ naturals valuosos per la seva singularitat
 
 **7.** Així mateix en la redacció i execució dels Plans Parcials s’haurà de vetllar per evitar els impactes sobre els arbres i arbredes singulars inventariats a la parròquia incloent-los per exemple en zones verdes d’ús privat o en zones de cessió, així com evitar malmetre’ls amb les tasques d’urbanització i edificació.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 96*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 96*
 
 <a id="art-200"></a>
 #### Article 200. Actuacions vinculades a elements i conjunts singulars del paisatge
@@ -281,14 +281,14 @@ cultural rural
 
 **3.** Pel mateix motiu, en la mesura que sigui possible s'ha d'integrar en les noves ordenacions la morfologia d'aquells prats i cultius, d'elevada qualitat visual i paisatgística.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 97*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 97*
 
 <a id="art-201"></a>
 #### Article 201. Actuacions en continuïtat/ proximitat amb connectors i separadors
 
 ecològics Els nous teixits urbans hauran d'assegurar la connectivitat i continuïtat dels connectors ecològics definits a fi de garantir el correcte funcionament dels sistemes ecològics de la parròquia, la flora i la fauna.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 97*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 97*
 
 ## Capítol 4. Integració paisatgística
 
@@ -303,7 +303,7 @@ ecològics Els nous teixits urbans hauran d'assegurar la connectivitat i continu
 
 **4.** S'entén per protecció, conservació i millora del medi físic i rural i del seu paisatge, la preservació de la configuració geològica, la flora, la fauna i els ecosistemes que formen i tots aquells elements que testimonien l'actuació històrica de l'home sobre el territori, dins de la consideració d'aquest com un sistema complex de relacions entre l'home i el seu medi natural que cal protegir en la seva globalitat (com ara bancals, murs de pedra, fileres i masses arbrades, vistes panoràmiques).
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 97*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 97*
 
 <a id="art-203"></a>
 #### Article 203. Condicions generals d'intervencions de transformació de sòl en el hàbitat
@@ -324,7 +324,7 @@ rural Tot assumint el fet de la inevitable evolució del paisatge rural, el POUP
 
 **7.** En l'obertura de camins i en l'estesa de xarxes d'infraestructura de servei local, s'aprofitaran prioritàriament els canals de pas i els corredors existents i se seguiran les actuals vies de comunicació, procurant evitar la fragmentació de l'espai.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 97*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 97*
 
 <a id="art-204"></a>
 #### Article 204. Integració paisatgística
@@ -333,7 +333,7 @@ rural Tot assumint el fet de la inevitable evolució del paisatge rural, el POUP
 
 **2.** A aquest efecte els projectes incorporaran un anàlisi estructural i formal del paisatge existent que incorporarà, com a mínim, un mapa de visibilitat amb les conques visuals dels elements en estudi, seccions i alçats de la implantació dels edificis i del moviment de terres necessari, imatges dels nous edificis o construccions presentades en el seu context paisatgístic, així com també l'explicació de les solucions complementàries d'integració adoptades: volumetria, tractament del terrenys, materials, colors, vegetació, etc.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 98*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 98*
 
 <a id="art-205"></a>
 #### Article 205. Edificacions aïllades
@@ -352,7 +352,7 @@ rural Tot assumint el fet de la inevitable evolució del paisatge rural, el POUP
 
 **4.** Les edificacions que afronten amb àrees forestals estan obligades a mantenir una franja perimetral de 25 metres d'amplada permanentment lliure de vegetació baixa i arbustiva, amb massa forestal aclarida i les branques baixes esporgades.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 98*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 98*
 
 <a id="art-206"></a>
 #### Article 206. Condicions generals d'intervencions de transformació de sòl en l'hàbitat
@@ -375,4 +375,4 @@ urbà
 
 **8.** Els espais oberts per estacionaments hauran d’integrar-se al paisatge urbà. Per aquest efecte es disposaran enjardinaments, talussos, arbrats o d'altres elements que assegurin aquesta integració. La il·luminació d'aquests espais no generarà enlluernaments a zones o llocs propers que generin molèsties i minimitzaran la contaminació lumínica. SUBSÒL
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 98*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 98*

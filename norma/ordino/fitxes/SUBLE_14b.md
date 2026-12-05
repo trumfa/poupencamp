@@ -6,7 +6,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # SUBLE 14b
 
-*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)*
+*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)*
 
 - **Capçalera**: UA 14b
 - **Classificació**: Sòl urbanitzable rural
@@ -75,3 +75,9 @@ Ordenar l'àmbit respectant els valors del territori de mitja vessant - constitu
 - **Habitatge**: rural
 - **Classificació (codi)**: SUBLE
 - **Codi**: 14b
+
+## derogada
+
+- **per**: M01
+- **data**: 2026-05-13
+- **Nota**: La 1a modificació (BOPA núm. 46 del 13-5-2026) uneix les UA 14a i 14b en una sola unitat, la 14a: la fitxa de la 14b s'elimina.

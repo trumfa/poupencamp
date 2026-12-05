@@ -1,7 +1,7 @@
 ---
 parroquia: ordino
 pla: POUPO
-versio: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)
+versio: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)
 titol: "Títol I. Disposicions de caràcter general"
 articles: 1-24
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol I. Disposicions de caràcter general
 
-*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)*
+*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)*
 
 ## Capítol 1. Objecte, àmbit, contingut, aplicació i vigència del pla
 
@@ -32,14 +32,14 @@ D’acord amb allò que estableix l’[article 68 de la Llei General d’Ordenac
 
 **g)** Document comprensiu.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 8*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 8*
 
 <a id="art-2"></a>
 #### Article 2. Vigència del POUP
 
 El POUP té una vigència indefinida, sense perjudici de la seva revisió o modificacions puntuals d’acord amb allò que estableix la normativa vigent.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 9*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 9*
 
 <a id="art-3"></a>
 #### Article 3. Revisió del POUP
@@ -50,7 +50,7 @@ El POUP té una vigència indefinida, sense perjudici de la seva revisió o modi
 
 **3.** No es considerarà revisió el simple ajust d’un dels elements del POUP considerats com a no essencials i que entrin dins del concepte de “modificació puntual”, d’acord amb allò que estableix l’[article 105 de la LGOTU](../../andorra/lgotu/normes/05-titol-v-redaccio-i-aprovacio-dels-plans-d-ordenacio-i-urbani.md#art-105). Tal com estableix l’[article 103 de la LGOTU](../../andorra/lgotu/normes/05-titol-v-redaccio-i-aprovacio-dels-plans-d-ordenacio-i-urbani.md#art-103), la primera revisió del POUP només es pot dur a terme transcorreguts sis anys des de la data de publicació de la seva aprovació definitiva inicial.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 9*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 9*
 
 <a id="art-4"></a>
 #### Article 4. Modificació puntual del POUP
@@ -63,7 +63,7 @@ El POUP té una vigència indefinida, sense perjudici de la seva revisió o modi
 
 **4.** Una modificació puntual, en cap cas no pot variar la coherència general del POUP i les seves determinacions.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 9*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 9*
 
 <a id="art-5"></a>
 #### Article 5. Caràcter vinculant i obligatorietat de les determinacions del POUP
@@ -72,7 +72,7 @@ El POUP té una vigència indefinida, sense perjudici de la seva revisió o modi
 
 **3.** L’autorització d’usos i obres no previstos en el POUP i en els instruments que el complementen es regeix per allò que disposen la LGOTU i els reglaments d’urbanisme, d’urbanització i de construcció.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 9*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 9*
 
 <a id="art-6"></a>
 #### Article 6. Interpretació de les ordinacions
@@ -87,7 +87,7 @@ El POUP té una vigència indefinida, sense perjudici de la seva revisió o modi
 
 **5.** En cas de contradicció entre el redactat d’aquestes ordinacions i les determinacions gràfiques, preval allò que disposen les presents ordinacions.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 9*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 9*
 
 ## Capítol 2. Desenvolupament del poup: planejament derivat
 
@@ -100,7 +100,7 @@ El POUP té una vigència indefinida, sense perjudici de la seva revisió o modi
 
 **3.** La iniciativa en l’execució del planejament general, derivat d’un o d’algun dels seus elements, correspon al Comú quan així ho exigeixin motius d’interès públic degudament justificats.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 9*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 9*
 
 <a id="art-8"></a>
 #### Article 8. Jerarquia normativa
@@ -119,7 +119,7 @@ El POUP és l’instrument de planejament de màxima jerarquia dins l’àmbit d
 
 **6.** Els plans, projectes i qualsevol altre document urbanístic que s’elabori en desenvolupament de les previsions d’aquest Pla d’Ordenació i Urbanisme Parroquial hauran de determinar les característiques i el traçat de les galeries i xarxes d’abastament d’aigua, clavegueram, energia elèctrica, telecomunicacions i d’altres previstes. La distribució dels serveis haurà de fer-se mitjançant una xarxa subterrània i caldrà preveure la ubicació de les centrals de transformació i/o distribució local necessàries, en sòls amb qualificació apropiada a tal efecte. En la seva tramitació es requeriran els informes de les administracions sectorials competents per raó de la matèria.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 10*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 10*
 
 <a id="art-9"></a>
 #### Article 9. Plans parcials
@@ -150,7 +150,7 @@ El POUP és l’instrument de planejament de màxima jerarquia dins l’àmbit d
 
 **7.** Programació temporal de la implantació dels serveis i de l’execució de les obres d’urbanització, amb determinació de les diverses fases, subjectes a projectes d’urbanització independents, quan es prevegi que l’execució del pla parcial s’efectuï per fases. En aquest supòsit, el Pla parcial ha d’incorporar un plànol on s’estableixin les etapes d’execució projectades.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 10*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 10*
 
 <a id="art-10"></a>
 #### Article 10. Plans especials
@@ -159,7 +159,7 @@ El POUP és l’instrument de planejament de màxima jerarquia dins l’àmbit d
 
 **2.** En tot cas, és procedent la formulació d’un pla especial quan tingui per objecte el desenvolupament del sistema general de comunicacions, d’espais lliures, d’equipaments, de proteccions de serveis i de subministraments col·lectius, així com les obres públiques promogudes pel Govern a través dels projectes d’interès nacional i dels plans sectorials, també la protecció del patrimoni històric i artístic d’acord amb allò que estableixen la Llei de patrimoni i els seus reglaments.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 11*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 11*
 
 <a id="art-11"></a>
 #### Article 11. Condicions
@@ -174,7 +174,7 @@ i contingut dels plans parcials i especials en desenvolupament del POUP
 
 **4.** Els espais destinats a dotacions, zones verdes i sistemes en general s’han de disposar de la forma més agrupada possible i de forma coherent per a la seva destinació pública, per tal de constituir unitats funcionals, i se n’ha de garantir l’accés públic i la continuïtat per constituir un sistema coherent en sí mateix i en relació amb les àrees veïnes.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 11*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 11*
 
 <a id="art-12"></a>
 #### Article 12. Convenis urbanístics
@@ -185,7 +185,7 @@ i contingut dels plans parcials i especials en desenvolupament del POUP
 
 **3.** Qualsevol conveni urbanístic ha de justificar la seva conveniència per a l’interès públic essent l’objectiu prioritari dels convenis l’obtenció de majors espais públics o dotacions al servei del Comú. Els convenis urbanístics requereixen l’aprovació del Comú, sens perjudici de la tramitació i aprovació dels corresponents instruments de planejament.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 12*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 12*
 
 ## Capítol 3. Execució del planejament
 
@@ -194,7 +194,7 @@ i contingut dels plans parcials i especials en desenvolupament del POUP
 
 Per a l’execució del POUP, l’administració actuant és el Comú d’Ordino, sens perjudici de la competència del Govern en l’execució d’aquells sistemes urbanístics de la seva competència.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 12*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 12*
 
 <a id="art-14"></a>
 #### Article 14. Unitats d’actuació: definició
@@ -205,7 +205,7 @@ Per a l’execució del POUP, l’administració actuant és el Comú d’Ordino
 
 **3.** Tot el sòl urbà classificat com a consolidat s’integra en una única unitat d’actuació.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 12*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 12*
 
 <a id="art-15"></a>
 #### Article 15. Sectors: definició
@@ -218,7 +218,7 @@ Per a l’execució del POUP, l’administració actuant és el Comú d’Ordino
 
 **4.** El Comú també podrà adoptar la subdivisió en sectors a iniciativa dels propietaris que representin tres quartes parts de la superfície de cada sector, sense que el Comú estigui vinculat per la proposta, en el sentit que l’acceptació de la subdivisió correspon a les seves facultats discrecionals.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 12*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 12*
 
 <a id="art-16"></a>
 #### Article 16. Polígons d’actuació: definició
@@ -227,7 +227,7 @@ Per a l’execució del POUP, l’administració actuant és el Comú d’Ordino
 
 **2.** La delimitació dels polígons d’actuació es practicarà d’acord amb allò que estableix el Reglament urbanístic.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 12*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 12*
 
 <a id="art-17"></a>
 #### Article 17. Transmissió del sòl de cessió obligatòria a favor del Comú
@@ -238,7 +238,7 @@ La transmissió del sòl de cessió obligatòria a favor del Comú es realitza d
 
 **b)** Els comuns poden acceptar de forma justificada la cessió de terrenys en una unitat d’actuació distinta i la cessió de béns immobles altres que terrenys situats en la mateixa unitat d’actuació o en una altra unitat d’actuació distinta, sempre que tinguin un valor equivalent al del terreny objecte de cessió obligatòria.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 12*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 12*
 
 <a id="art-18"></a>
 #### Article 18. Aportacions dineràries al Comú
@@ -253,7 +253,7 @@ La transmissió del sòl de cessió obligatòria a favor del Comú es realitza d
 
 **b)** En sòl de substitució només s’aplicarà en el cas que, per obra nova, remunta o substitució d’edificacions preexistents, s’incrementi l’edificabilitat consolidada per l’edificació, i només sobre aquell increment.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 13*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 13*
 
 <a id="art-19"></a>
 #### Article 19. Càrregues d’urbanització
@@ -262,7 +262,7 @@ La transmissió del sòl de cessió obligatòria a favor del Comú es realitza d
 
 **2.** El Comú participa únicament en les càrregues d’urbanització si és titular de terrenys patrimonials, i en aquest cas ho fa en el percentatge que li correspongui.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 13*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 13*
 
 <a id="art-20"></a>
 #### Article 20. Modalitats d’execució urbanística
@@ -275,7 +275,7 @@ La transmissió del sòl de cessió obligatòria a favor del Comú es realitza d
 
 **c)** Execució aïllada pública: Aquesta modalitat pot ésser utilitzada pel Comú per a l’execució d’elements isolats integrants dels sistemes d’ordenació, d’acord amb les determinacions del POUP i del planejament derivat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 13*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 13*
 
 <a id="art-21"></a>
 #### Article 21. Reparcel·lació
@@ -292,7 +292,7 @@ La transmissió del sòl de cessió obligatòria a favor del Comú es realitza d
 
 **3.** La tramitació de la reparcel·lació es durà a terme d’acord amb allò que estableix el Reglament urbanístic.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 13*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 13*
 
 <a id="art-22"></a>
 #### Article 22. Edificacions preexistents en àmbits de sòl urbà no consolidat i urbanitzable.
@@ -311,7 +311,7 @@ La transmissió del sòl de cessió obligatòria a favor del Comú es realitza d
 
 **b)** En eventuals ampliacions, la part ampliada no podrà sobrepassar la volumetria resultant de l'aplicació dels paràmetres d'ordenació vigents en el moment de sol·licitar-se la corresponent llicència provisional.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 13*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 13*
 
 <a id="art-23"></a>
 #### Article 23. Característiques bàsiques de les obres d’urbanització
@@ -440,7 +440,7 @@ Les obres d'urbanització bàsiques comprenen les relatives al sanejament, la co
 
 **b)** Així mateix, caldrà preveure en la xarxa viària urbana i en els camins rurals els espais reservats suficients per a al col·locació de contenidors o altres equipaments necessaris per a optimitzar les operacions de recollida i transport de residus.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 14*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 14*
 
 ## Capítol 4. Fiscalització del poup
 
@@ -451,4 +451,4 @@ El Comú ha de vetllar pel compliment de les determinacions del POUP exercint le
 
 el Comú, en defensa de les prescripcions del POUP, ha d’adoptar aquells acords de suspensió d’obres, actes, invalidesa d’actes contra el pla i la imposició de sancions i determinació de responsabilitats patrimonials adients.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 17*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 17*

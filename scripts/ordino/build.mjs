@@ -15,8 +15,9 @@ import { campDeCorreccio, corregeixGeoJSON } from '../canillo/ajust.mjs';
 const v8 = t => createHash('sha1').update(t).digest('hex').slice(0, 8);
 const esc = t => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fmt = n => n == null ? '' : Math.round(n).toLocaleString('ca-ES').replace(/\s/g, '.');
-const APROV = "Aprovació definitiva, octubre del 2025";
-const MOD1 = "1a modificació, febrer del 2026";
+const APROV = "Aprovació definitiva, BOPA núm. 130 del 3-11-2025";
+const MOD1 = "1a modificació, BOPA núm. 46 del 13-5-2026";
+const MOD2 = "2a modificació (BOPA núm. 141 del 2-12-2026)";
 const TG = 'https://tecnogeows-documents.s3.amazonaws.com/storage-ordino-ad/{tipus}/{codi}.pdf';
 const VISOR = 'https://citymap.tecnogeows.com/user/100787719185501516655/map/5ugkge9p2BZdzGnmvKtyGM';
 const FONT_CAD = "Comú d'Ordino · cadastre";
@@ -41,7 +42,8 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
   const D_ = p => /^(articles|claus|fitxes)\.json$/.test(p) ? join(ARREL, 'norma', 'ordino', p) : join(ARREL, 'data', 'ordino', p);
   const OUT = join(DIST, 'ordino');
   const llegeix = async p => JSON.parse(await readFile(D_(p), 'utf8'));
-  const fitxes = await llegeix('fitxes.json');
+  // les fitxes eliminades per una modificació (derogada) queden a la norma però no es publiquen
+  const fitxes = (await llegeix('fitxes.json')).filter(f => !f.derogada);
   const articles = existsSync(D_('articles.json')) ? await llegeix('articles.json') : [];
   const { claus: CLAUS } = existsSync(D_('claus.json')) ? await llegeix('claus.json') : { claus: {} };
   const recintes = existsSync(D_('recintes.geojson')) ? await llegeix('recintes.geojson') : { features: [] };
@@ -68,7 +70,7 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
   await mkdir(join(OUT, 'capes'), { recursive: true });
 
   // ---------------------------------------------------------------- normes i claus de zona
-  const DOC = "POUP d'Ordino · Normes urbanístiques (vol. I, 1a modificació, febrer 2026)";
+  const DOC = "POUP d'Ordino · Normes urbanístiques (vol. I, text refós de la 1a modificació, amb la 2a modificació)";
   const arts = {};
   for (const a of articles) arts['Article ' + a.n] = { t: a.titol, d: DOC, b: MOD1, u: '', p: String(a.pagina), x: a.apartats };
   const claus = {}, valors = {};
@@ -130,6 +132,7 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
     if (f.cls === 'SUBLE') av.push({ to: 'atencio', x: 'Sòl urbanitzable: abans de construir-hi cal aprovar un pla parcial i fer la reparcel·lació i la urbanització de la unitat.' });
     if (f.cls === 'SUNC') av.push({ to: 'atencio', x: "Sòl urbà no consolidat: abans d'edificar cal un pla parcial i completar la urbanització i les cessions de la unitat." });
     if (f.cls === 'PAU') av.push({ to: 'info', x: "Polígon d'actuació urbanística: les parcel·les són sòl urbà, però cal completar la urbanització i fer les cessions que diu la fitxa." });
+    if (zones.some(z => /^ZU[12]$/.test(z))) av.push({ to: 'info', x: `${MOD2}: a les zones ZU1 i ZU2, una casa unifamiliar pot modificar el terreny natural (croquis 5) si l'alçada màxima es redueix 3 m respecte de la de la clau.` });
     if (f.substitueix) av.push({ to: 'info', x: `Fitxa modificada per la ${MOD1}: substitueix la de l'aprovació definitiva.` });
     if (/risc geològic|allau|esllavissad|arrossegall/i.test(JSON.stringify(f.seccions || {}))) av.push({ to: 'atencio', x: 'La fitxa assenyala riscos naturals a la unitat: mira l\'apartat «Riscos naturals».' });
     const mod = f.origen.startsWith('1a modificació');
@@ -196,11 +199,11 @@ export async function generaOrdino({ ARREL, DIST, SITE, plantilla, encampData, a
     home_subtitol: "Consulta què diu el Pla d'Ordenació i Urbanisme Parroquial d'Ordino (revisió excepcional del 2025) sobre qualsevol unitat d'actuació, en llenguatge planer, amb el plànol i el cadastre del Comú.",
     cerca_placeholder: "Unitat (PAU, SUNC, SUBLE), codi de parcel·la o adreça",
     cerca_ajuda: "Busca la unitat pel codi (per exemple «SUBLE 14b», «SUNC 02A» o «PAU B»), o una parcel·la o un edifici pel codi, la referència cadastral o l'adreça.",
-    peu_credits: "Projecte independent · Dades del POUP d'Ordino (revisió excepcional, aprovació definitiva d'octubre del 2025 i 1a modificació del febrer del 2026) i del cadastre del Comú d'Ordino",
+    peu_credits: "Projecte independent · Dades del POUP d'Ordino (revisió excepcional, BOPA núm. 130 del 2025, amb la 1a i la 2a modificació, BOPA núm. 46 i 141 del 2026) i del cadastre del Comú d'Ordino",
     ua_intro: '', avis_bopa: "L'únic text vàlid és el publicat oficialment.",
     btn_fitxa_bopa: 'Fitxa original (PDF)',
     planol_nota: "Plànol de qualificació de la fitxa (POUP d'Ordino, volum II).",
-    historic_nota: "La revisió excepcional del POUP d'Ordino es va aprovar definitivament l'octubre del 2025; la 1a modificació (febrer del 2026) en refon les normes i substitueix les fitxes de les UA 14a i 14c." };
+    historic_nota: "La revisió excepcional del POUP d'Ordino es va aprovar definitivament el novembre del 2025 (BOPA núm. 130). La 1a modificació (BOPA núm. 46 del 2026) en refon les normes, uneix les UA 14a i 14b i modifica la 14c; la 2a modificació (BOPA núm. 141 del 2026) permet modificar el terreny per a cases unifamiliars a les zones ZU1 i ZU2." };
   const nUA = ua.length, nDib = Object.keys(mapaUa).length;
   const titol = "POUP Ordino · Pla urbanístic d'Ordino: unitats d'actuació, plànol i cadastre";
   const desc = `Consulta el POUP d'Ordino (revisió excepcional del 2025): què diu de cada una de les ${nUA} unitats d'actuació (PAU, SUNC i SUBLE), amb el plànol, la fitxa i el cadastre del Comú.`;

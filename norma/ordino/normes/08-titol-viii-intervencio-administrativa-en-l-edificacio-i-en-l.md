@@ -1,7 +1,7 @@
 ---
 parroquia: ordino
 pla: POUPO
-versio: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)
+versio: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)
 titol: "Títol VIII. Intervenció administrativa en l’edificació i en l’ús del sòl i el subsòl"
 articles: 207-270
 generat: scripts/norma/genera.py (no editar a mà)
@@ -9,7 +9,7 @@ generat: scripts/norma/genera.py (no editar a mà)
 
 # Títol VIII. Intervenció administrativa en l’edificació i en l’ús del sòl i el subsòl
 
-*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026)*
+*Pla d'Ordenació i Urbanisme Parroquial d'Ordino (POUP) · Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026)*
 
 ## Capítol 1. Llicències urbanístiques
 
@@ -50,7 +50,7 @@ Estan subjectes a llicència urbanística prèvia tots els actes d’utilitzaci�
 
 **16.** La tala d’arbres o de vegetació arbustiva quan constitueixin massa arbòria, espai de bosc o parc.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 100*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 100*
 
 <a id="art-208"></a>
 #### Article 208. Autoritzacions concurrents
@@ -61,7 +61,7 @@ Estan subjectes a llicència urbanística prèvia tots els actes d’utilitzaci�
 
 **3.** Quan l’atorgament d’una llicència o autorització sigui condició necessària per a l’atorgament d’una altra llicència, el còmput del termini per a la concessió de la segona llicència s’inicia un cop atorgada la primera llicència.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 100*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 100*
 
 <a id="art-209"></a>
 #### Article 209. Règim de les llicències urbanístiques
@@ -72,7 +72,7 @@ Estan subjectes a llicència urbanística prèvia tots els actes d’utilitzaci�
 
 **3.** Les resolucions de denegació de llicències han d’ésser motivades.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 100*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 100*
 
 <a id="art-210"></a>
 #### Article 210. Competència
@@ -83,7 +83,7 @@ Estan subjectes a llicència urbanística prèvia tots els actes d’utilitzaci�
 
 **3.** Correspon al Comú i als ministeris competents, d’acord amb la normativa sectorial i en l’àmbit de les seves competències respectives, la inspecció i la vigilància de l’execució de les activitats i els treballs autoritzats.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 100*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 100*
 
 <a id="art-211"></a>
 #### Article 211. Responsabilitats i llicències urbanístiques
@@ -92,7 +92,7 @@ Estan subjectes a llicència urbanística prèvia tots els actes d’utilitzaci�
 
 **2.** Són responsables de les infraccions urbanístiques les persones establertes a l’article 157 de la Llei d’ordenació del territori i urbanisme.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 100*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 100*
 
 <a id="art-212"></a>
 #### Article 212. Classes de llicències urbanístiques d’obres
@@ -139,7 +139,7 @@ Estan subjectes a llicència urbanística prèvia tots els actes d’utilitzaci�
 
 **g)** Que de forma general es tracti, segons el criteri del servei tècnic comunal i sota la seva responsabilitat, de treballs d’abast i transcendència mínims en relació amb el conjunt de l’edificació objecte de la sol·licitud.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 100*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 100*
 
 <a id="art-213"></a>
 #### Article 213. Notificació de les llicències urbanístiques al Govern
@@ -154,7 +154,7 @@ Estan subjectes a llicència urbanística prèvia tots els actes d’utilitzaci�
 
 **c)** Plànol de localització.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 101*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 101*
 
 <a id="art-214"></a>
 #### Article 214. Transmissió de les llicències urbanístiques
@@ -163,7 +163,7 @@ Estan subjectes a llicència urbanística prèvia tots els actes d’utilitzaci�
 
 **2.** En els supòsits en què s’efectuï la transmissió sense comunicació al Comú, els subjectes que intervenen en la transmissió són responsables solidaris dels danys que es puguin derivar de l’actuació autoritzada.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 101*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 101*
 
 <a id="art-215"></a>
 #### Article 215. Terminis d’execució
@@ -178,7 +178,7 @@ Estan subjectes a llicència urbanística prèvia tots els actes d’utilitzaci�
 
 **5.** L’incompliment dels terminis atorgats comporta la caducitat de la llicència, però no eximeix de l’obligació d’assolir el corresponent factor de seguretat d’1,5 en els treballs associats a les modificacions del terreny.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 101*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 101*
 
 <a id="art-216"></a>
 #### Article 216. Pròrroga de les llicències
@@ -189,7 +189,7 @@ Estan subjectes a llicència urbanística prèvia tots els actes d’utilitzaci�
 
 **3.** Les llicències només poden ser objecte d’una pròrroga per a la iniciació de les actuacions autoritzades i d’una pròrroga per a la finalització. Les altres sol·licituds d’ampliació dels terminis que eventualment formuli la persona interessada tenen la consideració de petició de llicència nova.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 102*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 102*
 
 <a id="art-217"></a>
 #### Article 217. Renovació de les llicències i reiteració de les sol·licituds
@@ -198,14 +198,14 @@ Estan subjectes a llicència urbanística prèvia tots els actes d’utilitzaci�
 
 **2.** Igualment, la denegació d’una llicència pel fet que la sol·licitud no s’ajusti a les determinacions legals no impedeix la presentació d’una nova sol·licitud d’acord amb un projecte adequat a la normativa aplicable.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 102*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 102*
 
 <a id="art-218"></a>
 #### Article 218. Actes promoguts pel Govern
 
 L’execució per part del Govern de les obres relatives a projectes d’interès nacional i a plans sectorials amb incidència supracomunal, un cop aprovats i publicats, no queda subjecta a llicència urbanística ni a control comunal, però s’ha de comunicar l’aprovació dels plans i dels projectes esmentats al Comú si té incidència en la parròquia d’Ordino. S’han de comunicar també les dates previsibles d’inici i de finalització dels treballs.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 102*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 102*
 
 <a id="art-219"></a>
 #### Article 219. Autorització de treballs de protecció de riscos naturals
@@ -214,7 +214,7 @@ Els terrenys compresos en les àrees de riscos d’allaus i de despreniments o a
 
 Quan, d’acord amb la normativa sectorial, la naturalesa i el grau dels riscos naturals existents permetin dur a terme treballs de protecció que facin compatible l’ocupació i l’edificació eventual dels terrenys afectats, l’atorgament de les llicències urbanístiques que en cada cas siguin procedents resta condicionada a l’autorització prèvia del treball de protecció, i també a la determinació prèvia de les característiques constructives de les edificacions, en els termes que disposi la reglamentació establerta pel Govern, d’acord amb l’article 38.3 de la LGOTU. Tant l’autorització comunal dels treballs de protecció com la llicència d’edificació requereixen l’informe favorable previ del Govern. de Construcció -Secció primera. Procediment general de concessió de llicències urbanístiques -)
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 102*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 102*
 
 ## Capítol 2. PROCEDIMENT DE CONCESSIÓ DE LLICÈNCIES URBANÍSTIQUES (Reglament
 
@@ -235,14 +235,14 @@ Quan, d’acord amb la normativa sectorial, la naturalesa i el grau dels riscos 
 
 **3.** Si en el decurs de la tramitació del projecte s’observa l’existència de deficiències esmenables que afectin la sol·licitud o la documentació presentades, el comú ha de requerir a la persona interessada que les esmeni en el termini d’un (1) mes. Transcorregut el termini d’un (1) mes atorgat sense que la persona interessada hagi esmenat les deficiències observades s’ha de continuar la tramitació de l’expedient fins a dictar-ne la resolució definitiva.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 102*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 102*
 
 <a id="art-221"></a>
 #### Article 221. Tramitació
 
 Un cop rebuda la sol·licitud de llicència i la documentació que escaigui, el Comú ha de requerir simultàniament els informes interns i externs, preceptius i facultatius que siguin pertinents en funció del tipus de llicència sol·licitada. El Comú ha de requerir els informes externs a través del ministeri encarregat de l’ordenament territorial i l’urbanisme.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 103*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 103*
 
 <a id="art-222"></a>
 #### Article 222. Informes comunals
@@ -251,7 +251,7 @@ Un cop rebuda la sol·licitud de llicència i la documentació que escaigui, el 
 
 **2.** Les sol·licituds de llicència urbanística requereixen, perquè siguin resoltes, el lliurament d’un informe favorable del responsable tècnic del Comú des dels punts de vista tècnic, urbanístic i d’habitabilitat establerts normativament i el lliurament d’un certificat de conformitat amb la legalitat urbanística per part del secretari del Comú. El Comú ha de requerir els informes ministerials que siguin preceptius.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 103*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 103*
 
 <a id="art-223"></a>
 #### Article 223. Informes preceptius
@@ -264,7 +264,7 @@ Un cop rebuda la sol·licitud de llicència i la documentació que escaigui, el 
 
 **4.** Els informes ministerials s’han d’emetre dins el termini que estableixi la regulació sectorial aplicable, i si la regulació no el preveu, en el termini d’un (1) mes. El període d’informació pública establert per normativa no compta dins del termini. Transcorregut aquest termini, si no es comunica al Comú l’emissió dels informes, s’entenen informats en sentit desfavorable. Pel que fa a l’autorització d’actuacions en sòl no urbanitzable promogudes per privats, si transcorregut un termini de dos (2) mesos no es comunica al Comú l’emissió dels informes, s’entenen informats en sentit favorable.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 103*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 103*
 
 <a id="art-224"></a>
 #### Article 224. Esmena de deficiències
@@ -273,7 +273,7 @@ Un cop rebuda la sol·licitud de llicència i la documentació que escaigui, el 
 
 **2.** Transcorregut el termini d’un (1) mes atorgat sense que la persona interessada hagi esmenat les deficiències observades, s’ha de continuar la tramitació de l’expedient fins a dictar-ne la resolució definitiva.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 103*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 103*
 
 <a id="art-225"></a>
 #### Article 225. Resolució
@@ -290,7 +290,7 @@ Un cop rebuda la sol·licitud de llicència i la documentació que escaigui, el 
 
 **6.** Sens perjudici del que s’estableix als articles 220. Presentació de la sol·licitud, i article 224. Esmena de deficiències si les mancances en els documents aportats són tan greus que els desvirtuen com a projecte, procedeix la denegació de la petició.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 103*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 103*
 
 <a id="art-226"></a>
 #### Article 226. Notificació i impugnació
@@ -299,14 +299,14 @@ Un cop rebuda la sol·licitud de llicència i la documentació que escaigui, el 
 
 **2.** Contra la resolució definitiva es pot interposar recurs d’alçada davant de la Comissió Tècnica d’Urbanisme.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 104*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 104*
 
 <a id="art-227"></a>
 #### Article 227. Garantia
 
 Addicionalment, sens perjudici del que específicament s’estableix per als supòsits de llicència per a urbanitzar, per a l’obtenció de qualsevol tipus de llicència d’obres majors és requisit la constitució d’una caució sobre el 5% del total del cost de l’obra, a fi de respondre dels possibles danys i desperfectes ocasionats als serveis públics així com de la neteja de la via pública afectada a conseqüència dels treballs. MENORS
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 104*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 104*
 
 ## Capítol 3. Procediment simplificat de concessió de llicències d’obres
 
@@ -315,7 +315,7 @@ Addicionalment, sens perjudici del que específicament s’estableix per als sup
 
 Les sol·licituds de llicències d’obres menors segueixen un procediment simplificat que inclou els tràmits previstos per al procediment general, exceptuant la necessitat de sol·licitar els informes preceptius, la possibilitat d’atorgament del termini suplementari d’esmenes de l’article 224 Esmena de deficiències de les presents ordinacions i allò que s’estableix en aquest capítol.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 104*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 104*
 
 <a id="art-229"></a>
 #### Article 229. Documentació que cal presentar
@@ -328,7 +328,7 @@ La sol·licitud ha d’anar acompanyada de la documentació següent:
 
 **c)** La documentació tècnica complementària segons el tipus d’obra. La documentació ha d’anar signada per un tècnic competent i visada, si escau, pel col·legi professional corresponent, excepte en els supòsits d’obres menors que no requereixen l’actuació professional d’un tècnic, i es presentarà per duplicat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 104*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 104*
 
 <a id="art-230"></a>
 #### Article 230. Llicències d’obres menors que no requereixen l’actuació professional
@@ -387,7 +387,7 @@ d’un tècnic Els documents de projecte annexos a la sol·licitud no requereixe
 
 **z)** La col·locació de plaques fotovoltaiques.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 104*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 104*
 
 <a id="art-231"></a>
 #### Article 231. Resolució de llicències d’obres menors
@@ -400,7 +400,7 @@ d’un tècnic Els documents de projecte annexos a la sol·licitud no requereixe
 
 **4.** La manca de resolució dins del termini d’un (1) mes o dins del que resulti de la pròrroga prevista a l’apartat anterior d’aquest article comporta la denegació tàcita de la llicència. CAPÍTOL 4: PROCEDIMENT D’AUTORITZACIÓ D’OBRES I CONDICIONS USOS PROVISIONALS I TEMPORALS
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 105*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 105*
 
 <a id="art-232"></a>
 #### Article 232. Llicències d’obres i usos provisionals i temporals
@@ -417,14 +417,14 @@ d’un tècnic Els documents de projecte annexos a la sol·licitud no requereixe
 
 **2.** Les sol·licituds de llicència d’obres i usos provisionals i temporals segueixen les normes de procediment, així com el termini de resolució, previstos per a la llicència que correspongui amb independència de la seva provisionalitat o temporalitat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 105*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 105*
 
 <a id="art-233"></a>
 #### Article 233. Construccions provisionals d’ús rural agrícola, forestal i ramader
 
 L’autorització d’obres i usos provisionals i temporals de construccions provisionals d’ús de tipus agrícola, forestal i ramader està subjecta al compliment de les condicions d’ordenació regulades a la LGTOU i a la garantia de compatibilitat del possible desenvolupament amb les condicions específiques del POUP vigent.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 105*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 105*
 
 <a id="art-234"></a>
 #### Article 234. Documentació que cal presentar
@@ -435,7 +435,7 @@ La sol·licitud ha d’anar acompanyada de la documentació següent:
 
 **b)** Un document signat pel propietari de la finca i pel sol·licitant de l’autorització en el qual es comprometi a cessar els usos i enderrocar les obres, sense indemnització, quan es revoqui l’autorització i a fer constar el caràcter provisional i revocable de l’autorització en els documents de cessió d’ús o de transferència de domini que subscriguin amb tercers.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 105*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 105*
 
 ## Capítol 5. Procediment d’autorització d’activitats en sòl no urbanitzable
 
@@ -444,7 +444,7 @@ La sol·licitud ha d’anar acompanyada de la documentació següent:
 
 Constitueixen excepcions a les prohibicions de caràcter general establertes en el règim del sòl no urbanitzable l’execució de les obres previstes a l’article 36 Obres i construccions en sòl no urbanitzable de les presents ordinacions.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 105*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 105*
 
 <a id="art-236"></a>
 #### Article 236. Actuacions excepcionals en sòl no urbanitzable promogudes per
@@ -457,7 +457,7 @@ particulars
 
 **3.** S’entenen resolts en sentit favorable els informes ministerials preceptius que no s’emetin dins el termini de dos (2) mesos.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 105*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 105*
 
 <a id="art-237"></a>
 #### Article 237. Documentació que cal presentar
@@ -478,7 +478,7 @@ La sol·licitud ha d’anar acompanyada de la documentació següent:
 
 **g)** L’estudi de l’impacte ambiental i cultural, i dels mitjans de protecció de l’entorn previstos, en el cas que sigui preceptiu en compliment de la legislació sectorial d’aplicació per raó de la matèria.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 106*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 106*
 
 <a id="art-238"></a>
 #### Article 238. Tramitació
@@ -495,7 +495,7 @@ La sol·licitud ha d’anar acompanyada de la documentació següent:
 
 **6.** L’actuació autoritzada s’ha d’iniciar i executar dins dels terminis màxims previstos a la resolució d’autorització. Si la llicència no els estableix, el termini d’iniciació i el de finalització de les obres és d’un any i de tres (3) anys, respectivament. El termini d’iniciació de les obres es compta des de la data de notificació de la llicència d’obres, i el termini de finalització de l’obra es compta des de la data del termini d’iniciació de les obres. L’incompliment dels terminis atorgats determina la caducitat de l’autorització, i per prorrogar-la cal que la persona interessada efectuï una nova sol·licitud de pròrroga de la llicència.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 106*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 106*
 
 <a id="art-239"></a>
 #### Article 239. Actuacions excepcionals en sòl no urbanitzable dutes a terme pel Comú
@@ -504,7 +504,7 @@ La sol·licitud ha d’anar acompanyada de la documentació següent:
 
 **2.** Els informes ministerials s’han d’emetre dins el termini que estableixi la regulació sectorial aplicable i, si la regulació no el preveu, dins del termini de dos (2) mesos. El període d’informació pública establert per normativa no compta dins del termini. S’entenen emesos en sentit favorable els informes preceptius que no s’emeten dins d’aquest termini.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 106*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 106*
 
 ## Capítol 6. Informació urbanística
 
@@ -521,7 +521,7 @@ La sol·licitud ha d’anar acompanyada de la documentació següent:
 
 **5.** El certificat urbanístic caduca en un termini de tres (3) mesos o amb la publicació al Butlletí Oficial del Principat d’Andorra de les modificacions de la normativa urbanística que incideixin en la finca o sector al qual faci referència.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 106*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 106*
 
 <a id="art-241"></a>
 #### Article 241. Assenyalament d’alineacions
@@ -534,7 +534,7 @@ La sol·licitud ha d’anar acompanyada de la documentació següent:
 
 **4.** Les alineacions de vials que són competència del Govern són descarregables des de les aplicacions informàtiques dels Govern. La presentació d’una sol·licitud urbanística o de construcció que confronti amb un vial de competència de l Govern o l’afecti pressuposa que el tècnic autor del projecte té l’obligació de comprovar les alineacions de vials que figuren a les aplicacions informàtiques de Govern i és responsable de la conformitat del projecte amb les alineacions esmentades en la data de la presentació de la sol·licitud urbanística o de construcció.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 107*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 107*
 
 ## Capítol 7. Activitats en el sòl
 
@@ -559,7 +559,7 @@ La sol·licitud ha d’anar acompanyada de la documentació següent:
 
 **9.** A efectes de les llicències d’obra d’edificació, s’entén per terreny original el terreny natural previ a qualsevol llicència de modificació del terreny.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 107*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 107*
 
 <a id="art-243"></a>
 #### Article 243. Tramitació
@@ -580,14 +580,14 @@ La sol·licitud ha d’anar acompanyada de la documentació següent:
 
 **8.** L’acte de l’atorgament de la llicència ha de fixar els terminis d’inici, interrupció màxima i acabament dels treballs o activitats autoritzats, d’acord amb la normativa aplicable.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 107*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 107*
 
 <a id="art-244"></a>
 #### Article 244. Autorització de treballs de protecció
 
 Sens perjudici de l’informe favorable vinculant que ha de lliurar Govern, requereixen autorització comunal les llicències urbanístiques en terrenys compresos dins les àrees de riscos d’allaus, de riscos geològics i geotècnics i de risc hidrològic delimitades en els documents cartogràfics de riscos naturals elaborats pel Govern, i també en terrenys afectats per les zones de protecció de les aigües.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 108*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 108*
 
 <a id="art-245"></a>
 #### Article 245. Control comunal de l’execució de les obres d’urbanització
@@ -600,7 +600,7 @@ Sens perjudici de l’informe favorable vinculant que ha de lliurar Govern, requ
 
 **4.** Per obtenir la llicència d’obres d’urbanització, cal prestar garantia d’import corresponent al 15% del total del valor estimat de les obres d’urbanització que ha de comprendre la llicència.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 108*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 108*
 
 <a id="art-246"></a>
 #### Article 246. Llicència d’urbanització integral
@@ -611,7 +611,7 @@ Sens perjudici de l’informe favorable vinculant que ha de lliurar Govern, requ
 
 **3.** Els projectes d’urbanització integral no poden modificar les determinacions del planejament que desenvolupen, sens perjudici que puguin efectuar les adaptacions de detall exigides per les característiques del sòl i del subsòl en l’execució material de les obres.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 108*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 108*
 
 <a id="art-247"></a>
 #### Article 247. Llicència d’obres d’urbanització
@@ -620,7 +620,7 @@ Sens perjudici de l’informe favorable vinculant que ha de lliurar Govern, requ
 
 **2.** Les sol·licituds de llicència d’urbanització que no tinguin la consideració d’obra menor han d’anar acompanyades de la documentació mínima següent: - El projecte signat per un tècnic competent i visat, si escau, pel col·legi professional corresponent, que comprengui: a. El plànol de situació de la finca, sobre la cartografia oficial d’Andorra a l’escala amb més nivell de definició disponible. b. El plànol topogràfic d’emplaçament dels terrenys que s’han d’urbanitzar, a escala 1:200 amb les coordenades oficials d’Andorra (Lambert III) i amb les cotes d’altimetria referides a l’anivellament general d’Andorra, en el qual s’expressi la situació de la finca amb referència als vials existents i amb assenyalament dels elements naturals i de les construccions existents, indicant les coordenades dels punts que delimiten els terrenys que s’han d’urbanitzar i les edificacions existents en els solars confrontants. c. Els plànols d’emplaçament i traçat de nous vials i d’eixamplament de vials existents, urbanització i xarxes de serveis, protecció de riscos i canalitzacions de rius i torrents, acotats, amb indicació d’escala, amb justificació dels paràmetres reguladors dels sistemes urbanístics, alineacions i indicació de les xarxes de serveis fins a l’embrancament amb xarxes existents. d. La memòria descriptiva i justificativa del projecte, amb indicació de les dades dels agents que intervenen en la redacció del projecte, la descripció general de la urbanització, de les xarxes de serveis previstes i de l’entorn i la justificació dels diversos paràmetres reguladors dels sistemes urbanístics i de les condicions de construcció i d’ús de la urbanització. e. La justificació del dimensionament de les xarxes de serveis, que garanteixi una capacitat suficient per a satisfer les necessitats de les edificacions i les instal·lacions previstes pel planejament urbanístic en els terrenys que s’urbanitzen. f. La documentació requerida pel Reglament per a la realització de treballs o activitats que modifiquin l’estat actual del terreny i per altra normativa sectorial que sigui aplicable. g. Les sol·licituds de llicència d’urbanització que afectin immobles o entorns amb algun grau de protecció requereixen justificar-ne el compliment.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 109*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 109*
 
 <a id="art-248"></a>
 #### Article 248. Llicència per la col·locació d’ancoratges a la via pública
@@ -645,7 +645,7 @@ Sens perjudici de l’informe favorable vinculant que ha de lliurar Govern, requ
 
 **b)** Memòria descriptiva i projecte tècnic dels ancoratges.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 109*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 109*
 
 ## Capítol 8. Edificació
 
@@ -676,7 +676,7 @@ urbanització
 
 **h)** Que un dels elements d’urbanització que falti no sigui l’accés rodat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 109*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 109*
 
 <a id="art-250"></a>
 #### Article 250. Llicència d’enderroc
@@ -701,7 +701,7 @@ urbanització
 
 **f)** El programa de gestió de residus que comprengui la descripció del volum i les característiques dels residus generats per l’enderroc i la indicació de les instal·lacions de valoració o de disposició o abocador controlat on s’han de gestionar els residus.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 110*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 110*
 
 <a id="art-251"></a>
 #### Article 251. Llicència d’edificació
@@ -716,7 +716,7 @@ Les obres de nova planta d’edificacions i instal·lacions de tota mena, les ob
 
 **d)** El document de característiques de l’obra. Les sol·licituds de llicència d’edificació corresponents a modificacions de projectes, ampliacions, rehabilitacions o reformes d’edificis han d’anar acompanyades de la documentació requerida a l’apartat anterior, referida a la part d’edificació que es vegi afectada per la modificació, l’ampliació, la rehabilitació o la reforma de l’edificació. Les sol·licituds de llicència d’edificació d’immobles amb algun grau de protecció o en entorns amb algun grau de protecció requereixen justificar-ne el compliment.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 110*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 110*
 
 ## Capítol 9. Revisió i control de les obres
 
@@ -725,7 +725,7 @@ Les obres de nova planta d’edificacions i instal·lacions de tota mena, les ob
 
 Els titulars de qualsevol tipus de llicència urbanística han de comunicar al Comú l’inici dels treballs, sens perjudici de les comunicacions que escaiguin, en el seu cas, al ministeri encarregat del medi ambient i al ministeri encarregat del patrimoni cultural. La comunicació s’ha d’efectuar mitjançant imprès tipus aprovat pel Comú, signat pels titulars de la llicència urbanística, acompanyat d’un document de valoració o disposició dels residus en un abocador controlat, d’un document d’acceptació de la direcció facultativa de l’obra signat per tècnic competent i visat, si escau, pel col·legi professional corresponent i d’una còpia del projecte de seguretat i salut. Per evitar molèsties i perills per als vianants i per a la circulació rodada, a la zona afectada per la realització de les obres que limiti amb la via pública s’hi ha d’instal·lar una tanca protectora que no permeti l’accés a persones alienes a l’obra i s’ha de garantir la continuïtat del pas de vianants, tot adoptant les mesures de protecció adequades respecte de la circulació rodada i dels treballs de les obres. Abans de la iniciació de les obres, la direcció facultativa, en presència del propietari i del constructor, ha d’efectuar el replantejament del projecte sobre el terreny per verificar la realitat geomètrica de les obres i la viabilitat del mateix projecte. S’emet la corresponent acta de replanteig, signada per la direcció facultativa, el propietari i el constructor, en la qual consta que és viable construir l’obra projectada sobre el terreny.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 111*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 111*
 
 <a id="art-253"></a>
 #### Article 253. Ocupació de la via pública
@@ -734,7 +734,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **2.** L’ocupació de la via pública per materials només serà permesa durant el temps indispensable per a la càrrega i descàrrega i transport a l’interior de la parcel·la. A excepció de la descàrrega i transport, no s’admet en cap cas l’ocupació de la via per dipòsit d’arenes, ciments i altres materials que es puguin escampar.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 111*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 111*
 
 <a id="art-254"></a>
 #### Article 254. Rètol d’obra
@@ -743,7 +743,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **2.** En el rètol de l’obra s’ha de fer constar la classe de llicència urbanística i la data de la resolució d’atorgament, les dates d’inici i de finalització dels treballs i el noms del tècnic autor del projecte, del tècnic director de l’obra i de l’empresa constructora.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 111*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 111*
 
 <a id="art-255"></a>
 #### Article 255. Direcció facultativa
@@ -752,7 +752,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **2.** Si durant el transcurs dels treballs autoritzats es produeix algun canvi en la direcció facultativa, cal comunicar-ho al Comú.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 111*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 111*
 
 <a id="art-256"></a>
 #### Article 256. Modificacions del projecte en el transcurs de les obres
@@ -763,7 +763,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **3.** Si durant l’execució de les obres o dels treballs autoritzats és necessari introduir alguna variació en qualsevol llicència urbanística aprovada que no afecti paràmetres reguladors del sistema d’ordenació de l’edificació, excepte canvis d’ús, i que no afecti les condicions fixades als informes preceptius emesos per ministeris del Govern, i si així ho certifica la direcció facultativa sota la seva responsabilitat, el titular de la llicència urbanística pot continuar les obres.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 111*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 111*
 
 <a id="art-257"></a>
 #### Article 257. Inspeccions
@@ -774,7 +774,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **3.** El titular de la llicència urbanística o la direcció facultativa de l’obra han d’assistir a les inspeccions comunals, i per aquest motiu es convocaran prèviament, i han de facilitar l’entrada a l’obra dels serveis tècnics comunals que efectuïn la inspecció. En el cas que el propietari, promotor o constructor negui als inspectors l’entrada a l’obra o a l’immoble, es consignarà en l’acta corresponent i el cònsol major podrà sol·licitar auxili judicial.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 112*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 112*
 
 <a id="art-258"></a>
 #### Article 258. Suspensió d’obres i mesures de protecció de la legalitat urbanística
@@ -783,7 +783,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **2.** Una vegada instruït i resolt el procediment de protecció de la legalitat urbanística, d’acord amb el procediment previst a l’article 150 de la Llei d’ordenació del territori i urbanisme, el Comú ha d’adoptar les mesures de restauració de la legalitat urbanística vulnerada previstes als articles 151 o 152 de la Llei d’ordenació del territori i urbanisme, amb independència de les sancions que s’hagin d’aplicar sobre les infraccions que hagin estat constatades.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 112*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 112*
 
 <a id="art-259"></a>
 #### Article 259. Finalització de les obres
@@ -796,7 +796,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **4.** En les llicències urbanístiques d’edificació, el titular de la llicència urbanística ha de sol·licitar la llicència d’ús de l’edificació per poder portar a terme qualsevol activitat en l’edificació a partir de la finalització de les obres.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 112*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 112*
 
 <a id="art-260"></a>
 #### Article 260. Llibre de l’edifici
@@ -819,7 +819,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **2.** El llibre de l’edifici ha d’ésser lliurat al propietari de l’edificació i s’ha de transmetre en les successives transmissions que es puguin efectuar, a fi de recollir-hi els treballs de manteniment o reparació que s’hi efectuïn.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 112*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 112*
 
 ## Capítol 10. Activitats en l’edificació
 
@@ -830,7 +830,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **2.** L’atorgament de la llicència d’ús de l’edificació no implica l’assumpció de cap responsabilitat per part de l’Administració per possibles deficiències en el projecte o en l’execució de l’obra, la responsabilitat de les quals recau en els agents de la construcció implicats.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 112*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 112*
 
 <a id="art-262"></a>
 #### Article 262. Inspecció dels serveis tècnics del Comú
@@ -843,7 +843,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **4.** La llicència de modificació de projecte requereix la presentació de la documentació del projecte que reflecteixi les modificacions efectuades en el transcurs de l’obra. Si s’autoritza la llicència de modificació del projecte, s’ha de sol·licitar la llicència d’ús de l’edificació. Si no s’autoritza la llicència de modificació del projecte, el Comú ha d’acordar la no-habitabilitat, la no-explotació o el no-ús de les obres o instal·lacions fins que s’ajustin a la llicència i ha de notificar l’acord esmentat al ministeri encarregat de l’ordenació territorial i l’urbanisme perquè no lliuri la cèdula d’habitabilitat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 112*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 112*
 
 <a id="art-263"></a>
 #### Article 263. Terminis
@@ -854,7 +854,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **3.** L’atorgament de la llicència d’ús de l’edificació no pressuposa ni condiciona l’atorgament de la cèdula d’habitabilitat que ha de concedir el Govern.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 113*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 113*
 
 <a id="art-264"></a>
 #### Article 264. Devolució de garanties
@@ -865,7 +865,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **3.** Perquè es faci efectiva la devolució de la fiança, el sol·licitant haurà de presentar els plànols i la documentació que estableixi la normativa reguladora del cadastre parroquial.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 113*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 113*
 
 <a id="art-265"></a>
 #### Article 265. Canvis d’ús de l’edificació
@@ -876,7 +876,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **3.** Els habitatges que disposin de certificat d’habitabilitat o de cèdula d’habitabilitat han de reunir sempre, com a mínim, les característiques del mateix nivell d’habitabilitat.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 113*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 113*
 
 <a id="art-266"></a>
 #### Article 266. Llicència d’ús de l’edificació
@@ -891,7 +891,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **5.** La sol·licitud de llicència d’ús de l’edificació s’ha de formular davant del Comú. La sol·licitud ha d’adjuntar el certificat final de l’obra i el full de característiques de final d’obra. Si durant l’execució de les obres s’han efectuat modificacions que no afecten paràmetres reguladors de l’ordenació de l’edificació, amb la sol·licitud de llicència d’ús s’ha de lliurar la documentació del projecte “As built en què es reflecteixin les modificacions efectuades en el transcurs de l’obra, incloent memòria i plànols, i el plànol topogràfic pertinent indicant l’alçada del carener. d’edificació
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 113*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 113*
 
 <a id="art-267"></a>
 #### Article 267. Llicència de consolidació d’edificació
@@ -920,7 +920,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **8.** En edificacions o instal·lacions qualificades de “fora d’ordenació” en el Pla d’ordenació i urbanisme parroquial, es poden demanar llicències de consolidació sempre que es justifiqui l’acompliment dels paràmetres reguladors del sistema d’ordenació de l’edificació d’acord amb la normativa vigent actualment. El Comú ha d’indicar, en la resolució de la llicència de consolidació de l’edificació i en el POUP, que l’edificació o instal·lació ja no es troba en règim de “fora d’ordenació”.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 113*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 113*
 
 ## Capítol 11. Llicències de parcel·lació
 
@@ -945,7 +945,7 @@ Els titulars de qualsevol tipus de llicència urbanística han de comunicar al C
 
 **4.** La llicència de parcel·lació no és necessària quan la divisió de les finques derivi d’un projecte de reparcel·lació aprovat conjuntament amb el corresponent pla parcial o pla especial.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 114*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 114*
 
 <a id="art-269"></a>
 #### Article 269. Documentació que cal presentar
@@ -958,11 +958,11 @@ La sol·licitud ha d’anar acompanyada de la presentació de la documentació s
 
 **c)** El document acreditatiu de la titularitat de la finca.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 115*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 115*
 
 <a id="art-270"></a>
 #### Article 270. Condicions d’atorgament de la llicència de parcel·lació
 
 La llicència de parcel·lació només es pot atorgar quan prèviament s’hagi aprovat el planejament que n’autoritzi la urbanització i que determini les característiques que han de tenir les parcel·les edificables.
 
-*Font: Revisió excepcional (aprovació definitiva, octubre del 2025) amb la 1a modificació (febrer del 2026), pàgina 115*
+*Font: Revisió excepcional (aprovació definitiva, BOPA núm. 130 del 3-11-2025) amb la 1a modificació (BOPA núm. 46 del 13-5-2026) i la 2a modificació (BOPA núm. 141 del 2-12-2026), pàgina 115*
